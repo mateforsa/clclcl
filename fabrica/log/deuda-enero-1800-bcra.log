@@ -12,3 +12,8 @@
 2026-11-28T10:51:34-03:00 [fabrica] deuda-enero-1800-bcra: la voz gasta unos 1015 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-11-28T10:51:34-03:00 [fabrica] etapa -> esperando_ok_voz
 2026-11-28T10:51:34-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1015 caracteres
+2026-11-28T10:52:40-03:00 [productor] arranco: créditos y voz (toma 1)
+2026-11-28T10:52:40-03:00 [fabrica] deuda-enero-1800-bcra: la voz gasta unos 1015 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-11-28T10:54:33-03:00 [productor] pronunciación probada antes de la voz: CAF -> la cáf (80 %), AySA -> Áisa (Whisper oye 'Aiza' en las 5, 42 %), Fonplata llano (71 %)
+2026-11-28T10:55:07-03:00 [oido] oído: 98 % de coincidencia; dudosos: AySA; diferencias: primer→primero; aysa→aiza; superavit→super habit
+2026-11-28T10:57:48-03:00 [productor] voz toma 1: 61,7 s, Whisper 98 %. Dudoso para Whisper: AySA (escribe 'aiza', que es como suena 'áisa'; las 5 variantes probadas se oyen igual) y 'primer bloque' oído como 'primero' (prob. 0,56; duración de la palabra igual a 'tercer'). No regenero: una sola toma. PRONUNCIACIÓN SIN RESOLVER (a confirmar de oído por el dueño): AySA, 'Primer bloque' en 0:11

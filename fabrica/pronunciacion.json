@@ -971,5 +971,78 @@
   "dicho": "Éxbox",
   "estado": "probada",
   "nota": "28/11/2026 gta-vi-xbox-one-nube: en las 5 variantes de 'Xbox One S' Whisper oyó 'Xbox' con 'Éxbox'"
+ },
+ "Sea Lion": {
+  "dicho": "Si Láion",
+  "estado": "probada",
+  "puntaje": 0.53,
+  "variantes": [
+   "Si Láion",
+   "Sí Láion",
+   "Sí Lái-on",
+   "Sea Láion",
+   "Si Lión",
+   "Sealion",
+   "Sea Lion",
+   "Sí Láyon",
+   "Sii Láion",
+   "Sí Laian",
+   "Sea Lyon"
+  ],
+  "nota": "28/11/2026 malvinas-sea-lion-rechazo: 11 variantes; Whisper oye 'Silaion/Silayon' en todas (suena sí-láion, como en inglés) y nunca escribe 'Sea Lion'; queda 'Si Láion' (53 %). Falta confirmar de oído"
+ },
+ "Convemar": {
+  "dicho": "Con-ve-mar",
+  "estado": "probada",
+  "puntaje": 0.68,
+  "variantes": [
+   "Convemar",
+   "Con-ve-mar",
+   "Convemár",
+   "Con-vé-mar"
+  ],
+  "nota": "28/11/2026 malvinas-sea-lion-rechazo: 'Con-ve-mar' 68 % (Convemar sin guiones 44 %); en la voz Whisper la escribe 'Convemar'"
+ },
+ "CAF": {
+  "dicho": "la cáf",
+  "estado": "probada",
+  "puntaje": 0.8,
+  "variantes": [
+   "la caf",
+   "la Caf",
+   "la cáf",
+   "la CAF",
+   "la ce, a, efe"
+  ]
+ },
+ "AySA": {
+  "dicho": "Áisa",
+  "estado": "probada",
+  "puntaje": 0.42,
+  "variantes": [
+   "Áisa",
+   "Aisa",
+   "Ái-sa",
+   "Ay Sa",
+   "Aysa"
+  ],
+  "nota": "28/11/2026 deuda-enero-1800-bcra: las 5 variantes Whisper las oye igual (\"Aiza\", 42 %: no sabe escribir AySA); se usa Áisa como en el guion"
+ },
+ "Fonplata": {
+  "dicho": "Fonplata",
+  "estado": "probada",
+  "puntaje": 0.71,
+  "variantes": [
+   "Fonplata",
+   "Fon-plata",
+   "Fon plata",
+   "Fonpláta"
+  ],
+  "nota": "28/11/2026: las 4 suenan igual; con \"Fonplata\" llano una toma pegó \"cáf y\" como \"Café\""
+ },
+ "Hamburgo": {
+  "dicho": "Hamburgo",
+  "estado": "probada",
+  "nota": "28/11/2026 malvinas-sea-lion-rechazo: tal cual, Whisper la oye bien en la voz"
  }
 }

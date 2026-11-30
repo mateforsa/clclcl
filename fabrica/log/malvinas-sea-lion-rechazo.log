@@ -7,3 +7,8 @@
 2026-11-28T10:51:10-03:00 [fabrica] malvinas-sea-lion-rechazo: la voz gasta unos 1025 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-11-28T10:51:10-03:00 [fabrica] etapa -> esperando_ok_voz
 2026-11-28T10:51:10-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1025 caracteres
+2026-11-28T10:51:47-03:00 [fabrica] malvinas-sea-lion-rechazo: la voz gasta unos 1025 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-11-28T10:51:48-03:00 [productor] arranco: pruebo Sea Lion y Convemar antes de la voz
+2026-11-28T10:52:57-03:00 [productor] probadas: Sea Lion gana 'Si Láion' (53 %, Whisper oye 'Silaion'), Convemar gana 'Con-ve-mar' (68 %). Voz toma 1
+2026-11-28T10:53:32-03:00 [oido] oído: 98 % de coincidencia; dudosos: Sea Lion; diferencias: a→; sea lion→silayon; 3→de marzo de
+2026-11-28T10:54:29-03:00 [productor] toma 1 (66,4 s): Whisper 98 %. Convemar y Hamburgo se oyen bien. Sea Lion: Whisper escribe 'Silayon' (sonido sí-láion); 11 variantes probadas, ninguna transcrita como 'Sea Lion'; no gasto segunda toma. PRONUNCIACIÓN SIN RESOLVER: Sea Lion (Whisper no puede confirmarla; revisar de oído)
