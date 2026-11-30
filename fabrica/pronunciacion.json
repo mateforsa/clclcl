@@ -1120,5 +1120,64 @@
    "Alinea",
    "Alinéia"
   ]
+ },
+ "Tesla": {
+  "dicho": "Tesla",
+  "estado": "probada",
+  "puntaje": 0.99,
+  "variantes": [
+   "Tesla",
+   "Tésla",
+   "Tes-la",
+   "Téssla"
+  ]
+ },
+ "UBA": {
+  "dicho": "u, be, a.",
+  "estado": "probada",
+  "puntaje": 0.79,
+  "variantes": [
+   "Úba.",
+   "Uba.",
+   "Úuba.",
+   "u, be, a.",
+   "la Universidad de Buenos Aires."
+  ]
+ },
+ "Wall Street Journal": {
+  "dicho": "Uól Strít Yérnal",
+  "estado": "probada",
+  "puntaje": 0.99,
+  "variantes": [
+   "Uól Strít Yérnal",
+   "Uól Strít Yúrnal",
+   "Wall Street Journal",
+   "Guól Strít Llérnal",
+   "Uól Estrít Yérnal"
+  ]
+ },
+ "Xataka": {
+  "dicho": "Ksatáka",
+  "estado": "probada",
+  "puntaje": 0.71,
+  "variantes": [
+   "Shatáka",
+   "Chatáka",
+   "Xatáka",
+   "Ksatáka",
+   "Xataka"
+  ]
+ },
+ "xAI": {
+  "dicho": "ex ei ái",
+  "estado": "probada",
+  "puntaje": 0.81,
+  "variantes": [
+   "equis ei ái",
+   "equis, a, i",
+   "ex ei ái",
+   "equis ái",
+   "éks ei ái"
+  ]
  }
 }

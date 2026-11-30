@@ -59,15 +59,10 @@ Dibujable plano por plano:
 Pronunciación (según `python3 fabrica/pronunciacion.py glosario`, 30/11/2026):
 - Elon Musk: en el glosario, `[Elon Musk|Elon Musk]` (probada). Solo, "Musk" va como `[Musk|Musk]`, la misma forma.
 - SpaceX: en el glosario, `[Espéis Ex|SpaceX]` (probada). Se usa esa forma exacta.
-- Tesla: PRONUNCIACIÓN A CONFIRMAR. No está en el glosario. Va como `[Tesla|Tesla]`. Variantes sugeridas: "Tesla", "Tésla",
-  "Tes-la".
-- The Wall Street Journal: PRONUNCIACIÓN A CONFIRMAR. No está en el glosario. Va como `[The Uól Strít Yérnal,|The Wall Street
-  Journal,]`. Variantes sugeridas: "The Uól Strít Yérnal", "De Uól Strít Yérnal", "Uól Strít Yúrnal", "The Wall Street Journal"
-  (en inglés), "Guól Strít Llérnal".
-- Xataka: PRONUNCIACIÓN A CONFIRMAR. No está en el glosario. Va como `[Shatáka,|Xataka,]`. Variantes sugeridas: "Shatáka",
-  "Chatáka", "Xatáka", "Ksatáka".
-- xAI: PRONUNCIACIÓN A CONFIRMAR. No está en el glosario. Va como `[equis ei ái.|xAI.]`. Variantes sugeridas: "equis ei ái",
-  "equis, a, i", "ex ei ái", "equis ái".
+- Tesla: probada el 30/11/2026 (`pronunciacion.py probar`, 99 %): `[Tesla|Tesla]`.
+- The Wall Street Journal: probada el 30/11/2026 (99 %): `[The Uól Strít Yérnal,|The Wall Street Journal,]`.
+- Xataka: probada el 30/11/2026, ganó `[Ksatáka,|Xataka,]` (71 %; Shatáka y Xatáka Whisper los oyó "Yataka"). Audios: `fabrica/pronunciacion/xataka/todas.mp3`.
+- xAI: probada el 30/11/2026, ganó `[ex ei ái.|xAI.]` (81 %). Audios: `fabrica/pronunciacion/xai/todas.mp3`.
 - AFP, Clarín, Bloomberg: NO van en voz (solo en placa chica de fuente y en la descripción).
 
 ## Hoja de datos y fuentes

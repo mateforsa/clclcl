@@ -1,0 +1,3 @@
+{ "beat": "b10", "frac": 0.95,
+  "overlay": { "y": 56, "kicker": "ELON MUSK",
+    "lines": [ { "t": "SPACEX + TESLA", "size": 118 }, { "t": "US$ 3,5 BILLONES", "c": "yellow", "size": 104 }, { "t": "Y NADA FIRMADO", "size": 72, "c": "cyan" } ] } }
