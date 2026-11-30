@@ -24,7 +24,7 @@ const W = (id: string, word: string, nth = 1): number => {
 const SH = { type: 'shade', p: {} };
 const PX = 30000; // dólares por unidad de alto
 const ZK = 1.5; const sc = (v: [number, number, number], l: [number, number, number]): [number, number, number] => [l[0] + (v[0] - l[0]) * ZK, l[1] + (v[1] - l[1]) * ZK, l[2] + (v[2] - l[2]) * ZK];
-const CAM = (from: [number, number, number], to: [number, number, number], look: [number, number, number], shift = -0.07) => ({ from: sc(from, look), to: sc(to, look), look, fov: 44, shift });
+const CAM = (from: [number, number, number], to: [number, number, number], look: [number, number, number], shift = -0.095) => ({ from: sc(from, look), to: sc(to, look), look, fov: 44, shift });
 const FIG = (pos: [number, number, number], p: any, o: any = {}) => ({ type: 'fig', pos, s: 0.8, p, ...o });
 
 export const BEATS: BeatSpec[] = [
@@ -41,7 +41,7 @@ export const BEATS: BeatSpec[] = [
   // 2. El otro es Bitcoin: cerca de 32 por ciento abajo, según el analista Charlie Bilello.
   { id: 'b02', set: 'void', cam: CAM([-0.5, 2.1, 6.0], [-0.2, 1.9, 5.4], [-0.3, 0.8, 0]), keywords: ['Bitcoin:', '32', 'Charlie Bilello.'],
     actors: [SH,
-      { type: 'col', pos: [-0.75, 0, 0], p: { h: [[0, 1], [W('b02', '32'), 1], [W('b02', 'abajo,'), 0.68]], top: 'coin', topAt: W('b02', 'Bitcoin:') - 0.3, ghost: W('b02', '32') } },
+      { type: 'col', pos: [-0.75, 0, 0], p: { h: [[0, 1], [W('b02', '32'), 1], [W('b02', 'abajo,'), 0.68]], top: 'coin', topAt: W('b02', 'Bitcoin:'), ghost: W('b02', '32') } },
       { type: 'veil', pos: [-0.75, 1.06, 0], p: { off: W('b02', 'Bitcoin:') - 0.4 } },
       { type: 'col', pos: [0.75, 0, -0.4], p: { h: [[0, 1]], top: 'gold' } },
       FIG([0.85, 0, 0.9], { shirt: '#2b2f4a', pants: '#1c1f33', pose: 'point', suit: true }, { rot: [0, -0.5, 0], at: W('b02', 'según'), enter: 'grow' }),
@@ -70,7 +70,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('BITCOIN = RIESGO', W('b05', 'Bitcoin')), P2('ORO = REFUGIO', W('b05', 'oro'))] },
 
   // 6. Por eso a Bitcoin lo vendían como oro digital.
-  { id: 'b06', set: 'void', cam: CAM([0.4, 1.4, 4.0], [0.1, 1.5, 3.6], [0, 1.0, 0]), keywords: ['vendían', 'digital.'],
+  { id: 'b06', set: 'void', cam: CAM([0.4, 1.4, 4.0], [0.1, 1.5, 3.6], [0, 1.0, 0], -0.13), keywords: ['vendían', 'digital.'],
     actors: [SH,
       { type: 'col', pos: [-0.5, 0, 0], p: { h: [[0, 0.75]], top: 'coin', cr: 0.36 } },
       { type: 'col', pos: [0.55, 0, -0.2], p: { h: [[0, 0.75]], top: 'gold' } },
@@ -125,7 +125,7 @@ export const BEATS: BeatSpec[] = [
       { type: 'podium', pos: [-0.8, 0, 0.2], p: {} },
       FIG([-0.8, 0.25, 0.2], { shirt: '#20243a', pants: '#15182a', pose: 'talk', suit: true }, { rot: [0, 0.35, 0] }),
       { type: 'col', pos: [0.75, 0, -0.2], p: { h: [[0, 59000 / PX]], cr: 0.28, w: 0.6 } },
-      { type: 'mark', pos: [0.2, 60000 / PX + 0.06, -0.2], p: { w: 2.2, at: W('b12', '60.000') } },
+      { type: 'mark', pos: [0.2, 60000 / PX + 0.06, -0.62], p: { w: 2.2, at: W('b12', '60.000') } },
       { type: 'ring', pos: [0.75, 0.02, -0.2], at: W('b12', 'máximo'), enter: 'grow', p: { r: 0.55, color: '#ff3ea5' } },
     ],
     overlays: [P1('60.000 FUE EL MÁXIMO PREVIO, SEGÚN ZHAO', W('b12', 'pero')), FU_I] },
