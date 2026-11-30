@@ -3808,7 +3808,7 @@
     "https://www.infobae.com/economia/2026/11/30/la-caida-del-precio-de-bitcoin-anticipa-la-muerte-del-sueno-cripto-o-una-nueva-oportunidad-para-america-latina/"
    ],
    "puntaje": 7.3,
-   "etapa": "guion",
+   "etapa": "voz",
    "creado": "2026-11-30T11:38:38-03:00",
    "historial": [
     {
@@ -3829,10 +3829,26 @@
      "etapa": "guion",
      "cuando": "2026-11-30T11:41:04-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "verificado",
+     "cuando": "2026-11-30T11:41:24-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-11-30T11:41:34-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-11-30T11:41:34-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
-   "nota": ""
+   "nota": "",
+   "caracteres_voz": 1042
   }
  },
- "actualizado": "2026-11-30T11:41:04-03:00"
+ "actualizado": "2026-11-30T11:41:34-03:00"
 }
