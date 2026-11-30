@@ -21,3 +21,4 @@
 2026-11-30T10:36:23-03:00 [oido] oído: 94 % de coincidencia; dudosos: ninguno; diferencias: 7→siete; 10→diez; 1 500 000→un millon y medio; 6→seis; 10→diez; cuentapropistas→cuenta propistas
 2026-11-30T10:39:36-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 64,53 s (=timing 64,533); -14,6 LUFS, TP -4,3 dBTP, 0 silencios >1,5 s; 0 negros/0 congelados; QC sin frames rotos, cámara se mueve en todos los planos; subtítulos = parrafos.json, hueco mín. entre palabras 17 px (1936 cuadros), franja 290-390 sin objetos de escena; placas tag sobre piso/asfalto, sin tapar muñecos ni barras; portada 1080x1920; 5 etiquetas; oir 94 %, sin términos dudosos (UBA ok)
 2026-11-30T10:39:36-03:00 [fabrica] etapa -> esperando_ok_final
+2026-11-30T11:03:21-03:00 [dueño] APROBADO (esperando_ok_final -> listo)

@@ -3636,7 +3636,7 @@
     "https://www.xataka.com/espacio/spacex-esta-cada-vez-cerca-fusionarse-tesla-movimiento-empresarial-consecuencias-inciertas"
    ],
    "puntaje": 8.0,
-   "etapa": "esperando_ok_final",
+   "etapa": "listo",
    "creado": "2026-11-30T09:41:41-03:00",
    "historial": [
     {
@@ -3682,6 +3682,11 @@
      "etapa": "esperando_ok_final",
      "cuando": "2026-11-30T10:34:39-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "listo",
+     "cuando": "2026-11-30T11:03:22-03:00",
+     "nota": "aprobado por el dueño desde esperando_ok_final"
     }
    ],
    "nota": "",
@@ -3695,7 +3700,7 @@
     "https://www.infobae.com/economia/2026/11/29/con-trabajo-pero-pobres-el-72-de-quienes-tienen-empleo-no-ganan-lo-necesario-para-cubrir-la-canasta-basica/"
    ],
    "puntaje": 7.5,
-   "etapa": "esperando_ok_final",
+   "etapa": "listo",
    "creado": "2026-11-30T09:41:53-03:00",
    "historial": [
     {
@@ -3736,11 +3741,16 @@
      "etapa": "esperando_ok_final",
      "cuando": "2026-11-30T10:39:36-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "listo",
+     "cuando": "2026-11-30T11:03:21-03:00",
+     "nota": "aprobado por el dueño desde esperando_ok_final"
     }
    ],
    "nota": "",
    "caracteres_voz": 973
   }
  },
- "actualizado": "2026-11-30T10:39:36-03:00"
+ "actualizado": "2026-11-30T11:03:22-03:00"
 }
