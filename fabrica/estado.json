@@ -3760,7 +3760,41 @@
    ],
    "nota": "",
    "caracteres_voz": 973
+  },
+  "subte-1966-diciembre": {
+   "titulo": "Desde mañana el subte cuesta $1.966 y el colectivo casi $1.000",
+   "tema": "economía argentina",
+   "fuentes": [
+    "https://www.ambito.com/economia/viajar-sera-mas-caro-diciembre-el-subte-rozara-los-2000-y-vuelven-subir-los-colectivos-n6350473",
+    "https://www.clarin.com/ciudades/aumentos-servicios-transporte-partir-manana-costaran-colectivos-subtes-prepagas-alquileres-gas_0_AocLRQMzyt.html"
+   ],
+   "puntaje": 7.3,
+   "etapa": "idea",
+   "creado": "2026-11-30T11:38:38-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-11-30T11:38:38-03:00"
+    }
+   ]
+  },
+  "bitcoin-59000-caida-32": {
+   "titulo": "Bitcoin perdió 32% en el año y el oro también cae: la caída doble",
+   "tema": "negocios y tecnología",
+   "fuentes": [
+    "https://www.ambito.com/finanzas/bitcoin-se-consolida-cerca-los-us59000-y-junto-al-oro-protagoniza-una-inusual-caida-doble-2026-n6350701",
+    "https://www.infobae.com/economia/2026/11/30/la-caida-del-precio-de-bitcoin-anticipa-la-muerte-del-sueno-cripto-o-una-nueva-oportunidad-para-america-latina/"
+   ],
+   "puntaje": 7.3,
+   "etapa": "idea",
+   "creado": "2026-11-30T11:38:38-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-11-30T11:38:38-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-11-30T11:03:50-03:00"
+ "actualizado": "2026-11-30T11:38:39-03:00"
 }
