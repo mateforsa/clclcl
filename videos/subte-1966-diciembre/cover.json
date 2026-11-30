@@ -1,0 +1,3 @@
+{ "beat": "b02", "frac": 0.9,
+  "overlay": { "kicker": "SUBTE · CABA",
+    "lines": [ { "t": "$1.966" , "c": "yellow" }, { "t": "EL VIAJE EN SUBTE", "size": 96 }, { "t": "+$79 DESDE EL 1 DE DICIEMBRE", "size": 62, "c": "cyan" } ] } }

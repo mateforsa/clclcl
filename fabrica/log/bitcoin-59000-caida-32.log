@@ -21,3 +21,8 @@
 2026-11-30T11:45:59-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Changpeng Zhao (se dice Chang-peng Chao, ganadora 68%; Whisper oye Changpeng Chao)
 2026-11-30T11:45:59-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Bitcoin (forma del glosario Bítkoin, se entiende pero seguridad 51%; sin generaciones de voz restantes)
 2026-11-30T11:49:38-03:00 [productor] beats.ts, props.tsx y entry.ts escritos; stills
+2026-11-30T12:08:37-03:00 [productor] stills OK, máscara magenta 2057 frames sin placas sobre objetos, franja 290-390 máx. luminancia 21; audio mezclado; render
+2026-11-30T12:08:37-03:00 [fabrica] etapa -> render
+2026-11-30T12:15:05-03:00 [productor] subtítulos: hueco mínimo entre palabras medido en el render 25 px (letras <=11 px); keywords exactas y anclas W() verificadas por script; portada en instagram/portadas/bitcoin-59000-caida-32.jpg
+2026-11-30T12:15:05-03:00 [productor] render listo: out/bitcoin-59000-caida-32/bitcoin-59000-caida-32.mp4, 69 s
+2026-11-30T12:15:05-03:00 [fabrica] etapa -> revision

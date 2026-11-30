@@ -112,7 +112,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('VENTAS DE GRANDES INVERSORES', W('b10', 'ventas')), P2('+ FED MÁS DURA', W('b10', 'Reserva')), FU_A] },
 
   // 11. El lunes 30 de noviembre, Bitcoin rondaba los 59.000 dólares.
-  { id: 'b11', set: 'void', cam: CAM([0.5, 2.3, 6.6], [0.2, 2.2, 6.0], [0, 1.60, 0]), keywords: ['lunes', 'Bitcoin', '59.000'],
+  { id: 'b11', set: 'void', cam: CAM([0.5, 2.3, 6.6], [0.2, 2.2, 6.0], [0, 1.60, 0], -0.115), keywords: ['lunes', 'Bitcoin', '59.000'],
     actors: [SH,
       { type: 'col', pos: [0, 0, 0], p: { h: [[0, 59000 / PX]], grow: W('b11', 'Bitcoin') - 0.1, cr: 0.32 } },
       FIG([-0.95, 0, 0.5], { shirt: '#27e0d8', pose: 'idle' }, { rot: [0, 0.5, 0] }),
