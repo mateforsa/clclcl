@@ -379,7 +379,7 @@ export const Table: React.FC<P> = ({ t, p }) => {
 /* ---------- Pila de monedas a escala ----------
    p: v (millones), k (unidades por millón), at, dur, c */
 export const Stack: React.FC<P> = ({ t, p }) => {
-  const Hf = p.v * p.k; const g = p.at !== undefined ? eio((t - p.at) / (p.dur ?? 1)) : 1; const H = Hf * g; if (H <= 0.001) return null;
+  const Hf = p.v * p.k; const g = p.at !== undefined ? eio((t - p.at) / (p.dur ?? 1)) : 1; const H = Hf * lerp(p.from ?? 0, 1, g); if (H <= 0.001) return null;
   const n = Math.ceil(H / 0.05); const R = p.r ?? 0.32;
   return <group>{Array.from({ length: n }, (_, i) => { const h = Math.min(0.05, H - i * 0.05); if (h <= 0) return null;
     return <group key={i} position={[Math.sin(i * 2.1) * 0.006, i * 0.05 + h / 2, Math.cos(i * 1.7) * 0.006]}>

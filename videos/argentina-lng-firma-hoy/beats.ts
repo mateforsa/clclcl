@@ -76,7 +76,7 @@ export const BEATS: BeatSpec[] = [
   // 4. Según La Nación, son 50.750 millones de dólares en 24 años.
   { id: 'b04', set: 'room', cam: { from: [0.3, 3.4, 8.8], to: [0.1, 3.3, 8.2], look: [0, 2.3, -0.6], fov: 44, shift: -0.07 }, keywords: ['50.750 millones', '24'],
     actors: [WORLD({}),
-      { type: 'stack', pos: [-0.45, GY, ZF - 1.2], p: { v: 50750, k: 2.0 / 50750, at: 0, dur: W('b04', 'dólares') - 0.05 } },
+      { type: 'stack', pos: [-0.45, GY, ZF - 1.2], p: { v: 50750, k: 2.0 / 50750, from: 0.22, at: 0, dur: W('b04', 'dólares') - 0.05 } },
       { type: 'stack', pos: [0.45, GY, ZF - 1.2], p: { v: 14687, k: 2.0 / 50750, at: W('b04', 'dólares'), dur: 0.7, c: '#9fe3ea', c2: '#5fb7c4' } },
       { type: 'years', pos: [0, GY, ZF - 0.55], p: { at: -3, hlAt: W('b04', '24') + 0.3, cols: 12, gap: 0.15 } }],
     overlays: [P1('US$ 50.750 MILLONES EN 24 AÑOS', W('b04', '50.750 millones')), P2('US$ 14.687 M EN LOS 2 PRIMEROS', W('b04', 'dólares')), FU] },
@@ -113,7 +113,7 @@ export const BEATS: BeatSpec[] = [
 
   // 9. Y según La Nación, los arma una empresa china.
   { id: 'b09', set: 'room', cam: { from: [0.45, 3.4, 7.4], to: [0.15, 3.3, 6.8], look: [-0.3, 2.05, -0.6], fov: 44, shift: -0.12 }, keywords: ['empresa', 'china.'],
-    actors: [WORLD({ sea: 1.7 }), { type: 'yard', pos: [-0.45, GY, ZF - 1.05], p: { liftAt: W('b09', 'arma'), flagAt: W('b09', 'china.') } }],
+    actors: [WORLD({ sea: 1.7 }), { type: 'yard', pos: [-0.45, GY, ZF - 1.05], p: { liftAt: W('b09', 'arma') } }],
     overlays: [P1('LOS CONSTRUYE WISON (CHINA)', W('b09', 'los')), P2('CASI US$ 7.000 M LOS DOS', W('b09', 'empresa')), FU] },
 
   // 10. Pero el primero llegaría a mediados de 2030. El segundo, un año después.
