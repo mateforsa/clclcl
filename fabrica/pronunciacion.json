@@ -1044,5 +1044,81 @@
   "dicho": "Hamburgo",
   "estado": "probada",
   "nota": "28/11/2026 malvinas-sea-lion-rechazo: tal cual, Whisper la oye bien en la voz"
+ },
+ "007 First Light": {
+  "dicho": "Cero cero siete Férst Láit",
+  "estado": "probada",
+  "puntaje": 0.64,
+  "variantes": [
+   "Cero cero siete Férst Láit",
+   "Cero cero siete Ferst Lait",
+   "Dóbol ou séven Férst Láit",
+   "Cero cero siete Fírst Láit",
+   "Cero cero siete, Férst Láit"
+  ],
+  "nota": "30/11/2026 gta-vi-efecto-otros-juegos: la de mayor puntaje ('Dóbol ou séven', 68%) se transcribe 'Dobolo 7'; se elige 'Cero cero siete Férst Láit' (transcribe exacto). A confirmar por el dueño"
+ },
+ "Alinea Analytics": {
+  "dicho": "Alinéa Análitics",
+  "estado": "probada",
+  "puntaje": 0.67,
+  "variantes": [
+   "Alínea Análitics",
+   "Alinéa Análitics",
+   "Alínea Anelítics",
+   "Alínea Analíticos",
+   "Alínea Ánalitiks"
+  ],
+  "nota": "30/11/2026 gta-vi-efecto-otros-juegos: 'Alínea Analíticos' (81%) se oye 'alineas analíticos' (cambia el nombre); 'Alinéa Análitics' transcribe exacto. A confirmar por el dueño"
+ },
+ "PlayStation 5": {
+  "dicho": "Pléi Stéishon cinco",
+  "estado": "probada",
+  "puntaje": 0.65,
+  "variantes": [
+   "Pleistéishon cinco",
+   "Pléisteishon cinco",
+   "Pleistéishon Cinco",
+   "Pléi Stéishon cinco",
+   "PlayStation cinco"
+  ],
+  "nota": "30/11/2026 gta-vi-efecto-otros-juegos: las 5 variantes transcriben 'PlayStation 5'"
+ },
+ "ENI": {
+  "dicho": "Énni",
+  "estado": "probada",
+  "puntaje": 0.5,
+  "variantes": [
+   "Éni",
+   "Eni",
+   "É-ni",
+   "Énni",
+   "E ene i"
+  ],
+  "nota": "30/11/2026 argentina-lng-firma-hoy: con \"Énni\" el guion completo se oye \"ENI\" (con \"Éni\" se oyó \"N\")"
+ },
+ "XRG": {
+  "dicho": "equis erre ge",
+  "estado": "probada",
+  "puntaje": 0.77,
+  "variantes": [
+   "equis erre ge",
+   "equis, erre, ge",
+   "équis érre gué",
+   "equis erre je",
+   "ex ar yi"
+  ],
+  "nota": "30/11/2026 argentina-lng-firma-hoy: Whisper transcribe exacto \"XRG\" en es y en (76 %); \"equis erre je\" (77 %) se oye \"XR gefirma\"; en el guion completo \"equis erre ge\" se oye \"EX, RGE\": sin resolver, que elija el dueño de oído (fabrica/pronunciacion/xrg/todas.mp3)"
+ },
+ "Alinea": {
+  "dicho": "Alinéa",
+  "estado": "probada",
+  "puntaje": 0.92,
+  "variantes": [
+   "Alinéa",
+   "Alínea",
+   "Alinea",
+   "Alinéia"
+  ]
  }
 }
