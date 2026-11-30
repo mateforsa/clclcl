@@ -3520,10 +3520,20 @@
      "etapa": "guion",
      "cuando": "2026-11-30T06:51:00-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-11-30T06:51:47-03:00",
+     "nota": "devuelto por el verificador: placa 9 con comillas sobre paráfrasis; usar RHYS ELLIOTT, ANALISTA DE ALINEA: MUCHOS COMPRARON UNA PS5 POR GTA 6 (sin comillas). El resto de los datos está OK"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-11-30T06:52:09-03:00",
+     "nota": ""
     }
    ],
    "nota": ""
   }
  },
- "actualizado": "2026-11-30T06:51:27-03:00"
+ "actualizado": "2026-11-30T06:52:09-03:00"
 }

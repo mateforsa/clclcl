@@ -96,13 +96,12 @@ Límites y cómo los trata el guion:
 | 6 | 007: +44% CON LA REBAJA → −33% CON GTA 6 |
 | 7 | PHANTOM BLADE ZERO: −49% LA SEMANA ANTERIOR · SIN ÉL, EL RESTO −12% |
 | 8 | GRAN TURISMO 7: VENTAS +96% · INGRESOS +86% · US$ 1 M → US$ 1,9 M SIN DESCUENTO |
-| 9 | RHYS ELLIOTT, ANALISTA DE ALINEA: "COMPRARON UNA PS5 POR GTA 6" |
+| 9 | RHYS ELLIOTT, ANALISTA DE ALINEA: MUCHOS COMPRARON UNA PS5 POR GTA 6 |
 | 10 | GTA 6: ~53 M DE COPIAS Y US$ 4.700 M EN 7 DÍAS (ESTIMADO) · MÁS QUE ANIMAL CROSSING (50,63 M) |
 | 11 | 007, A MITAD DE PRECIO: −33% · GRAN TURISMO 7: +96% |
 | 12 | ¿QUÉ OTRO JUEGO TE LLEVASTE? |
 
-Nota de la placa 9: es una paráfrasis de la explicación de Elliott que publica 3DJuegos, no una cita textual. Si el productor
-prefiere no usar comillas, la placa va así: RHYS ELLIOTT, ANALISTA DE ALINEA: MUCHOS COMPRARON UNA PS5 POR GTA 6.
+Nota de la placa 9: va sin comillas porque es una paráfrasis de la explicación de Elliott que publica 3DJuegos, no una cita textual.
 Fuente en pantalla chica, abajo: "Estimaciones de Alinea Analytics, vía 3DJuegos (30/11/2026)" en los planos 1-9 y 11.
 Plano 10: "Estimación de Alinea Analytics, vía Infobae (29/11/2026)". Personas reales: muñeco genérico + placa con nombre (sin
 cara). Sin logos ni carátulas: 007 First Light, Gran Turismo 7, GTA 6, PlayStation y PS Store en texto plano.
