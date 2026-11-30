@@ -58,12 +58,11 @@ Nota: la frase de Zhao va en estilo indirecto, sin comillas. Textual en Infobae:
 9. OCT 2026: 0,56 / PICO 2020: ≈0,50
 10. VENTAS DE GRANDES INVERSORES + FED MÁS DURA
 11. 30/11: ≈ US$ 59.000
-12. "60.000 FUE EL MÁXIMO HISTÓRICO PREVIO" (Changpeng Zhao, Binance)
+12. 60.000 FUE EL MÁXIMO PREVIO, SEGÚN ZHAO
 13. 2022: ≈ US$ 16.000
 14. NO ES CONSEJO DE INVERSIÓN
 15. ¿A CUÁNTO ESTABA CUANDO LO CONOCISTE?
 
-Nota placa 12: es recorte textual de la cita de Infobae ("ese fue el máximo histórico previo"); si el productor prefiere, usar sin comillas: 60.000 FUE EL MÁXIMO PREVIO, SEGÚN ZHAO.
 
 ## Títulos
 
