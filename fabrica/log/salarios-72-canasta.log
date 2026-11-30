@@ -4,3 +4,6 @@
 2026-11-30T09:45:54-03:00 [fabrica] etapa -> guion
 2026-11-30T09:46:43-03:00 [verificador] APROBADO: 22 datos, todos con fuente (Ámbito e Infobae 29/11/2026, verificados en vivo)
 2026-11-30T09:46:43-03:00 [fabrica] etapa -> verificado
+2026-11-30T09:48:34-03:00 [fabrica] salarios-72-canasta: la voz gasta unos 973 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-11-30T09:48:34-03:00 [fabrica] etapa -> esperando_ok_voz
+2026-11-30T09:48:34-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~973 caracteres
