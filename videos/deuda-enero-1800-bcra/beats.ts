@@ -56,7 +56,7 @@ export const BEATS: BeatSpec[] = [
   { id: 'b05', set: 'room', cam: { from: [-0.25, 1.9, 6.6], to: [0.0, 1.85, 6.0], look: [0.05, 1.0, 0], fov: 44, shift: -0.08 }, keywords: ['tercera', 'revisión,', 'diciembre.'],
     actors: [VAULT(), STACK({ n: 1, blink: [W('b05', 'Depende'), W('b05', 'apruebe')] }),
       { type: 'checklist', pos: [-0.95, 0, 0.3], rot: [0, 0.3, 0], p: { pend: W('b05', 'revisión,') } },
-      { type: 'easel', pos: [1.05, 0, -1.3], rot: [0, -0.25, 0], at: W('b05', 'diciembre.') - 0.25, p: { head: '#27b0c8', w: 0.8, h: 0.85, glow: W('b05', 'diciembre.') } },
+      { type: 'easel', pos: [1.05, 0, -1.3], rot: [0, -0.25, 0], enter: 'grow', at: W('b05', 'diciembre.') - 0.25, p: { head: '#27b0c8', w: 0.8, h: 0.85, glow: W('b05', 'diciembre.') } },
     ],
     overlays: [P1('DEPENDE DE LA 3.ª REVISIÓN DEL FMI', W('b05', 'revisión,')), P2('SE ESPERA: 1.ª SEMANA DE DICIEMBRE', W('b05', 'diciembre.')), FU] },
 
@@ -75,7 +75,7 @@ export const BEATS: BeatSpec[] = [
   // 8. Tercer bloque: unos 300 millones de la venta de AySA, según el ministro.
   { id: 'b08', set: 'room', cam: { from: [0.9, 2.5, 7.6], to: [0.6, 2.4, 7.0], look: [0.45, 1.25, 0], fov: 44, shift: -0.08 }, keywords: ['Tercer', '300 millones', 'AySA,'],
     actors: [VAULT(), STACK({ n: 2, drop: [2, W('b08', '300 millones') - 0.3] }),
-      { type: 'water', pos: [1.35, 0, -1.1], at: W('b08', 'AySA,') - 0.2, p: { drip: W('b08', 'AySA,') + 0.2 } },
+      { type: 'water', pos: [1.35, 0, -1.1], enter: 'grow', at: W('b08', 'AySA,') - 0.2, p: { drip: W('b08', 'AySA,') + 0.2 } },
     ],
     overlays: [P1('3 · VENTA DE AySA: ~US$ 300 M (CAPUTO)', W('b08', '300 millones')), P2('LA NACIÓN: ~US$ 340 M', W('b08', 'ministro.')), FU] },
 
@@ -88,11 +88,11 @@ export const BEATS: BeatSpec[] = [
   { id: 'b10', set: 'room', cam: { from: [0.3, 2.6, 8.0], to: [0.0, 2.5, 7.4], look: [0, 1.0, 0], fov: 44, shift: -0.08 }, keywords: ['Tesoro', 'Banco', 'superávit.', 'cuándo.'],
     actors: [VAULT({ shelves: false, wall: '#2f3a4a', lamp: [0, 1.0] }),
       { type: 'treasury', pos: [-1.12, 0, -1.0], rot: [0, 0.2, 0] },
-      { type: 'bank', pos: [1.08, 0, -1.15], rot: [0, -0.2, 0], s: 0.9, at: W('b10', 'Banco') - 0.15 },
+      { type: 'bank', pos: [1.08, 0, -1.15], rot: [0, -0.2, 0], s: 0.9, enter: 'grow', at: W('b10', 'Banco') - 0.15 },
       { type: 'rail', p: { x: [-1.1, 1.05], z: 0.05,
         legs: [[0, -1.05], [W('b10', 'compra'), -1.05], [W('b10', 'compra') + 1.3, 1.0], [W('b10', 'superávit.') - 0.1, 1.0], [W('b10', 'superávit.') + 1.4, -1.05]],
         cargo: [[0, 'pesos'], [W('b10', 'superávit.') - 0.1, 'usd']] } },
-      { type: 'clock', pos: [0, 0, -2.0], at: W('b10', 'ministro', 1) - 0.2, p: { spin: W('b10', 'dijo') } },
+      { type: 'clock', pos: [0, 0, -2.0], enter: 'grow', at: W('b10', 'ministro', 1) - 0.2, p: { spin: W('b10', 'dijo') } },
     ],
     overlays: [P1('PESOS DEL SUPERÁVIT → DÓLARES DEL BCRA', W('b10', 'superávit.')), P2('FECHA: NO INFORMADA', W('b10', 'cuándo.')), FU] },
 
