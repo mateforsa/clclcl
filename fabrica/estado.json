@@ -3486,7 +3486,7 @@
     "https://www.iprofesional.com/energia/430140-acuerdo-ypf-para-exportar-gnl-llegaran-pais-dos-buques-mas-grandes-del-mundo"
    ],
    "puntaje": 8.8,
-   "etapa": "revision",
+   "etapa": "publicado",
    "creado": "2026-11-30T06:46:44-03:00",
    "historial": [
     {
@@ -3532,10 +3532,21 @@
      "etapa": "revision",
      "cuando": "2026-11-30T07:52:50-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-11-30T07:53:42-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "publicado",
+     "cuando": "2026-11-30T07:55:42-03:00",
+     "nota": "reel de prueba automático (madrugada) https://www.instagram.com/reel/DgXPONkhOIZ/"
     }
    ],
-   "nota": "",
-   "caracteres_voz": 974
+   "nota": "reel de prueba automático (madrugada)",
+   "caracteres_voz": 974,
+   "link_prueba": "https://www.instagram.com/reel/DgXPONkhOIZ/"
   },
   "gta-vi-efecto-otros-juegos": {
    "titulo": "GTA VI hundió 24% a otros juegos, pero Gran Turismo 7 casi duplicó ventas",
@@ -3618,5 +3629,5 @@
    "link_prueba": "https://www.instagram.com/reel/DgXMyeHv-vW/"
   }
  },
- "actualizado": "2026-11-30T07:52:50-03:00"
+ "actualizado": "2026-11-30T07:55:42-03:00"
 }
