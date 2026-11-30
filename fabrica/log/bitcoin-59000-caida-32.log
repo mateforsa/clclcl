@@ -33,3 +33,5 @@
 2026-11-30T12:20:21-03:00 [productor] plano 7 corregido; máscara b07 0 frames tapados, franja máx. 12; render
 2026-11-30T12:25:34-03:00 [productor] render listo: out/bitcoin-59000-caida-32/bitcoin-59000-caida-32.mp4, 69 s (plano 7 con gráfico desde el primer frame)
 2026-11-30T12:25:34-03:00 [fabrica] etapa -> revision
+2026-11-30T12:26:52-03:00 [revisor] APROBADO: 1080x1920 30fps h264/aac 68,57 s; -14,4 LUFS, TP -4,1 dBTP; plano 7 con gráfico desde el primer frame; sin primeros frames vacíos; hueco mínimo entre palabras ≥27 px; obs: Bitcoin/Galaxy Research/Changpeng Zhao SIN RESOLVER para el oído del dueño
+2026-11-30T12:26:52-03:00 [fabrica] etapa -> esperando_ok_final
