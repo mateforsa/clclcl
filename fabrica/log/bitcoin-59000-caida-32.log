@@ -26,3 +26,6 @@
 2026-11-30T12:15:05-03:00 [productor] subtítulos: hueco mínimo entre palabras medido en el render 25 px (letras <=11 px); keywords exactas y anclas W() verificadas por script; portada en instagram/portadas/bitcoin-59000-caida-32.jpg
 2026-11-30T12:15:05-03:00 [productor] render listo: out/bitcoin-59000-caida-32/bitcoin-59000-caida-32.mp4, 69 s
 2026-11-30T12:15:05-03:00 [fabrica] etapa -> revision
+2026-11-30T12:16:46-03:00 [oido] oído: 97 % de coincidencia; dudosos: Bitcoin (seguridad 51 %), Galaxy Research (seguridad 52 %); diferencias: por ciento→; cero→0; uno→1; 000→mil; zhao→chao; 000→mil
+2026-11-30T12:18:07-03:00 [revisor] DEVUELTO: primer frame vacío en el plano 7 (~25,5 s, 'Este año cayeron'): panel oscuro sin gráfico ni objetos hasta ~26,5 s. Pronunciación: Whisper marca Bitcoin (51 %) y Galaxy Research (52 %), ya figuran como SIN RESOLVER: quedan para el dueño.
+2026-11-30T12:18:07-03:00 [fabrica] etapa -> render (devuelto por el revisor: plano 7 arranca vacío (~25,5 s, panel oscuro sin gráfico); que el gráfico ya esté en el primer frame)
