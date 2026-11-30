@@ -127,8 +127,9 @@ const Ghost: React.FC<{ i: number; k: number }> = ({ i, k }) => {
   const h = hOf(i);
   const geo = React.useMemo(() => new THREE.EdgesGeometry(new THREE.BoxGeometry(BW, h, BD)), [h]);
   const key = qc();
-  return <lineSegments geometry={geo} position={[0, h / 2, 0]} scale={[k, k, k]}>
-    <lineBasicMaterial color={key ? '#ff00ff' : BLK[i].c} transparent={!key} opacity={key ? 1 : 0.9} toneMapped={false} /></lineSegments>;
+  return <group position={[0, h / 2, 0]} scale={[k, k, k]}>
+    <mesh><boxGeometry args={[BW, h, BD]} /><meshBasicMaterial color={key ? '#ff00ff' : BLK[i].c} transparent={!key} opacity={key ? 1 : 0.28} depthWrite={false} toneMapped={false} /></mesh>
+    <lineSegments geometry={geo}><lineBasicMaterial color={key ? '#ff00ff' : BLK[i].c} toneMapped={false} /></lineSegments></group>;
 };
 
 /* ---------- Pila de bloques ----------
@@ -353,7 +354,7 @@ export const Rail: React.FC<P> = ({ t, p }) => {
         {[-0.14, 0.14].map((dz) => <B key={dz} s={[b - a + 0.6, 0.03, 0.03]} pos={[(a + b) / 2, 0.035, z + dz]} c="#8f9aa6" />)}
         {Array.from({ length: Math.round((b - a + 0.6) / 0.22) }, (_, j) => <B key={j} s={[0.06, 0.02, 0.4]} pos={[a - 0.3 + 0.11 + j * 0.22, 0.012, z]} c="#4a3c2e" />)}
         <group position={[x, 0, z]}>
-          {[-0.17, 0.17].map((dx) => [-0.14, 0.14].map((dz) => <Cyl key={dx + '' + dz} r={0.05} h={0.04} pos={[dx, 0.08, dz]} rot={[PI / 2, 0, 0]} c="#1c2026" seg={10} />))}
+          {[-0.17, 0.17].map((dx) => [-0.14, 0.14].map((dz) => <Cyl key={dx + '' + dz} r={0.05} h={0.04} pos={[dx, 0.1, dz]} rot={[PI / 2, 0, 0]} c="#1c2026" seg={10} />))}
           <B s={[0.5, 0.05, 0.36]} pos={[0, 0.14, 0]} c="#596579" />
           {cargo === 'pesos'
             ? [0, 1, 2].map((j) => <group key={j} position={[0, 0.165 + j * 0.07, 0]}><B s={[0.4, 0.065, 0.26]} pos={[0, 0.0325, 0]} c="#7fc4e8" /><B s={[0.08, 0.067, 0.262]} pos={[0, 0.0325, 0]} c="#efe6cf" /></group>)
@@ -385,24 +386,23 @@ export const Clock: React.FC<P> = ({ t, p }) => {
 };
 
 /* ---------- Caja fuerte del Banco Central con las reservas (fajos verdes) ----------
-   p: open [at, dur], out: at (un fajo sale rodando en un carrito hacia afuera), take (cuántos fajos de arriba se van con él) */
+   p: open [at, dur], out: at (el carrito cargado que está adentro sale por el piso: primero hacia adelante, después a la derecha) */
 export const Safe: React.FC<P> = ({ t, p }) => {
   const W = 1.9, H = 1.75, D = 1.2;
   const op = p.open ? eio((t - p.open[0]) / (p.open[1] ?? 0.8)) : 1;
-  const out = p.out !== undefined ? eio((t - p.out) / 1.3) : 0;
-  const take = p.take ?? 3; const gone = p.out !== undefined && t >= p.out;
+  const tt = p.out !== undefined ? t - p.out : -1;
+  const cz = lerp(0.0, 1.0, eio(tt / 0.7)), cx = lerp(0.42, 1.5, eio((tt - 0.6) / 0.9));
   const bricks: V3[] = [];
-  for (let r = 0; r < 4; r++) for (let c = 0; c < 3; c++) bricks.push([-0.5 + c * 0.5, 0.08 + r * 0.22, 0]);
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 2; c++) bricks.push([-0.6 + c * 0.47, 0.004 + r * 0.2, -0.05]);
   return (
     <group>
       <Key>
-        <B s={[W, 0.08, D]} pos={[0, 0.04, 0]} c="#3c4552" />
+        <B s={[W, 0.004, D]} pos={[0, 0.002, 0]} c="#3c4552" />
         <B s={[W, 0.08, D]} pos={[0, H - 0.04, 0]} c="#3c4552" />
         <B s={[0.12, H, D]} pos={[-W / 2 + 0.06, H / 2, 0]} c="#46505e" />
         <B s={[0.12, H, D]} pos={[W / 2 - 0.06, H / 2, 0]} c="#46505e" />
         <B s={[W, H, 0.1]} pos={[0, H / 2, -D / 2 + 0.05]} c="#252b34" />
         <B s={[W + 0.1, 0.12, D + 0.06]} pos={[0, H + 0.06, 0]} c="#525d6d" />
-        {/* puerta circular con bisagra a la izquierda */}
         <group position={[-W / 2, H / 2, D / 2 + 0.02]} rotation={[0, -op * 1.9, 0]}>
           <group position={[0.8, 0, 0.09]}>
             <Cyl r={0.78} h={0.18} rot={[PI / 2, 0, 0]} c="#6a7584" seg={22} />
@@ -411,20 +411,13 @@ export const Safe: React.FC<P> = ({ t, p }) => {
             {[0, 1, 2].map((j) => <B key={j} s={[0.05, 0.62, 0.04]} pos={[0, 0, 0.2]} rot={[0, 0, (j * PI) / 3]} c="#c9ced8" />)}
           </group>
         </group>
-        {bricks.map((q, j) => {
-          const top = j >= bricks.length - take && gone; if (top) return null;
-          return <group key={j} position={q}><B s={[0.44, 0.2, 0.7]} pos={[0, 0.1, 0]} c={BLK[3].c} /><B s={[0.445, 0.2, 0.08]} pos={[0, 0.1, 0]} c="#efe6cf" /></group>;
-        })}
+        {bricks.map((q, j) => <group key={j} position={q}><B s={[0.44, 0.2, 0.7]} pos={[0, 0.1, 0]} c={BLK[3].c} /><B s={[0.445, 0.2, 0.08]} pos={[0, 0.1, 0]} c="#efe6cf" /></group>)}
+        <group position={[cx, 0, cz]}>
+          {[-0.2, 0.2].map((dx) => [-0.16, 0.16].map((dz) => <Cyl key={dx + '' + dz} r={0.05} h={0.04} pos={[dx, 0.05, dz]} rot={[PI / 2, 0, 0]} c="#1c2026" seg={10} />))}
+          <B s={[0.56, 0.05, 0.42]} pos={[0, 0.11, 0]} c="#596579" />
+          {[0, 1, 2].map((j) => <group key={j} position={[0, 0.135 + j * 0.13, 0]}><B s={[0.44, 0.13, 0.34]} pos={[0, 0.065, 0]} c={BLK[3].c} /><B s={[0.08, 0.132, 0.342]} pos={[0, 0.065, 0]} c="#efe6cf" /></group>)}
+        </group>
       </Key>
-      {/* carrito con los fajos que salen: va por el piso, de la boca de la caja hacia la derecha */}
-      {gone && (() => { const x = lerp(0.0, 1.9, out), z = lerp(0.35, 1.0, out); return (
-        <Key>
-          <group position={[x, 0, z]}>
-            {[-0.2, 0.2].map((dx) => [-0.16, 0.16].map((dz) => <Cyl key={dx + '' + dz} r={0.05} h={0.04} pos={[dx, 0.05, dz]} rot={[PI / 2, 0, 0]} c="#1c2026" seg={10} />))}
-            <B s={[0.6, 0.05, 0.42]} pos={[0, 0.11, 0]} c="#596579" />
-            {Array.from({ length: take }, (_, j) => <group key={j} position={[0, 0.135 + j * 0.13, 0]}><B s={[0.44, 0.13, 0.34]} pos={[0, 0.065, 0]} c={BLK[3].c} /><B s={[0.08, 0.132, 0.342]} pos={[0, 0.065, 0]} c="#efe6cf" /></group>)}
-          </group>
-        </Key>); })()}
     </group>
   );
 };

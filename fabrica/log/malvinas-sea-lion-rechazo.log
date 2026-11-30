@@ -12,3 +12,6 @@
 2026-11-28T10:52:57-03:00 [productor] probadas: Sea Lion gana 'Si Láion' (53 %, Whisper oye 'Silaion'), Convemar gana 'Con-ve-mar' (68 %). Voz toma 1
 2026-11-28T10:53:32-03:00 [oido] oído: 98 % de coincidencia; dudosos: Sea Lion; diferencias: a→; sea lion→silayon; 3→de marzo de
 2026-11-28T10:54:29-03:00 [productor] toma 1 (66,4 s): Whisper 98 %. Convemar y Hamburgo se oyen bien. Sea Lion: Whisper escribe 'Silayon' (sonido sí-láion); 11 variantes probadas, ninguna transcrita como 'Sea Lion'; no gasto segunda toma. PRONUNCIACIÓN SIN RESOLVER: Sea Lion (Whisper no puede confirmarla; revisar de oído)
+2026-11-30T06:00:48-03:00 [productor] beats.ts/props.tsx/entry.ts escritos (sala sobria madera/azul pizarra, Atlántico Sur con semisumergible genérica, mapa solo islas); stills revisados; QC por máscara 0 cuadros tapados; mezclo audio
+2026-11-30T06:00:57-03:00 [fabrica] etapa -> render
+2026-11-30T06:00:57-03:00 [productor] audio mezclado; lanzo render

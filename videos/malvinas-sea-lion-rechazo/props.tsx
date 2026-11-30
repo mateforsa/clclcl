@@ -33,10 +33,10 @@ const rod = (a: V3, b: V3, r: number, c: string, key: string) => {
   return <mesh key={key} position={[(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2]} rotation={[eu.x, eu.y, eu.z]}><cylinderGeometry args={[r, r, L, 5]} /><Mat c={c} /></mesh>;
 };
 
-export const WOOD = '#6e4428', WOOD2 = '#5a3720', WOOD3 = '#83542f', SLATE = '#34465c', SLATE2 = '#2a394b', SLATE3 = '#41566f';
-export const ROBE = '#1f2836', BAND = '#d9dde2', SKIN = '#b89a82', PAPER = '#ece6d8', INK = '#9a9488';
-export const GRAY = '#9aa3ad', SAND = '#c9a46c', RING = '#dfe6ee';
-export const STEEL = '#8c96a0', STEEL2 = '#5f6a76', DECK = '#4b535c', HULL = '#c2702f', ISLE = '#8f938a', ISLE2 = '#a5a99f';
+export const WOOD = '#3e2414', WOOD2 = '#2f1b0f', WOOD3 = '#4d2f1a', SLATE = '#1d2937', SLATE2 = '#151f2a', SLATE3 = '#26354a';
+export const ROBE = '#121822', BAND = '#8e9399', SKIN = '#8f7563', PAPER = '#aaa496', INK = '#5c574e';
+export const GRAY = '#5f6770', SAND = '#8c6a3c', RING = '#9aa4ae';
+export const STEEL = '#5e666e', STEEL2 = '#3b434c', DECK = '#262b31', HULL = '#6e3a1c', ISLE = '#4e524c', ISLE2 = '#5a5e57';
 
 /* ---------- Velo oscuro pegado a la cámara (igual que litio-pileta-salar) ---------- */
 const Shade: React.FC<{ y1?: number; a?: number; col?: string }> = ({ y1 = 640, a = 0.9, col = '6,10,20' }) => {
@@ -62,7 +62,7 @@ export const Court: React.FC<P> = ({ p }) => {
   const wz = p.wallZ ?? -3.2;
   const floor = useTex((g, W, H) => {
     const r = rnd(7); const n = 16;
-    for (let i = 0; i < n; i++) { g.fillStyle = ['#4a2e1c', '#553521', '#4e301d', '#5c3a24'][i % 4]; g.fillRect((i * W) / n, 0, W / n, H);
+    for (let i = 0; i < n; i++) { g.fillStyle = ['#24160d', '#2a1a10', '#26170e', '#2d1c11'][i % 4]; g.fillRect((i * W) / n, 0, W / n, H);
       g.fillStyle = 'rgba(0,0,0,.35)'; g.fillRect((i * W) / n, 0, 2, H);
       for (let k = 0; k < 4; k++) { g.fillStyle = 'rgba(0,0,0,.28)'; g.fillRect((i * W) / n, r() * H, W / n, 2); } }
   }, 512, 512, 'mlvfloor');
@@ -71,7 +71,7 @@ export const Court: React.FC<P> = ({ p }) => {
     <group>
       <color attach="background" args={['#0c121b']} />
       <fog attach="fog" args={['#0f1620', 12, 30]} />
-      <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0.003, 1.5]}><planeGeometry args={[12, 11]} /><meshStandardMaterial map={floor} roughness={0.9} /></mesh>
+      <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0.003, 4]}><planeGeometry args={[12, 16]} /><meshStandardMaterial map={floor} roughness={0.9} /></mesh>
       {/* pared: zócalo de madera, paño azul pizarra con paneles, cornisa */}
       <mesh position={[0, 3, wz]}><boxGeometry args={[12, 6, 0.1]} /><M c={SLATE2} /></mesh>
       {panels.map((x) => <group key={x}>
@@ -83,8 +83,7 @@ export const Court: React.FC<P> = ({ p }) => {
       <mesh position={[0, 3.55, wz + 0.12]}><boxGeometry args={[12, 0.1, 0.12]} /><M c={WOOD3} /></mesh>
       <mesh position={[-5.6, 3, 0]}><boxGeometry args={[0.1, 6, 10]} /><M c={SLATE2} /></mesh>
       <mesh position={[5.6, 3, 0]}><boxGeometry args={[0.1, 6, 10]} /><M c={SLATE2} /></mesh>
-      <hemisphereLight args={['#dfe7f2', '#4a3020', 0.25]} />
-      <directionalLight position={[2, 6, 5]} intensity={0.35} color="#ffe9cc" />
+      
       {!p.noShade && <Shade y1={p.shadeY ?? 640} a={p.shadeA ?? 0.9} />}
     </group>
   );
@@ -109,7 +108,7 @@ const Figure: React.FC<{ robe?: string; band?: boolean; sit?: boolean; hair?: st
 };
 
 /* posición de cada juez sobre el arco del estrado */
-export const NJ = 21, ARC_R = 2.35, ARC_A = 0.92, ARC_Z = -0.35;
+export const NJ = 21, ARC_R = 2.0, ARC_A = 0.95, ARC_Z = -0.35;
 export const judgePos = (i: number, y = 0): V3 => { const a = lerp(-ARC_A, ARC_A, i / (NJ - 1)); return [Math.sin(a) * ARC_R, y, ARC_Z - Math.cos(a) * ARC_R + ARC_R * 0.62]; };
 const HAIR = ['#3b3530', '#7d7a76', '#22201e', '#b7b3ad', '#4a3a2c'];
 
@@ -123,20 +122,20 @@ export const Bench: React.FC<P> = ({ t, p }) => {
       {/* tarima */}
       {segs.map((i) => { const [x, , z] = judgePos(i); const a = lerp(-ARC_A, ARC_A, i / (NJ - 1));
         return <group key={i} position={[x, 0, z]} rotation={[0, -a, 0]}>
-          <B s={[0.3, DAIS, 0.9]} pos={[0, DAIS / 2, -0.15]} c={WOOD2} />
+          <B s={[0.24, DAIS, 0.9]} pos={[0, DAIS / 2, -0.15]} c={WOOD2} />
           {/* frente del pupitre */}
-          <B s={[0.3, DESK - DAIS + 0.32, 0.08]} pos={[0, (DESK + 0.32) / 2 - 0.16, 0.28]} c={WOOD} />
-          <B s={[0.3, 0.05, 0.06]} pos={[0, 0.5, 0.33]} c={WOOD3} />
-          <B s={[0.32, 0.04, 0.3]} pos={[0, DESK + 0.02, 0.2]} c={WOOD3} />
+          <B s={[0.24, DESK - DAIS + 0.32, 0.08]} pos={[0, (DESK + 0.32) / 2 - 0.16, 0.28]} c={WOOD} />
+          <B s={[0.24, 0.05, 0.06]} pos={[0, 0.5, 0.33]} c={WOOD3} />
+          <B s={[0.25, 0.04, 0.3]} pos={[0, DESK + 0.02, 0.2]} c={WOOD3} />
           {/* juez sentado detrás */}
-          <group position={[0, DAIS + 0.25, -0.12]}><Figure t={t} ph={i * 0.7} hair={i % 3 === 0 ? HAIR[i % 5] : undefined} lit={p.hi === i && t >= (p.hiAt ?? 99) ? 1 : 0} /></group>
+          <group position={[0, DAIS + 0.2, -0.12]} scale={[0.78, 0.78, 0.78]}><Figure t={t} ph={i * 0.7} hair={i % 3 === 0 ? HAIR[i % 5] : undefined} lit={p.hi === i && t >= (p.hiAt ?? 99) ? 1 : 0} /></group>
           {/* lámpara del pupitre */}
           {p.lampAt !== undefined && <mesh position={[0.1, DESK + 0.06, 0.16]}><boxGeometry args={[0.08, 0.03, 0.05]} />
             <meshBasicMaterial color={t >= p.lampAt + i * 0.035 ? '#ffd48a' : '#5a4a36'} toneMapped={false} /></mesh>}
         </group>; })}
       {/* sillones (respaldo) detrás */}
       {segs.map((i) => { const [x, , z] = judgePos(i); const a = lerp(-ARC_A, ARC_A, i / (NJ - 1));
-        return <group key={'c' + i} position={[x, 0, z]} rotation={[0, -a, 0]}><B s={[0.3, 0.75, 0.06]} pos={[0, DAIS + 0.62, -0.42]} c={'#2c1c12'} /></group>; })}
+        return <group key={'c' + i} position={[x, 0, z]} rotation={[0, -a, 0]}><B s={[0.22, 0.62, 0.06]} pos={[0, DAIS + 0.5, -0.42]} c={'#2c1c12'} /></group>; })}
       {p.hiAt !== undefined && p.hi !== undefined && t >= p.hiAt && (() => { const [x, , z] = judgePos(p.hi); return <pointLight position={[x, 2.0, z + 0.6]} intensity={3 * eo((t - p.hiAt) / 0.4)} distance={2.2} color="#ffdcaa" />; })()}
     </group>
   );
@@ -164,8 +163,8 @@ export const Tokens: React.FC<P> = ({ t, p }) => {
     const k = eio((t - at - i * 0.045) / 0.7);
     const pos: V3 = [lerp(start[0], end[0], k), lerp(start[1], end[1], k) + Math.sin(k * PI) * 0.45, lerp(start[2], end[2], k)];
     const landed = k >= 1; const c = landed ? (minor ? SAND : GRAY) : RING;
-    return <group key={i} position={pos} rotation={[lerp(PI / 2, 0, k), 0, 0]}>
-      {landed ? <Cyl r={0.085} h={0.032} seg={14} c={c} /> : <mesh rotation={[0, 0, 0]}><torusGeometry args={[0.07, 0.018, 6, 14]} /><Mat c={RING} e={RING} ei={0.25} /></mesh>}
+    return <group key={i} position={pos}>
+      {landed ? <Cyl r={0.085} h={0.032} seg={14} c={c} /> : <mesh rotation={[lerp(0, PI / 2, eio(k)), 0, 0]}><torusGeometry args={[0.07, 0.018, 6, 14]} /><Mat c={RING} e={RING} ei={0.25} /></mesh>}
     </group>; })}</group>;
 };
 
@@ -197,7 +196,7 @@ const Paper: React.FC<{ w?: number; d?: number; lines?: number; seal?: boolean; 
   <group>
     <B s={[w, 0.008, d]} pos={[0, 0.004, 0]} c={c} />
     {Array.from({ length: lines }, (_, i) => <B key={i} s={[w * (i % 3 === 2 ? 0.55 : 0.78), 0.002, 0.018]} pos={[-(w * (i % 3 === 2 ? 0.115 : 0)), 0.009, -d / 2 + 0.14 + i * ((d - 0.42) / Math.max(1, lines - 1))]} c={INK} />)}
-    {seal && <group position={[w * 0.27, 0.012, d / 2 - 0.16]}><Cyl r={0.085} h={0.014} seg={16} c={'#3d5878'} /><Cyl r={0.06} h={0.018} seg={16} c={'#4d6a8c'} /></group>}
+    {seal && <group position={[w * 0.27, 0.012, d / 2 - 0.16]}><Cyl r={0.085} h={0.014} seg={16} c={'#2c405a'} /><Cyl r={0.06} h={0.018} seg={16} c={'#3a5272'} /></group>}
   </group>
 );
 
@@ -228,8 +227,7 @@ export const MapSea: React.FC<P> = ({ t, p }) => {
   return <group>
     <color attach="background" args={['#0b1726']} />
     <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0.004, 0]}><planeGeometry args={[14, 14]} /><meshBasicMaterial map={sea} toneMapped={false} /></mesh>
-    <hemisphereLight args={['#e6eef8', '#203040', 0.9]} />
-    <directionalLight position={[-2, 6, 3]} intensity={0.9} color="#ffffff" />
+    
     {!p.noShade && <Shade y1={p.shadeY ?? 640} a={p.shadeA ?? 0.9} />}
   </group>;
 };
@@ -242,12 +240,12 @@ export const MapPieces: React.FC<P> = ({ t, p }) => {
   return <group>
     <group position={[0, 0.006, 0]}><Isles k={k} h={0.05} /></group>
     {mk > 0 && <group position={[mx, 0.01, mz]}>
-      <group scale={[mk, mk, mk]}><Cyl r={0.06} h={0.03} seg={16} c={'#e2e7ec'} pos={[0, 0.015, 0]} /><MiniRig /></group>
+      <group scale={[mk * 1.8, mk * 1.8, mk * 1.8]}><Cyl r={0.06} h={0.03} seg={16} c={'#a9b2bb'} pos={[0, 0.015, 0]} /><MiniRig /></group>
       {pulse >= 0 && <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0.012, 0]} scale={[0.2 + pulse * 0.5, 0.2 + pulse * 0.5, 1]}>
-        <ringGeometry args={[0.9, 1, 32]} /><meshBasicMaterial color="#dfe8f2" transparent opacity={0.6 * (1 - pulse)} toneMapped={false} /></mesh>}
+        <ringGeometry args={[0.9, 1, 32]} /><meshBasicMaterial color="#9fb3c6" transparent opacity={0.6 * (1 - pulse)} toneMapped={false} /></mesh>}
     </group>}
     {rk > 0 && <mesh rotation={[-PI / 2, 0, 0]} position={[cx, 0.012, cz]} scale={[1.45 * k, 0.95 * k, 1]}>
-      <ringGeometry args={[0.97, 1.0, 64, 1, 0, 2 * PI * rk]} /><meshBasicMaterial color="#dfe8f2" toneMapped={false} /></mesh>}
+      <ringGeometry args={[0.97, 1.0, 64, 1, 0, 2 * PI * rk]} /><meshBasicMaterial color="#9fb3c6" toneMapped={false} /></mesh>}
   </group>;
 };
 const MiniRig: React.FC = () => (
@@ -259,6 +257,7 @@ const MiniRig: React.FC = () => (
 );
 
 /* ---------- Mar del Atlántico Sur (olas facetadas, cielo cubierto) ---------- */
+export const SEAY = 0.14;
 export const Sea: React.FC<P> = ({ t, p }) => {
   const sky = useTex((g, W, H) => {
     const gr = g.createLinearGradient(0, H, 0, 0);
@@ -267,7 +266,7 @@ export const Sea: React.FC<P> = ({ t, p }) => {
     const r = rnd(9); g.globalAlpha = 0.08; g.fillStyle = '#d0dbe6';
     for (let i = 0; i < 30; i++) { const y = H * (0.82 + r() * 0.12); g.fillRect(r() * W, y, 60 + r() * 140, 3 + r() * 5); }
   }, 256, 1024, 'mlvsky');
-  const geo = React.useMemo(() => { const g = new THREE.PlaneGeometry(22, 16, 44, 32); g.rotateX(-PI / 2); return g.toNonIndexed(); }, []);
+  const geo = React.useMemo(() => { const g = new THREE.PlaneGeometry(16, 12, 40, 30); g.rotateX(-PI / 2); return g.toNonIndexed(); }, []);
   const base = React.useMemo(() => Float32Array.from((geo.attributes.position as THREE.BufferAttribute).array as Float32Array), [geo]);
   const pos = geo.attributes.position as THREE.BufferAttribute; const amp = p.amp ?? 0.07;
   for (let i = 0; i < pos.count; i++) { const x = base[i * 3], z = base[i * 3 + 2];
@@ -277,10 +276,9 @@ export const Sea: React.FC<P> = ({ t, p }) => {
   return <group>
     <color attach="background" args={['#0a1424']} />
     <fog attach="fog" args={['#7c90a4', p.fogNear ?? 7, p.fogFar ?? 19]} />
-    <mesh position={[0, 5.5, -9]}><planeGeometry args={[30, 16]} /><meshBasicMaterial map={sky} toneMapped={false} fog={false} /></mesh>
-    <mesh geometry={geo} position={[0, 0, -1]}><meshStandardMaterial color="#1f3a55" flatShading roughness={0.55} metalness={0.15} /></mesh>
-    <hemisphereLight args={['#c8d6e4', '#0c1a2a', 0.7]} />
-    <directionalLight position={[-4, 5, 2]} intensity={1.1} color="#e8eef6" />
+    <mesh position={[0, 5.5, -3.8]}><planeGeometry args={[16, 13]} /><meshBasicMaterial map={sky} toneMapped={false} fog={false} /></mesh>
+    <mesh geometry={geo} position={[0, SEAY, 2.2]}><meshStandardMaterial color="#24445f" flatShading roughness={0.55} metalness={0.15} /></mesh>
+    
     {!p.noShade && <Shade y1={p.shadeY ?? 640} a={p.shadeA ?? 0.9} />}
   </group>;
 };
@@ -302,12 +300,12 @@ export const Rig: React.FC<P> = ({ t, p }) => {
       {[-0.65, 0.65].map((z) => <B key={z} s={[2.2, 0.26, 0.38]} pos={[0, -0.06, z]} c={HULL} />)}
       {/* columnas */}
       {legs.map(([x, z], i) => <Cyl key={i} r={0.17} h={DY} pos={[x, DY / 2, z]} c={HULL} seg={10} />)}
-      {legs.map(([x, z], i) => <B key={'b' + i} s={[0.36, 0.06, 0.36]} pos={[x, 0.28, z]} c={'#f0ece2'} />)}
+      {legs.map(([x, z], i) => <B key={'b' + i} s={[0.36, 0.06, 0.36]} pos={[x, 0.28, z]} c={'#8f8b83'} />)}
       {/* cubierta y módulos */}
       <B s={[1.9, 0.2, 1.7]} pos={[0, DY + 0.02, 0]} c={DECK} />
-      <B s={[0.7, 0.34, 0.6]} pos={[-0.55, DY + 0.29, 0.45]} c={'#d8d4c8'} />
+      <B s={[0.7, 0.34, 0.6]} pos={[-0.55, DY + 0.29, 0.45]} c={'#8e8a80'} />
       <B s={[0.55, 0.26, 0.5]} pos={[0.6, DY + 0.25, 0.5]} c={STEEL2} />
-      <B s={[0.5, 0.05, 0.5]} pos={[0.65, DY + 0.55, -0.45]} c={'#3d6b52'} />
+      <B s={[0.5, 0.05, 0.5]} pos={[0.65, DY + 0.55, -0.45]} c={'#2a4a39'} />
       <Cyl r={0.04} h={0.4} pos={[0.65, DY + 0.32, -0.45]} c={STEEL2} />
       {/* torre de perforación en celosía */}
       {corners.map((c, i) => rod(c, top[i], 0.022, STEEL, 'l' + i))}
@@ -315,20 +313,21 @@ export const Rig: React.FC<P> = ({ t, p }) => {
         return q.map((a, i) => rod(a, q[(i + 1) % 4], 0.014, STEEL, `r${j}-${i}`)); })}
       <B s={[0.16, 0.08, 0.16]} pos={[0, dtop + 0.04, 0]} c={STEEL2} />
       {/* aparejo y sarta */}
-      <B s={[0.12, 0.14, 0.12]} pos={[0, blockY, 0]} c={'#d9a21e'} />
-      <Cyl r={0.018} h={Math.max(0.01, blockY - dbase)} pos={[0, (blockY + dbase) / 2, 0]} c={'#cfd5db'} />
+      <B s={[0.12, 0.14, 0.12]} pos={[0, blockY, 0]} c={'#9a7414'} />
+      <Cyl r={0.018} h={Math.max(0.01, blockY - dbase)} pos={[0, (blockY + dbase) / 2, 0]} c={'#8a9096'} />
+      {d && d.clampAt !== undefined && t >= d.clampAt && <group position={[0, blockY - 0.1, 0]} scale={[eo((t - d.clampAt) / 0.25), 1, 1]}><B s={[0.3, 0.05, 0.1]} c={'#9fb3c6'} e={'#9fb3c6'} ei={0.4} /></group>}
       <group position={[0, dbase + 0.03, 0]} rotation={[0, d && d.spin && !(d.stopAt !== undefined && t >= d.stopAt) ? t * 3 : 0, 0]}><Cyl r={0.16} h={0.05} seg={8} c={STEEL2} /></group>
       {/* grúa */}
-      {rod([-0.8, DY + 0.1, -0.6], [-1.25, DY + 0.9, -0.2], 0.025, '#d9a21e', 'crane')}
+      {rod([-0.8, DY + 0.1, -0.6], [-1.25, DY + 0.9, -0.2], 0.025, '#9a7414', 'crane')}
       {/* helipuerto */}
-      <Cyl r={0.36} h={0.04} seg={8} pos={[0.65, DY + 0.58, -0.45]} c={'#3d6b52'} />
+      <Cyl r={0.36} h={0.04} seg={8} pos={[0.65, DY + 0.58, -0.45]} c={'#2a4a39'} />
     </group>
   );
 };
 
 /* ---------- Barras de pausa (símbolo, no texto) ---------- */
 export const PauseBars: React.FC<P> = ({ tt, p }) => {
-  const k = eo(tt / 0.4); const c = p.c ?? '#dfe8f2';
+  const k = eo(tt / 0.4); const c = p.c ?? '#9fb3c6';
   return <group scale={[1, Math.max(0.001, k), 1]}>
     <B s={[0.16, 0.62, 0.1]} pos={[-0.15, 0.31, 0]} c={c} e={c} ei={0.4} />
     <B s={[0.16, 0.62, 0.1]} pos={[0.15, 0.31, 0]} c={c} e={c} ei={0.4} />
@@ -336,23 +335,23 @@ export const PauseBars: React.FC<P> = ({ tt, p }) => {
 };
 
 /* ---------- Tope: barra que frena la sarta ---------- */
-export const Clamp: React.FC<P> = ({ tt }) => <group scale={[eo(tt / 0.3), 1, 1]}><B s={[0.5, 0.05, 0.1]} c={'#dfe8f2'} e={'#dfe8f2'} ei={0.4} /></group>;
+export const Clamp: React.FC<P> = ({ tt }) => <group scale={[eo(tt / 0.3), 1, 1]}><B s={[0.5, 0.05, 0.1]} c={'#9fb3c6'} e={'#9fb3c6'} ei={0.4} /></group>;
 
 /* ---------- Buque tanque con manguera y válvula cerrada ---------- */
 export const Tanker: React.FC<P> = ({ t, p }) => {
   const bob = Math.sin(t * 1.0 + 1) * 0.02; const vk = p.valveAt !== undefined ? eio((t - p.valveAt) / 0.8) : 0;
   return <group position={[0, bob, 0]}>
-    <B s={[2.6, 0.34, 0.52]} pos={[0, 0.06, 0]} c={'#3a4654'} />
-    <B s={[2.5, 0.06, 0.5]} pos={[0, 0.25, 0]} c={'#7a3c2c'} />
-    <B s={[0.42, 0.42, 0.44]} pos={[1.0, 0.48, 0]} c={'#e6e2d8'} />
-    <B s={[0.2, 0.12, 0.2]} pos={[1.0, 0.75, 0]} c={'#e6e2d8'} />
-    {[-0.7, -0.25, 0.2].map((x) => <Cyl key={x} r={0.12} h={0.14} pos={[x, 0.35, 0]} c={'#8b939b'} />)}
+    <B s={[2.6, 0.34, 0.52]} pos={[0, 0.06, 0]} c={'#262f3a'} />
+    <B s={[2.5, 0.06, 0.5]} pos={[0, 0.25, 0]} c={'#4f271c'} />
+    <B s={[0.42, 0.42, 0.44]} pos={[1.0, 0.48, 0]} c={'#8f8b83'} />
+    <B s={[0.2, 0.12, 0.2]} pos={[1.0, 0.75, 0]} c={'#8f8b83'} />
+    {[-0.7, -0.25, 0.2].map((x) => <Cyl key={x} r={0.12} h={0.14} pos={[x, 0.35, 0]} c={'#5d646b'} />)}
     {/* válvula: volante que gira y queda cruzado */}
     <group position={[-1.05, 0.48, 0.0]} rotation={[0, 0, vk * PI]}>
-      <mesh rotation={[0, PI / 2, 0]}><torusGeometry args={[0.11, 0.02, 6, 16]} /><Mat c={'#dfe8f2'} e={'#dfe8f2'} ei={0.3} /></mesh>
-      <B s={[0.02, 0.22, 0.02]} c={'#dfe8f2'} />
+      <mesh rotation={[0, PI / 2, 0]}><torusGeometry args={[0.11, 0.02, 6, 16]} /><Mat c={'#9fb3c6'} e={'#9fb3c6'} ei={0.3} /></mesh>
+      <B s={[0.02, 0.22, 0.02]} c={'#9fb3c6'} />
     </group>
-    <Cyl r={0.025} h={0.2} pos={[-1.05, 0.36, 0]} c={'#8b939b'} />
+    <Cyl r={0.025} h={0.2} pos={[-1.05, 0.36, 0]} c={'#5d646b'} />
   </group>;
 };
 /* manguera entre la plataforma y el buque (catenaria baja) */
@@ -367,7 +366,7 @@ export const Hose: React.FC<P> = ({ p }) => {
 export const Book: React.FC<P> = ({ t, p }) => {
   const fk = p.flipAt !== undefined ? eio((t - p.flipAt) / 0.7) : 0;
   return <group>
-    <B s={[1.5, 0.06, 1.0]} pos={[0, 0.03, 0]} c={'#2b4566'} />
+    <B s={[1.5, 0.06, 1.0]} pos={[0, 0.03, 0]} c={'#1d3048'} />
     <group position={[-0.37, 0.075, 0]} rotation={[0, 0, 0.04]}><Paper w={0.7} d={0.9} lines={8} /></group>
     <group position={[0.37, 0.075, 0]} rotation={[0, 0, -0.04]}><Paper w={0.7} d={0.9} lines={8} /></group>
     {fk > 0 && fk < 1 && <group position={[0, 0.085, 0]} rotation={[0, 0, -PI * fk]}><group position={[0.36, 0, 0]}><B s={[0.7, 0.006, 0.88]} c={PAPER} /></group></group>}
@@ -375,7 +374,7 @@ export const Book: React.FC<P> = ({ t, p }) => {
 };
 /** marco del ámbito: contorno luminoso en el paño */
 export const Frame: React.FC<P> = ({ tt, p }) => {
-  const w = p.w ?? 2.0, d = p.d ?? 1.5, k = eo(tt / 0.5), c = p.c ?? '#9fc2e6', th = 0.035;
+  const w = p.w ?? 2.0, d = p.d ?? 1.5, k = eo(tt / 0.5), c = p.c ?? '#6f93b8', th = 0.035;
   return <group scale={[k, 1, k]}>
     <B s={[w, 0.012, th]} pos={[0, 0.006, -d / 2]} c={c} e={c} ei={0.7} /><B s={[w, 0.012, th]} pos={[0, 0.006, d / 2]} c={c} e={c} ei={0.7} />
     <B s={[th, 0.012, d]} pos={[-w / 2, 0.006, 0]} c={c} e={c} ei={0.7} /><B s={[th, 0.012, d]} pos={[w / 2, 0.006, 0]} c={c} e={c} ei={0.7} />
@@ -386,21 +385,21 @@ export const IsleTile: React.FC<P> = ({ t, p }) => {
   const m = p.moveAt !== undefined ? eio((t - p.moveAt) / 0.8) : 0; const [dx, dz] = p.to ?? [0, 0];
   return <group position={[dx * m, 0, dz * m]}>
     <B s={[0.9, 0.05, 0.6]} pos={[0, 0.025, 0]} c={'#1d3550'} />
-    <group position={[0.02, 0.05, 0.52]}><Isles k={0.42} h={0.03} /></group>
+    <group position={[0.02, 0.05, -0.3]}><Isles k={0.42} h={0.03} /></group>
   </group>;
 };
 
 /* ---------- Carpetas cerradas con ícono (reloj = urgencia, gota sobre ola = ambiente) y faja ----------
    p: icon: 'clock'|'drop', bandAt */
 export const Folder: React.FC<P> = ({ t, p }) => {
-  const bk = p.bandAt !== undefined ? eo((t - p.bandAt) / 0.35) : 0; const c = p.c ?? '#2f4a6b';
+  const bk = p.bandAt !== undefined ? eo((t - p.bandAt) / 0.35) : 0; const c = p.c ?? '#203550';
   return <group>
     <B s={[0.9, 0.14, 1.15]} pos={[0, 0.07, 0]} c={c} />
-    <B s={[0.86, 0.12, 1.11]} pos={[0.02, 0.065, 0]} c={'#e9e3d4'} />
+    <B s={[0.86, 0.12, 1.11]} pos={[0.02, 0.065, 0]} c={'#9c968a'} />
     <B s={[0.9, 0.02, 1.15]} pos={[0, 0.15, 0]} c={c} />
     <group position={[0, 0.17, -0.1]}>
-      {p.icon === 'clock' ? <group><Cyl r={0.2} h={0.02} seg={20} c={'#e6ebf0'} /><B s={[0.025, 0.015, 0.14]} pos={[0, 0.015, -0.06]} c={'#1c2533'} /><B s={[0.1, 0.015, 0.025]} pos={[0.045, 0.015, 0]} c={'#1c2533'} /></group>
-        : <group><B s={[0.44, 0.02, 0.07]} pos={[0, 0.0, 0.12]} c={'#6fa3cf'} /><B s={[0.3, 0.02, 0.06]} pos={[0, 0.0, 0.2]} c={'#6fa3cf'} />
+      {p.icon === 'clock' ? <group><Cyl r={0.2} h={0.02} seg={20} c={'#a0a6ad'} /><B s={[0.025, 0.015, 0.14]} pos={[0, 0.015, -0.06]} c={'#1c2533'} /><B s={[0.1, 0.015, 0.025]} pos={[0.045, 0.015, 0]} c={'#1c2533'} /></group>
+        : <group><B s={[0.44, 0.02, 0.07]} pos={[0, 0.0, 0.12]} c={'#4f7aa0'} /><B s={[0.3, 0.02, 0.06]} pos={[0, 0.0, 0.2]} c={'#4f7aa0'} />
           <mesh position={[0, 0.02, -0.05]} rotation={[-PI / 2, 0, 0]}><circleGeometry args={[0.11, 12]} /><Mat c={'#20262e'} /></mesh>
           <mesh position={[0, 0.02, -0.16]} rotation={[-PI / 2, 0, PI]}><circleGeometry args={[0.07, 3]} /><Mat c={'#20262e'} /></mesh></group>}
     </group>
@@ -414,7 +413,7 @@ export const Folder: React.FC<P> = ({ t, p }) => {
 const CardIcon: React.FC<{ i: number }> = ({ i }) => i === 0
   ? <group position={[0, 0.012, -0.02]}><mesh rotation={[PI, 0, 0]} position={[0, 0.02, 0.03]}><coneGeometry args={[0.07, 0.16, 4]} /><Mat c={'#1c2533'} /></mesh><B s={[0.02, 0.01, 0.14]} pos={[0, 0.005, -0.1]} c={'#1c2533'} /></group>
   : i === 1 ? <group position={[0, 0.03, -0.02]}><Cyl r={0.07} h={0.1} pos={[0, 0.0, 0]} c={'#1c2533'} /><B s={[0.16, 0.01, 0.02]} pos={[0, 0.06, 0]} c={'#1c2533'} /></group>
-    : <group position={[0, 0.012, -0.02]}><B s={[0.16, 0.008, 0.2]} c={'#ffffff'} /><B s={[0.12, 0.012, 0.02]} pos={[0, 0.004, -0.05]} c={'#1c2533'} /><B s={[0.12, 0.012, 0.02]} pos={[0, 0.004, 0.0]} c={'#1c2533'} /><Cyl r={0.03} h={0.012} pos={[0.04, 0.004, 0.06]} c={'#3d5878'} /></group>;
+    : <group position={[0, 0.012, -0.02]}><B s={[0.16, 0.008, 0.2]} c={'#b5b5b5'} /><B s={[0.12, 0.012, 0.02]} pos={[0, 0.004, -0.05]} c={'#1c2533'} /><B s={[0.12, 0.012, 0.02]} pos={[0, 0.004, 0.0]} c={'#1c2533'} /><Cyl r={0.03} h={0.012} pos={[0.04, 0.004, 0.06]} c={'#2c405a'} /></group>;
 export const Order: React.FC<P> = ({ t, p }) => {
   const xs = [-0.42, 0, 0.42];
   return <group>
@@ -423,8 +422,8 @@ export const Order: React.FC<P> = ({ t, p }) => {
       const dk = p.dropAt?.[i] !== undefined ? eio((t - p.dropAt[i]) / 0.45) : 0;
       const y = lerp(0.6, 0.03, dk); const glow = p.glowAt !== undefined && t >= p.glowAt ? 0.3 : 0; const tilt = lerp(-1.1, 0, dk);
       return <group key={i} position={[x, y, lerp(-0.05, 0.05, dk)]} rotation={[tilt, 0, 0]} scale={[k, k, k]}>
-        <B s={[0.36, 0.02, 0.48]} c={'#f6f2e8'} e={'#f6f2e8'} ei={glow} />
-        <B s={[0.36, 0.022, 0.05]} pos={[0, 0.001, -0.215]} c={['#5b7fa8', '#5b7fa8', '#5b7fa8'][i]} />
+        <B s={[0.36, 0.02, 0.48]} c={'#b3aea4'} e={'#b3aea4'} ei={glow} />
+        <B s={[0.36, 0.022, 0.05]} pos={[0, 0.001, -0.215]} c={['#3e5c80', '#3e5c80', '#3e5c80'][i]} />
         <CardIcon i={i} />
       </group>; })}
   </group>;
@@ -435,9 +434,9 @@ export const Licenses: React.FC<P> = ({ t, p }) => {
   const n = 6; const nk = p.newAt !== undefined ? t - p.newAt : -1;
   const y = nk >= 0 ? lerp(0.9, 0.42, eo(nk / 0.5)) : 0.9;
   return <group>
-    {Array.from({ length: n }, (_, i) => <group key={i} position={[Math.sin(i * 2.1) * 0.02, i * 0.03, Math.cos(i * 1.3) * 0.02]} rotation={[0, Math.sin(i) * 0.05, 0]}><B s={[0.62, 0.025, 0.82]} c={i % 2 ? '#efe9dc' : '#e6dfcf'} /></group>)}
+    {Array.from({ length: n }, (_, i) => <group key={i} position={[Math.sin(i * 2.1) * 0.02, i * 0.03, Math.cos(i * 1.3) * 0.02]} rotation={[0, Math.sin(i) * 0.05, 0]}><B s={[0.62, 0.025, 0.82]} c={i % 2 ? '#a49e92' : '#9a9385'} /></group>)}
     <group position={[0, n * 0.03, 0]}><Paper w={0.62} d={0.82} lines={5} seal /></group>
-    {nk >= 0 && <group position={[0, y, 0]} rotation={[0.25, 0, 0]} scale={[pop(nk), pop(nk), pop(nk)]}><B s={[0.62, 0.02, 0.82]} c={'#fbf8f1'} o={0.92} /></group>}
+    {nk >= 0 && <group position={[0, y, 0]} rotation={[0.25, 0, 0]} scale={[pop(nk), pop(nk), pop(nk)]}><B s={[0.62, 0.02, 0.82]} c={'#b5b1a8'} o={0.92} /></group>}
   </group>;
 };
 
@@ -445,7 +444,7 @@ export const Licenses: React.FC<P> = ({ t, p }) => {
 export const Padlock: React.FC<P> = ({ t, p }) => {
   const lift = p.tryAt !== undefined ? Math.max(0, Math.sin(clamp((t - p.tryAt) / 0.8) * PI)) * 0.06 : 0;
   return <group>
-    <B s={[0.36, 0.3, 0.14]} pos={[0, 0.15, 0]} c={'#b8bfc7'} />
+    <B s={[0.36, 0.3, 0.14]} pos={[0, 0.15, 0]} c={'#7d848c'} />
     <Cyl r={0.035} h={0.02} rot={[PI / 2, 0, 0]} pos={[0, 0.16, 0.075]} c={'#2a2f36'} />
     <group position={[0, 0.3 + 0.12 - lift, 0]}>
       <B s={[0.05, 0.34, 0.05]} pos={[-0.11, 0.08, 0]} c={'#8e979f'} />
@@ -472,8 +471,8 @@ export const Lectern: React.FC<P> = ({ t, p }) => {
 export const Hourglass: React.FC<P> = ({ t, p }) => {
   const fl = p.flipAt !== undefined ? eio((t - p.flipAt) / 0.6) : 0; const run = clamp((t - (p.runAt ?? 0)) / 6);
   const top = 1 - run * (1 - fl), bot = run * (1 - fl) + fl * 0;
-  return <group rotation={[0, 0, fl * PI]} position={[0, fl * 0, 0]}>
-    <group position={[0, 0.5, 0]}>
+  return <group position={[0, 0.5 + Math.sin(fl * PI) * 0.22, 0]} rotation={[0, 0, fl * PI]}>
+    <group>
       <Cyl r={0.34} h={0.06} pos={[0, -0.5, 0]} c={WOOD3} /><Cyl r={0.34} h={0.06} pos={[0, 0.5, 0]} c={WOOD3} />
       {[[-0.28, -0.0], [0.28, 0.0]].map(([x], i) => <Cyl key={i} r={0.025} h={1.0} pos={[x, 0, 0]} c={WOOD2} />)}
       <Cyl r={0.04} r2={0.26} h={0.44} pos={[0, 0.24, 0]} seg={10} c={'#cfe0ee'} o={0.35} />
@@ -488,7 +487,7 @@ export const Files: React.FC<P> = ({ t, p }) => {
   const n = p.n ?? 9; const at = p.at ?? 0;
   return <group>{Array.from({ length: n }, (_, i) => { const k = pop(t - at - i * 0.22); if (k <= 0) return null;
     return <group key={i} position={[Math.sin(i * 1.7) * 0.03, 0.06 + i * 0.12, Math.cos(i * 2.3) * 0.03]} rotation={[0, Math.sin(i * 1.3) * 0.12, 0]} scale={[k, k, k]}>
-      <B s={[0.8, 0.1, 0.6]} c={['#2f4a6b', '#3c5a7d', '#5b4636'][i % 3]} /><B s={[0.76, 0.08, 0.6]} pos={[0.03, 0, 0.005]} c={'#e9e3d4'} />
+      <B s={[0.8, 0.1, 0.6]} c={['#203550', '#2a4260', '#3e2f24'][i % 3]} /><B s={[0.76, 0.08, 0.6]} pos={[0.03, 0, 0.005]} c={'#9c968a'} />
     </group>; })}</group>;
 };
 
@@ -498,15 +497,15 @@ export const Scale: React.FC<P> = ({ t, p }) => {
   const L = 0.62, H = 1.25;
   const pan = (side: number, content: React.ReactNode) => { const y = H - side * Math.sin(tilt) * L * -1; const x = side * Math.cos(tilt) * L;
     return <group position={[x, y, 0]}>
-      {[[-0.12, -0.08], [0.12, -0.08], [0, 0.12]].map(([dx, dz], i) => rod([0, 0, 0], [dx, -0.42, dz], 0.006, '#c9cdd2', 's' + side + i))}
-      <group position={[0, -0.44, 0]}><Cyl r={0.24} r2={0.2} h={0.04} seg={14} c={'#c9cdd2'} />{content}</group>
+      {[[-0.12, -0.08], [0.12, -0.08], [0, 0.12]].map(([dx, dz], i) => rod([0, 0, 0], [dx, -0.42, dz], 0.006, '#80868d', 's' + side + i))}
+      <group position={[0, -0.44, 0]}><Cyl r={0.24} r2={0.2} h={0.04} seg={14} c={'#80868d'} />{content}</group>
     </group>; };
   const g = p.grow !== undefined ? clamp((t - p.grow) / 0.6) : 1;
   return <group>
     <Cyl r={0.2} r2={0.26} h={0.06} pos={[0, 0.03, 0]} c={WOOD3} />
-    <Cyl r={0.03} h={H} pos={[0, H / 2, 0]} c={'#c9cdd2'} />
-    <mesh position={[0, H + 0.02, 0]}><icosahedronGeometry args={[0.05, 0]} /><Mat c={'#c9cdd2'} /></mesh>
-    <group position={[0, H, 0]} rotation={[0, 0, -tilt]}><B s={[L * 2 + 0.06, 0.035, 0.035]} c={'#c9cdd2'} /></group>
+    <Cyl r={0.03} h={H} pos={[0, H / 2, 0]} c={'#80868d'} />
+    <mesh position={[0, H + 0.02, 0]}><icosahedronGeometry args={[0.05, 0]} /><Mat c={'#80868d'} /></mesh>
+    <group position={[0, H, 0]} rotation={[0, 0, tilt]}><B s={[L * 2 + 0.06, 0.035, 0.035]} c={'#80868d'} /></group>
     {p.kind === 'votes'
       ? <>{pan(-1, <Stack n={18} c={GRAY} pos={[0, 0.02, 0]} grow={g} />)}{pan(1, <Stack n={3} c={SAND} pos={[0, 0.02, 0]} grow={g} />)}</>
       : <>{pan(-1, null)}{pan(1, null)}</>}

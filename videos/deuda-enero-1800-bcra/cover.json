@@ -1,0 +1,3 @@
+{ "beat": "b09", "frac": 0.95,
+  "overlay": { "y": 72, "kicker": "DEUDA DE ENERO",
+    "lines": [ { "t": "US$ 1.800 M", "c": "yellow", "size": 140 }, { "t": "DEL BANCO CENTRAL", "size": 92 }, { "t": "EL PLAN DE CAPUTO EN 4 BLOQUES", "size": 56, "c": "cyan" } ] } }

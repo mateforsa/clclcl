@@ -1,0 +1,3 @@
+{ "beat": "b02", "frac": 0.9,
+  "overlay": { "y": 58, "kicker": "TRIBUNAL DEL MAR",
+    "lines": [ { "t": "18 A 3", "c": "yellow", "size": 170 }, { "t": "RECHAZÓ FRENAR", "size": 104 }, { "t": "SEA LION", "size": 132 }, { "t": "EL FONDO TODAVÍA NO SE VOTÓ", "size": 56, "c": "cyan" } ] } }
