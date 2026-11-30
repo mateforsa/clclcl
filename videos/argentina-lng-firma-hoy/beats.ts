@@ -86,7 +86,7 @@ export const BEATS: BeatSpec[] = [
     actors: [WORLD({ sea: 3.4 }), WELL(-3.3, { flowAt: 0 }),
       { type: 'pipe', p: { pts: [[-3.04, GY + R1, LZ], [1.2, GY + R1, LZ]] as V[], r: R1, draw: { at: W('b05', 'viaja') - 0.2, dur: 2.3 }, flow: { at: W('b05', 'viaja'), speed: 2.2 } } },
       { type: 'figure', pos: [0.62, GY, LZ + 0.3], s: 0.2, at: W('b05', '48'), enter: 'grow', p: { c: '#e07b2a' } }],
-    overlays: [P1('524 KM', W('b05', '524')), P2('CAÑO DE 48" · EL MÁS ANCHO DEL PAÍS', W('b05', '48')), FU] },
+    overlays: [P1('524 KM', W('b05', '524')), P2('CAÑO DE 48" · EL MÁS ANCHO DEL PAÍS', W('b05', '48')), FU_T] },
 
   // 6. En la costa de Río Negro lo mandan bajo el mar hasta dos barcos, en el golfo San Matías.
   { id: 'b06', set: 'room', cam: { from: [-1.05, 3.6, 7.6], to: [0.45, 3.45, 7.1], look: [-1.0, 1.35, -0.2], lookTo: [0.45, 1.25, -0.5], fov: 44, shift: 0.04 }, keywords: ['costa', 'mar', 'barcos,'],
@@ -98,7 +98,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [H1('GOLFO SAN MATÍAS, RÍO NEGRO', W('b06', 'costa')), FU_T] },
 
   // 7. Funcionan como fábricas flotantes. Según YPF, son los más grandes que se construyen en el mundo.
-  { id: 'b07', set: 'room', cam: { from: [-0.3, 2.7, 5.0], to: [1.7, 2.6, 4.7], look: [-0.25, 1.4, Z1], lookTo: [1.7, 1.35, Z1], fov: 44, shift: 0.04 }, keywords: ['fábricas', 'flotantes.', 'grandes'],
+  { id: 'b07', set: 'room', cam: { from: [-0.3, 2.7, 5.0], to: [1.7, 2.6, 4.7], look: [-0.25, 1.4, Z1], lookTo: [1.7, 1.35, Z1], fov: 44, shift: 0.18 }, keywords: ['fábricas', 'flotantes.', 'grandes'],
     actors: [WORLD({ sea: SX }), SUB({ flow: { at: -5, speed: 2 } }), BRANCH({ flow: { at: -5, speed: 2 } }),
       SHIP(X1, Z1, { seed: 3, flare: true, lights: { at: W('b07', 'fábricas') } }), SHIP(X2, Z2, { seed: 5, ph: 1, flare: true, lights: { at: W('b07', 'fábricas') + 0.3 } })],
     overlays: [H1('2 BUQUES LICUEFACTORES', W('b07', 'Funcionan'), { out: W('b07', 'Según') }),
