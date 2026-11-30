@@ -1,0 +1,3 @@
+{ "beat": "b14", "frac": 0.6,
+  "overlay": { "kicker": "BITCOIN Y ORO",
+    "lines": [ { "t": "CAYERON" }, { "t": "JUNTOS", "c": "yellow" }, { "t": "−32% Y −16% EN 2026", "size": 80, "c": "cyan" } ] } }
