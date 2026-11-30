@@ -3486,7 +3486,7 @@
     "https://www.iprofesional.com/energia/430140-acuerdo-ypf-para-exportar-gnl-llegaran-pais-dos-buques-mas-grandes-del-mundo"
    ],
    "puntaje": 8.8,
-   "etapa": "voz",
+   "etapa": "render",
    "creado": "2026-11-30T06:46:44-03:00",
    "historial": [
     {
@@ -3512,6 +3512,11 @@
      "etapa": "voz",
      "cuando": "2026-11-30T06:52:50-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-11-30T07:27:50-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
@@ -3571,11 +3576,21 @@
      "etapa": "revision",
      "cuando": "2026-11-30T07:26:02-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-11-30T07:31:07-03:00",
+     "nota": "devuelto por el revisor: GTA 6 marcado por pronunciacion.py oir sin 'PRONUNCIACIÓN SIN RESOLVER' en el log (probar variante/toma 2 o dejar la línea); el resto PASA"
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-11-30T07:31:31-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 1000
   }
  },
- "actualizado": "2026-11-30T07:26:02-03:00"
+ "actualizado": "2026-11-30T07:31:31-03:00"
 }
