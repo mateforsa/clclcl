@@ -12,3 +12,7 @@
 2026-11-30T11:41:09-03:00 [productor] voz generada (toma 1, 64 s)
 2026-11-30T11:41:29-03:00 [oido] oído: 94 % de coincidencia; dudosos: ninguno; diferencias: 1 887→1887; 1 966→1966; 2 000→2000; por ciento→; kilometros→km; 1 107→1107; →de
 2026-11-30T11:46:06-03:00 [productor] oído OK (94 %, sin dudosos); beats/props escritos, stills
+2026-11-30T12:29:07-03:00 [productor] QC: máscara magenta 0 cruces (placas borde inf. 1438 px), franja 290-390 lum máx 29, separación mínima subtítulos 27 px, keywords exactas OK
+2026-11-30T12:29:07-03:00 [fabrica] etapa -> render
+2026-11-30T12:34:21-03:00 [productor] render listo: out/subte-1966-diciembre/subte-1966-diciembre.mp4, 64 s; portada en instagram/portadas/subte-1966-diciembre.jpg; qc*.ts fuera del bundle de render
+2026-11-30T12:34:21-03:00 [fabrica] etapa -> revision

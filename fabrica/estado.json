@@ -3773,7 +3773,7 @@
     "https://www.clarin.com/ciudades/aumentos-servicios-transporte-partir-manana-costaran-colectivos-subtes-prepagas-alquileres-gas_0_AocLRQMzyt.html"
    ],
    "puntaje": 7.3,
-   "etapa": "voz",
+   "etapa": "revision",
    "creado": "2026-11-30T11:38:38-03:00",
    "historial": [
     {
@@ -3799,6 +3799,16 @@
      "etapa": "voz",
      "cuando": "2026-11-30T11:40:35-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-11-30T12:29:07-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-11-30T12:34:21-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
@@ -3879,5 +3889,5 @@
    "caracteres_voz": 1042
   }
  },
- "actualizado": "2026-11-30T12:26:52-03:00"
+ "actualizado": "2026-11-30T12:34:21-03:00"
 }
