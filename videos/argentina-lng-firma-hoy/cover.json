@@ -1,0 +1,3 @@
+{ "beat": "b08", "frac": 0.95,
+  "overlay": { "y": 56, "kicker": "ARGENTINA LNG",
+    "lines": [ { "t": "GAS A -160 °C", "c": "yellow", "size": 128 }, { "t": "ARRIBA DE UN BARCO", "size": 92 }, { "t": "US$ 50.750 M EN 24 AÑOS", "size": 64, "c": "cyan" } ] } }
