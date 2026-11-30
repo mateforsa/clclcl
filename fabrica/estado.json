@@ -3477,7 +3477,41 @@
    ],
    "nota": "",
    "caracteres_voz": 1015
+  },
+  "argentina-lng-firma-hoy": {
+   "titulo": "Argentina LNG: US$ 50.750 M y dos barcos que enfrían el gas a -160 °C",
+   "tema": "economía argentina",
+   "fuentes": [
+    "https://www.lanacion.com.ar/economia/argentina-lng-manana-firma-la-mayor-inversion-privada-de-la-historia-argentina-nid29112026/",
+    "https://www.iprofesional.com/energia/430140-acuerdo-ypf-para-exportar-gnl-llegaran-pais-dos-buques-mas-grandes-del-mundo"
+   ],
+   "puntaje": 8.8,
+   "etapa": "idea",
+   "creado": "2026-11-30T06:46:44-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-11-30T06:46:44-03:00"
+    }
+   ]
+  },
+  "gta-vi-efecto-otros-juegos": {
+   "titulo": "GTA VI hundió 24% a otros juegos, pero Gran Turismo 7 casi duplicó ventas",
+   "tema": "videojuegos",
+   "fuentes": [
+    "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-esta-haciendo-dano-a-ventas-otros-videojuegos-hay-tres-titulos-que-se-estan-beneficiando-su-exito",
+    "https://www.infobae.com/tecno/2026/11/29/gta-6-se-acerca-al-top-10-de-los-juegos-mas-vendidos-de-la-historia-en-solo-una-semana/"
+   ],
+   "puntaje": 7.3,
+   "etapa": "idea",
+   "creado": "2026-11-30T06:46:44-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-11-30T06:46:44-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-11-30T06:23:55-03:00"
+ "actualizado": "2026-11-30T06:46:44-03:00"
 }
