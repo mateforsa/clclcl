@@ -3530,7 +3530,7 @@
     "https://www.infobae.com/tecno/2026/11/29/gta-6-se-acerca-al-top-10-de-los-juegos-mas-vendidos-de-la-historia-en-solo-una-semana/"
    ],
    "puntaje": 7.3,
-   "etapa": "revision",
+   "etapa": "publicado",
    "creado": "2026-11-30T06:46:44-03:00",
    "historial": [
     {
@@ -3586,11 +3586,22 @@
      "etapa": "revision",
      "cuando": "2026-11-30T07:31:31-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-11-30T07:31:42-03:00",
+     "nota": "revisor: todo PASA; el dueño decide de oído GTA 6 (PRONUNCIACIÓN SIN RESOLVER). Dura 63 s (se pedían ~52; acortar exige regenerar la voz)"
+    },
+    {
+     "etapa": "publicado",
+     "cuando": "2026-11-30T07:34:26-03:00",
+     "nota": "reel de prueba automático (madrugada) https://www.instagram.com/reel/DgXMyeHv-vW/"
     }
    ],
-   "nota": "",
-   "caracteres_voz": 1000
+   "nota": "reel de prueba automático (madrugada)",
+   "caracteres_voz": 1000,
+   "link_prueba": "https://www.instagram.com/reel/DgXMyeHv-vW/"
   }
  },
- "actualizado": "2026-11-30T07:31:31-03:00"
+ "actualizado": "2026-11-30T07:34:26-03:00"
 }
