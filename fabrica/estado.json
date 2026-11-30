@@ -3525,7 +3525,7 @@
     "https://www.infobae.com/tecno/2026/11/29/gta-6-se-acerca-al-top-10-de-los-juegos-mas-vendidos-de-la-historia-en-solo-una-semana/"
    ],
    "puntaje": 7.3,
-   "etapa": "voz",
+   "etapa": "render",
    "creado": "2026-11-30T06:46:44-03:00",
    "historial": [
     {
@@ -3561,11 +3561,16 @@
      "etapa": "voz",
      "cuando": "2026-11-30T06:53:21-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-11-30T07:18:44-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 1000
   }
  },
- "actualizado": "2026-11-30T07:10:48-03:00"
+ "actualizado": "2026-11-30T07:18:44-03:00"
 }

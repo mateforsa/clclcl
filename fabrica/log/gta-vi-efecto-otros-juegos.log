@@ -17,3 +17,5 @@
 2026-11-30T06:56:57-03:00 [oido] oído: 93 % de coincidencia; dudosos: GTA 6; diferencias: gta 6→gt a6; →todo; gta 6→gt a6; gta 6→gt a6; gta 6→gt a6; gta 6→gt a6; uno→1
 2026-11-30T06:57:42-03:00 [productor] voz toma 1: 63,1 s; Whisper 93 %; 'GT A6' es solo cómo Whisper separa (seguridad 0,63-0,99); 'todo todo' es alucinación de Whisper (0,12, 80 ms; la alineación de ElevenLabs tiene un solo 'todo'). No regenero.
 2026-11-30T07:03:39-03:00 [productor] escribo planos: tienda de videojuegos de noche (góndolas, cajas genéricas sobre columnas a escala, carrito); stills
+2026-11-30T07:18:44-03:00 [productor] medido antes del render (máscara 3D blanca, 1904 cuadros): 0 cuadros con objeto bajo placa, margen mín. 36 px; 0 objetos en franja 290-390; placas x 70-922, y 1242-1444; keywords exactas sin choque de prefijo (30/30); lanzo render
+2026-11-30T07:18:44-03:00 [fabrica] etapa -> render

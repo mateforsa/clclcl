@@ -1,0 +1,3 @@
+{ "beat": "b01", "frac": 0.95,
+  "overlay": { "y": 58, "kicker": "LA SEMANA DE GTA 6",
+    "lines": [ { "t": "007: −33%", "size": 140 }, { "t": "GRAN TURISMO 7: +96%", "c": "yellow", "size": 84 }, { "t": "ESTIMACIONES DE ALINEA EN LA PS STORE", "size": 46, "c": "cyan" } ] } }
