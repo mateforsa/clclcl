@@ -3486,7 +3486,7 @@
     "https://www.iprofesional.com/energia/430140-acuerdo-ypf-para-exportar-gnl-llegaran-pais-dos-buques-mas-grandes-del-mundo"
    ],
    "puntaje": 8.8,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-11-30T06:46:44-03:00",
    "historial": [
     {
@@ -3516,6 +3516,11 @@
     {
      "etapa": "render",
      "cuando": "2026-11-30T07:27:50-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-11-30T07:43:02-03:00",
      "nota": ""
     }
    ],
@@ -3603,5 +3608,5 @@
    "link_prueba": "https://www.instagram.com/reel/DgXMyeHv-vW/"
   }
  },
- "actualizado": "2026-11-30T07:34:26-03:00"
+ "actualizado": "2026-11-30T07:43:02-03:00"
 }

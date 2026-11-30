@@ -76,9 +76,9 @@ export const BEATS: BeatSpec[] = [
   // 4. Según La Nación, son 50.750 millones de dólares en 24 años.
   { id: 'b04', set: 'room', cam: { from: [0.3, 3.4, 8.8], to: [0.1, 3.3, 8.2], look: [0, 2.3, -0.6], fov: 44, shift: -0.07 }, keywords: ['50.750 millones', '24'],
     actors: [WORLD({}),
-      { type: 'stack', pos: [-0.45, GY, ZF - 1.2], p: { v: 50750, k: 2.0 / 50750, at: W('b04', '50.750 millones'), dur: 2.4 } },
+      { type: 'stack', pos: [-0.45, GY, ZF - 1.2], p: { v: 50750, k: 2.0 / 50750, at: 0, dur: W('b04', 'dólares') - 0.05 } },
       { type: 'stack', pos: [0.45, GY, ZF - 1.2], p: { v: 14687, k: 2.0 / 50750, at: W('b04', 'dólares'), dur: 0.7, c: '#9fe3ea', c2: '#5fb7c4' } },
-      { type: 'years', pos: [0, GY, ZF - 0.55], p: { at: W('b04', '24'), hlAt: W('b04', '24') + 0.6, cols: 12, gap: 0.15 } }],
+      { type: 'years', pos: [0, GY, ZF - 0.55], p: { at: -3, hlAt: W('b04', '24') + 0.3, cols: 12, gap: 0.15 } }],
     overlays: [P1('US$ 50.750 MILLONES EN 24 AÑOS', W('b04', '50.750 millones')), P2('US$ 14.687 M EN LOS 2 PRIMEROS', W('b04', 'dólares')), FU] },
 
   // 5. El gas sale de Neuquén y viaja 524 kilómetros por un caño de 48 pulgadas.
