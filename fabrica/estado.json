@@ -3407,7 +3407,8 @@
     }
    ],
    "nota": "",
-   "caracteres_voz": 1025
+   "caracteres_voz": 1025,
+   "link_prueba": "https://www.instagram.com/reel/DgXqPSkuhFC/"
   },
   "deuda-enero-1800-bcra": {
    "titulo": "Cómo piensa pagar el Gobierno los US$ 4.370 M de enero: 1.800 salen del Banco Central",
@@ -3486,7 +3487,8 @@
     }
    ],
    "nota": "",
-   "caracteres_voz": 1015
+   "caracteres_voz": 1015,
+   "link_prueba": "https://www.instagram.com/reel/DgXqhhlNbu6/"
   },
   "argentina-lng-firma-hoy": {
    "titulo": "Argentina LNG: US$ 50.750 M y dos barcos que enfrían el gas a -160 °C",
@@ -3850,5 +3852,5 @@
    "caracteres_voz": 1042
   }
  },
- "actualizado": "2026-11-30T11:41:34-03:00"
+ "actualizado": "2026-11-30T11:54:19-03:00"
 }

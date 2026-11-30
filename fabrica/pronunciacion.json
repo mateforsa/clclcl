@@ -1179,5 +1179,76 @@
    "equis ái",
    "éks ei ái"
   ]
+ },
+ "Charlie Bilello": {
+  "dicho": "Charlie Bilello",
+  "estado": "probada",
+  "puntaje": 0.71,
+  "variantes": [
+   "Charli Bilelo",
+   "Chárli Bilélo",
+   "Charlie Bilello",
+   "Chárli Bi-lé-lo",
+   "Charli Bilel-lo"
+  ]
+ },
+ "Galaxy Research": {
+  "dicho": "Gálaxi Ríserch",
+  "estado": "probada",
+  "puntaje": 0.91,
+  "variantes": [
+   "Gálaxi Ríserch",
+   "Galaxy Research",
+   "Gálaxi Risérch",
+   "Gálacsi Ríserch",
+   "Gálaxi Rí-serch"
+  ]
+ },
+ "Binance": {
+  "dicho": "Binance",
+  "estado": "probada",
+  "puntaje": 0.88,
+  "variantes": [
+   "Báinans",
+   "Binance",
+   "Bái-nans",
+   "Bainéns",
+   "Báinens"
+  ]
+ },
+ "Changpeng Zhao": {
+  "dicho": "Chang-peng Chao",
+  "estado": "probada",
+  "puntaje": 0.68,
+  "variantes": [
+   "Chang-peng Yáo",
+   "Chang-peng Chao",
+   "Changpeng Zhao",
+   "Chang-peng Zháo",
+   "Chángpeng Cháo"
+  ]
+ },
+ "Bangkok": {
+  "dicho": "Bang-kok",
+  "estado": "probada",
+  "puntaje": 0.95,
+  "variantes": [
+   "Bangkok",
+   "Bángkok",
+   "Bang-kok",
+   "Báncoc"
+  ]
+ },
+ "Bilello": {
+  "dicho": "Bilelo",
+  "estado": "probada",
+  "puntaje": 0.62,
+  "variantes": [
+   "Bilelo",
+   "Bilélo",
+   "Bi-lé-lo",
+   "Bilel-lo",
+   "Billelo"
+  ]
  }
 }
