@@ -1,6 +1,6 @@
 # Musk quiere juntar SpaceX y Tesla: la fusión más grande de la historia
 
-Video vertical 1080x1920, unos 50-55 s, 11 planos, 173 palabras dichas. Video suelto, sin "parte N" y sin "Seguime".
+Video vertical 1080x1920, unos 50-55 s, 11 planos, 176 palabras dichas. Video suelto, sin "parte N" y sin "Seguime".
 Inicio: playbook 1 sección E, n.º 50 adaptado ("El que decide"): la persona que manda en las dos empresas no puede decidir sola.
 "Elon Musk dirige SpaceX y Tesla. Quiere juntarlas en una, pero no puede decidirlo solo." Golpe 2 la noticia atribuida (según The
 Wall Street Journal, fusión solo con acciones, podría cerrarse antes de fin de año) y golpe 3 el número enorme (1,8 + 1,6 billones).
@@ -8,10 +8,11 @@ El hueco que abre el gancho ("¿por qué no puede solo?") se cierra en el plano 
 en el callback del plano 10. La última E fue E48 en potabilizadora-san-martin, unos once videos atrás. No es "Sos X" (tercera persona).
 No repite el C25 de argentina-lng-firma-hoy, el D34 de gta-vi-efecto-otros-juegos, el B11 de malvinas-sea-lion-rechazo ni el J91 de
 deuda-enero-1800-bcra.
-Cierre: playbook 4 Palabra clave (n.º 72 y 79 adaptados) con promesa de aviso (playbook 3 n.º 98 sin decir "Seguime"): "Comentá
-FUSIÓN y te aviso si se firma.", tras callback al gancho (Musk dirige las dos, pero la última palabra la tienen los accionistas de
-Tesla). Primera palabra clave en los últimos treinta videos. Sin pregunta, sin elegir entre dos, sin debate, sin un número, sin
-memoria personal, sin predicción, sin guardar y volver, sin mandáselo.
+Cierre: playbook 4 Elegir entre dos, n.º 2 adaptado a un voto: "Si tuvieras acciones de Tesla, ¿votarías sí o no? Dejalo
+abajo.", tras callback al gancho (Musk dirige las dos, pero la última palabra la tienen los accionistas de Tesla). La pregunta sale
+del dato del plano 5 (hace falta la mayoría de todas las acciones) y no toma partido. No promete seguimiento ni avisos. La última de
+dos opciones fue gta-vi-xbox-one-nube, cinco videos atrás. Sin Seguime, sin palabra clave, sin debate, sin un número, sin una
+palabra, sin memoria personal, sin predicción, sin guardar y volver, sin mandáselo.
 
 Fecha: la voz no usa fechas relativas ("ayer", "el domingo"). "Antes de fin de año" es la frase del WSJ (vía AFP/Clarín) y va
 atribuida. Febrero es el mes que da Xataka para SpaceX + xAI. Todo lo que no pasó va en condicional ("podría", "sumarían",
@@ -29,14 +30,14 @@ atribuida. Febrero es el mes que da Xataka para SpaceX + xAI. Todo lo que no pas
 8. Si sale, según Xataka, Musk quedaría con cerca del 37% de la empresa y el 56% de los votos.
 9. Faltarían los reguladores. Y por ahora, no hay nada firmado.
 10. Musk dirige las dos, pero la última palabra la tienen los accionistas de Tesla.
-11. Comentá FUSIÓN y te aviso si se firma.
+11. Si tuvieras acciones de Tesla, ¿votarías sí o no? Dejalo abajo.
 
 Tiempos aproximados (unas 3,3 palabras por segundo): gancho 0-11 s (planos 1-2), los números 11-23 s (3-4), el obstáculo 23-32 s
 (5-6), el antecedente 32-37 s (7), el premio para Musk 37-45 s (8), la duda honesta 45-48 s (9), callback y cierre 48-53 s (10-11).
 Re-ganchos: el WSJ y "antes de fin de año" (2), 1,8 y 1,6 billones (3), 3,5 y "la más grande de la historia" (4), el "pero" de los
 accionistas (5), la cita de Musk (6), el salto a febrero y los 1,25 billones (7), 37% contra 56% (8), "no hay nada firmado" (9).
 Revisión anti-IA con el puntaje (90/100, PASS, cero marcas duras; las dos blandas son del analizador en inglés, que no lee números en
-letras ni el "Comentá" como pedido): sin rayas, sin punto y coma, sin "no es X, es Y", sin oraciones de una palabra, sin preguntas en
+letras ni la pregunta en castellano como pedido): sin rayas, sin punto y coma, sin "no es X, es Y", sin oraciones de una palabra, sin preguntas en
 el cuerpo, sin metáforas.
 
 Visual que abre y cierra: plano 1, un muñeco genérico con placa "ELON MUSK" parado entre dos edificios low-poly: a la izquierda un
@@ -53,7 +54,7 @@ Dibujable plano por plano:
 - 7: calendario en febrero; el cohete se junta con un servidor con placa "xAI"; contador a 1,25.
 - 8: una torta partida: 37% de color, y al lado un tablero de votos con 56% del mismo color.
 - 9: un sello de "APROBADO" que queda en el aire, sin bajar; un papel en blanco sin firma.
-- 11: la palabra FUSIÓN grande.
+- 11: la multitud de accionistas del plano 10, y en el medio una urna con dos botones, SÍ y NO, sin que ninguno se ilumine.
 
 Pronunciación (según `python3 fabrica/pronunciacion.py glosario`, 30/11/2026):
 - Elon Musk: en el glosario, `[Elon Musk|Elon Musk]` (probada). Solo, "Musk" va como `[Musk|Musk]`, la misma forma.
@@ -114,7 +115,7 @@ Límites y cómo los trata el guion:
 | 8 | MUSK (SEGÚN XATAKA): ~37% DEL CAPITAL · 56% DE LOS VOTOS |
 | 9 | FALTAN LOS REGULADORES · NADA FIRMADO |
 | 10 | LA ÚLTIMA PALABRA: LOS ACCIONISTAS DE TESLA |
-| 11 | COMENTÁ FUSIÓN |
+| 11 | ¿VOS VOTÁS SÍ O NO? |
 
 Fuente en pantalla chica, abajo: planos 2, 3, 5, 6 y 9 (WSJ vía AFP/Clarín, 30/11/2026), planos 4, 7 y 8 (Xataka, 30/11/2026).
 
@@ -144,7 +145,7 @@ Después tendría que pasar por reguladores de todo el mundo. Por ahora no hay n
 
 Fuentes: Clarín/AFP y Xataka.
 
-Comentá FUSIÓN y te aviso si se firma.
+Si tuvieras acciones de Tesla, ¿votarías sí o no? Dejalo abajo.
 
 #elonmusk #spacex #tesla #negocios #tecnologia
 ```
