@@ -3695,7 +3695,7 @@
     "https://www.infobae.com/economia/2026/11/29/con-trabajo-pero-pobres-el-72-de-quienes-tienen-empleo-no-ganan-lo-necesario-para-cubrir-la-canasta-basica/"
    ],
    "puntaje": 7.5,
-   "etapa": "revision",
+   "etapa": "esperando_ok_final",
    "creado": "2026-11-30T09:41:53-03:00",
    "historial": [
     {
@@ -3731,11 +3731,16 @@
      "etapa": "revision",
      "cuando": "2026-11-30T10:35:22-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-11-30T10:39:36-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 973
   }
  },
- "actualizado": "2026-11-30T10:35:22-03:00"
+ "actualizado": "2026-11-30T10:39:36-03:00"
 }
