@@ -82,7 +82,7 @@ export const BEATS: BeatSpec[] = [
   // 7. Este año cayeron juntos, y para Bilello eso es inusual.
   { id: 'b07', set: 'void', cam: CAM([-0.3, 1.9, 5.4], [0.1, 1.8, 4.9], [0, 1.25, 0]), keywords: ['juntos,', 'inusual.'],
     actors: [SH,
-      { type: 'chart', pos: [0, 0, 0], p: { draw: W('b07', 'cayeron') - 0.2, dur: 1.6, lines: [
+      { type: 'chart', pos: [0, 0, 0], p: { draw: -0.45, dur: 2.4, lines: [
         { pts: [0.9, 0.85, 0.7, 0.75, 0.55, 0.45, 0.4, 0.3], c: '#f7931a' },
         { pts: [0.75, 0.78, 0.62, 0.64, 0.5, 0.46, 0.38, 0.33], c: '#ffc23a' }] } },
     ],

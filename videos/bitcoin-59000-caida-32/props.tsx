@@ -132,6 +132,8 @@ export const Chart: React.FC<P> = ({ t, p }) => {
         <B s={[0.08, 0.5, 0.08]} pos={[w / 2 - 0.3, 0.25, -0.02]} c="#2a2358" />
         <B s={[w, h, 0.06]} pos={[0, 0.5 + h / 2, -0.05]} c="#120a30" e="#241659" ei={0.3} />
         {[0.25, 0.5, 0.75].map((f, i) => <B key={i} s={[w - 0.2, 0.01, 0.01]} pos={[0, 0.5 + h * f, 0]} c="#3d2f86" />)}
+        <B s={[0.035, h - 0.15, 0.02]} pos={[-w / 2 + 0.12, 0.5 + h / 2, 0.01]} c="#c9c2ff" e="#9a8cff" ei={0.6} />
+        <B s={[w - 0.2, 0.035, 0.02]} pos={[0, 0.58, 0.01]} c="#c9c2ff" e="#9a8cff" ei={0.6} />
       </KeyCtx.Provider>
       {lines.map((ln: { pts: number[]; c: string }, li: number) => {
         const n = ln.pts.length - 1; const segs: any[] = [];
