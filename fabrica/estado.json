@@ -3627,7 +3627,41 @@
    "nota": "reel de prueba automático (madrugada)",
    "caracteres_voz": 1000,
    "link_prueba": "https://www.instagram.com/reel/DgXMyeHv-vW/"
+  },
+  "spacex-tesla-fusion": {
+   "titulo": "Musk quiere juntar SpaceX y Tesla: la fusión más grande de la historia",
+   "tema": "negocios y tecnología",
+   "fuentes": [
+    "https://www.clarin.com/estados-unidos/spacex-y-tesla-estan-cerca-de-alcanzar-un-acuerdo-de-fusion-segun-wsj_0_aRK2ENpbdG.html",
+    "https://www.xataka.com/espacio/spacex-esta-cada-vez-cerca-fusionarse-tesla-movimiento-empresarial-consecuencias-inciertas"
+   ],
+   "puntaje": 8.0,
+   "etapa": "idea",
+   "creado": "2026-11-30T09:41:41-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-11-30T09:41:41-03:00"
+    }
+   ]
+  },
+  "salarios-72-canasta": {
+   "titulo": "7 de cada 10 que trabajan no llegan a la canasta básica",
+   "tema": "economía argentina",
+   "fuentes": [
+    "https://www.ambito.com/economia/crisis-salarial-siete-cada-diez-trabajadores-argentinos-no-cubren-la-canasta-basica-familiar-n6350542",
+    "https://www.infobae.com/economia/2026/11/29/con-trabajo-pero-pobres-el-72-de-quienes-tienen-empleo-no-ganan-lo-necesario-para-cubrir-la-canasta-basica/"
+   ],
+   "puntaje": 7.5,
+   "etapa": "idea",
+   "creado": "2026-11-30T09:41:53-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-11-30T09:41:53-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-11-30T07:55:42-03:00"
+ "actualizado": "2026-11-30T09:41:53-03:00"
 }
