@@ -2,3 +2,5 @@
 2026-11-30T11:38:39-03:00 [editor] elegido: sorpresa 8, vigencia 7, compartible 7, 3D 7 (7.3) porque contradice que el oro y bitcoin se compensan; hecho nuevo respecto de bitcoin-salidas
 2026-11-30T11:40:10-03:00 [guionista] guion escrito: 189 palabras, apertura tipo H orden o desafío, cierre tipo un número (memoria del precio)
 2026-11-30T11:40:10-03:00 [fabrica] etapa -> guion
+2026-11-30T11:40:44-03:00 [verificador] DEVUELTO: 25 datos, 24 OK. Falla placa 12: '"60.000 FUE EL MÁXIMO HISTÓRICO PREVIO" (Changpeng Zhao, Binance)' va entre comillas pero no es textual (Infobae: 'ese fue el máximo histórico previo'). Usar la versión sin comillas: 60.000 FUE EL MÁXIMO PREVIO, SEGÚN ZHAO. Resto OK contra Ámbito n6350701 e Infobae 30/11.
+2026-11-30T11:40:45-03:00 [fabrica] etapa -> guion (devuelto por el verificador: placa 12 con comillas no textual; usar versión sin comillas)
