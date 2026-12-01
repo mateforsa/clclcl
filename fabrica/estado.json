@@ -3949,7 +3949,7 @@
     "https://www.perfil.com/economia/el-corralito-cumplio-hoy-25-anos-ay5qE4e7gbtX"
    ],
    "puntaje": 7.8,
-   "etapa": "verificado",
+   "etapa": "voz",
    "creado": "2026-12-01T19:03:11-03:00",
    "historial": [
     {
@@ -3980,9 +3980,20 @@
      "etapa": "verificado",
      "cuando": "2026-12-01T19:05:42-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-01T19:05:52-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-01T19:05:52-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
-   "nota": ""
+   "nota": "",
+   "caracteres_voz": 1159
   },
   "gta-vi-40-por-ciento-consolas": {
    "titulo": "GTA VI se comió el 40% del tiempo de juego de las consolas",
@@ -4002,5 +4013,5 @@
    ]
   }
  },
- "actualizado": "2026-12-01T19:05:42-03:00"
+ "actualizado": "2026-12-01T19:05:52-03:00"
 }
