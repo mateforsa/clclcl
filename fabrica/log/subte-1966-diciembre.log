@@ -23,3 +23,5 @@
 2026-12-01T18:59:56-03:00 [fabrica] título -> Desde el 1 de diciembre el subte cuesta $1.966 y el colectivo casi $1.000
 2026-12-01T19:00:01-03:00 [fabrica] etapa -> revision (Solo cambió el título del panel (decía 'Desde mañana'); el video ya dice 'desde el 1 de diciembre')
 2026-12-01T19:00:01-03:00 [jefe] Pedido del dueño: título actualizado a 1 de diciembre; video sin cambios
+2026-12-01T19:01:50-03:00 [revisor] APROBADO: sin fechas relativas en voz/subtítulos (timing.json, parrafos.json), placas (beats.ts), portada ni descripción; todo dice 'desde el 1 de diciembre'
+2026-12-01T19:01:50-03:00 [fabrica] etapa -> esperando_ok_final
