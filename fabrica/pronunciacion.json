@@ -1296,5 +1296,16 @@
    "Fórnait",
    "Fórt náit"
   ]
+ },
+ "Xbox Series": {
+  "dicho": "Xbox Series",
+  "estado": "probada",
+  "puntaje": 0.79,
+  "variantes": [
+   "Éxbox Séries",
+   "Éxbox Síris",
+   "Éxbox Sírius",
+   "Xbox Series"
+  ]
  }
 }
