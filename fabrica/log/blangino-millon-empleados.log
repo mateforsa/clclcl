@@ -19,3 +19,5 @@
 2026-12-01T19:20:10-03:00 [productor] props.tsx, beats.ts y entry.ts escritos; stills
 2026-12-01T19:47:43-03:00 [productor] stills + máscara magenta cada 3 cuadros OK (ajustadas placas b09/b14), keywords y anclas verificadas por script; mezcla -14; render
 2026-12-01T19:47:43-03:00 [fabrica] etapa -> render
+2026-12-01T20:02:45-03:00 [productor] render listo: out/blangino-millon-empleados/blangino-millon-empleados.mp4, 70 s (69,8). Portada en instagram/portadas/blangino-millon-empleados.jpg. Nota para el dueño: Blangino se dice 'Blanguíno' (ganó en Whisper, 70 %); confirmar de oído si la familia lo pronuncia así
+2026-12-01T20:02:45-03:00 [fabrica] etapa -> revision

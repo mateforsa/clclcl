@@ -4079,7 +4079,7 @@
     "La Nación (Instagram @lanacioncom 01/12)"
    ],
    "puntaje": 8.0,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-01T19:09:52-03:00",
    "historial": [
     {
@@ -4120,11 +4120,16 @@
      "etapa": "render",
      "cuando": "2026-12-01T19:47:43-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-01T20:02:45-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 1105
   }
  },
- "actualizado": "2026-12-01T20:02:08-03:00"
+ "actualizado": "2026-12-01T20:02:45-03:00"
 }
