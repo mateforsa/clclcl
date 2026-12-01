@@ -3917,7 +3917,41 @@
    ],
    "nota": "Rechazado por el dueño desde el panel, sin motivo; no se rehace salvo que lo pida",
    "caracteres_voz": 1042
+  },
+  "gta-vi-steam-cae": {
+   "titulo": "GTA VI hizo caer a Steam sin salir en PC",
+   "tema": "videojuegos",
+   "fuentes": [
+    "https://www.levelup.com/noticias/gta-6-aun-no-debuta-en-pc-pero-ya-habria-provocado-una-caida-de-millones-de-dolares-en-los-ingresos-de-steam/",
+    "https://gamerant.com/gta-6-steam-revenue-decline/"
+   ],
+   "puntaje": 8.0,
+   "etapa": "idea",
+   "creado": "2026-12-01T19:03:11-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-01T19:03:11-03:00"
+    }
+   ]
+  },
+  "hoy-hace-corralito-25": {
+   "titulo": "Hoy hace 25 años: el corralito y los 250 pesos por semana",
+   "tema": "economía argentina",
+   "fuentes": [
+    "https://www.clarin.com/economia/25-anos-corralito-llego-decision-desato-crisis-2001-cambio-economia-argentina_0_WamZZRuiDL.html",
+    "https://www.perfil.com/economia/el-corralito-cumplio-hoy-25-anos-ay5qE4e7gbtX"
+   ],
+   "puntaje": 7.8,
+   "etapa": "idea",
+   "creado": "2026-12-01T19:03:11-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-01T19:03:11-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-01T19:01:50-03:00"
+ "actualizado": "2026-12-01T19:03:11-03:00"
 }
