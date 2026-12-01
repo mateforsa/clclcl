@@ -23,3 +23,5 @@
 2026-12-01T19:56:40-03:00 [revisor] DEVUELTO (además): pronunciacion.py oir marca NO se entienden: GTA 6, Circana (60%), PlayStation (40%), PlayStation 5 (40%). Probar variantes y regenerar voz. Mat Piscatella queda SIN RESOLVER para el dueño.
 2026-12-01T19:57:06-03:00 [fabrica] etapa -> render
 2026-12-01T19:59:13-03:00 [productor] rechazo: placa del cierre y portada cambiadas a '40% CONTRA MENOS DE 7%'; plano 12 bajado (shift -0.05, podio atrás) para separarlo de los subtítulos. PRONUNCIACIÓN SIN RESOLVER: GTA 6 (Whisper transcribe 'GTA VI'); PRONUNCIACIÓN SIN RESOLVER: PlayStation (seguridad 40 %, pero se transcribe 'PlayStation'); PRONUNCIACIÓN SIN RESOLVER: Circana (seguridad 60 %, se transcribe 'Circana'). No regenero la voz: las tres se entienden en la transcripción; queda 1 generación para el dueño. Re-render
+2026-12-01T20:09:19-03:00 [productor] render listo: out/gta-vi-40-por-ciento-consolas/gta-vi-40-por-ciento-consolas.mp4, 62 s
+2026-12-01T20:09:19-03:00 [fabrica] etapa -> revision

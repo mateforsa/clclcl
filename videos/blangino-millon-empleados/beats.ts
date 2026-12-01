@@ -89,10 +89,10 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('300 x $1.000.000', W('b07', '300'))] },
 
   // 8. Son, como mínimo, 300 millones de pesos.
-  { id: 'b08', set: 'room', cam: { from: [1.4, 1.6, 4.6], to: [0.6, 2.0, 4.2], look: [0, 0.6, -0.4], fov: 44, shift: -0.13 }, keywords: ['mínimo,', '300.000.000'],
+  { id: 'b08', set: 'room', cam: { from: [0.6, 2.2, 7.4], to: [0.4, 2.3, 6.9], look: [0.3, 0.5, -0.4], fov: 44, shift: -0.08 }, keywords: ['mínimo,', '300.000.000'],
     actors: [HALL,
-      { type: 'pile', pos: [-0.3, 0, -0.4], p: { layers: 8, base: 9, from: 1, at: 0.1, dur: W('b08', '300.000.000') + 0.3 } },
-      { type: 'fig', pos: [0.95, 0, -1.1], rot: [0, -0.5, 0], s: 0.8, p: { shirt: '#3fae6b', seq: [[0, 'idle'], [W('b08', '300.000.000'), 'cheer']] } },
+      { type: 'pile', pos: [-0.35, 0, -0.4], s: 0.7, p: { layers: 8, base: 9, from: 1, at: 0.1, dur: W('b08', '300.000.000') + 0.3 } },
+      { type: 'fig', pos: [0.95, 0, 0.35], rot: [0, -0.5, 0], s: 0.8, p: { shirt: '#3fae6b', seq: [[0, 'idle'], [W('b08', '300.000.000'), 'cheer']] } },
     ],
     overlays: [P2('COMO MÍNIMO', W('b08', 'como')), P1('= $300.000.000', W('b08', '300.000.000'))] },
 

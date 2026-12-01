@@ -4020,7 +4020,7 @@
     "The Loadout gta-6-took-over-40-percent"
    ],
    "puntaje": 7.8,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-01T19:04:52-03:00",
    "historial": [
     {
@@ -4065,6 +4065,11 @@
     {
      "etapa": "render",
      "cuando": "2026-12-01T19:57:06-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-01T20:09:19-03:00",
      "nota": ""
     }
    ],
@@ -4136,5 +4141,5 @@
    "caracteres_voz": 1105
   }
  },
- "actualizado": "2026-12-01T20:05:47-03:00"
+ "actualizado": "2026-12-01T20:09:19-03:00"
 }
