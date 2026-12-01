@@ -16,3 +16,4 @@
 2026-12-01T19:06:14-03:00 [productor] arranco: prueba de pronunciación de Cavallo
 2026-12-01T19:06:14-03:00 [fabrica] hoy-hace-corralito-25: la voz gasta unos 1159 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-01T19:07:07-03:00 [productor] Cavallo: probadas 5 variantes, ganadora Cavál-lo (84 %). Genero voz (toma 1)
+2026-12-01T19:07:36-03:00 [oido] oído: 98 % de coincidencia; dudosos: ninguno; diferencias: →a; cavallo→caballo; 000→mil; cambios→cambio; cavallo→caballo
