@@ -35,3 +35,5 @@
 2026-11-30T12:25:34-03:00 [fabrica] etapa -> revision
 2026-11-30T12:26:52-03:00 [revisor] APROBADO: 1080x1920 30fps h264/aac 68,57 s; -14,4 LUFS, TP -4,1 dBTP; plano 7 con gráfico desde el primer frame; sin primeros frames vacíos; hueco mínimo entre palabras ≥27 px; obs: Bitcoin/Galaxy Research/Changpeng Zhao SIN RESOLVER para el oído del dueño
 2026-11-30T12:26:52-03:00 [fabrica] etapa -> esperando_ok_final
+2026-12-01T19:00:28-03:00 [dueño] RECHAZADO en esperando_ok_final: rechazo (sin motivo dado)
+2026-12-01T19:00:29-03:00 [fabrica] etapa -> descartado (Rechazado por el dueño desde el panel, sin motivo; no se rehace salvo que lo pida)
