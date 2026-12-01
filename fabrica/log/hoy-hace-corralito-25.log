@@ -2,3 +2,7 @@
 2026-12-01T19:03:11-03:00 [editor] elegido: sorpresa 6, vigencia 9, compartible 8, 3D 8 = 7.8 porque es la efeméride exacta (25 años) con números concretos (250 por semana, US$ 18.000 M fugados) y no es cotización del día como dólar/riesgo país. Ambas fuentes descargadas.
 2026-12-01T19:04:13-03:00 [guionista] guion escrito: 197 palabras, apertura tipo regla en presente a mitad de la acción, cierre tipo pregunta de memoria personal (quién lo vivió); Cavallo PRONUNCIACIÓN A CONFIRMAR
 2026-12-01T19:04:13-03:00 [fabrica] etapa -> guion
+2026-12-01T19:05:06-03:00 [verificador] DEVUELTO: 11 datos OK con fuente (Clarin y Perfil en vivo). Falla de forma: plano 1 'Desde el lunes, nadie puede sacar...' es fecha relativa en presente sin marca de epoca en voz ni placa (placa '250 POR SEMANA'); publicado hoy martes 1/12/2026 se oye como medida actual hasta el plano 3. Anclar 2001 en plano 1 (voz o placa, ej. placa 'DICIEMBRE 2001').
+2026-12-01T19:05:06-03:00 [fabrica] etapa -> guion (devuelto por el verificador: plano 1 'Desde el lunes' es fecha relativa en presente sin 2001 en voz ni placa; datos todos OK)
+2026-12-01T19:05:25-03:00 [guionista] plano 1 con fecha absoluta (Diciembre de 2001) en voz y placa, 200 palabras
+2026-12-01T19:05:25-03:00 [fabrica] etapa -> guion

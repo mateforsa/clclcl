@@ -2,7 +2,7 @@
 
 ## Guion final (una línea por plano)
 
-1. Desde el lunes, nadie puede sacar más de 250 pesos por semana de su cuenta.
+1. Diciembre de 2001. Desde el lunes, nadie puede sacar más de 250 pesos por semana de su cuenta.
 2. O 250 dólares.
 3. Lo anuncia Domingo Cavallo el sábado 1 de diciembre de 2001.
 4. Se cumplen 25 años del corralito.
@@ -26,7 +26,7 @@ PRONUNCIACIÓN A CONFIRMAR: Cavallo (no está en el glosario). Propuesta [Cavál
 
 | Dato | Frase del guion | Fuente |
 |---|---|---|
-| Tope de 250 pesos o dólares por semana | Planos 1-2 | Clarín https://www.clarin.com/economia/25-anos-corralito-llego-decision-desato-crisis-2001-cambio-economia-argentina_0_WamZZRuiDL.html · Perfil https://www.perfil.com/economia/el-corralito-cumplio-hoy-25-anos-ay5qE4e7gbtX |
+| Diciembre de 2001; tope de 250 pesos o dólares por semana | Planos 1-2 | Clarín https://www.clarin.com/economia/25-anos-corralito-llego-decision-desato-crisis-2001-cambio-economia-argentina_0_WamZZRuiDL.html · Perfil https://www.perfil.com/economia/el-corralito-cumplio-hoy-25-anos-ay5qE4e7gbtX |
 | Anuncio de Cavallo el sábado 1 de diciembre de 2001 | Plano 3 | Clarín https://www.clarin.com/economia/25-anos-corralito-llego-decision-desato-crisis-2001-cambio-economia-argentina_0_WamZZRuiDL.html · Perfil https://www.perfil.com/economia/el-corralito-cumplio-hoy-25-anos-ay5qE4e7gbtX |
 | 25 años | Plano 4 | Clarín https://www.clarin.com/economia/25-anos-corralito-llego-decision-desato-crisis-2001-cambio-economia-argentina_0_WamZZRuiDL.html · Perfil https://www.perfil.com/economia/el-corralito-cumplio-hoy-25-anos-ay5qE4e7gbtX |
 | En 2001 se retiraron unos US$ 18.000 millones, según los diarios de la época | Plano 6 | Perfil https://www.perfil.com/economia/el-corralito-cumplio-hoy-25-anos-ay5qE4e7gbtX |
@@ -40,7 +40,7 @@ PRONUNCIACIÓN A CONFIRMAR: Cavallo (no está en el glosario). Propuesta [Cavál
 
 ## Placas por plano
 
-1. 250 POR SEMANA
+1. DICIEMBRE 2001 · 250 POR SEMANA
 2. $250 o US$ 250
 3. Domingo Cavallo · Sábado 1/12/2001
 4. 25 AÑOS DEL CORRALITO

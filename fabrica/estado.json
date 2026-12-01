@@ -3960,6 +3960,16 @@
      "etapa": "guion",
      "cuando": "2026-12-01T19:04:13-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-01T19:05:06-03:00",
+     "nota": "devuelto por el verificador: plano 1 'Desde el lunes' es fecha relativa en presente sin 2001 en voz ni placa; datos todos OK"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-01T19:05:25-03:00",
+     "nota": ""
     }
    ],
    "nota": ""
@@ -3982,5 +3992,5 @@
    ]
   }
  },
- "actualizado": "2026-12-01T19:04:52-03:00"
+ "actualizado": "2026-12-01T19:05:25-03:00"
 }
