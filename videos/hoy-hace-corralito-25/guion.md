@@ -16,7 +16,7 @@
 12. El mercado de cambios se cierra y se restringen los giros al exterior.
 13. Iba a durar 90 días.
 14. Duró un año.
-15. Veinticinco años después, Cavallo le dice a Clarín que el corralito no fue lo que embromó a los depositantes, sino la pesificación.
+15. 25 años después, Cavallo le dice a Clarín que el corralito no fue lo que embromó a los depositantes, sino la pesificación.
 16. 250 pesos por semana, durante un año.
 17. ¿Vos o tu familia lo vivieron? Contá en los comentarios qué pasó con tu plata.
 

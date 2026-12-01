@@ -3926,14 +3926,20 @@
     "https://gamerant.com/gta-6-steam-revenue-decline/"
    ],
    "puntaje": 8.0,
-   "etapa": "idea",
+   "etapa": "descartado",
    "creado": "2026-12-01T19:03:11-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-01T19:03:11-03:00"
+    },
+    {
+     "etapa": "descartado",
+     "cuando": "2026-12-01T19:04:29-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   },
   "hoy-hace-corralito-25": {
    "titulo": "Hoy hace 25 años: el corralito y los 250 pesos por semana",
@@ -3957,7 +3963,24 @@
     }
    ],
    "nota": ""
+  },
+  "gta-vi-40-por-ciento-consolas": {
+   "titulo": "GTA VI se comió el 40% del tiempo de juego de las consolas",
+   "tema": "videojuegos",
+   "fuentes": [
+    "3DJuegos rockstar-ha-vendido-32-5-millones",
+    "The Loadout gta-6-took-over-40-percent"
+   ],
+   "puntaje": 7.8,
+   "etapa": "idea",
+   "creado": "2026-12-01T19:04:52-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-01T19:04:52-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-01T19:04:13-03:00"
+ "actualizado": "2026-12-01T19:04:52-03:00"
 }

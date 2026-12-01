@@ -1,2 +1,4 @@
 2026-12-01T19:03:11-03:00 [fabrica] idea creada: GTA VI hizo caer a Steam sin salir en PC
 2026-12-01T19:03:11-03:00 [editor] elegido: sorpresa 9, vigencia 8, compartible 7, 3D 8 = 8.0 porque un juego que no está en PC le bajó la facturación a Steam (primer noviembre en baja, -2,7%). PENDIENTE: GameRant no fue descargada (solo LevelUp); el guionista/verificador debe bajarla y confirmar la URL exacta antes de seguir.
+2026-12-01T19:04:29-03:00 [guionista] descartado: solo 1 fuente leida (LevelUp, con cifras inconsistentes: 1.560 M y diferencia de 40 M, cuando -2,7% sobre 1.630 da ~1.590 M). GameRant, Kotaku ES, BozokMedia y Khanlist bloqueados por el proxy (403/000); GameSpot devuelve 403. No dice 'primera baja de un noviembre'.
+2026-12-01T19:04:29-03:00 [fabrica] etapa -> descartado
