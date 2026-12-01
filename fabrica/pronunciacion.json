@@ -1307,5 +1307,28 @@
    "Éxbox Sírius",
    "Xbox Series"
   ]
+ },
+ "Blangino": {
+  "dicho": "Blanguíno",
+  "estado": "probada",
+  "puntaje": 0.7,
+  "variantes": [
+   "Blangino",
+   "Blanguíno",
+   "Blanyíno",
+   "Blanjíno",
+   "Blan-guíno"
+  ]
+ },
+ "Monte Cristo": {
+  "dicho": "Montecristo",
+  "estado": "probada",
+  "puntaje": 0.83,
+  "variantes": [
+   "Monte Cristo",
+   "Montecristo",
+   "Monte Crísto",
+   "Mónte Crísto"
+  ]
  }
 }

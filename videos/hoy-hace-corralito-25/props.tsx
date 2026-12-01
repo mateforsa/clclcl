@@ -73,7 +73,7 @@ export const World: React.FC<P> = ({ p }) => {
       <hemisphereLight args={['#c9d4ff', '#3a3024', 0.6]} />
       <directionalLight position={[-2, 6, 5]} intensity={0.9} color="#fff1dc" />
       <pointLight position={[0, 1.6, 1.4]} intensity={6} color="#ffe2b8" distance={6} />
-      <fog attach="fog" args={['#0b0f1c', 5, 12]} />
+      <fog attach="fog" args={['#0b0f1c', p.fogNear ?? 5, p.fogFar ?? 12]} />
       <mesh position={[0, 3, -3.2]}><planeGeometry args={[14, 9]} /><meshBasicMaterial color="#0b0f1c" toneMapped={false} fog={false} /></mesh>
       {mode === 'calle' && <group>
         <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0.003, 2.6]}><planeGeometry args={[12, 6]} /><meshStandardMaterial map={tiles} roughness={0.9} /></mesh>
@@ -241,7 +241,7 @@ export const Podium: React.FC<P> = () => (
 export const Counter: React.FC<P> = ({ p }) => {
   const { w = 2.2 } = p;
   return (<group>
-    <Key><Bx s={[w, 0.24, 0.22]} pos={[0, 0.12, 0]} c="#7a5a3e" /><Bx s={[w + 0.04, 0.02, 0.26]} pos={[0, 0.25, 0]} c="#a07a52" /></Key>
+    <Bx s={[w, 0.24, 0.22]} pos={[0, 0.12, 0]} c="#7a5a3e" /><Bx s={[w + 0.04, 0.02, 0.26]} pos={[0, 0.25, 0]} c="#a07a52" />
     {Array.from({ length: Math.round(w / 0.55) + 1 }, (_, i) => <Bx key={i} s={[0.02, 0.28, 0.02]} pos={[-w / 2 + i * (w / Math.round(w / 0.55)), 0.4, -0.05]} c="#5e6168" />)}
     <Bx s={[w, 0.26, 0.006]} pos={[0, 0.39, -0.05]} c="#bfe3ee" o={0.18} />
   </group>);
