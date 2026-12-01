@@ -4049,9 +4049,14 @@
      "etapa": "render",
      "cuando": "2026-12-01T19:56:34-03:00",
      "nota": "devuelto por el revisor: texto '+40% VS. -7%' engañoso en portada y placa del cierre (s~56-57)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-01T19:57:06-03:00",
+     "nota": ""
     }
    ],
-   "nota": "devuelto por el revisor: texto '+40% VS. -7%' engañoso en portada y placa del cierre (s~56-57)",
+   "nota": "",
    "caracteres_voz": 997
   },
   "blangino-millon-empleados": {
@@ -4109,5 +4114,5 @@
    "caracteres_voz": 1105
   }
  },
- "actualizado": "2026-12-01T19:56:40-03:00"
+ "actualizado": "2026-12-01T19:57:06-03:00"
 }

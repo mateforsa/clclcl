@@ -21,3 +21,4 @@
 2026-12-01T19:56:34-03:00 [revisor] DEVUELTO: portada dice '+40% VS. -7%': '-7%' se lee como caída del 7%, es falso (ningún otro juego pasó del 7%). Misma placa '+40% VS. -7%' en el video s~56-57 (cierre de la torta). Cambiar a '40% CONTRA MENOS DE 7%' o '+40% / NINGÚN OTRO >7%' en portada y placa.
 2026-12-01T19:56:34-03:00 [fabrica] etapa -> render (devuelto por el revisor: texto '+40% VS. -7%' engañoso en portada y placa del cierre (s~56-57))
 2026-12-01T19:56:40-03:00 [revisor] DEVUELTO (además): pronunciacion.py oir marca NO se entienden: GTA 6, Circana (60%), PlayStation (40%), PlayStation 5 (40%). Probar variantes y regenerar voz. Mat Piscatella queda SIN RESOLVER para el dueño.
+2026-12-01T19:57:06-03:00 [fabrica] etapa -> render

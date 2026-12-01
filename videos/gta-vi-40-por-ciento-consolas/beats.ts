@@ -123,7 +123,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('21,1 H EN PS5 · 23,5 H EN XBOX SERIES', W('b11', '21,1')), P2('(PROMEDIO)', W('b11', 'promedio,'))] },
 
   // 12. Fortnite quedó segundo en las dos listas.
-  { id: 'b12', set: 'void', cam: { from: [1.05, 2.35, 7.0], to: [0.45, 2.2, 6.25], look: [0, 1.0, -0.2], fov: 44, shift: SH }, keywords: ['Fortnite', 'segundo'],
+  { id: 'b12', set: 'void', cam: { from: [1.05, 2.35, 7.0], to: [0.45, 2.2, 6.25], look: [0, 1.0, -0.2], fov: 44, shift: -0.05 }, keywords: ['Fortnite', 'segundo'],
     actors: [WORLD({ strip: CYAN }),
       { type: 'podium', pos: [0, 0, -0.2], p: { hl: W('b12', 'segundo') } },
     ],
@@ -134,7 +134,7 @@ export const BEATS: BeatSpec[] = [
     actors: [WORLD(),
       { type: 'pie', pos: [0, 0, -0.3], s: 1.25, spin: -0.15, p: { start: PI / 2 + 0.6, slices: [{ f: 0.4, c: GOLD, lift: 0.12 }, { f: 0.07, c: CYAN, lift: 0.12 }] } },
     ],
-    overlays: [P1('+40% VS. -7%', W('b13', '40'), { size: 46 })] },
+    overlays: [P1('40% CONTRA MENOS DE 7%', W('b13', '40'))] },
 
   // 14. ¿Cuántas horas le metiste vos esos primeros días? Dejá el número en los comentarios.
   { id: 'b14', set: 'void', cam: { from: [3.3, 2.5, 4.35], to: [2.85, 2.35, 3.75], look: [0, 1.0, -0.9], fov: 44, shift: SH }, keywords: ['¿Cuántas', 'horas', 'número'],
