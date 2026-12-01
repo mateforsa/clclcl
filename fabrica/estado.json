@@ -4038,7 +4038,24 @@
    ],
    "nota": "",
    "caracteres_voz": 997
+  },
+  "blangino-millon-empleados": {
+   "titulo": "Le dio un millón de pesos a cada uno de sus 300 empleados",
+   "tema": "historias",
+   "fuentes": [
+    "Infobae 01/12",
+    "La Nación (Instagram @lanacioncom 01/12)"
+   ],
+   "puntaje": 8.0,
+   "etapa": "idea",
+   "creado": "2026-12-01T19:09:52-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-01T19:09:52-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-01T19:09:16-03:00"
+ "actualizado": "2026-12-01T19:09:52-03:00"
 }

@@ -27,3 +27,8 @@ Lo que se vio el 28/11:
 - @cafeconfeli (34.834 seguidores, 14 posteos): 20.000–66.000 me gusta con preguntas de economía y política del tipo
   "¿Estábamos mejor con...? Comparé los números" o "Te lo desmiento en un minuto", con "Datos: INDEC, ...". Tomamos el
   FORMATO (pregunta polémica + datos con fuente + muchos comentarios), nunca la postura: el canal no toma partido.
+
+## @lanacioncom (agregada por el dueño, 01/12)
+Se lee con `python3 fabrica/referencias.py lanacioncom`. Sirve como termómetro del día: lo que más pega en una cuenta de 2,5 M.
+01/12: lo más compartido fue Blangino (empresario que regaló $1 M a cada empleado, 18 k me gusta) y la muerte de Michael Caine (10,6 k).
+Lección: las historias humanas positivas le ganan por lejos a economía y política.
