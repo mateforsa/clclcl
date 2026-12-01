@@ -1262,5 +1262,39 @@
    "Kavalo",
    "Cabálo"
   ]
+ },
+ "Circana": {
+  "dicho": "Sercána",
+  "estado": "probada",
+  "puntaje": 0.92,
+  "variantes": [
+   "Sircána",
+   "Circána",
+   "Sercána",
+   "Sir cána",
+   "Zircána"
+  ]
+ },
+ "Mat Piscatella": {
+  "dicho": "Mat Piskatéla",
+  "estado": "probada",
+  "puntaje": 0.37,
+  "variantes": [
+   "Mat Piscatéla",
+   "Mat Piscatélla",
+   "Mat Piskatéla",
+   "Mat Pis ca téla"
+  ]
+ },
+ "Fortnite": {
+  "dicho": "Fórt náit",
+  "estado": "probada",
+  "puntaje": 0.85,
+  "variantes": [
+   "Fórtnait",
+   "Fortnite",
+   "Fórnait",
+   "Fórt náit"
+  ]
  }
 }

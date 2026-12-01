@@ -17,3 +17,5 @@
 2026-12-01T19:06:14-03:00 [fabrica] hoy-hace-corralito-25: la voz gasta unos 1159 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-01T19:07:07-03:00 [productor] Cavallo: probadas 5 variantes, ganadora Cavál-lo (84 %). Genero voz (toma 1)
 2026-12-01T19:07:36-03:00 [oido] oído: 98 % de coincidencia; dudosos: ninguno; diferencias: →a; cavallo→caballo; 000→mil; cambios→cambio; cavallo→caballo
+2026-12-01T19:07:57-03:00 [productor] voz toma 1: 72,1 s (>70). Recorté el plano 5 'Para entenderlo, mirá los bancos de ese año.' del audio (sin dato): 69,2 s, 16 planos. Sin segunda generación.
+2026-12-01T19:08:01-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Cavallo (Whisper oye 'Caballo' en las 5 variantes y en la toma; no distingue l de ll/sh, usé Cavál-lo, que oír de oído)
