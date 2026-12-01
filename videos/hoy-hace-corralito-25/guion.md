@@ -4,7 +4,7 @@
 
 1. Diciembre de 2001. Desde el lunes, nadie puede sacar más de 250 pesos por semana de su cuenta.
 2. O 250 dólares.
-3. Lo anuncia Domingo Cavallo el sábado 1 de diciembre de 2001.
+3. Lo anuncia Domingo Cavallo el sábado 1 de diciembre.
 4. Se cumplen 25 años del corralito.
 5. Para entenderlo, mirá los bancos de ese año.
 6. En 2001 se habían retirado unos 18.000 millones de dólares, según los números de los diarios de la época.

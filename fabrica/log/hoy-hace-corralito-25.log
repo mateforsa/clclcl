@@ -6,3 +6,7 @@
 2026-12-01T19:05:06-03:00 [fabrica] etapa -> guion (devuelto por el verificador: plano 1 'Desde el lunes' es fecha relativa en presente sin 2001 en voz ni placa; datos todos OK)
 2026-12-01T19:05:25-03:00 [guionista] plano 1 con fecha absoluta (Diciembre de 2001) en voz y placa, 200 palabras
 2026-12-01T19:05:25-03:00 [fabrica] etapa -> guion
+2026-12-01T19:05:30-03:00 [guionista] plano 3 sin repetir 2001 para quedar en 200 palabras
+2026-12-01T19:05:30-03:00 [fabrica] etapa -> guion
+2026-12-01T19:05:42-03:00 [verificador] APROBADO: 11 datos, todos con fuente (Clarin, Perfil). Plano 1 anclado en diciembre de 2001 en voz y placa; plano 3 sin anio en voz, placa 1/12/2001 OK.
+2026-12-01T19:05:42-03:00 [fabrica] etapa -> verificado
