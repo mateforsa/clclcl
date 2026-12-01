@@ -2,3 +2,8 @@
 2026-12-01T19:04:52-03:00 [jefe] Reemplaza a gta-vi-steam-cae (descartado por segunda fuente inaccesible)
 2026-12-01T19:06:55-03:00 [guionista] guion escrito: 183 palabras, apertura tipo comparación 40 contra 7, cierre tipo pregunta de un número a comentar; 2.ª fuente GamesIndustry.biz (The Loadout bloqueado por proxy)
 2026-12-01T19:06:55-03:00 [fabrica] etapa -> guion
+2026-12-01T19:07:22-03:00 [verificador] APROBADO: 12 datos, todos con fuente (GamesIndustry.biz 30/11/2026, Circana/Piscatella)
+2026-12-01T19:07:22-03:00 [fabrica] etapa -> verificado
+2026-12-01T19:07:33-03:00 [fabrica] gta-vi-40-por-ciento-consolas: la voz gasta unos 997 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-01T19:07:33-03:00 [fabrica] etapa -> esperando_ok_voz
+2026-12-01T19:07:33-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~997 caracteres
