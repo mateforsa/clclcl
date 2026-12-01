@@ -125,7 +125,7 @@ export const BEATS: BeatSpec[] = [
   // 12. Fortnite quedó segundo en las dos listas.
   { id: 'b12', set: 'void', cam: { from: [1.05, 2.35, 7.0], to: [0.45, 2.2, 6.25], look: [0, 1.0, -0.2], fov: 44, shift: -0.05 }, keywords: ['Fortnite', 'segundo'],
     actors: [WORLD({ strip: CYAN }),
-      { type: 'podium', pos: [0, 0, -0.2], p: { hl: W('b12', 'segundo') } },
+      { type: 'podium', pos: [0, 0, -1.0], s: 0.9, p: { hl: W('b12', 'segundo') } },
     ],
     overlays: [P1('2.º FORTNITE', W('b12', 'Fortnite'))] },
 
