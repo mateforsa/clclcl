@@ -10,3 +10,5 @@
 2026-12-01T19:07:58-03:00 [fabrica] gta-vi-40-por-ciento-consolas: la voz gasta unos 997 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-01T19:07:58-03:00 [productor] probando pronunciación: Circana, Mat Piscatella, Fortnite, Xbox Series
 2026-12-01T19:09:16-03:00 [productor] pruebas: Sircána, Mat Piscatéla, Fórtnait y Éxbox Séries se transcriben bien en es y en; se mantienen. Generando voz (toma 1)
+2026-12-01T19:09:59-03:00 [oido] oído: 93 % de coincidencia; dudosos: GTA 6, Circana (seguridad 60 %), PlayStation (seguridad 40 %), PlayStation 5 (seguridad 40 %); diferencias: por ciento→; 7→siete; 6→vi; 6→vi; por ciento→; mat piscatella→mad piscatela; por ciento→; por ciento→; por ciento→; vos→voz
+2026-12-01T19:10:04-03:00 [productor] voz toma 1 lista (61,9 s aprox). Whisper: 93 %, GTA 6/Circana/PlayStation se entienden; no se regenera. PRONUNCIACIÓN SIN RESOLVER: Mat Piscatella (Whisper oye 'Mad Piscatela')
