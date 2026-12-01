@@ -4008,7 +4008,7 @@
     "The Loadout gta-6-took-over-40-percent"
    ],
    "puntaje": 7.8,
-   "etapa": "revision",
+   "etapa": "render",
    "creado": "2026-12-01T19:04:52-03:00",
    "historial": [
     {
@@ -4044,9 +4044,14 @@
      "etapa": "revision",
      "cuando": "2026-12-01T19:53:38-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-01T19:56:34-03:00",
+     "nota": "devuelto por el revisor: texto '+40% VS. -7%' engañoso en portada y placa del cierre (s~56-57)"
     }
    ],
-   "nota": "",
+   "nota": "devuelto por el revisor: texto '+40% VS. -7%' engañoso en portada y placa del cierre (s~56-57)",
    "caracteres_voz": 997
   },
   "blangino-millon-empleados": {
@@ -4104,5 +4109,5 @@
    "caracteres_voz": 1105
   }
  },
- "actualizado": "2026-12-01T19:53:38-03:00"
+ "actualizado": "2026-12-01T19:56:40-03:00"
 }
