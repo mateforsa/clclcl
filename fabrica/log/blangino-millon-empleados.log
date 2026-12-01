@@ -21,3 +21,7 @@
 2026-12-01T19:47:43-03:00 [fabrica] etapa -> render
 2026-12-01T20:02:45-03:00 [productor] render listo: out/blangino-millon-empleados/blangino-millon-empleados.mp4, 70 s (69,8). Portada en instagram/portadas/blangino-millon-empleados.jpg. Nota para el dueño: Blangino se dice 'Blanguíno' (ganó en Whisper, 70 %); confirmar de oído si la familia lo pronuncia así
 2026-12-01T20:02:45-03:00 [fabrica] etapa -> revision
+2026-12-01T20:04:34-03:00 [oido] oído: 93 % de coincidencia; dudosos: ninguno; diferencias: 1 000 000→un millon; monte cristo→montecristo; blangino→blanguino; medianoche→media noche; 000 000→millones; 500 000→millones y medio; por ciento→; 000 000→millones; etiqueta→etiquetad
+2026-12-01T20:05:24-03:00 [oido] oído: 93 % de coincidencia; dudosos: ninguno; diferencias: 1 000 000→un millon; monte cristo→montecristo; blangino→blanguino; medianoche→media noche; 000 000→millones; 500 000→millones y medio; por ciento→; 000 000→millones; etiqueta→etiquetad
+2026-12-01T20:05:46-03:00 [revisor] DEVUELTO: b08 (27,5-30,8 s) la figura verde sigue cortada en el borde derecho y sin cabeza (tapada por la franja de subtítulos). Resto: formato OK 69,83 s, -14,2 LUFS, pico -4,1 dBTP, sin silencios/negros/congelados.
+2026-12-01T20:05:47-03:00 [fabrica] etapa -> render (devuelto por el revisor: b08 (27,5-30,8 s) figura que festeja cortada en borde derecho y cabeza fuera de cuadro)
