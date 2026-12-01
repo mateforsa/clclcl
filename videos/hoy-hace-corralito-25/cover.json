@@ -1,0 +1,3 @@
+{ "beat": "b01", "frac": 0.9,
+  "overlay": { "y": 60, "kicker": "HOY HACE 25 AÑOS",
+    "lines": [ { "t": "EL CORRALITO", "size": 128 }, { "t": "$250 POR SEMANA", "c": "yellow", "size": 104 }, { "t": "IBA A DURAR 90 DÍAS. DURÓ UN AÑO", "size": 54, "c": "cyan" } ] } }

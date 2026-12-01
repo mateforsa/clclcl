@@ -13,3 +13,7 @@
 2026-12-01T19:09:59-03:00 [oido] oído: 93 % de coincidencia; dudosos: GTA 6, Circana (seguridad 60 %), PlayStation (seguridad 40 %), PlayStation 5 (seguridad 40 %); diferencias: por ciento→; 7→siete; 6→vi; 6→vi; por ciento→; mat piscatella→mad piscatela; por ciento→; por ciento→; por ciento→; vos→voz
 2026-12-01T19:10:04-03:00 [productor] voz toma 1 lista (61,9 s aprox). Whisper: 93 %, GTA 6/Circana/PlayStation se entienden; no se regenera. PRONUNCIACIÓN SIN RESOLVER: Mat Piscatella (Whisper oye 'Mad Piscatela')
 2026-12-01T19:13:18-03:00 [productor] beats.ts, props.tsx y entry.ts escritos; stills
+2026-12-01T19:46:21-03:00 [productor] QC: máscara magenta cada 3 cuadros, 0 placas sobre objetos; borde inf. placas 1356 px; franja 290-390 luma máx 30 (Shade); keywords/anclas exactas y sin pop: 0 problemas (script). Audio mezclado; render
+2026-12-01T19:46:21-03:00 [fabrica] etapa -> render
+2026-12-01T19:53:38-03:00 [productor] render listo: out/gta-vi-40-por-ciento-consolas/gta-vi-40-por-ciento-consolas.mp4, 62 s (1080x1920 30 fps; mezcla -14 LUFS). Portada: instagram/portadas/gta-vi-40-por-ciento-consolas.jpg. qc*.ts no entran al bundle (entry.ts no los importa). Consolas genéricas sin logos, jugadores sin cara, sin texto 3D, sin pop.
+2026-12-01T19:53:38-03:00 [fabrica] etapa -> revision

@@ -4008,7 +4008,7 @@
     "The Loadout gta-6-took-over-40-percent"
    ],
    "puntaje": 7.8,
-   "etapa": "voz",
+   "etapa": "revision",
    "creado": "2026-12-01T19:04:52-03:00",
    "historial": [
     {
@@ -4034,6 +4034,16 @@
      "etapa": "voz",
      "cuando": "2026-12-01T19:07:33-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-01T19:46:21-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-01T19:53:38-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
@@ -4047,7 +4057,7 @@
     "La Nación (Instagram @lanacioncom 01/12)"
    ],
    "puntaje": 8.0,
-   "etapa": "voz",
+   "etapa": "render",
    "creado": "2026-12-01T19:09:52-03:00",
    "historial": [
     {
@@ -4083,11 +4093,16 @@
      "etapa": "voz",
      "cuando": "2026-12-01T19:12:36-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-01T19:47:43-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 1105
   }
  },
- "actualizado": "2026-12-01T19:20:10-03:00"
+ "actualizado": "2026-12-01T19:53:38-03:00"
 }

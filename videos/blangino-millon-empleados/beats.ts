@@ -11,7 +11,7 @@ const PANEL = 'rgba(12,10,24,.9)';
 const fit = (text: string, max: number, px = 760) => Math.min(max, Math.floor(px / (text.length * 0.72)));
 const P1 = (text: string, at: any, o: any = {}) => ({ type: 'tag' as const, text, at, x: 50, y: 69, color: PANEL, size: fit(text, 46), ...o });
 const P2 = (text: string, at: any, o: any = {}) => ({ type: 'tag' as const, text, at, x: 50, y: 73, color: PANEL, size: fit(text, 40), ...o });
-const SMALL = (text: string, at: any = 0) => ({ type: 'tag' as const, text, at, x: 50, y: 74.0, color: 'rgba(12,10,24,.8)', size: 22 });
+const SMALL = (text: string, at: any = 0) => ({ type: 'tag' as const, text, at, x: 50, y: 73.6, color: 'rgba(12,10,24,.8)', size: 22 });
 
 const B = (timing as any).beats as { id: string; start: number; end: number; words: { w: string; s: number; e: number }[] }[];
 const DUR = (id: string) => { const b = B.find((x) => x.id === id)!; return b.end - b.start; };
@@ -92,7 +92,7 @@ export const BEATS: BeatSpec[] = [
   { id: 'b08', set: 'room', cam: { from: [1.4, 1.6, 4.6], to: [0.6, 2.0, 4.2], look: [0, 0.6, -0.4], fov: 44, shift: -0.13 }, keywords: ['mínimo,', '300.000.000'],
     actors: [HALL,
       { type: 'pile', pos: [-0.3, 0, -0.4], p: { layers: 8, base: 9, from: 1, at: 0.1, dur: W('b08', '300.000.000') + 0.3 } },
-      { type: 'fig', pos: [1.25, 0, -0.3], rot: [0, -0.5, 0], s: 0.8, p: { shirt: '#3fae6b', seq: [[0, 'idle'], [W('b08', '300.000.000'), 'cheer']] } },
+      { type: 'fig', pos: [0.95, 0, -1.1], rot: [0, -0.5, 0], s: 0.8, p: { shirt: '#3fae6b', seq: [[0, 'idle'], [W('b08', '300.000.000'), 'cheer']] } },
     ],
     overlays: [P2('COMO MÍNIMO', W('b08', 'como')), P1('= $300.000.000', W('b08', '300.000.000'))] },
 
@@ -100,7 +100,7 @@ export const BEATS: BeatSpec[] = [
   { id: 'b09', set: 'room', cam: { from: [-0.6, 1.5, 4.6], to: [-0.2, 1.6, 4.0], look: [0, 1.1, 0], fov: 44, shift: -0.18 }, keywords: ['pesa:', 'sueldo', '2.500.000.'],
     actors: [HALL,
       { type: 'ratio', pos: [0.45, 0, 0], p: { k: 0.6, bars: [{ x: 0, v: 2.5, grow: W('b09', 'sueldo'), dur: W('b09', '2.500.000.') - W('b09', 'sueldo') + 0.3 }] } },
-      { type: 'fig', pos: [-0.55, 0, 0.1], rot: [0, 0.35, 0], s: 0.8, p: { shirt: '#d94f4f', fajo: true, seq: [[0, 'hold'], [W('b09', 'sueldo'), 'point']] } },
+      { type: 'fig', pos: [-0.55, 0, -0.35], rot: [0, 0.35, 0], s: 0.8, p: { shirt: '#d94f4f', fajo: true, seq: [[0, 'hold'], [W('b09', 'sueldo'), 'point']] } },
     ],
     overlays: [P1('SUELDO PROMEDIO: ~$2.500.000', W('b09', 'sueldo')), SMALL('SEGÚN LA EMPRESA', W('b09', 'sueldo'))] },
 
