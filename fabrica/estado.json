@@ -4003,15 +4003,21 @@
     "The Loadout gta-6-took-over-40-percent"
    ],
    "puntaje": 7.8,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-01T19:04:52-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-01T19:04:52-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-01T19:06:55-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   }
  },
- "actualizado": "2026-12-01T19:05:52-03:00"
+ "actualizado": "2026-12-01T19:07:07-03:00"
 }

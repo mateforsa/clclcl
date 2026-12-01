@@ -1250,5 +1250,17 @@
    "Bilel-lo",
    "Billelo"
   ]
+ },
+ "Cavallo": {
+  "dicho": "Cavál-lo",
+  "estado": "probada",
+  "puntaje": 0.84,
+  "variantes": [
+   "Caválo",
+   "Cavalo",
+   "Cavál-lo",
+   "Kavalo",
+   "Cabálo"
+  ]
  }
 }
