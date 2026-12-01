@@ -24,7 +24,7 @@ Re-hooks: plano 2 (300 y ningún sorteo), 5 (agarra el micrófono), 8 (300 millo
 11. ¿Por qué no hicieron sorteos? Según el gerente, Gustavo Gómez, solo benefician a unos pocos.
 12. Todo empezó en 1966, con una fábrica de mosaicos en su casa, junto a su esposa.
 13. Un galpón de 25 metros cuadrados que construyó él mismo.
-14. Hoy, según la empresa, hace más de 3.000.000 de metros cuadrados de pisos por año.
+14. Hoy, según la empresa, hace más de 3.000.000 de metros cuadrados de pisos y revestimientos por año.
 15. Esa noche, desde su silla de ruedas, les pidió una cosa: vivan todo lo que puedan.
 16. Etiquetá a tu jefe. A ver qué te contesta.
 

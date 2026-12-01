@@ -2,3 +2,7 @@
 2026-12-01T19:09:52-03:00 [jefe] Repescado: fue lo más compartido del día en @lanacioncom (18k me gusta), cuenta que mandó el dueño
 2026-12-01T19:11:24-03:00 [guionista] guion escrito: 193 palabras, apertura tipo A resultado primero (Un millón de pesos. A cada empleado.), cierre tipo etiquetar (Etiquetá a tu jefe). Fuentes: La Nación + Infobae; Cadena 3 bloqueada por proxy. Blangino: PRONUNCIACIÓN A CONFIRMAR
 2026-12-01T19:11:24-03:00 [fabrica] etapa -> guion
+2026-12-01T19:11:55-03:00 [verificador] DEVUELTO: 1 dato DISTINTO. Plano 14 dice 'mas de 3.000.000 de metros cuadrados de pisos por año'; La Nacion (segun la web oficial) dice '3.000.000 de metros cuadrados de productos' (pisos y revestimientos). Cambiar a 'de pisos y revestimientos' o 'de productos'. Resto de datos (16) OK con fuente.
+2026-12-01T19:11:55-03:00 [fabrica] etapa -> guion (devuelto por el verificador: plano 14 dice 'de pisos'; la fuente dice 'de productos' (pisos y revestimientos). Corregir texto dicho.)
+2026-12-01T19:12:13-03:00 [guionista] plano 14 corregido: de pisos -> de pisos y revestimientos (parrafos.json y guion.md); placa sin material, sin cambios
+2026-12-01T19:12:13-03:00 [fabrica] etapa -> guion
