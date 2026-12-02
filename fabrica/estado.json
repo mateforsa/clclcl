@@ -4250,7 +4250,7 @@
     "DOE"
    ],
    "puntaje": 7.8,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-02T01:36:20-03:00",
    "historial": [
     {
@@ -4266,9 +4266,14 @@
      "etapa": "idea",
      "cuando": "2026-12-02T01:37:25-03:00",
      "nota": "Reintento con fuentes accesibles (Wikipedia en español, BBC Mundo, La Nación)"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T01:38:43-03:00",
+     "nota": ""
     }
    ],
-   "nota": "Reintento con fuentes accesibles (Wikipedia en español, BBC Mundo, La Nación)"
+   "nota": ""
   },
   "torre-secado-leche-polvo": {
    "titulo": "Cómo la leche se vuelve polvo",
@@ -4294,5 +4299,5 @@
    "nota": "no se pudieron leer las fuentes (403 del proxy en tetrapak.com y gea.com)"
   }
  },
- "actualizado": "2026-12-02T01:37:25-03:00"
+ "actualizado": "2026-12-02T01:38:43-03:00"
 }

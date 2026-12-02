@@ -3,3 +3,5 @@
 2026-12-02T01:37:06-03:00 [guionista] descartado: no se pudieron bajar las fuentes (proxy 403 en anl.gov y energy.gov)
 2026-12-02T01:37:06-03:00 [fabrica] etapa -> descartado (fuentes inaccesibles: proxy 403 en www.anl.gov y www.energy.gov)
 2026-12-02T01:37:25-03:00 [fabrica] etapa -> idea (Reintento con fuentes accesibles (Wikipedia en español, BBC Mundo, La Nación))
+2026-12-02T01:38:43-03:00 [guionista] guion escrito: 197 palabras, apertura tipo F52 objeto fuera de lugar, cierre tipo pregunta si/no en comentarios; fuentes Wikipedia + HISTORY.com (Argonne/DOE bloqueadas); sin dato de 380 t; pronunciación a confirmar: Stagg Field, Fermi, George Weil, Roosevelt
+2026-12-02T01:38:43-03:00 [fabrica] etapa -> guion
