@@ -40,3 +40,4 @@
 2026-12-02T13:10:47-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 68,1 s (timing 68,11); -14,7 LUFS, pico -4,3; sin silencios/black/freeze; uniones subtítulos min 21 px; franja 290-390 sin figuras; placas bottom max 1445 y ninguna sobre figuras (primer frame de 17 planos + muestreo); 6 frames coinciden con parrafos.json y con timing; sin logos; pelota sin cruces visibles a 1 fps; portada nueva legible; 5 etiquetas. Observaciones: SIN RESOLVER Costacurta y '2 a 0' para el dueño; dura 68,1 s (dentro del tope).
 2026-12-02T13:10:47-03:00 [fabrica] etapa -> esperando_ok_final
 2026-12-02T13:23:32-03:00 [dueño] APROBADO (esperando_ok_final -> listo)
+2026-12-02T18:15:40-03:00 [publicador] subido como REEL DE PRUEBA: https://www.instagram.com/reel/Dgdfv2asfsr/

@@ -25,3 +25,4 @@
 2026-12-02T17:37:10-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 69,07 s (timing 69,08); -14,6 LUFS, TP -4,1 dBTP; sin silencios/negros/congelados; subtítulos y 293-379 px, uniones entre palabras >=18 px, pill a vecina >=22 px; placas <=~1400 px sin tapar figuras; texto = parrafos.json; portada 1080x1920; 5 etiquetas; Whisper 98 %. Obs: Buffett PRONUNCIACIÓN SIN RESOLVER, decide el dueño
 2026-12-02T17:37:10-03:00 [fabrica] etapa -> esperando_ok_final (revisor: todo PASA; el dueño decide de oído Buffett (SIN RESOLVER). Dura 69,07 s, cerca del tope de 70)
 2026-12-02T18:07:06-03:00 [dueño] APROBADO (esperando_ok_final -> listo)
+2026-12-02T18:22:40-03:00 [publicador] subido como REEL DE PRUEBA: https://www.instagram.com/reel/Dgdgi5vhBcr/
