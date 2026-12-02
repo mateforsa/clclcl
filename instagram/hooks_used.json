@@ -393,5 +393,15 @@
   "video": "arkane-blade-venta",
   "inicio": "Titular en 6 palabras, objeto en venta (El estudio de Dishonored, en venta.); golpe 2 quién y qué (Arkane Lyon, Microsoft negocia venderlo) y golpe 3 la fuente (Tom Warren, The Verge); no es Sos X; no repite la ironía de patentamientos ni D, F, K, A de los últimos; video suelto, sin parte N, sin fechas relativas",
   "cierre": "Pregunta concreta para comentar (¿Quién te gustaría que lo compre? Dejalo en los comentarios), tras callback al gancho (sigue en venta, comprador sin nombre); sin Seguime, sin promesa de contar el desenlace"
+ },
+ {
+  "video": "spotify-wrapped-2026",
+  "inicio": "Resultado sorpresa en 6 palabras (Los Redondos, en el top 10.); golpe 2 qué ranking (Argentina, Spotify 2026, según la plataforma); no es Sos X; video suelto, sin parte N, sin fechas relativas",
+  "cierre": "Pregunta concreta para comentar (¿Quién fue tu número uno? Contalo abajo.); sin Seguime, sin promesa"
+ },
+ {
+  "video": "buffett-murio-96",
+  "inicio": "Número primero (hook bank 6, odd number), 5 palabras: 96 años. Murió Warren Buffett.; golpe 2 quién lo anuncia y fecha absoluta (Berkshire Hathaway, martes 1/12/2026), golpe 3 el contraste (fortuna de 157.500 millones según Forbes, pero se comprometió a donar más del 99%); no es Sos X; no repite titular ni ironía de los últimos; video suelto, sin parte N",
+  "cierre": "Pregunta concreta y personal para comentar (¿Qué te dejó a vos Buffett? Contalo en los comentarios); sin Seguime, sin promesa"
  }
 ]

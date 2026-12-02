@@ -4699,14 +4699,20 @@
     "https://www.ambito.com/negocios/la-millonaria-herencia-warren-buffett-quienes-administraran-su-fortuna-y-como-sera-el-futuro-berkshire-hathaway-n6351607"
    ],
    "puntaje": 8.5,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-02T13:37:40-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-02T13:37:40-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T13:38:55-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   },
   "spotify-wrapped-2026": {
    "titulo": "Spotify Wrapped 2026: los Redondos y Airbag en el top 10 argentino",
@@ -4716,15 +4722,21 @@
     "https://www.lanacion.com.ar/espectaculos/personajes/spotify-wrapped-2026-cuales-fueron-los-artistas-las-canciones-y-los-podcasts-mas-escuchados-en-la-nid02122026/"
    ],
    "puntaje": 8.0,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-02T13:37:42-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-02T13:37:42-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T13:38:42-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   }
  },
- "actualizado": "2026-12-02T13:37:42-03:00"
+ "actualizado": "2026-12-02T13:38:55-03:00"
 }
