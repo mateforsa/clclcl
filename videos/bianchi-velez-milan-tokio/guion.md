@@ -1,4 +1,4 @@
-# Bianchi no hizo ni un cambio: la confesión de la final Vélez-Milan, Tokio 1994
+# Bianchi no hizo ni un cambio: la confesión de la final Vélez-Milan, Japón 1994
 
 Video suelto, sin "parte N". Fechas absolutas, sin "hoy". Figuras sin rostro, sin escudos ni logos (nombres en texto plano).
 Apertura: confesión/resultado primero en 6 palabras (no usada en hooks_used.json, no es "Sos X").
@@ -10,7 +10,7 @@ PRONUNCIACIÓN A CONFIRMAR: Milan ([Milán|Milan]), Johan Cruyff ([Yóhan Cróif
 ## Guion final (una línea por plano)
 
 1. Bianchi no hizo ni un cambio.
-2. Fue en la final de la Copa Intercontinental 1994, en Tokio.
+2. Fue en la final de la Copa Intercontinental 1994, en Japón.
 3. Vélez contra el Milan.
 4. Ese Milan venía de ganarle 4 a 0 al Barcelona de Johan Cruyff.
 5. 32 años después, Bianchi reapareció en un video que publicó Vélez.
@@ -34,7 +34,7 @@ Todos los datos están en las dos fuentes, salvo donde se indica. LN = https://w
 | Dato | Frase del guion | Fuente |
 |---|---|---|
 | Bianchi no hizo cambios en la final | 1, 14, 16 | LN e IB ("no realizó ningún cambio") |
-| Copa Intercontinental 1994, Vélez contra Milan, en Japón/Tokio | 2, 3 | LN (Japón, 1994) e IB (Tokio, 1994) |
+| Copa Intercontinental 1994, Vélez contra Milan, en Japón | 2, 3 | LN (Japón, 1994) e IB (Japón; según IB, en Tokio) |
 | Milan venía de ganarle 4 a 0 al Barcelona de Johan Cruyff | 4 | LN (textual) e IB ("dirigido por Johan Cruyff") |
 | Reapareció en un video de Vélez por el 32° aniversario | 5 | LN (video publicado por Vélez) e IB (sitio oficial del club, 32° aniversario) |
 | Anécdota desconocida | 6 | LN (título) |
@@ -43,17 +43,17 @@ Todos los datos están en las dos fuentes, salvo donde se indica. LN = https://w
 | Centro de Basualdo, penal al Turu Flores, gol de Trotta | 9 | LN e IB |
 | "Menos mal que le pegó mal, porque si le pegaba bien tal vez no lo hacía" | 10 | LN e IB (textual en las dos) |
 | Error de Costacurta, segundo gol de Asad al segundo palo | 11 | LN e IB |
-| 2 a 0, primer título mundial de Vélez | 12 | LN ("2 a 0", "primer título mundial"); IB (segundo gol, conquista) |
+| "2 a 0. Según La Nación, primer título mundial de Vélez." (2 a 0 en LN; primer título mundial solo LN, atribuido en voz) | 12 | LN; IB (segundo gol, conquista) |
 | "Estaba tan metido en el partido" | 14 | LN e IB (textual en las dos) |
-| "...lo hice inconscientemente, porque no me di cuenta" | 15 | IB (textual); LN "lo hice inconscientemente porque no me di cuenta" |
-| Los mismos once que saltaron a la cancha | 16 | LN |
+| "...Lo hice inconscientemente, porque no me di cuenta" (cita recortada: en las fuentes empieza con "Pero") | 15 | IB (textual); LN "Pero lo hice inconscientemente porque no me di cuenta" |
+| "Según La Nación, ganó con los mismos once que salieron." | 16 | LN (solo LN, atribuido en voz) |
 
 No se usan: fecha 1/12/1994 (solo IB), minutos de los goles (solo LN).
 
 ## Placas por plano
 
 1. BIANCHI NO HIZO NI UN CAMBIO
-2. Copa Intercontinental · Tokio · 1994
+2. Copa Intercontinental · Japón · 1994
 3. Vélez vs. Milan
 4. Milan 4 · Barcelona 0 · DT: Johan Cruyff
 5. 32 años después · video de Vélez · FUENTE: LA NACION / INFOBAE
@@ -75,14 +75,14 @@ No se usan: fecha 1/12/1994 (solo IB), minutos de los goles (solo LN).
 ## Títulos
 
 - Bianchi no hizo ni un cambio
-- La confesión de Bianchi sobre Tokio 1994
+- La confesión de Bianchi sobre la final de 1994 en Japón
 - Vélez le ganó al Milan y Bianchi no se dio cuenta de algo
 
 ## Descripción de Instagram
 
 ```
 Bianchi ganó la Intercontinental 1994 sin hacer un solo cambio.
-32 años después de la final en Tokio, en un video de Vélez, contó que estaba tan metido en el partido que no puso a ningún suplente: "...Lo hice inconscientemente, porque no me di cuenta".
+32 años después de la final en Japón, en un video de Vélez, contó que estaba tan metido en el partido que no puso a ningún suplente: "...Lo hice inconscientemente, porque no me di cuenta".
 ¿Vos viste esa final? Contá en los comentarios dónde estabas.
 Fuentes: La Nación e Infobae.
 #futbol #velez #bianchi #intercontinental #historia

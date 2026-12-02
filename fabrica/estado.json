@@ -4521,7 +4521,7 @@
     "https://www.3djuegos.com/juegos/marvels-blade/noticias/hay-esperanza-para-padres-dishonored-arkane-esta-cerca-conocer-su-destino-podria-evitar-peor-finales"
    ],
    "puntaje": 7.5,
-   "etapa": "guion",
+   "etapa": "voz",
    "creado": "2026-12-02T07:37:49-03:00",
    "historial": [
     {
@@ -4542,9 +4542,25 @@
      "etapa": "guion",
      "cuando": "2026-12-02T07:39:43-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "verificado",
+     "cuando": "2026-12-02T07:39:58-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-02T07:40:14-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-02T07:40:14-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
-   "nota": ""
+   "nota": "",
+   "caracteres_voz": 1103
   },
   "bianchi-velez-milan-tokio": {
    "titulo": "El día que Vélez le ganó al Milan en Tokio",
@@ -4575,10 +4591,15 @@
      "etapa": "guion",
      "cuando": "2026-12-02T07:39:39-03:00",
      "nota": "devuelto por el verificador: Tokio solo en Infobae; usar Japon en plano 2, placa 2 y descripcion"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T07:40:04-03:00",
+     "nota": ""
     }
    ],
-   "nota": "devuelto por el verificador: Tokio solo en Infobae; usar Japon en plano 2, placa 2 y descripcion"
+   "nota": ""
   }
  },
- "actualizado": "2026-12-02T07:39:43-03:00"
+ "actualizado": "2026-12-02T07:40:14-03:00"
 }
