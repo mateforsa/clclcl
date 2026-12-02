@@ -4250,7 +4250,7 @@
     "DOE"
    ],
    "puntaje": 7.8,
-   "etapa": "descartado",
+   "etapa": "idea",
    "creado": "2026-12-02T01:36:20-03:00",
    "historial": [
     {
@@ -4261,9 +4261,14 @@
      "etapa": "descartado",
      "cuando": "2026-12-02T01:37:06-03:00",
      "nota": "fuentes inaccesibles: proxy 403 en www.anl.gov y www.energy.gov"
+    },
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-02T01:37:25-03:00",
+     "nota": "Reintento con fuentes accesibles (Wikipedia en español, BBC Mundo, La Nación)"
     }
    ],
-   "nota": "fuentes inaccesibles: proxy 403 en www.anl.gov y www.energy.gov"
+   "nota": "Reintento con fuentes accesibles (Wikipedia en español, BBC Mundo, La Nación)"
   },
   "torre-secado-leche-polvo": {
    "titulo": "Cómo la leche se vuelve polvo",
@@ -4289,5 +4294,5 @@
    "nota": "no se pudieron leer las fuentes (403 del proxy en tetrapak.com y gea.com)"
   }
  },
- "actualizado": "2026-12-02T01:37:06-03:00"
+ "actualizado": "2026-12-02T01:37:25-03:00"
 }
