@@ -37,3 +37,4 @@
 2026-12-02T00:58:49-03:00 [fabrica] etapa -> revision
 2026-12-02T00:59:26-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 69,83 s; -14,2 LUFS, -4,1 dBTP; sin negros/congelados/silencios; 16 primeros frames con contenido; franja 290-390 oscura en 2095/2095; placas b06/b07 libres; unión mínima 17 px; 5 etiquetas; portada OK. Observación: Whisper oye 'Blanguíno' y 'Etiquetad', decidir de oído; naturalidad del atempo a confirmar de oído.
 2026-12-02T00:59:26-03:00 [fabrica] etapa -> esperando_ok_final
+2026-12-02T05:35:51-03:00 [dueño] APROBADO (esperando_ok_final -> listo)

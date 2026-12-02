@@ -1,4 +1,4 @@
-# El Nobel argentino que no patentó la salsa golf
+# El Nobel argentino y la leyenda de la salsa golf
 
 Video suelto, sin parte N. 199 palabras dichas (~60 s). Voz en segunda persona solo en el cierre (tema histórico, sin protagonista "vos").
 
@@ -42,11 +42,11 @@ Sin marcas en la voz: no se nombra el auto (Fiat 600/Fitito), ni el restaurante,
 2. Luis Federico Leloir
 3. Mar del Plata · según la leyenda
 4. langostinos + mayonesa
-5. mayonesa + ketchup = salsa golf
-6. SIN PATENTE
+5. mayonesa + ketchup = salsa golf · según la leyenda
+6. SIN PATENTE · según la leyenda
 7. «pude ser millonario por un invento muy sencillo, pero no lo patenté» · según Infobae
 8. Nobel de Química · 1970
-9. azúcares → energía
+9. azúcares → metabolismo
 10. silla de paja + alambre · según Infobae
 11. auto celeste · había que empujarlo
 12. US$80.000 donados · según La Nación
@@ -56,8 +56,8 @@ Sin marcas en la voz: no se nombra el auto (Fiat 600/Fitito), ni el restaurante,
 
 ## Títulos
 
-- El Nobel argentino que no patentó la salsa golf
-- Inventó la salsa golf y no la patentó
+- El Nobel argentino y la leyenda de la salsa golf
+- La leyenda de la salsa golf: un Nobel que no la patentó
 
 ## Descripción de Instagram
 

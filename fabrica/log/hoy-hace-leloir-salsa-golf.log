@@ -8,3 +8,7 @@
 2026-12-02T02:43:27-03:00 [fabrica] etapa -> guion
 2026-12-02T02:43:46-03:00 [verificador] DEVUELTO (2da): voz y descripción OK; falla placa 9 'azúcares → energía' (SIN FUENTE: las fuentes dicen metabolismo de hidratos/lactosa, no energía) y títulos que dan la leyenda como hecho ('Inventó la salsa golf y no la patentó', 'El Nobel argentino que no patentó la salsa golf')
 2026-12-02T02:43:46-03:00 [fabrica] etapa -> guion (devuelto por el verificador: placa 9 'energía' sin fuente; títulos afirman la leyenda como hecho)
+2026-12-02T02:44:05-03:00 [guionista] tercera vuelta: placa 9, títulos y placas 5-6 como leyenda
+2026-12-02T02:44:05-03:00 [fabrica] etapa -> guion
+2026-12-02T05:35:35-03:00 [verificador] APROBADO: 14 datos, todos con fuente (Infobae/La Nación); P6 se entiende dentro de la leyenda (placa 'según la leyenda' + P7 atribuido a Infobae)
+2026-12-02T05:35:51-03:00 [fabrica] etapa -> verificado

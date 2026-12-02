@@ -4109,7 +4109,7 @@
     "La Nación (Instagram @lanacioncom 01/12)"
    ],
    "puntaje": 8.0,
-   "etapa": "esperando_ok_final",
+   "etapa": "listo",
    "creado": "2026-12-01T19:09:52-03:00",
    "historial": [
     {
@@ -4180,6 +4180,11 @@
      "etapa": "esperando_ok_final",
      "cuando": "2026-12-02T00:59:26-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "listo",
+     "cuando": "2026-12-02T05:35:51-03:00",
+     "nota": "aprobado por el dueño desde esperando_ok_final"
     }
    ],
    "nota": "",
@@ -4336,7 +4341,7 @@
     "https://www.lanacion.com.ar/lifestyle/nobel-federico-leloir-nid2487540/"
    ],
    "puntaje": 8.5,
-   "etapa": "guion",
+   "etapa": "verificado",
    "creado": "2026-12-02T02:41:27-03:00",
    "historial": [
     {
@@ -4362,9 +4367,19 @@
      "etapa": "guion",
      "cuando": "2026-12-02T02:43:46-03:00",
      "nota": "devuelto por el verificador: placa 9 'energía' sin fuente; títulos afirman la leyenda como hecho"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T02:44:05-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "verificado",
+     "cuando": "2026-12-02T05:35:51-03:00",
+     "nota": ""
     }
    ],
-   "nota": "devuelto por el verificador: placa 9 'energía' sin fuente; títulos afirman la leyenda como hecho"
+   "nota": ""
   },
   "patentamientos-noviembre-2026": {
    "titulo": "Cinco marcas perdieron casi 100.000 autos en 2026",
@@ -4416,5 +4431,5 @@
    "caracteres_voz": 1155
   }
  },
- "actualizado": "2026-12-02T02:44:03-03:00"
+ "actualizado": "2026-12-02T05:35:51-03:00"
 }
