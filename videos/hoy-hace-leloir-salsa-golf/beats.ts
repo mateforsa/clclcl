@@ -40,7 +40,7 @@ const GOLF = '#f08a6c', MAYO = '#f3ecc8';
 
 export const BEATS: BeatSpec[] = [
   // 1. Dicen que la salsa golf tiene un Nobel.
-  { id: 'b01', set: 'room', cam: { from: [0.18, 0.62, 1.05], to: [0.02, 0.56, 0.9], look: [0, 0.3, BZ], fov: 44, shift: -0.06 }, keywords: ['salsa', 'Nobel.'],
+  { id: 'b01', set: 'room', cam: { from: [0.18, 0.62, 1.05], to: [0.02, 0.56, 0.9], look: [0, 0.3, BZ], fov: 44, shift: 0.0 }, keywords: ['salsa', 'Nobel.'],
     actors: [LAB, BENCH(),
       { type: 'bowl', pos: [-0.13, BH, BZ + 0.02], enter: N, p: { r: 0.07, c: GOLF, stir: W('b01', 'golf') } },
       { type: 'medal', pos: [0.15, BH, BZ], enter: N, p: { at: undefined } },
@@ -48,7 +48,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('DICEN QUE LA SALSA GOLF', PRE('b01')), P2('TIENE UN NOBEL', PRE('b01'))] },
 
   // 2. Según Infobae, la inventó un científico argentino: Luis Federico Leloir.
-  { id: 'b02', set: 'room', cam: { from: [-0.2, 0.62, 1.75], to: [0.0, 0.58, 1.5], look: [0, 0.3, BZ - 0.1], fov: 44, shift: -0.06 }, keywords: ['científico', 'Leloir.'],
+  { id: 'b02', set: 'room', cam: { from: [-0.2, 0.62, 1.75], to: [0.0, 0.58, 1.5], look: [0, 0.3, BZ - 0.1], fov: 44, shift: 0.0 }, keywords: ['científico', 'Leloir.'],
     actors: [LAB, BENCH(),
       { type: 'fig', pos: [0.05, 0, BZ - 0.3], enter: N, p: LELOIR({ seq: [[0, 'idle'], [W('b02', 'inventó'), 'talk'], [W('b02', 'Luis'), 'hand']] }) },
       { type: 'sugar', pos: [-0.25, BH, BZ], enter: N, p: { at: W('b02', 'científico'), dur: 3 } },
@@ -88,7 +88,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('MAYONESA + KETCHUP = SALSA GOLF', W('b05', 'mezcló')), P2('SEGÚN LA LEYENDA', W('b05', 'mezcló'))] },
 
   // 6. Y nunca la patentó.
-  { id: 'b06', set: 'room', cam: { from: [0.0, 0.72, 0.65], to: [0.05, 0.66, 0.55], look: [0, BH, BZ], fov: 44, shift: -0.06 }, keywords: ['nunca', 'patentó.'],
+  { id: 'b06', set: 'room', cam: { from: [0.0, 0.72, 0.65], to: [0.05, 0.66, 0.55], look: [0, BH, BZ], fov: 44, shift: 0.0 }, keywords: ['nunca', 'patentó.'],
     actors: [LAB, BENCH(),
       { type: 'paper', pos: [0.05, BH, BZ], enter: N, p: { cross: W('b06', 'patentó.') } },
       { type: 'bowl', pos: [-0.2, BH, BZ - 0.02], enter: N, p: { r: 0.05, c: GOLF } },
@@ -96,7 +96,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('SIN PATENTE', 0.05), P2('SEGÚN LA LEYENDA', 0.05)] },
 
   // 7. Según Infobae, él mismo lo contaba: pude ser millonario por un invento muy sencillo, pero no lo patenté.
-  { id: 'b07', set: 'room', cam: { from: [0.25, 0.6, 1.6], to: [0.05, 0.57, 1.4], look: [0, 0.3, BZ - 0.1], fov: 44, shift: -0.06 }, keywords: ['millonario', 'sencillo,', 'patenté.'],
+  { id: 'b07', set: 'room', cam: { from: [0.25, 0.6, 1.6], to: [0.05, 0.57, 1.4], look: [0, 0.3, BZ - 0.1], fov: 44, shift: 0.0 }, keywords: ['millonario', 'sencillo,', 'patenté.'],
     actors: [LAB, BENCH(),
       { type: 'fig', pos: [-0.22, 0, BZ - 0.3], enter: N, p: LELOIR({ seq: [[0, 'idle'], [W('b07', 'contaba:'), 'talk'], [W('b07', 'patenté.') + 0.4, 'idle']] }) },
       { type: 'coins2', pos: [0.18, BH, BZ], enter: N, p: { n: 4, h: 8, at: W('b07', 'millonario'), dur: 1.2, gone: W('b07', 'patenté.') } },
@@ -105,7 +105,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('«PUDE SER MILLONARIO POR UN INVENTO', W('b07', 'pude'), { size: 26 }), P2('MUY SENCILLO, PERO NO LO PATENTÉ»', W('b07', 'muy'), { size: 26 }), SMALL('SEGÚN INFOBAE', 73.6, W('b07', 'pude'))] },
 
   // 8. En 1970 ganó el Nobel de Química.
-  { id: 'b08', set: 'room', cam: { from: [-0.15, 0.55, 0.95], to: [0.0, 0.5, 0.78], look: [0, 0.32, BZ], fov: 44, shift: -0.06 }, keywords: ['1970', 'Nobel', 'Química.'],
+  { id: 'b08', set: 'room', cam: { from: [-0.15, 0.55, 0.95], to: [0.0, 0.5, 0.78], look: [0, 0.32, BZ], fov: 44, shift: 0.0 }, keywords: ['1970', 'Nobel', 'Química.'],
     actors: [LAB, BENCH(),
       { type: 'medal', pos: [0, BH, BZ], enter: N, p: { at: W('b08', '1970') } },
       { type: 'ring2', pos: [0, BH, BZ], enter: N, p: { at: W('b08', 'Nobel'), r: 0.1, c: '#ffb52e' } },
@@ -113,18 +113,18 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('NOBEL DE QUÍMICA · 1970', W('b08', '1970'))] },
 
   // 9. Fue por estudiar cómo el cuerpo transforma los azúcares.
-  { id: 'b09', set: 'room', cam: { from: [0.15, 0.6, 0.85], to: [0.02, 0.54, 0.7], look: [0, 0.3, BZ], fov: 44, shift: -0.06 }, keywords: ['estudiar'],
+  { id: 'b09', set: 'room', cam: { from: [0.15, 0.6, 0.85], to: [0.02, 0.54, 0.7], look: [0, 0.3, BZ], fov: 44, shift: 0.0 }, keywords: ['estudiar'],
     actors: [LAB, BENCH(),
       { type: 'sugar', pos: [0.02, BH, BZ], enter: N, p: { at: W('b09', 'estudiar'), dur: W('b09', 'azúcares.') - W('b09', 'estudiar') + 0.5 } },
     ],
     overlays: [P1('AZÚCARES → METABOLISMO', W('b09', 'transforma'))] },
 
   // 10. Según Infobae, en la primera foto que se conoció de él aparecía sentado en una silla de paja, con las patas atadas con alambre.
-  { id: 'b10', set: 'room', cam: { from: [0.15, 0.5, 1.7], to: [0.05, 0.42, 1.4], look: [0, 0.2, -0.3], lookTo: [0, 0.16, -0.3], fov: 44, shift: -0.06 }, keywords: ['foto', 'silla', 'paja,', 'alambre.'],
+  { id: 'b10', set: 'room', cam: { from: [0.05, 0.5, 1.85], to: [-0.03, 0.44, 1.6], look: [0, 0.2, -0.3], lookTo: [0, 0.16, -0.3], fov: 44, shift: -0.06 }, keywords: ['foto', 'silla', 'paja,', 'alambre.'],
     actors: [LAB,
       { type: 'chair', pos: [0, 0, -0.3], enter: N, p: { wire: W('b10', 'alambre.') } },
       { type: 'fig', pos: [0, 0, -0.3], enter: N, p: LELOIR({ sit: true, shirt: '#3a3f4a' }) },
-      { type: 'photocam', pos: [-0.38, 0, 0.15], rot: [0, PI * 0.82, 0], enter: N, p: { flash: W('b10', 'foto') } },
+      { type: 'photocam', pos: [-0.19, 0, 0.0], rot: [0, 2.36, 0], enter: N, p: { flash: W('b10', 'foto') } },
     ],
     overlays: [P1('SILLA DE PAJA + ALAMBRE', W('b10', 'silla')), P2('SEGÚN INFOBAE', W('b10', 'Según'))] },
 
@@ -154,7 +154,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('2/12/1987', W('b13', 'Murió'))] },
 
   // 14. Un Nobel de Química, y si la leyenda es cierta, la receta que todos conocemos la regaló.
-  { id: 'b14', set: 'room', cam: { from: [-0.2, 0.6, 1.0], to: [0.15, 0.56, 0.9], look: [0, 0.28, BZ], fov: 44, shift: -0.06 }, keywords: ['Química,', 'leyenda', 'regaló.'],
+  { id: 'b14', set: 'room', cam: { from: [-0.2, 0.6, 1.0], to: [0.15, 0.56, 0.9], look: [0, 0.28, BZ], fov: 44, shift: 0.0 }, keywords: ['Química,', 'leyenda', 'regaló.'],
     actors: [LAB, BENCH(),
       { type: 'medal', pos: [-0.15, BH, BZ], enter: N },
       { type: 'bowl', pos: [0.15, BH, BZ + 0.02], enter: N, p: { r: 0.07, c: GOLF, stir: W('b14', 'receta') } },

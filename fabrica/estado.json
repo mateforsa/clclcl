@@ -4341,7 +4341,7 @@
     "https://www.lanacion.com.ar/lifestyle/nobel-federico-leloir-nid2487540/"
    ],
    "puntaje": 8.5,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-02T02:41:27-03:00",
    "historial": [
     {
@@ -4402,9 +4402,14 @@
      "etapa": "render",
      "cuando": "2026-12-02T07:00:36-03:00",
      "nota": "devuelto por el revisor: Leloir mal pronunciado; portada con fecha relativa; b10 encuadre"
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-02T07:18:43-03:00",
+     "nota": ""
     }
    ],
-   "nota": "devuelto por el revisor: Leloir mal pronunciado; portada con fecha relativa; b10 encuadre",
+   "nota": "",
    "caracteres_voz": 1141
   },
   "patentamientos-noviembre-2026": {
@@ -4488,5 +4493,5 @@
    "link_prueba": "https://www.instagram.com/reel/DgcPVuRvxfR/"
   }
  },
- "actualizado": "2026-12-02T07:00:36-03:00"
+ "actualizado": "2026-12-02T07:18:43-03:00"
 }
