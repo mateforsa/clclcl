@@ -21,3 +21,6 @@
 2026-12-02T14:01:34-03:00 [productor] render en cola
 2026-12-02T14:07:09-03:00 [productor] render listo: out/buffett-murio-96/buffett-murio-96.mp4, 69 s; portada instagram/portadas/buffett-murio-96.jpg; máscara 0/691 cuadros fallan
 2026-12-02T14:07:10-03:00 [fabrica] etapa -> revision
+2026-12-02T17:36:03-03:00 [oido] oído: 98 % de coincidencia; dudosos: ninguno; diferencias: 1→primero; valuado→evaluado; por ciento→; el→del
+2026-12-02T17:37:10-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 69,07 s (timing 69,08); -14,6 LUFS, TP -4,1 dBTP; sin silencios/negros/congelados; subtítulos y 293-379 px, uniones entre palabras >=18 px, pill a vecina >=22 px; placas <=~1400 px sin tapar figuras; texto = parrafos.json; portada 1080x1920; 5 etiquetas; Whisper 98 %. Obs: Buffett PRONUNCIACIÓN SIN RESOLVER, decide el dueño
+2026-12-02T17:37:10-03:00 [fabrica] etapa -> esperando_ok_final (revisor: todo PASA; el dueño decide de oído Buffett (SIN RESOLVER). Dura 69,07 s, cerca del tope de 70)
