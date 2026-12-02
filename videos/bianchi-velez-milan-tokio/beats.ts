@@ -127,7 +127,7 @@ export const BEATS: BeatSpec[] = [
       { type: 'player', pos: [-0.2, 0, -1.4], p: { kit: 'm', face: 0, path: [[0, 0, 0], [W('b11', 'mete'), 0, 0], [W('b11', 'palo.'), -0.35, 0]] } },
       { type: 'player', pos: [-0.4, 0, 0.1], p: { kit: 'm', face: 0.9, seq: [[0, 'idle'], [W('b11', 'error') + 0.3, 'head']] } },
       { type: 'player', pos: [0.75, 0, 0.2], p: { kit: 'v', face: -0.8, ph: 2, kick: W('b11', 'segundo') + 0.05, seq: [[0, 'run'], [W('b11', 'mete') - 0.1, 'idle']], path: [[0, 0.15, 0.6], [W('b11', 'mete') - 0.1, 0.1, -0.35]] } },
-      { type: 'ball', p: { path: [[0, -0.2, 0.09, 0.32], [W('b11', 'error'), -0.2, 0.09, 0.32], [W('b11', 'Asad'), 0.6, 0.09, 0.05], [W('b11', 'segundo') + 0.05, 0.92, 0.09, -0.18], [W('b11', 'palo.') + 0.05, 0.62, 0.25, -1.62], [DUR('b11'), 0.62, 0.09, -1.95]] } },
+      { type: 'ball', p: { path: [[0, -0.2, 0.09, 0.32], [W('b11', 'error'), -0.2, 0.09, 0.32], [W('b11', 'Asad'), 0.6, 0.09, 0.05], [W('b11', 'segundo') + 0.05, 0.82, 0.09, -0.32], [W('b11', 'palo.') + 0.05, 0.62, 0.25, -1.62], [DUR('b11'), 0.62, 0.09, -1.95]] } },
     ],
     overlays: [P1('b11', 'error de Costacurta → Asad · 2-0')] },
 
