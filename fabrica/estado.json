@@ -4699,7 +4699,7 @@
     "https://www.ambito.com/negocios/la-millonaria-herencia-warren-buffett-quienes-administraran-su-fortuna-y-como-sera-el-futuro-berkshire-hathaway-n6351607"
    ],
    "puntaje": 8.5,
-   "etapa": "esperando_ok_final",
+   "etapa": "listo",
    "creado": "2026-12-02T13:37:40-03:00",
    "historial": [
     {
@@ -4740,9 +4740,14 @@
      "etapa": "esperando_ok_final",
      "cuando": "2026-12-02T17:37:10-03:00",
      "nota": "revisor: todo PASA; el dueño decide de oído Buffett (SIN RESOLVER). Dura 69,07 s, cerca del tope de 70"
+    },
+    {
+     "etapa": "listo",
+     "cuando": "2026-12-02T18:07:06-03:00",
+     "nota": "aprobado por el dueño desde esperando_ok_final"
     }
    ],
-   "nota": "revisor: todo PASA; el dueño decide de oído Buffett (SIN RESOLVER). Dura 69,07 s, cerca del tope de 70",
+   "nota": "",
    "caracteres_voz": 1119
   },
   "spotify-wrapped-2026": {
@@ -4753,7 +4758,7 @@
     "https://www.lanacion.com.ar/espectaculos/personajes/spotify-wrapped-2026-cuales-fueron-los-artistas-las-canciones-y-los-podcasts-mas-escuchados-en-la-nid02122026/"
    ],
    "puntaje": 8.0,
-   "etapa": "esperando_ok_final",
+   "etapa": "listo",
    "creado": "2026-12-02T13:37:42-03:00",
    "historial": [
     {
@@ -4794,11 +4799,16 @@
      "etapa": "esperando_ok_final",
      "cuando": "2026-12-02T17:39:44-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "listo",
+     "cuando": "2026-12-02T18:07:06-03:00",
+     "nota": "aprobado por el dueño desde esperando_ok_final"
     }
    ],
    "nota": "",
    "caracteres_voz": 1046
   }
  },
- "actualizado": "2026-12-02T17:39:44-03:00"
+ "actualizado": "2026-12-02T18:07:06-03:00"
 }
