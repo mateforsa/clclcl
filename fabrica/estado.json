@@ -4150,15 +4150,21 @@
    "tema": "economia",
    "fuentes": [],
    "puntaje": 8.5,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-02T00:35:39-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-02T00:35:39-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T00:37:04-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   }
  },
- "actualizado": "2026-12-02T00:36:26-03:00"
+ "actualizado": "2026-12-02T00:37:04-03:00"
 }
