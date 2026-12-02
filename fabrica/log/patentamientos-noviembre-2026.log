@@ -18,3 +18,7 @@
 2026-12-02T05:40:55-03:00 [productor] voz toma 1: 74,3 s; recorté silencios entre planos a 0,12 s y atempo 1,04 (4%): 69,3 s. Whisper oyó 'Akara' (suena igual) y 'VYD' (b=v)
 2026-12-02T05:40:55-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: BYD (ganadora 'Bi-uai-di' con 58 %; Whisper la transcribe VYD)
 2026-12-02T05:44:26-03:00 [productor] beats.ts, entry.ts y props.tsx escritos; saco stills
+2026-12-02T06:19:38-03:00 [productor] control previo OK: máscara magenta 0 cuadros con placa sobre objeto, 0 objetos sobre y420; placas tag borde inf. máx 1434 px, fuente mín 20; franja 290-390 luma p99,5 máx 16,3 (Shade); uniones de subtítulos mín 20 px (CSS de litio); primeros cuadros con contenido en los 14 planos; sin pop. Lanzo render
+2026-12-02T06:19:38-03:00 [fabrica] etapa -> render
+2026-12-02T06:24:34-03:00 [productor] render listo: out/patentamientos-noviembre-2026/patentamientos-noviembre-2026.mp4, 69 s (69,30 s = timing; 1080x1920 30 fps h264+aac; -14,4 LUFS). Voz 1 toma, recortada 4% con atempo 1,04 + silencios entre planos a 0,12 s. qc*.ts fuera del bundle (entry.ts no los importa), nada en node_modules. Portada: instagram/portadas/patentamientos-noviembre-2026.jpg
+2026-12-02T06:24:34-03:00 [fabrica] etapa -> revision
