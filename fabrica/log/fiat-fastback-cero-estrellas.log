@@ -1,3 +1,8 @@
 2026-12-02T19:37:52-03:00 [fabrica] idea creada: Un SUV que se vende en Argentina sacó cero estrellas
 2026-12-02T19:39:03-03:00 [guionista] guion escrito: 196 palabras, apertura tipo resultado primero + ironía de lugar (6 palabras), cierre tipo pregunta concreta para comentar; pronunciación a confirmar: Fastback, Latin NCAP, SUV, Chery Tiggo
 2026-12-02T19:39:03-03:00 [fabrica] etapa -> guion
+2026-12-02T19:39:36-03:00 [verificador] APROBADO: 22 datos, todos con fuente (iProfesional y La Nacion 2/12/2026, ambos). Gancho: ambas fuentes dicen que el modelo se vende en Argentina; ninguna precisa version ensayada, y el guion ya dice 'el auto probado'. 200 palabras, ~65 s.
+2026-12-02T19:39:36-03:00 [fabrica] etapa -> verificado
+2026-12-02T19:39:58-03:00 [fabrica] fiat-fastback-cero-estrellas: la voz gasta unos 1129 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-02T19:39:58-03:00 [fabrica] etapa -> esperando_ok_voz
+2026-12-02T19:39:58-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1129 caracteres

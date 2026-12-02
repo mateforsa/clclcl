@@ -4824,7 +4824,7 @@
     "https://www.lanacion.com.ar/autos/un-suv-que-se-vende-en-la-argentina-saco-cero-estrellas-en-un-test-de-seguridad-nid02122026/"
    ],
    "puntaje": 8.0,
-   "etapa": "guion",
+   "etapa": "voz",
    "creado": "2026-12-02T19:37:52-03:00",
    "historial": [
     {
@@ -4835,9 +4835,25 @@
      "etapa": "guion",
      "cuando": "2026-12-02T19:39:03-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "verificado",
+     "cuando": "2026-12-02T19:39:36-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-02T19:39:58-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-02T19:39:58-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
-   "nota": ""
+   "nota": "",
+   "caracteres_voz": 1129
   },
   "dan-houser-absurdaverse": {
    "titulo": "El creador de GTA arma su propio mundo abierto",
@@ -4858,10 +4874,15 @@
      "etapa": "guion",
      "cuando": "2026-12-02T19:39:14-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T19:39:53-03:00",
+     "nota": "devuelto por el verificador: plano 9 Unsworth 'guionista' solo en 3DJuegos; usar 'que trabajó con él en Rockstar'"
     }
    ],
-   "nota": ""
+   "nota": "devuelto por el verificador: plano 9 Unsworth 'guionista' solo en 3DJuegos; usar 'que trabajó con él en Rockstar'"
   }
  },
- "actualizado": "2026-12-02T19:39:14-03:00"
+ "actualizado": "2026-12-02T19:39:58-03:00"
 }
