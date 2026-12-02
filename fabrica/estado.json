@@ -4327,7 +4327,41 @@
     }
    ],
    "nota": "no se pudieron leer las fuentes (403 del proxy en tetrapak.com y gea.com)"
+  },
+  "hoy-hace-leloir-salsa-golf": {
+   "titulo": "El Nobel argentino que no patentó la salsa golf",
+   "tema": "efemeride",
+   "fuentes": [
+    "https://www.infobae.com/sociedad/2022/12/02/leloir-el-genio-humilde-que-gano-el-nobel-solo-tenia-un-fitito-y-pudo-ser-millonario-por-un-invento-que-no-patento/",
+    "https://www.lanacion.com.ar/lifestyle/nobel-federico-leloir-nid2487540/"
+   ],
+   "puntaje": 8.5,
+   "etapa": "idea",
+   "creado": "2026-12-02T02:41:27-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-02T02:41:27-03:00"
+    }
+   ]
+  },
+  "patentamientos-noviembre-2026": {
+   "titulo": "Cinco marcas perdieron casi 100.000 autos en 2026",
+   "tema": "economia",
+   "fuentes": [
+    "https://www.ambito.com/autos/cinco-grandes-automotrices-perdieron-casi-100000-ventas-la-argentina-lo-que-va-2026-n6351172",
+    "https://www.perfil.com/economia/los-patentamientos-crecieron-en-noviembre-pero-acumulan-una-caida-del-115-en-el-ano-aoqdH2E6rZAZ"
+   ],
+   "puntaje": 8.0,
+   "etapa": "idea",
+   "creado": "2026-12-02T02:41:27-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-02T02:41:27-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-02T01:41:48-03:00"
+ "actualizado": "2026-12-02T02:41:27-03:00"
 }
