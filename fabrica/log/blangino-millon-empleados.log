@@ -35,3 +35,5 @@
 2026-12-02T00:50:10-03:00 [productor] b07 reencuadrado (figuras y fajos desde el frame 0), reloj b06 bajado; primer frame de los 16 planos revisado; máscara b07 sin choques; render
 2026-12-02T00:58:49-03:00 [productor] render listo: out/blangino-millon-empleados/blangino-millon-empleados.mp4, 70 s (69,8). Arreglo b07 del revisor
 2026-12-02T00:58:49-03:00 [fabrica] etapa -> revision
+2026-12-02T00:59:26-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 69,83 s; -14,2 LUFS, -4,1 dBTP; sin negros/congelados/silencios; 16 primeros frames con contenido; franja 290-390 oscura en 2095/2095; placas b06/b07 libres; unión mínima 17 px; 5 etiquetas; portada OK. Observación: Whisper oye 'Blanguíno' y 'Etiquetad', decidir de oído; naturalidad del atempo a confirmar de oído.
+2026-12-02T00:59:26-03:00 [fabrica] etapa -> esperando_ok_final
