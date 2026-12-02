@@ -4250,7 +4250,7 @@
     "DOE"
    ],
    "puntaje": 7.8,
-   "etapa": "guion",
+   "etapa": "descartado",
    "creado": "2026-12-02T01:36:20-03:00",
    "historial": [
     {
@@ -4291,9 +4291,19 @@
      "etapa": "guion",
      "cuando": "2026-12-02T01:41:18-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T01:41:36-03:00",
+     "nota": "devuelto por el verificador: Titulo 1 'El primer reactor nuclear estaba debajo de una tribuna': History no dice primer reactor (dice atomic pile / first nuclear chain reaction); solo Wikipedia, que dice 'primer reactor nuclear artificial'. Mismo motivo que la descripcion IG anterior. Usar 'La primera reaccion nuclear en cadena se logro debajo de una tribuna'. Resto del guion OK. Menor: plano 11 'que Alemania haga primero' agrega 'primero'; History dice 'perils of a German atomic bomb'."
+    },
+    {
+     "etapa": "descartado",
+     "cuando": "2026-12-02T01:41:48-03:00",
+     "nota": "3 vueltas de verificación sin aprobar (título 1 sin fuente, 'primero' en plano 11); fuentes oficiales bloqueadas por la red"
     }
    ],
-   "nota": ""
+   "nota": "3 vueltas de verificación sin aprobar (título 1 sin fuente, 'primero' en plano 11); fuentes oficiales bloqueadas por la red"
   },
   "torre-secado-leche-polvo": {
    "titulo": "Cómo la leche se vuelve polvo",
@@ -4319,5 +4329,5 @@
    "nota": "no se pudieron leer las fuentes (403 del proxy en tetrapak.com y gea.com)"
   }
  },
- "actualizado": "2026-12-02T01:41:18-03:00"
+ "actualizado": "2026-12-02T01:41:48-03:00"
 }
