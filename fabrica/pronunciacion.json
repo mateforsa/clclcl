@@ -1330,5 +1330,49 @@
    "Monte Crísto",
    "Mónte Crísto"
   ]
+ },
+ "CVU": {
+  "dicho": "ce, ve, u,",
+  "estado": "probada",
+  "puntaje": 0.47,
+  "variantes": [
+   "ce ve u,",
+   "se ve u,",
+   "ce, ve, u,",
+   "cé ve ú,"
+  ]
+ },
+ "CBU": {
+  "dicho": "se be u,",
+  "estado": "probada",
+  "puntaje": 0.68,
+  "variantes": [
+   "ce be u,",
+   "se be u,",
+   "ce, be, u,",
+   "cé be ú,"
+  ]
+ },
+ "Infobae": {
+  "dicho": "Infobae,",
+  "estado": "probada",
+  "puntaje": 0.61,
+  "variantes": [
+   "Infobae,",
+   "Ínfobae,",
+   "Infobáe,",
+   "Info bae,"
+  ]
+ },
+ "De la Serna": {
+  "dicho": "de la Serna,",
+  "estado": "probada",
+  "puntaje": 0.73,
+  "variantes": [
+   "De la Serna,",
+   "de la Serna,",
+   "Delaserna,",
+   "De La Sérna,"
+  ]
  }
 }

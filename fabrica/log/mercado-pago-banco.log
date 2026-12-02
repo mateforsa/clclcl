@@ -7,3 +7,7 @@
 2026-12-02T00:37:55-03:00 [fabrica] mercado-pago-banco: la voz gasta unos 1125 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-02T00:37:55-03:00 [fabrica] etapa -> esperando_ok_voz
 2026-12-02T00:37:56-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1125 caracteres
+2026-12-02T00:38:17-03:00 [fabrica] mercado-pago-banco: la voz gasta unos 1125 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-02T00:38:21-03:00 [productor] probando pronunciación: CVU, CBU, Infobae, De la Serna
+2026-12-02T00:41:56-03:00 [productor] generando voz (toma 1)
+2026-12-02T00:42:36-03:00 [oido] oído: 98 % de coincidencia; dudosos: CVU; diferencias: cvu→c b u; serna→cerna
