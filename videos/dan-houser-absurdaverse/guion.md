@@ -14,10 +14,10 @@ PRONUNCIACIÓN A CONFIRMAR (no están en el glosario, generar variantes numerada
 6. Pasa en el Absurdaverse, su universo de comedia, que ya tuvo cortos en el festival Netflix Is a Joke.
 7. Houser es el director creativo y el guionista principal.
 8. Y a su lado hay dos nombres de GTA.
-9. Michael Unsworth, que fue guionista de Rockstar.
+9. Michael Unsworth, que trabajó con él en Rockstar.
 10. Y Lazlow Jones, uno de los responsables de las radios de GTA.
 11. El estudio lo dirige Bret Robbins, que fue director creativo de Dead Space y Call of Duty.
-12. Y suma gente de Naughty Dog y Rocksteady, entre otros.
+12. Y suma gente de Naughty Dog y Rocksteady.
 13. Lo publica Smilegate, una compañía surcoreana, y es su segundo trato con Houser.
 14. El primero fue A Better Paradise, otro mundo abierto, de ciencia ficción.
 15. Sin fecha de salida para ninguno, los primeros detalles llegan en 2027.
@@ -37,7 +37,7 @@ Todos los datos están en las dos fuentes: Infobae (https://www.infobae.com/tecn
 | Componente satírico, como GTA; no se ambienta en el universo de Rockstar | 5 | Las dos (Infobae: "propiedad original alejada de las series" de su etapa anterior) |
 | Absurdaverse, universo de comedia y sátira de Absurd Ventures; cortos animados en Netflix Is a Joke | 6 | Las dos |
 | Houser, director creativo y guionista principal | 7 | Las dos |
-| Michael Unsworth, exguionista de Rockstar (Infobae: excompañero en Rockstar) | 9 | Las dos |
+| Michael Unsworth trabajó con Houser en Rockstar | 9 | Las dos |
 | Lazlow Jones, radios de GTA | 10 | Las dos |
 | Bret Robbins dirige; fue director creativo de Dead Space y Call of Duty | 11 | Las dos |
 | Exdesarrolladores de Naughty Dog y Rocksteady, entre otros (Sledgehammer, Telltale, Creative Assembly) | 12 | Las dos |
@@ -57,7 +57,7 @@ Fuera del guion a propósito: citas de Houser sobre "inadaptados" (solo Infobae,
 6. Absurdaverse · cortos en Netflix Is a Joke
 7. Houser · director creativo y guionista principal
 8. Dos nombres de GTA
-9. Michael Unsworth · ex guionista de Rockstar
+9. Michael Unsworth · ex Rockstar
 10. Lazlow Jones · las radios de GTA
 11. Bret Robbins · Dead Space / Call of Duty
 12. Naughty Dog · Rocksteady · y otros

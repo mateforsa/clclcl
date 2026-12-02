@@ -3,3 +3,5 @@
 2026-12-02T19:39:14-03:00 [fabrica] etapa -> guion
 2026-12-02T19:39:53-03:00 [verificador] DEVUELTO: plano 9 'Michael Unsworth, que fue guionista de Rockstar' y placa 'ex guionista de Rockstar' solo en 3DJuegos; Infobae solo dice antiguo companero de Houser en Rockstar. Cambiar a 'Michael Unsworth, que trabajo con el en Rockstar.' / placa 'Michael Unsworth · ex Rockstar'. Resto OK en las dos fuentes.
 2026-12-02T19:39:53-03:00 [fabrica] etapa -> guion (devuelto por el verificador: plano 9 Unsworth 'guionista' solo en 3DJuegos; usar 'que trabajó con él en Rockstar')
+2026-12-02T19:40:13-03:00 [guionista] corregido plano 9 (Unsworth: trabajó con él en Rockstar; placa ex Rockstar) y plano 12 recortado: 200 palabras
+2026-12-02T19:40:13-03:00 [fabrica] etapa -> guion

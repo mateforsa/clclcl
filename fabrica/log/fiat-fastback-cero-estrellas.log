@@ -6,3 +6,5 @@
 2026-12-02T19:39:58-03:00 [fabrica] fiat-fastback-cero-estrellas: la voz gasta unos 1129 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-02T19:39:58-03:00 [fabrica] etapa -> esperando_ok_voz
 2026-12-02T19:39:58-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1129 caracteres
+2026-12-02T19:40:11-03:00 [productor] arranco: pruebas de pronunciación
+2026-12-02T19:40:11-03:00 [fabrica] fiat-fastback-cero-estrellas: la voz gasta unos 1129 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
