@@ -26,3 +26,4 @@
 2026-12-01T20:05:46-03:00 [revisor] DEVUELTO: b08 (27,5-30,8 s) la figura verde sigue cortada en el borde derecho y sin cabeza (tapada por la franja de subtítulos). Resto: formato OK 69,83 s, -14,2 LUFS, pico -4,1 dBTP, sin silencios/negros/congelados.
 2026-12-01T20:05:47-03:00 [fabrica] etapa -> render (devuelto por el revisor: b08 (27,5-30,8 s) figura que festeja cortada en borde derecho y cabeza fuera de cuadro)
 2026-12-01T20:06:08-03:00 [productor] vuelvo por rechazo: b08 figura cortada; reencuadro
+2026-12-02T00:35:53-03:00 [productor] b08 reencuadrado (figura entera, bajo y 420); b09/b10 cámara más atrás; stills y máscara cada 3 cuadros de b08-b10 y b14 sin choques; render

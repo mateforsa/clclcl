@@ -97,7 +97,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [P2('COMO MÍNIMO', W('b08', 'como')), P1('= $300.000.000', W('b08', '300.000.000'))] },
 
   // 9. Y a cada uno le pesa: el sueldo promedio ahí ronda los 2.500.000.
-  { id: 'b09', set: 'room', cam: { from: [-0.6, 1.5, 4.6], to: [-0.2, 1.6, 4.0], look: [0, 1.1, 0], fov: 44, shift: -0.18 }, keywords: ['pesa:', 'sueldo', '2.500.000.'],
+  { id: 'b09', set: 'room', cam: { from: [-0.6, 1.6, 5.6], to: [-0.2, 1.7, 5.1], look: [0, 1.0, 0], fov: 44, shift: -0.1 }, keywords: ['pesa:', 'sueldo', '2.500.000.'],
     actors: [HALL,
       { type: 'ratio', pos: [0.45, 0, 0], p: { k: 0.6, bars: [{ x: 0, v: 2.5, grow: W('b09', 'sueldo'), dur: W('b09', '2.500.000.') - W('b09', 'sueldo') + 0.3 }] } },
       { type: 'fig', pos: [-0.55, 0, -0.35], rot: [0, 0.35, 0], s: 0.8, p: { shirt: '#d94f4f', fajo: true, seq: [[0, 'hold'], [W('b09', 'sueldo'), 'point']] } },
@@ -105,7 +105,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('SUELDO PROMEDIO: ~$2.500.000', W('b09', 'sueldo')), SMALL('SEGÚN LA EMPRESA', W('b09', 'sueldo'))] },
 
   // 10. Ese millón es el 40 por ciento de un sueldo.
-  { id: 'b10', set: 'room', cam: { from: [0.5, 1.4, 4.5], to: [0.1, 1.5, 3.9], look: [0, 1.05, 0], fov: 44, shift: -0.18 }, keywords: ['millón', '40', 'sueldo.'],
+  { id: 'b10', set: 'room', cam: { from: [0.5, 1.5, 5.4], to: [0.1, 1.6, 4.9], look: [0, 1.0, 0], fov: 44, shift: -0.1 }, keywords: ['millón', '40', 'sueldo.'],
     actors: [HALL,
       { type: 'ratio', pos: [0, 0, 0], p: { k: 0.6, bars: [{ x: -0.5, v: 1, grow: 0, dur: W('b10', 'millón') + 0.4 }, { x: 0.5, v: 2.5, hl: W('b10', '40') }] } },
     ],

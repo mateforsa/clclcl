@@ -4139,7 +4139,21 @@
    ],
    "nota": "devuelto por el revisor: b08 (27,5-30,8 s) figura que festeja cortada en borde derecho y cabeza fuera de cuadro",
    "caracteres_voz": 1105
+  },
+  "mercado-pago-banco": {
+   "titulo": "El Banco Central autorizó a Mercado Pago a ser banco",
+   "tema": "economia",
+   "fuentes": [],
+   "puntaje": 8.5,
+   "etapa": "idea",
+   "creado": "2026-12-02T00:35:39-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-02T00:35:39-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-01T20:09:19-03:00"
+ "actualizado": "2026-12-02T00:35:54-03:00"
 }
