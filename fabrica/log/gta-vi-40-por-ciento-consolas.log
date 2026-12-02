@@ -29,3 +29,4 @@
 2026-12-02T00:36:26-03:00 [fabrica] etapa -> esperando_ok_final (revisor: todo PASA; el dueño decide de oído GTA 6, Circana, PlayStation y Mat Piscatella (SIN RESOLVER))
 2026-12-02T00:50:34-03:00 [dueño] APROBADO (esperando_ok_final -> listo)
 2026-12-02T18:09:48-03:00 [publicador] FALLÓ la subida: s://raw.githubusercontent.com/mateforsa/clclcl/claude/video-3d-low-poly-nc2azi/instagram/subidas/gta-vi-40-por-ciento-consolas.mp4 (5.9 MB) | Contenedor de PRUEBA creado: 17952534516097099 | Error de Meta: An unexpected error has occurred. Please retry your request later. (código 2, tipo OAuthException)
+2026-12-02T18:13:39-03:00 [publicador] subido como REEL DE PRUEBA: https://www.instagram.com/reel/DgdfiLqMacd/
