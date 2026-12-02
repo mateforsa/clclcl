@@ -4863,7 +4863,7 @@
     "https://www.3djuegos.com/pc/noticias/fue-figuras-clave-gta-muchos-pelearian-publicar-su-juego-mundo-abierto-dan-houser-apuesta-aliado-conocido"
    ],
    "puntaje": 7.5,
-   "etapa": "revision",
+   "etapa": "render",
    "creado": "2026-12-02T19:37:55-03:00",
    "historial": [
     {
@@ -4919,11 +4919,16 @@
      "etapa": "revision",
      "cuando": "2026-12-02T20:15:22-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-02T20:17:19-03:00",
+     "nota": "devuelto por el revisor: pronunciación de Naughty Dog, GTA y Grand Theft Auto"
     }
    ],
-   "nota": "",
+   "nota": "devuelto por el revisor: pronunciación de Naughty Dog, GTA y Grand Theft Auto",
    "caracteres_voz": 1102
   }
  },
- "actualizado": "2026-12-02T20:15:22-03:00"
+ "actualizado": "2026-12-02T20:17:19-03:00"
 }
