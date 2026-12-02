@@ -22,10 +22,10 @@ const P1 = (id: string, text: string, o: any = {}) => ({ type: 'tag' as const, t
 const P2 = (id: string, text: string, o: any = {}) => ({ type: 'tag' as const, text, at: PRE(id), x: 46, y: 72.2, color: PANEL, size: fit(text, 40), ...o });
 const FU = (id: string, text: string) => ({ type: 'tag' as const, text, at: PRE(id), x: 46, y: 74.2, color: 'rgba(8,12,24,.78)', size: 20 });
 
-const WORLD = { type: 'world', p: {} };
+const WORLD = { type: 'world', p: { shadeY: 520 } };
 const SH = -0.035;
 
-export const BEATS: BeatSpec[] = [
+const RAW: BeatSpec[] = [
   // 1. Bianchi no hizo ni un cambio.  (gancho visible desde el cuadro 0)
   { id: 'b01', set: 'void', cam: { from: [0.30, 1.40, 4.90], to: [0.00, 1.30, 4.30], look: [0.00, 0.85, 0.00], fov: 44, shift: SH }, keywords: ['Bianchi', 'cambio.'],
     actors: [WORLD,
@@ -181,3 +181,26 @@ export const BEATS: BeatSpec[] = [
     ],
     overlays: [P1('b17', '¿La viste? Contalo en los comentarios')] },
 ];
+
+// Encuadre final (tercera vuelta del revisor): ninguna figura ni la pelota en la banda de placas (y 1240-1460) ni arriba de y 420.
+// Medido con la máscara magenta: por plano, el fov achica la escena alrededor del centro óptico y `shift` la sube en pantalla.
+const FIT: Record<string, { fov: number; shift: number }> = {
+  b01: { fov: 44.00, shift: -0.0715 },
+  b02: { fov: 44.00, shift: -0.1105 },
+  b03: { fov: 48.74, shift: -0.1680 },
+  b04: { fov: 44.00, shift: -0.1522 },
+  b05: { fov: 44.00, shift: -0.1939 },
+  b06: { fov: 53.31, shift: -0.1829 },
+  b07: { fov: 45.80, shift: -0.1782 },
+  b08: { fov: 48.16, shift: -0.1318 },
+  b09: { fov: 50.19, shift: -0.1680 },
+  b10: { fov: 46.98, shift: -0.0708 },
+  b11: { fov: 44.00, shift: -0.0767 },
+  b12: { fov: 44.00, shift: -0.1392 },
+  b13: { fov: 44.00, shift: -0.1314 },
+  b14: { fov: 44.00, shift: -0.1730 },
+  b15: { fov: 56.35, shift: -0.1822 },
+  b16: { fov: 44.00, shift: -0.0532 },
+  b17: { fov: 44.00, shift: -0.1261 },
+};
+export const BEATS: BeatSpec[] = RAW.map((b) => (FIT[b.id] ? { ...b, cam: { ...b.cam, ...FIT[b.id] } } : b));
