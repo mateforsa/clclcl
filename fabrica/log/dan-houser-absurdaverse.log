@@ -27,3 +27,11 @@
 2026-12-02T20:05:46-03:00 [revisor] DEVUELTO: pronunciación, Whisper no entiende Absurdaverse (~20 s, oído 'absurda verse'), Grand Theft Auto (~17 s, 38 %) y A Better Paradise (~53 s, 48 %); probar variantes y regenerar voz. Resto PASA (1080x1920 30fps h264/aac 69,6 s; -14,8 LUFS, TP -4,7 dBTP; sin silencios/negros/congelados). Lazlow Jones SIN RESOLVER queda para el dueño.
 2026-12-02T20:05:46-03:00 [fabrica] etapa -> render (devuelto por el revisor: pronunciación de Absurdaverse, Grand Theft Auto y A Better Paradise)
 2026-12-02T20:06:04-03:00 [productor] vuelvo por rechazo: pruebo Absurdaverse, Grand Theft Auto, A Better Paradise (2 rondas)
+2026-12-02T20:07:54-03:00 [productor] 2 rondas: Ábsurdavérs, Grand Theft Óto y A Better Páradais transcriben exacto en las dos; regenero voz (toma 2)
+2026-12-02T20:08:54-03:00 [oido] oído: 95 % de coincidencia; dudosos: Absurdaverse, Naughty Dog, A Better Paradise (seguridad 45 %), Grand Theft Auto (seguridad 58 %), Lazlow Jones (seguridad 45 %); diferencias: houser→hauser; absurdaverse→absurd avers; joke houser→choke hauser; lazlow→laslo; bret→brett; naughty dog→notedog; houser→hauser; houser→hauser
+2026-12-02T20:09:09-03:00 [productor] voz toma 2: 71,6 s -> atempo 1,03 (3 %) = 69,55 s; oído 95 %: Grand Theft Auto sube a 58 %, Absurdaverse y A Better Paradise siguen dudosos
+2026-12-02T20:10:46-03:00 [productor] máscara magenta 2087 frames: 0 en banda de placas, 0 sobre y 420, 0 vacíos; re-render
+2026-12-02T20:15:22-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Absurdaverse (Whisper oye 'absurd avers')
+2026-12-02T20:15:22-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: A Better Paradise (seguridad 45 %)
+2026-12-02T20:15:22-03:00 [productor] render listo: out/dan-houser-absurdaverse/dan-houser-absurdaverse.mp4, 69,6 s
+2026-12-02T20:15:22-03:00 [fabrica] etapa -> revision

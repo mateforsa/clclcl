@@ -4863,7 +4863,7 @@
     "https://www.3djuegos.com/pc/noticias/fue-figuras-clave-gta-muchos-pelearian-publicar-su-juego-mundo-abierto-dan-houser-apuesta-aliado-conocido"
    ],
    "puntaje": 7.5,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-02T19:37:55-03:00",
    "historial": [
     {
@@ -4914,11 +4914,16 @@
      "etapa": "render",
      "cuando": "2026-12-02T20:05:46-03:00",
      "nota": "devuelto por el revisor: pronunciación de Absurdaverse, Grand Theft Auto y A Better Paradise"
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-02T20:15:22-03:00",
+     "nota": ""
     }
    ],
-   "nota": "devuelto por el revisor: pronunciación de Absurdaverse, Grand Theft Auto y A Better Paradise",
+   "nota": "",
    "caracteres_voz": 1102
   }
  },
- "actualizado": "2026-12-02T20:06:04-03:00"
+ "actualizado": "2026-12-02T20:15:22-03:00"
 }
