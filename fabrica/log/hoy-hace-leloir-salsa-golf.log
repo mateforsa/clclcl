@@ -25,3 +25,6 @@
 2026-12-02T06:48:24-03:00 [fabrica] etapa -> render
 2026-12-02T06:58:28-03:00 [productor] render listo: out/hoy-hace-leloir-salsa-golf/hoy-hace-leloir-salsa-golf.mp4, 69 s (voz acelerada 4% con atempo; máscara magenta final OK, figuras desde y≥508 px)
 2026-12-02T06:58:28-03:00 [fabrica] etapa -> revision
+2026-12-02T06:59:23-03:00 [oido] oído: 96 % de coincidencia; dudosos: Leloir; diferencias: leloir→le luar; auto chiquito→autochiquito; us→; →dolares; 12→de diciembre de; golf→golfa
+2026-12-02T07:00:36-03:00 [revisor] DEVUELTO: (1) pronunciación: 'Leloir' se oye 'le luar' (sin PRONUNCIACIÓN SIN RESOLVER en el log) -> probar variantes y regenerar voz; (2) portada dice 'HOY HACE 39 AÑOS' (fecha relativa) -> cambiar a '39 AÑOS SIN LELOIR' o '2/12/1987'; (3) b10 cámara casi fuera de cuadro (a verificar al re-render)
+2026-12-02T07:00:36-03:00 [fabrica] etapa -> render (devuelto por el revisor: Leloir mal pronunciado; portada con fecha relativa; b10 encuadre)
