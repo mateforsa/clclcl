@@ -19,3 +19,5 @@
 2026-12-02T14:01:30-03:00 [productor] stills OK; máscara magenta cada 3 frames: 0 de 691 cuadros fallan
 2026-12-02T14:01:33-03:00 [fabrica] etapa -> render
 2026-12-02T14:01:34-03:00 [productor] render en cola
+2026-12-02T14:07:09-03:00 [productor] render listo: out/buffett-murio-96/buffett-murio-96.mp4, 69 s; portada instagram/portadas/buffett-murio-96.jpg; máscara 0/691 cuadros fallan
+2026-12-02T14:07:10-03:00 [fabrica] etapa -> revision

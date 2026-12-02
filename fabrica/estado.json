@@ -4699,7 +4699,7 @@
     "https://www.ambito.com/negocios/la-millonaria-herencia-warren-buffett-quienes-administraran-su-fortuna-y-como-sera-el-futuro-berkshire-hathaway-n6351607"
    ],
    "puntaje": 8.5,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-02T13:37:40-03:00",
    "historial": [
     {
@@ -4729,6 +4729,11 @@
     {
      "etapa": "render",
      "cuando": "2026-12-02T14:01:33-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-02T14:07:10-03:00",
      "nota": ""
     }
    ],
@@ -4780,5 +4785,5 @@
    "caracteres_voz": 1046
   }
  },
- "actualizado": "2026-12-02T14:05:54-03:00"
+ "actualizado": "2026-12-02T14:07:10-03:00"
 }
