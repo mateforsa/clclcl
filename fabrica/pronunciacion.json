@@ -1775,5 +1775,223 @@
    "tóp tén",
    "top 10"
   ]
+ },
+ "Fastback": {
+  "dicho": "Fastback",
+  "estado": "probada",
+  "puntaje": 0.94,
+  "variantes": [
+   "Fástbac",
+   "Fásbac",
+   "Fast bak",
+   "Fástback",
+   "Fastback"
+  ]
+ },
+ "Latin NCAP": {
+  "dicho": "Látin, ene cap",
+  "estado": "probada",
+  "puntaje": 0.63,
+  "variantes": [
+   "Látin Ene Cap",
+   "Látin, ene cap",
+   "Látin Én Cap",
+   "Látin En-Cáp",
+   "Latin En Cap"
+  ]
+ },
+ "SUV": {
+  "dicho": "ese u ve",
+  "estado": "probada",
+  "puntaje": 0.95,
+  "variantes": [
+   "suv",
+   "ese u ve",
+   "es iu vi",
+   "SUV"
+  ]
+ },
+ "Chery Tiggo 2": {
+  "dicho": "Chéri Tíggo dos",
+  "estado": "probada",
+  "puntaje": 0.63,
+  "variantes": [
+   "Chéri Tíggo dos",
+   "Cherry Tiggo dos",
+   "Chéry, Tígo dos",
+   "Cherry Tíggo 2"
+  ]
+ },
+ "Grand Theft Auto": {
+  "dicho": "Grand Theft Auto",
+  "estado": "probada",
+  "puntaje": 0.67,
+  "variantes": [
+   "Gran Zeft Óto",
+   "Grand Theft Auto",
+   "Gránd Zéft Ótou",
+   "Gran Theft Óto"
+  ]
+ },
+ "Netflix Is a Joke": {
+  "dicho": "Netflix Is a Joke",
+  "estado": "probada",
+  "puntaje": 0.84,
+  "variantes": [
+   "Nétflix Is a Yóuk",
+   "Netflix Is a Joke",
+   "Nétflix is a Chóuk",
+   "Nétflix Is a Llóuk"
+  ]
+ },
+ "Dan Houser": {
+  "dicho": "Dan Háuser",
+  "estado": "probada",
+  "puntaje": 0.8,
+  "variantes": [
+   "Dan Jáuser",
+   "Dan Háuser",
+   "Dan Houser",
+   "Dan Jáusser",
+   "Dan Áuser"
+  ]
+ },
+ "Absurdaverse": {
+  "dicho": "Ábsurda-vers",
+  "estado": "probada",
+  "puntaje": 0.85,
+  "variantes": [
+   "Ábsurdavers",
+   "Absurdaverse",
+   "Ábsurda-vers",
+   "Absúrdavers",
+   "Ábserdavérs"
+  ]
+ },
+ "Absurd Ventures": {
+  "dicho": "Absurd Ventures",
+  "estado": "probada",
+  "puntaje": 0.76,
+  "variantes": [
+   "Ábsurd Vénchurs",
+   "Absurd Ventures",
+   "Ábsurd Véntchers",
+   "Ábserd Vénchers",
+   "Absurd Vénchurs"
+  ]
+ },
+ "Bret Robbins": {
+  "dicho": "Bret Robbins",
+  "estado": "probada",
+  "puntaje": 0.68,
+  "variantes": [
+   "Bret Róbins",
+   "Bret Robbins",
+   "Bret Róbbins",
+   "Brét Rábins"
+  ]
+ },
+ "Dead Space": {
+  "dicho": "Ded Spéis",
+  "estado": "probada",
+  "puntaje": 0.9,
+  "variantes": [
+   "Ded Spéis",
+   "Dead Space",
+   "Ded Espéis",
+   "Déd Spéis"
+  ]
+ },
+ "Call of Duty": {
+  "dicho": "Call of Duty",
+  "estado": "probada",
+  "puntaje": 0.91,
+  "variantes": [
+   "Col of Diúti",
+   "Call of Duty",
+   "Cól of Dúti",
+   "Cal of Diúti"
+  ]
+ },
+ "Lazlow Jones": {
+  "dicho": "Lázlo Jóuns",
+  "estado": "probada",
+  "puntaje": 0.57,
+  "variantes": [
+   "Lazlow Jones",
+   "Lázlou Yóns",
+   "Lázlo Jóuns",
+   "Lás-lou Yóuns",
+   "Lazlo Jones"
+  ]
+ },
+ "Michael Unsworth": {
+  "dicho": "Máicol Ánsworth",
+  "estado": "probada",
+  "puntaje": 0.59,
+  "variantes": [
+   "Máicol Ánsuorth",
+   "Michael Unsworth",
+   "Máicol Ánsworth",
+   "Máikel Ánsuerz",
+   "Máicol Ánsuort"
+  ]
+ },
+ "GTA": {
+  "dicho": "GTA",
+  "estado": "probada",
+  "puntaje": 0.93,
+  "variantes": [
+   "ge te a",
+   "GTA",
+   "ge, te, a",
+   "yi ti ei"
+  ]
+ },
+ "Naughty Dog": {
+  "dicho": "Naughty Dog",
+  "estado": "probada",
+  "puntaje": 0.78,
+  "variantes": [
+   "Nóti Dog",
+   "Naughty Dog",
+   "Nóri Dog",
+   "Nóti Dóg"
+  ]
+ },
+ "A Better Paradise": {
+  "dicho": "A Bérer Páradais",
+  "estado": "probada",
+  "puntaje": 0.38,
+  "variantes": [
+   "A Béter Páradais",
+   "A Better Paradise",
+   "A Bérer Páradais",
+   "Ei Béter Páradais"
+  ]
+ },
+ "Smilegate": {
+  "dicho": "Smáil-guéit",
+  "estado": "probada",
+  "puntaje": 0.83,
+  "variantes": [
+   "Smáilgueit",
+   "Smilegate",
+   "Esmáilgueit",
+   "Smáil-guéit",
+   "Smáilgeit"
+  ]
+ },
+ "Rocksteady": {
+  "dicho": "Rók-stédi",
+  "estado": "probada",
+  "puntaje": 0.88,
+  "variantes": [
+   "Róksteady",
+   "Rocksteady",
+   "Róksted",
+   "Rók-stédi",
+   "Rocstédi"
+  ]
  }
 }

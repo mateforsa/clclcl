@@ -1,0 +1,3 @@
+{ "beat": "b16", "frac": 0.9,
+  "overlay": { "kicker": "VIDEOJUEGOS",
+    "lines": [ { "t": "EL COFUNDADOR", "size": 118 }, { "t": "DE ROCKSTAR", "size": 128 }, { "t": "ARMA EQUIPO", "c": "yellow", "size": 130 }, { "t": "DAN HOUSER · ABSURD VENTURES", "size": 56, "c": "cyan" } ] } }
