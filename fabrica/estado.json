@@ -4352,9 +4352,14 @@
      "etapa": "guion",
      "cuando": "2026-12-02T02:42:57-03:00",
      "nota": "devuelto por el verificador: P13 BsAs/81 sin atribuir a La Nación; P1 y P14 presentan la leyenda como hecho; P11 sin atribuir; P10 'foto del premio' no es lo que dice Infobae; descripción IG sin 'leyenda'"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T02:43:27-03:00",
+     "nota": ""
     }
    ],
-   "nota": "devuelto por el verificador: P13 BsAs/81 sin atribuir a La Nación; P1 y P14 presentan la leyenda como hecho; P11 sin atribuir; P10 'foto del premio' no es lo que dice Infobae; descripción IG sin 'leyenda'"
+   "nota": ""
   },
   "patentamientos-noviembre-2026": {
    "titulo": "Cinco marcas perdieron casi 100.000 autos en 2026",
@@ -4380,10 +4385,15 @@
      "etapa": "guion",
      "cuando": "2026-12-02T02:43:08-03:00",
      "nota": "devuelto por el verificador: falta atribucion y marca de cuenta propia: (1) plano 11 BYD sin 'segun Ambito' -> 'Según Ámbito, BYD pasó de 437 a 14.880.'; (2) plano 8 Volkswagen sin atribucion propia -> 'Según Ámbito, la que más perdió fue Volkswagen: 27.466 menos.'; (3) placa 9 -> 'Renault -21.265 (cuenta propia) · Toyota -19.832 · Peugeot -15.629 · Fiat -13.129'; (4) placa 10 -> 'Caída total: -67.485 (cuenta propia) · 5 marcas: -97.321 (Ámbito)'; (5) plano 13/placa 13 presenta como vigentes creditos que Beato dice 'pronto a lanzar' -> 'Y dice que bancos públicos están por lanzar créditos para comprar cero kilómetro hechos en el país.' / placa 'Bancos públicos, por lanzar créditos para 0 km nacionales (según ACARA)'"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T02:43:34-03:00",
+     "nota": ""
     }
    ],
-   "nota": "devuelto por el verificador: falta atribucion y marca de cuenta propia: (1) plano 11 BYD sin 'segun Ambito' -> 'Según Ámbito, BYD pasó de 437 a 14.880.'; (2) plano 8 Volkswagen sin atribucion propia -> 'Según Ámbito, la que más perdió fue Volkswagen: 27.466 menos.'; (3) placa 9 -> 'Renault -21.265 (cuenta propia) · Toyota -19.832 · Peugeot -15.629 · Fiat -13.129'; (4) placa 10 -> 'Caída total: -67.485 (cuenta propia) · 5 marcas: -97.321 (Ámbito)'; (5) plano 13/placa 13 presenta como vigentes creditos que Beato dice 'pronto a lanzar' -> 'Y dice que bancos públicos están por lanzar créditos para comprar cero kilómetro hechos en el país.' / placa 'Bancos públicos, por lanzar créditos para 0 km nacionales (según ACARA)'"
+   "nota": ""
   }
  },
- "actualizado": "2026-12-02T02:43:08-03:00"
+ "actualizado": "2026-12-02T02:43:34-03:00"
 }

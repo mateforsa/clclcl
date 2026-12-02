@@ -1,6 +1,6 @@
 # Noviembre subió, el año no: patentamientos de 0 km en la Argentina, noviembre de 2026
 
-Video vertical, 186 palabras dichas (unos 60 s), 14 planos. Video suelto, sin parte N.
+Video vertical, 189 palabras dichas (unos 60 s), 14 planos. Video suelto, sin parte N.
 Inicio: ironía / contraste mes contra año en 6 palabras ("Noviembre subió. El año, no."). No es Sos X.
 Cierre: pregunta de dos opciones para comentar (¿cambiaste el auto o lo postergaste?). Sin Seguime, sin promesa.
 Tono neutral: sin adjetivos sobre el gobierno ni pronósticos propios. Marcas en texto plano, sin logos.
@@ -17,9 +17,9 @@ Tono neutral: sin adjetivos sobre el gobierno ni pronósticos propios. Marcas en
 8. La que más perdió fue Volkswagen: 27.466 menos.
 9. Detrás vienen Renault, Toyota, Peugeot y Fiat.
 10. Esa pérdida es más grande que la caída total, porque otras marcas crecieron.
-11. BYD pasó de 437 a 14.880.
+11. Según Ámbito, BYD pasó de 437 a 14.880.
 12. ACARA, la cámara de las concesionarias, dice que el mercado no alcanzó las proyecciones del año.
-13. Y menciona líneas de crédito de bancos públicos para comprar cero kilómetro hechos en el país.
+13. Y dice que bancos públicos están por lanzar créditos para comprar cero kilómetro hechos en el país.
 14. ¿Vos cambiaste el auto este año o lo postergaste? Contalo en los comentarios.
 
 PRONUNCIACIÓN A CONFIRMAR (no están en el glosario; generar variantes numeradas):
@@ -58,11 +58,11 @@ Límites: Ámbito está detrás de muro de suscripción; los datos se tomaron de
 6. Ene-nov 2026: 520.725 · -11,5% vs. 2025
 7. 5 marcas: -97.321 ventas · fuente: Ámbito
 8. Volkswagen: -27.466
-9. Renault -21.265 · Toyota -19.832 · Peugeot -15.629 · Fiat -13.129
-10. Caída total: -67.485 · 5 marcas: -97.321
+9. Renault -21.265 (cuenta propia) · Toyota -19.832 · Peugeot -15.629 · Fiat -13.129
+10. Caída total: -67.485 (cuenta propia) · 5 marcas: -97.321 (Ámbito)
 11. BYD: 437 → 14.880 (ene-nov)
 12. ACARA: mercado por debajo de lo proyectado
-13. Créditos de bancos públicos para 0 km nacionales (según ACARA)
+13. Bancos públicos, por lanzar créditos para 0 km nacionales (según ACARA)
 14. ¿Lo cambiaste o lo postergaste?
 
 ## Títulos
