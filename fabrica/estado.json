@@ -4286,9 +4286,14 @@
      "etapa": "guion",
      "cuando": "2026-12-02T01:40:41-03:00",
      "nota": "devuelto por el verificador: (1) Datos solo en History sin atribuir: planos 5 (Nobel 1938), 6 (Suecia, Laura judia), 7 (Mussolini), 8 (Nueva York, uranio), 9-10 (idea de reaccion en cadena, miedo a bomba alemana), 12-13 (Proyecto Manhattan), 14 (colegas mirando), 15 (mensaje en clave): solo el 11 dice Segun History. (2) Plano 6: History no dice que Laura viajo a Suecia con el, solo que ambos no volvieron. (3) Descripcion IG: 'El primer reactor nuclear' no esta en History (dice atomic pile / first nuclear chain reaction); solo Wikipedia, que dice 'primer reactor nuclear artificial', y la descripcion cita solo HISTORY.com. Gancho 'Un reactor nuclear bajo una tribuna' OK."
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T01:41:18-03:00",
+     "nota": ""
     }
    ],
-   "nota": "devuelto por el verificador: (1) Datos solo en History sin atribuir: planos 5 (Nobel 1938), 6 (Suecia, Laura judia), 7 (Mussolini), 8 (Nueva York, uranio), 9-10 (idea de reaccion en cadena, miedo a bomba alemana), 12-13 (Proyecto Manhattan), 14 (colegas mirando), 15 (mensaje en clave): solo el 11 dice Segun History. (2) Plano 6: History no dice que Laura viajo a Suecia con el, solo que ambos no volvieron. (3) Descripcion IG: 'El primer reactor nuclear' no esta en History (dice atomic pile / first nuclear chain reaction); solo Wikipedia, que dice 'primer reactor nuclear artificial', y la descripcion cita solo HISTORY.com. Gancho 'Un reactor nuclear bajo una tribuna' OK."
+   "nota": ""
   },
   "torre-secado-leche-polvo": {
    "titulo": "Cómo la leche se vuelve polvo",
@@ -4314,5 +4319,5 @@
    "nota": "no se pudieron leer las fuentes (403 del proxy en tetrapak.com y gea.com)"
   }
  },
- "actualizado": "2026-12-02T01:40:41-03:00"
+ "actualizado": "2026-12-02T01:41:18-03:00"
 }
