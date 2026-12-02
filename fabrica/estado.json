@@ -4595,7 +4595,7 @@
     "https://www.infobae.com/deportes/2026/12/02/carlos-bianchi-reaparecio-y-dio-detalles-de-un-importante-hito-en-su-carrera-en-japon/"
    ],
    "puntaje": 7.5,
-   "etapa": "voz",
+   "etapa": "revision",
    "creado": "2026-12-02T07:37:50-03:00",
    "historial": [
     {
@@ -4636,11 +4636,21 @@
      "etapa": "voz",
      "cuando": "2026-12-02T07:40:44-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-02T12:08:56-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-02T12:15:25-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 1087
   }
  },
- "actualizado": "2026-12-02T12:00:29-03:00"
+ "actualizado": "2026-12-02T12:15:25-03:00"
 }

@@ -20,3 +20,7 @@
 2026-12-02T07:43:50-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Costacurta (Whisper oye 'costa curta' en las 4 variantes; suena bien). Milan y Cruyff OK
 2026-12-02T07:47:27-03:00 [productor] beats.ts, props.tsx y entry.ts escritos; stills
 2026-12-02T11:35:26-03:00 [productor] events + mezcla listas; QC con máscara magenta cada 3 cuadros en curso
+2026-12-02T12:08:56-03:00 [productor] QC máscara magenta cada 3 cuadros OK (figuras y pelota bajo y=420, dentro del cuadro, franja 290-390 oscura); render
+2026-12-02T12:08:56-03:00 [fabrica] etapa -> render
+2026-12-02T12:15:25-03:00 [productor] render listo: out/bianchi-velez-milan-tokio/bianchi-velez-milan-tokio.mp4, 68 s (portada en instagram/portadas/bianchi-velez-milan-tokio.jpg)
+2026-12-02T12:15:25-03:00 [fabrica] etapa -> revision
