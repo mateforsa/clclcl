@@ -35,3 +35,6 @@
 2026-12-02T07:18:43-03:00 [fabrica] etapa -> revision
 2026-12-02T07:19:32-03:00 [revisor] DEVUELTO: b07 (21-27 s) la placa de la cita '«PUDE SER MILLONARIO POR UN INVENTO / MUY SENCILLO, PERO NO LO PATENTÉ»' y su 'SEGÚN INFOBAE' salen a ~12 px de alto, ilegibles en el celular; agrandarlas al tamaño de las otras placas. Resto OK: formato, -14,6 LUFS, -4,3 dBTP, portada '39 AÑOS SIN LELOIR', b10 con la cámara entera, Leloir SIN RESOLVER (observación).
 2026-12-02T07:19:32-03:00 [fabrica] etapa -> render (devuelto por el revisor: placa de la cita en b07 (21-27 s) ilegible por tamaño)
+2026-12-02T07:21:53-03:00 [productor] b07: cita en 3 placas de 34 px + 'SEGÚN INFOBAE' 30 px; resto de placas ≥20 px (Math.max(20, ...)); máscara b07 OK. Render
+2026-12-02T07:27:15-03:00 [productor] render listo: out/hoy-hace-leloir-salsa-golf/hoy-hace-leloir-salsa-golf.mp4, 69 s
+2026-12-02T07:27:15-03:00 [fabrica] etapa -> revision

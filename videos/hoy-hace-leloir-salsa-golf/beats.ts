@@ -102,7 +102,7 @@ export const BEATS: BeatSpec[] = [
       { type: 'coins2', pos: [0.18, BH, BZ], enter: N, p: { n: 4, h: 8, at: W('b07', 'millonario'), dur: 1.2, gone: W('b07', 'patenté.') } },
       { type: 'bowl', pos: [-0.1, BH, BZ + 0.04], enter: N, p: { r: 0.045, c: GOLF } },
     ],
-    overlays: [P1('«PUDE SER MILLONARIO POR UN INVENTO', W('b07', 'pude'), { size: 26 }), P2('MUY SENCILLO, PERO NO LO PATENTÉ»', W('b07', 'muy'), { size: 26 }), SMALL('SEGÚN INFOBAE', 73.6, W('b07', 'pude'))] },
+    overlays: [P1('SEGÚN INFOBAE', W('b07', 'Según'), { y: 58.4, size: 30 }), P1('«PUDE SER MILLONARIO', W('b07', 'pude'), { y: 62.5, size: 34 }), P1('POR UN INVENTO MUY SENCILLO,', W('b07', 'por'), { y: 66.6, size: 34 }), P1('PERO NO LO PATENTÉ»', W('b07', 'pero'), { y: 70.7, size: 34 })] },
 
   // 8. En 1970 ganó el Nobel de Química.
   { id: 'b08', set: 'room', cam: { from: [-0.15, 0.55, 0.95], to: [0.0, 0.5, 0.78], look: [0, 0.32, BZ], fov: 44, shift: 0.0 }, keywords: ['1970', 'Nobel', 'Química.'],
