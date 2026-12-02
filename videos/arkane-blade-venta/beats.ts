@@ -55,9 +55,9 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('TOM WARREN · THE VERGE', W('b03', 'Tom Warren,'))] },
 
   // 4. Lo que está en juego es Marvel's Blade, el juego del cazador de vampiros.
-  { id: 'b04', set: 'room', cam: { from: [-0.4, 1.3, 4.6], to: [0.1, 1.25, 4.0], look: [0, 1.0, 0], fov: 44, shift: SH }, keywords: ["Marvel's Blade,", 'cazador', 'vampiros.'],
+  { id: 'b04', set: 'room', cam: { from: [-0.4, 1.5, 6.6], to: [0.1, 1.45, 6.0], look: [0, 1.25, 0], fov: 44, shift: SH }, keywords: ["Marvel's Blade,", 'cazador', 'vampiros.'],
     actors: [WORLD,
-      { type: 'hunter', pos: [0, 0, 0], s: 0.95, rot: [0, -0.25, 0] },
+      { type: 'hunter', pos: [0, 0, 0], s: 0.8, rot: [0, -0.25, 0] },
       { type: 'ring', pos: [0, 0.02, 0], at: W('b04', "Marvel's Blade,"), enter: G, p: { r: 0.6, color: '#e23a4a' } },
     ],
     overlays: [P1("MARVEL'S BLADE", W('b04', "Marvel's Blade,"))] },

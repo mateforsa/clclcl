@@ -24,3 +24,9 @@
 2026-12-02T11:42:49-03:00 [oido] oído: 99 % de coincidencia; dudosos: Infobae, Arkane Lyon (seguridad 52 %), Blade (seguridad 52 %); diferencias: infobae→infobike; 3djuegos→3d juegos
 2026-12-02T11:42:53-03:00 [revisor] DEVUELTO: subtítulo de 2 líneas tapa la cabeza del cazador 12,0-14,0 s (caja 'vampiros.' hasta y~465, cabeza desde y~430); pronunciación: Infobae se oye 'Infobike' (~14 s) y Blade 52 % (Arkane Lyon queda SIN RESOLVER, no cuenta)
 2026-12-02T11:42:53-03:00 [fabrica] etapa -> render (devuelto por el revisor: subtítulo de 2 líneas tapa la cabeza del cazador 12,0-14,0 s (caja 'vampiros.' hasta y~465, cabeza desde y~430); pronunciación: Infobae se oye 'Infobike' (~14 s) y Blade 52 % (Arkane Lyon queda SIN RESOLVER, no cuenta))
+2026-12-02T11:46:05-03:00 [productor] vuelta 2: Infobae 2 rondas (mejor 'Infobaye' se oye 'Infobache'), Blade 2 rondas (Blade 89/57 % vs Bleyd 77/52 %, mejora chica): no regenero
+2026-12-02T11:46:05-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Infobae
+2026-12-02T11:46:05-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Blade
+2026-12-02T11:47:42-03:00 [productor] b04: cámara atrás y cazador s 0,8 (cabeza ~y 760); primer frame de los 16 planos revisado; re-render
+2026-12-02T11:58:14-03:00 [productor] render listo: out/arkane-blade-venta/arkane-blade-venta.mp4, 70 s (69,77 s). b04: cabeza del cazador en y~750 a 12,8 s, libre del subtítulo de dos líneas. Voz sin regenerar.
+2026-12-02T11:58:14-03:00 [fabrica] etapa -> revision

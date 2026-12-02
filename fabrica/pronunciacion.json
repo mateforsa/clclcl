@@ -1354,14 +1354,14 @@
   ]
  },
  "Infobae": {
-  "dicho": "Infobae,",
+  "dicho": "Infobaye",
   "estado": "probada",
-  "puntaje": 0.61,
+  "puntaje": 0.82,
   "variantes": [
-   "Infobae,",
-   "Ínfobae,",
-   "Infobáe,",
-   "Info bae,"
+   "Infobae",
+   "Infobáe",
+   "Ínfo-bae",
+   "Infobaye"
   ]
  },
  "De la Serna": {
@@ -1588,15 +1588,15 @@
   ]
  },
  "Blade": {
-  "dicho": "Bleyd",
+  "dicho": "Blade",
   "estado": "probada",
-  "puntaje": 0.77,
+  "puntaje": 0.57,
   "variantes": [
-   "Bleid",
-   "Bléid",
    "Bleyd",
-   "Bléyd",
-   "Bleid,"
+   "Bleid",
+   "Blade",
+   "Bléid",
+   "Blaid"
   ]
  },
  "3DJuegos": {
