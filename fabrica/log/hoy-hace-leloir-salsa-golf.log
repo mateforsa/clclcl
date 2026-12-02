@@ -6,3 +6,5 @@
 2026-12-02T02:42:57-03:00 [fabrica] etapa -> guion (devuelto por el verificador: P13 BsAs/81 sin atribuir a La Nación; P1 y P14 presentan la leyenda como hecho; P11 sin atribuir; P10 'foto del premio' no es lo que dice Infobae; descripción IG sin 'leyenda')
 2026-12-02T02:43:27-03:00 [guionista] guion corregido por verificador: 199 palabras, apertura tipo contradicción atribuida (8 palabras), cierre tipo elegir entre dos
 2026-12-02T02:43:27-03:00 [fabrica] etapa -> guion
+2026-12-02T02:43:46-03:00 [verificador] DEVUELTO (2da): voz y descripción OK; falla placa 9 'azúcares → energía' (SIN FUENTE: las fuentes dicen metabolismo de hidratos/lactosa, no energía) y títulos que dan la leyenda como hecho ('Inventó la salsa golf y no la patentó', 'El Nobel argentino que no patentó la salsa golf')
+2026-12-02T02:43:46-03:00 [fabrica] etapa -> guion (devuelto por el verificador: placa 9 'energía' sin fuente; títulos afirman la leyenda como hecho)

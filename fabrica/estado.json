@@ -4357,9 +4357,14 @@
      "etapa": "guion",
      "cuando": "2026-12-02T02:43:27-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T02:43:46-03:00",
+     "nota": "devuelto por el verificador: placa 9 'energía' sin fuente; títulos afirman la leyenda como hecho"
     }
    ],
-   "nota": ""
+   "nota": "devuelto por el verificador: placa 9 'energía' sin fuente; títulos afirman la leyenda como hecho"
   },
   "patentamientos-noviembre-2026": {
    "titulo": "Cinco marcas perdieron casi 100.000 autos en 2026",
@@ -4369,7 +4374,7 @@
     "https://www.perfil.com/economia/los-patentamientos-crecieron-en-noviembre-pero-acumulan-una-caida-del-115-en-el-ano-aoqdH2E6rZAZ"
    ],
    "puntaje": 8.0,
-   "etapa": "guion",
+   "etapa": "verificado",
    "creado": "2026-12-02T02:41:27-03:00",
    "historial": [
     {
@@ -4390,10 +4395,15 @@
      "etapa": "guion",
      "cuando": "2026-12-02T02:43:34-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "verificado",
+     "cuando": "2026-12-02T02:43:51-03:00",
+     "nota": ""
     }
    ],
    "nota": ""
   }
  },
- "actualizado": "2026-12-02T02:43:34-03:00"
+ "actualizado": "2026-12-02T02:43:51-03:00"
 }
