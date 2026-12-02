@@ -23,3 +23,5 @@
 2026-12-01T19:40:01-03:00 [productor] portada lista; QC máscara magenta cada 3 cuadros: 0 cruces con placas
 2026-12-02T00:43:11-03:00 [productor] QC: máscara magenta 0 cruces (placas borde inf. <=1440 px tras subir fuentes), franja 290-390 lum máx 25, separación mínima subtítulos 24 px, keywords exactas OK; qc*.ts fuera del bundle
 2026-12-02T00:43:11-03:00 [fabrica] etapa -> render
+2026-12-02T00:50:24-03:00 [productor] render listo: out/hoy-hace-corralito-25/hoy-hace-corralito-25.mp4, 69 s
+2026-12-02T00:50:24-03:00 [fabrica] etapa -> revision

@@ -3966,7 +3966,7 @@
     "https://www.perfil.com/economia/el-corralito-cumplio-hoy-25-anos-ay5qE4e7gbtX"
    ],
    "puntaje": 7.8,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-01T19:03:11-03:00",
    "historial": [
     {
@@ -4012,6 +4012,11 @@
      "etapa": "render",
      "cuando": "2026-12-02T00:43:11-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-02T00:50:24-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
@@ -4025,7 +4030,7 @@
     "The Loadout gta-6-took-over-40-percent"
    ],
    "puntaje": 7.8,
-   "etapa": "esperando_ok_final",
+   "etapa": "listo",
    "creado": "2026-12-01T19:04:52-03:00",
    "historial": [
     {
@@ -4081,9 +4086,14 @@
      "etapa": "esperando_ok_final",
      "cuando": "2026-12-02T00:36:26-03:00",
      "nota": "revisor: todo PASA; el dueño decide de oído GTA 6, Circana, PlayStation y Mat Piscatella (SIN RESOLVER)"
+    },
+    {
+     "etapa": "listo",
+     "cuando": "2026-12-02T00:50:34-03:00",
+     "nota": "aprobado por el dueño desde esperando_ok_final"
     }
    ],
-   "nota": "revisor: todo PASA; el dueño decide de oído GTA 6, Circana, PlayStation y Mat Piscatella (SIN RESOLVER)",
+   "nota": "",
    "caracteres_voz": 997
   },
   "blangino-millon-empleados": {
@@ -4197,5 +4207,5 @@
    "caracteres_voz": 1125
   }
  },
- "actualizado": "2026-12-02T00:50:10-03:00"
+ "actualizado": "2026-12-02T00:50:34-03:00"
 }
