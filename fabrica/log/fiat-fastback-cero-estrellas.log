@@ -21,3 +21,4 @@
 2026-12-02T20:36:58-03:00 [oido] oído: 96 % de coincidencia; dudosos: Chery Tiggo 2; diferencias: ncap→n cup; por ciento→; auto probado→autoprobado; airbags→airbag; diez→10; chery tiggo→cheritigo
 2026-12-02T20:37:42-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 69,03 s (=timing); -14,2 LUFS, pico -4,3 dBTP, sin silencios/negros/congelados; subtítulos y 290-390 con huecos >=25 px en las 40 uniones dobles; placas hasta y~1430; 5 etiquetas; portada 1080x1920. Obs: Latin NCAP ('Latin N Cup') y Chery Tiggo 2 ('Cheritigo') SIN RESOLVER, decide el dueño de oído.
 2026-12-02T20:37:42-03:00 [fabrica] etapa -> esperando_ok_final
+2026-12-02T20:38:21-03:00 [revisor] Complemento: portada se lee en miniatura (180x320); primer frame de los 19 planos sin roturas; sin logos (auto genérico); subtítulos coinciden con parrafos.json. Obs: b02 ruedas quietas (marca horizontal fija 2-4 s), poco notorio; b04 auto chico a ~20 px del borde derecho, entero.
