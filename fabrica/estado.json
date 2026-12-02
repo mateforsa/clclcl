@@ -4020,7 +4020,7 @@
     "The Loadout gta-6-took-over-40-percent"
    ],
    "puntaje": 7.8,
-   "etapa": "revision",
+   "etapa": "esperando_ok_final",
    "creado": "2026-12-01T19:04:52-03:00",
    "historial": [
     {
@@ -4071,9 +4071,14 @@
      "etapa": "revision",
      "cuando": "2026-12-01T20:09:19-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-12-02T00:36:26-03:00",
+     "nota": "revisor: todo PASA; el dueño decide de oído GTA 6, Circana, PlayStation y Mat Piscatella (SIN RESOLVER)"
     }
    ],
-   "nota": "",
+   "nota": "revisor: todo PASA; el dueño decide de oído GTA 6, Circana, PlayStation y Mat Piscatella (SIN RESOLVER)",
    "caracteres_voz": 997
   },
   "blangino-millon-empleados": {
@@ -4155,5 +4160,5 @@
    ]
   }
  },
- "actualizado": "2026-12-02T00:35:54-03:00"
+ "actualizado": "2026-12-02T00:36:26-03:00"
 }
