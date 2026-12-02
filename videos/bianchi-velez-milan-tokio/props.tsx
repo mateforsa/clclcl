@@ -170,7 +170,7 @@ export const Bench: React.FC<P> = ({ t, p }) => {
       <B s={[2.6, 0.05, 0.7]} pos={[0, 0.95, -0.15]} c="#2b3446" />
       <B s={[2.6, 0.9, 0.05]} pos={[0, 0.47, -0.5]} c="#1d2433" />
       <B s={[2.4, 0.1, 0.32]} pos={[0, 0.25, -0.28]} c="#5a6378" />
-      {Array.from({ length: n }, (_, i) => <group key={i} position={[-1.0 + i * (2 / Math.max(1, n - 1)), 0, -0.3]}>
+      {Array.from({ length: n }, (_, i) => <group key={i} position={[(p.span ?? 0.6) * (-1 + i * (2 / Math.max(1, n - 1))), 0, -0.3]}>
         <Player t={i === p.dt ? t : t + i * 0.3} tt={0} p={{ kit: i === p.dt ? 'dt' : 'v', pose: 'sit', seq: i === p.dt ? p.dtSeq : undefined }} />
       </group>)}
     </group>

@@ -21,3 +21,6 @@
 2026-12-02T07:49:52-03:00 [fabrica] etapa -> render
 2026-12-02T11:35:44-03:00 [productor] render listo: out/arkane-blade-venta/arkane-blade-venta.mp4, 70 s (69,77 s; voz atempo 1,035). Franja 290-390 p99,5 <= 10 de luma en 2093 cuadros (máscara magenta sobre el MP4 final); gancho visible desde el cuadro 0; sin pop (grow/none); tags y<=73,4% fuente >=20; CSS subtítulos de litio (32 px). PRONUNCIACIÓN SIN RESOLVER: Arkane Lyon. Portada instagram/portadas/arkane-blade-venta.jpg
 2026-12-02T11:35:44-03:00 [fabrica] etapa -> revision
+2026-12-02T11:42:49-03:00 [oido] oído: 99 % de coincidencia; dudosos: Infobae, Arkane Lyon (seguridad 52 %), Blade (seguridad 52 %); diferencias: infobae→infobike; 3djuegos→3d juegos
+2026-12-02T11:42:53-03:00 [revisor] DEVUELTO: subtítulo de 2 líneas tapa la cabeza del cazador 12,0-14,0 s (caja 'vampiros.' hasta y~465, cabeza desde y~430); pronunciación: Infobae se oye 'Infobike' (~14 s) y Blade 52 % (Arkane Lyon queda SIN RESOLVER, no cuenta)
+2026-12-02T11:42:53-03:00 [fabrica] etapa -> render (devuelto por el revisor: subtítulo de 2 líneas tapa la cabeza del cazador 12,0-14,0 s (caja 'vampiros.' hasta y~465, cabeza desde y~430); pronunciación: Infobae se oye 'Infobike' (~14 s) y Blade 52 % (Arkane Lyon queda SIN RESOLVER, no cuenta))
