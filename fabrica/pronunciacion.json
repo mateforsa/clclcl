@@ -1374,5 +1374,106 @@
    "Delaserna,",
    "De La Sérna,"
   ]
+ },
+ "Volkswagen": {
+  "dicho": "Volkswagen",
+  "estado": "probada",
+  "puntaje": 0.96,
+  "variantes": [
+   "Folksvaguen",
+   "Volksvaguen",
+   "Volkswagen",
+   "Fólksvaguen",
+   "Volsvaguen"
+  ]
+ },
+ "Renault": {
+  "dicho": "Renóo",
+  "estado": "probada",
+  "puntaje": 0.94,
+  "variantes": [
+   "Renó",
+   "Renault",
+   "Renóo",
+   "Renol"
+  ]
+ },
+ "Leloir": {
+  "dicho": "Leloír",
+  "estado": "probada",
+  "puntaje": 0.49,
+  "variantes": [
+   "Leluár",
+   "Lelouár",
+   "Leloír",
+   "Lelwár",
+   "Le-luár"
+  ]
+ },
+ "Peugeot": {
+  "dicho": "Peugeot",
+  "estado": "probada",
+  "puntaje": 0.77,
+  "variantes": [
+   "Pejó",
+   "Peugeot",
+   "Peyó",
+   "Pezhó"
+  ]
+ },
+ "ketchup": {
+  "dicho": "kétchup",
+  "estado": "probada",
+  "puntaje": 0.96,
+  "variantes": [
+   "kétchup",
+   "kéchap",
+   "kétchap"
+  ]
+ },
+ "Toyota": {
+  "dicho": "Toiota",
+  "estado": "probada",
+  "puntaje": 0.97,
+  "variantes": [
+   "Toyota",
+   "Toyóta",
+   "Toiota",
+   "Tollota"
+  ]
+ },
+ "Fiat": {
+  "dicho": "Fíat",
+  "estado": "probada",
+  "puntaje": 0.84,
+  "variantes": [
+   "Fiat",
+   "Fíat",
+   "Fiát",
+   "Fíiat"
+  ]
+ },
+ "BYD": {
+  "dicho": "Bi-uai-di",
+  "estado": "probada",
+  "puntaje": 0.58,
+  "variantes": [
+   "bi uai di",
+   "Bi-uai-di",
+   "be i de",
+   "BYD",
+   "bi guai di"
+  ]
+ },
+ "ACARA": {
+  "dicho": "Acara",
+  "estado": "probada",
+  "puntaje": 0.81,
+  "variantes": [
+   "Acara",
+   "Acára",
+   "ACARA",
+   "A-ca-ra"
+  ]
  }
 }
