@@ -4748,7 +4748,7 @@
     "https://www.lanacion.com.ar/espectaculos/personajes/spotify-wrapped-2026-cuales-fueron-los-artistas-las-canciones-y-los-podcasts-mas-escuchados-en-la-nid02122026/"
    ],
    "puntaje": 8.0,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-02T13:37:42-03:00",
    "historial": [
     {
@@ -4779,11 +4779,16 @@
      "etapa": "render",
      "cuando": "2026-12-02T14:05:54-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-02T17:35:22-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 1046
   }
  },
- "actualizado": "2026-12-02T14:07:10-03:00"
+ "actualizado": "2026-12-02T17:35:22-03:00"
 }
