@@ -19,3 +19,7 @@
 2026-12-02T01:11:25-03:00 [fabrica] etapa -> render
 2026-12-02T01:15:59-03:00 [productor] render listo: out/mercado-pago-banco/mercado-pago-banco.mp4, 70 s (69,53 s; 1080x1920 30 fps h264+aac; -14,8 LUFS). Voz: 1 toma ElevenLabs, atempo 1,05 + 40 ms menos por corte (73,9 -> 69,5 s). Portada: instagram/portadas/mercado-pago-banco.jpg. qc*.ts no entran al bundle (entry.ts no los importa)
 2026-12-02T01:15:59-03:00 [fabrica] etapa -> revision
+2026-12-02T01:16:47-03:00 [oido] oído: 98 % de coincidencia; dudosos: CVU; diferencias: cvu→c b u; serna→cerna
+2026-12-02T01:18:37-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 69,53 s (timing 69,52); -14,8 LUFS, pico <= -4,1; sin silencios/negros/congelados; hueco min entre palabras 22 px (caja activa 26 px); subtitulos y 290-390; placas borde inf ~1441 px; portada 1080x1920; 5 etiquetas; Whisper 98%. Obs: CVU SIN RESOLVER (dueño escucha).
+2026-12-02T01:18:37-03:00 [fabrica] etapa -> esperando_ok_final
+2026-12-02T01:20:34-03:00 [publicador] reel de prueba automático (madrugada) https://www.instagram.com/reel/Dgbrki9BVXf/

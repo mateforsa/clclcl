@@ -4190,7 +4190,7 @@
    "tema": "economia",
    "fuentes": [],
    "puntaje": 8.5,
-   "etapa": "revision",
+   "etapa": "publicado",
    "creado": "2026-12-02T00:35:39-03:00",
    "historial": [
     {
@@ -4226,11 +4226,22 @@
      "etapa": "revision",
      "cuando": "2026-12-02T01:15:59-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-12-02T01:18:37-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "publicado",
+     "cuando": "2026-12-02T01:20:34-03:00",
+     "nota": "reel de prueba automático (madrugada) https://www.instagram.com/reel/Dgbrki9BVXf/"
     }
    ],
-   "nota": "",
-   "caracteres_voz": 1125
+   "nota": "reel de prueba automático (madrugada)",
+   "caracteres_voz": 1125,
+   "link_prueba": "https://www.instagram.com/reel/Dgbrki9BVXf/"
   }
  },
- "actualizado": "2026-12-02T01:15:59-03:00"
+ "actualizado": "2026-12-02T01:20:34-03:00"
 }
