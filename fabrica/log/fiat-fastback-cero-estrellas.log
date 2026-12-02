@@ -14,3 +14,7 @@
 2026-12-02T19:44:33-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Latin NCAP (Whisper oye 'Latin N-Cup')
 2026-12-02T19:44:42-03:00 [productor] voz lista: 70,8 s -> atempo 1.025 = 69,0 s
 2026-12-02T19:48:41-03:00 [productor] beats/props/entry escritos; stills
+2026-12-02T20:31:26-03:00 [productor] control previo OK: máscara magenta (cada 3 cuadros) 0 cuadros con objeto en banda 1240-1460 (antes 20 en b14/b16, corregido), 0 objetos sobre y420; placas tag borde inf. máx 1434 px, fuente mín 22; franja 290-390 luma p99,5 máx 12,5 (Shade); separación mín. subtítulos 28 px (CSS de litio); ningún plano vacío en el cuadro 0; sin pop; qc*.ts fuera del repo. Lanzo render
+2026-12-02T20:31:26-03:00 [fabrica] etapa -> render
+2026-12-02T20:35:56-03:00 [productor] render listo: out/fiat-fastback-cero-estrellas/fiat-fastback-cero-estrellas.mp4, 69 s
+2026-12-02T20:35:56-03:00 [fabrica] etapa -> revision

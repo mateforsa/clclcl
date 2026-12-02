@@ -41,7 +41,7 @@ export const BEATS: BeatSpec[] = [
   { id: 'b02', set: 'room', cam: CAM([1.20, 1.60, 7.44], [0.70, 1.50, 6.72], [0, 0.6, 0]), keywords: ['Fiat Fastback,', 'SUV', 'Brasil.'],
     actors: [WORLD,
       { type: 'fcar', pos: [-0.6, 0, 0], move: { to: [0.15, 0, 0], at: 0, dur: 1.6 }, p: { color: CARC[0] } },
-      { type: 'disc', pos: [0.15, 0, 0], at: W('b02', 'SUV'), p: { r: 1.25, c: CYAN } },
+      { type: 'disc', pos: [0.15, 0, 0], at: W('b02', 'SUV'), enter: 'none', p: { r: 1.25, c: CYAN } },
     ],
     overlays: [P1('FIAT FASTBACK · SUV HECHO EN BRASIL', W('b02', 'Fiat Fastback,')), P2('SE VENDE EN ARGENTINA', W('b02', 'Brasil.')), FU] },
 
@@ -60,7 +60,7 @@ export const BEATS: BeatSpec[] = [
       { type: 'dummy', pos: [0.4, 0, 0], s: 0.5, at: W('b04', 'cuatro') + 0.2, enter: 'grow', p: { c: '#7fb0e8' } },
       { type: 'fcar', pos: [1.15, 0, -0.2], rot: [0, -PI2, 0], s: 0.45, at: W('b04', 'áreas,'), enter: 'grow', p: { color: CARC[3] } },
       { type: 'radar', pos: [1.15, 0.2, 0.25], rot: [0, -PI2, 0], s: 0.6, p: { at: W('b04', 'áreas,') + 0.3 } },
-      { type: 'disc', pos: [-1.2, 0, 0], at: W('b04', 'peor.'), p: { r: 0.42 } },
+      { type: 'disc', pos: [-1.2, 0, 0], at: W('b04', 'peor.'), enter: 'none', p: { r: 0.42 } },
     ],
     overlays: [P1('4 ÁREAS · LA PEOR DEFINE LA NOTA', W('b04', 'cuatro')), FU] },
 
@@ -117,7 +117,7 @@ export const BEATS: BeatSpec[] = [
   { id: 'b11', set: 'room', cam: CAM([2.20, 1.60, 7.68], [1.60, 1.55, 7.20], [0.2, 0.6, 0]), keywords: ['frente,', 'habitáculo'],
     actors: [WORLD,
       { type: 'front', pos: [-0.5, 0, 0], p: { at: W('b11', 'frente,') - 0.7, dur: 0.75, dx: 1.2, crush: 0.24, color: CARC[0], seats: ADULTS } },
-      { type: 'disc', pos: [-0.8, 0, 0], at: W('b11', 'estable.'), p: { r: 0.9, c: '#3ee07a' } },
+      { type: 'disc', pos: [-0.8, 0, 0], at: W('b11', 'estable.'), enter: 'none', p: { r: 0.9, c: '#3ee07a' } },
     ],
     overlays: [P1('CHOQUE FRONTAL: HABITÁCULO ESTABLE', W('b11', 'habitáculo')), FU] },
 
@@ -136,9 +136,9 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('CINTURONES TRASEROS: SIN PRETENSORES NI LIMITADORES', W('b13', 'pretensores')), FU] },
 
   // 14. En el choque lateral, se rompió la silla infantil del maniquí de tres años.
-  { id: 'b14', set: 'room', cam: CAM([3.0, 2.4, 4.8], [2.6, 2.3, 4.4], [0, 0.5, -0.6]), keywords: ['lateral,', 'rompió', 'infantil'],
+  { id: 'b14', set: 'room', cam: CAM([3.0, 2.4, 4.8], [2.6, 2.3, 4.4], [0, 0.3, -1.5]), keywords: ['lateral,', 'rompió', 'infantil'],
     actors: [WORLD,
-      { type: 'side', pos: [0, 0, -0.6], p: { at: W('b14', 'lateral,') - 0.5, dur: 0.75, dz: 0.8, dent: 0.14, color: CARC[0], glass: 0.95,
+      { type: 'side', pos: [0, 0, -1.5], p: { at: W('b14', 'lateral,') - 0.5, dur: 0.75, dz: 0.8, dent: 0.14, color: CARC[0], glass: 0.95,
         seats: [{ x: 0.12, kind: 'adult' }, { x: -0.5, kind: 'seat', brk: W('b14', 'rompió') }] } },
     ],
     overlays: [P1('SE ROMPIÓ LA SILLA DEL MANIQUÍ DE 3 AÑOS', W('b14', 'rompió')), FU] },
@@ -152,9 +152,9 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('PROTOCOLO NUEVO · ENERO 2026 A FINES DE 2029', W('b15', 'enero')), FU] },
 
   // 16. El golpe lateral ahora es a 60 kilómetros por hora.
-  { id: 'b16', set: 'room', cam: CAM([-3.0, 2.4, 4.8], [-2.6, 2.3, 4.4], [0, 0.5, -0.8]), keywords: ['golpe', '60', 'kilómetros'],
+  { id: 'b16', set: 'room', cam: CAM([-3.0, 2.4, 4.8], [-2.6, 2.3, 4.4], [0, 0.3, -1.7]), keywords: ['golpe', '60', 'kilómetros'],
     actors: [WORLD,
-      { type: 'side', pos: [0, 0, -0.8], p: { at: W('b16', '60') - 0.55, dur: 0.6, dz: 0.9, dent: 0.18, color: CARC[1], seats: ADULTS } },
+      { type: 'side', pos: [0, 0, -1.7], p: { at: W('b16', '60') - 0.55, dur: 0.6, dz: 0.9, dent: 0.18, color: CARC[1], seats: ADULTS } },
     ],
     overlays: [P1('LATERAL: 60 KM/H · BARRERA DE 1.400 KG', W('b16', '60')), FU] },
 
@@ -178,7 +178,7 @@ export const BEATS: BeatSpec[] = [
     actors: [WORLD,
       { type: 'stars', pos: [0, 0, -0.6], p: {} },
       { type: 'dummy', pos: [0.9, 0, 0.7], rot: [0, -2.6, 0], s: 0.5, p: { c: '#7fb0e8' } },
-      { type: 'disc', pos: [0, 0, -0.6], at: W('b19', 'estrellas'), p: { r: 1.5, c: CYAN } },
+      { type: 'disc', pos: [0, 0, -0.6], at: W('b19', 'estrellas'), enter: 'none', p: { r: 1.5, c: CYAN } },
     ],
     overlays: [P1('¿MIRÁS LAS ESTRELLAS?', PRE('b19'))] },
 ];
