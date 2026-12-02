@@ -38,3 +38,8 @@
 2026-12-02T20:17:15-03:00 [oido] oído: 95 % de coincidencia; dudosos: Naughty Dog, A Better Paradise (seguridad 56 %), GTA (seguridad 50 %), Grand Theft Auto (seguridad 52 %), Lazlow Jones (seguridad 40 %); diferencias: houser→hauser; absurdaverse→absurdiverse; joke houser→choke hauser; lazlow→laslo; bret→brett; naughty dog→notedog; houser→hauser; houser→hauser
 2026-12-02T20:17:19-03:00 [revisor] DEVUELTO: pronunciación (voz toma 2), Whisper no entiende Naughty Dog (~42 s), GTA (~29 s y ~37 s, 50 %) ni Grand Theft Auto (~17 s, 52 %), que no figuran como SIN RESOLVER. Resto PASA: 1080x1920 30fps h264/aac 69,57 s (timing 69,55); -14,2 LUFS, TP -4,1 dBTP; sin silencios, negros ni congelados; uniones 23-31 px (los huecos de 9-11 px quedan dentro de la palabra); portada legible en miniatura; 5 etiquetas.
 2026-12-02T20:17:19-03:00 [fabrica] etapa -> render (devuelto por el revisor: pronunciación de Naughty Dog, GTA y Grand Theft Auto)
+2026-12-02T20:19:09-03:00 [productor] 2 rondas de probar (sin regenerar): GTA gana 'ge te a' 94 % y 'GTA' 95 %; Naughty Dog gana 'Nóti Dóg' 44 % y 'Naughty Dog' 77 %; Grand Theft Auto gana 'Gran Zeft Óto' 77 % y 73 %
+2026-12-02T20:19:09-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Grand Theft Auto
+2026-12-02T20:19:09-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: GTA
+2026-12-02T20:19:09-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Naughty Dog
+2026-12-02T20:19:09-03:00 [fabrica] etapa -> revision

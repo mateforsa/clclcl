@@ -1823,13 +1823,13 @@
   ]
  },
  "Grand Theft Auto": {
-  "dicho": "Grand Theft Óto",
+  "dicho": "Gran Zeft Óto",
   "estado": "probada",
-  "puntaje": 0.67,
+  "puntaje": 0.73,
   "variantes": [
    "Grand Theft Óto",
-   "Gránd Theft Óto",
-   "Grand Théft Óto",
+   "Grand Theft Auto",
+   "Gran Zeft Óto",
    "Grand Theft Ótou"
   ]
  },
@@ -1939,22 +1939,22 @@
  "GTA": {
   "dicho": "GTA",
   "estado": "probada",
-  "puntaje": 0.93,
+  "puntaje": 0.95,
   "variantes": [
-   "ge te a",
    "GTA",
-   "ge, te, a",
-   "yi ti ei"
+   "ge te a",
+   "yi ti ei",
+   "ge, te, a"
   ]
  },
  "Naughty Dog": {
   "dicho": "Naughty Dog",
   "estado": "probada",
-  "puntaje": 0.78,
+  "puntaje": 0.77,
   "variantes": [
-   "Nóti Dog",
    "Naughty Dog",
-   "Nóri Dog",
+   "Nóti Dog",
+   "Nóri Dóg",
    "Nóti Dóg"
   ]
  },
