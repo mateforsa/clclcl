@@ -4699,7 +4699,7 @@
     "https://www.ambito.com/negocios/la-millonaria-herencia-warren-buffett-quienes-administraran-su-fortuna-y-como-sera-el-futuro-berkshire-hathaway-n6351607"
    ],
    "puntaje": 8.5,
-   "etapa": "verificado",
+   "etapa": "voz",
    "creado": "2026-12-02T13:37:40-03:00",
    "historial": [
     {
@@ -4715,9 +4715,20 @@
      "etapa": "verificado",
      "cuando": "2026-12-02T13:39:24-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-02T13:39:47-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-02T13:39:47-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
-   "nota": ""
+   "nota": "",
+   "caracteres_voz": 1117
   },
   "spotify-wrapped-2026": {
    "titulo": "Spotify Wrapped 2026: los Redondos y Airbag en el top 10 argentino",
@@ -4759,5 +4770,5 @@
    "caracteres_voz": 1046
   }
  },
- "actualizado": "2026-12-02T13:39:36-03:00"
+ "actualizado": "2026-12-02T13:39:47-03:00"
 }
