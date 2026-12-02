@@ -4815,7 +4815,41 @@
    "nota": "",
    "caracteres_voz": 1046,
    "link_prueba": "https://www.instagram.com/reel/DgdgXcJBA2k/"
+  },
+  "fiat-fastback-cero-estrellas": {
+   "titulo": "Un SUV que se vende en Argentina sacó cero estrellas",
+   "tema": "autos",
+   "fuentes": [
+    "https://www.iprofesional.com/autos/470849-un-auto-suv-que-fiat-vende-en-argentina-saco-cero-estrellas-el-peor-puntaje-en-seguridad",
+    "https://www.lanacion.com.ar/autos/un-suv-que-se-vende-en-la-argentina-saco-cero-estrellas-en-un-test-de-seguridad-nid02122026/"
+   ],
+   "puntaje": 8.0,
+   "etapa": "idea",
+   "creado": "2026-12-02T19:37:52-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-02T19:37:52-03:00"
+    }
+   ]
+  },
+  "dan-houser-absurdaverse": {
+   "titulo": "El creador de GTA arma su propio mundo abierto",
+   "tema": "videojuegos",
+   "fuentes": [
+    "https://www.infobae.com/tecno/2026/12/02/dan-houser-cofundador-de-rockstar-reune-antiguos-colaboradores-de-gta-para-crear-su-proximo-juego-de-mundo-abierto/",
+    "https://www.3djuegos.com/pc/noticias/fue-figuras-clave-gta-muchos-pelearian-publicar-su-juego-mundo-abierto-dan-houser-apuesta-aliado-conocido"
+   ],
+   "puntaje": 7.5,
+   "etapa": "idea",
+   "creado": "2026-12-02T19:37:55-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-02T19:37:55-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-02T18:22:40-03:00"
+ "actualizado": "2026-12-02T19:37:55-03:00"
 }
