@@ -4512,7 +4512,41 @@
    "nota": "reel de prueba automático (madrugada)",
    "caracteres_voz": 1155,
    "link_prueba": "https://www.instagram.com/reel/DgcPVuRvxfR/"
+  },
+  "arkane-blade-venta": {
+   "titulo": "Microsoft quiere vender el estudio de Dishonored para salvar Blade",
+   "tema": "videojuegos",
+   "fuentes": [
+    "https://www.infobae.com/tecno/2026/12/01/microsoft-negocia-la-venta-de-arkane-lyon-para-salvar-marvels-blade-y-mantenerlo-en-xbox-game-pass/",
+    "https://www.3djuegos.com/juegos/marvels-blade/noticias/hay-esperanza-para-padres-dishonored-arkane-esta-cerca-conocer-su-destino-podria-evitar-peor-finales"
+   ],
+   "puntaje": 7.5,
+   "etapa": "idea",
+   "creado": "2026-12-02T07:37:49-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-02T07:37:49-03:00"
+    }
+   ]
+  },
+  "bianchi-velez-milan-tokio": {
+   "titulo": "El día que Vélez le ganó al Milan en Tokio",
+   "tema": "futbol",
+   "fuentes": [
+    "https://www.lanacion.com.ar/deportes/futbol/bianchi-revivio-una-anecdota-desconocida-de-la-final-de-la-copa-intercontinental-con-velez-no-me-di-nid02122026/",
+    "https://www.infobae.com/deportes/2026/12/02/carlos-bianchi-reaparecio-y-dio-detalles-de-un-importante-hito-en-su-carrera-en-japon/"
+   ],
+   "puntaje": 7.5,
+   "etapa": "idea",
+   "creado": "2026-12-02T07:37:50-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-02T07:37:50-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-02T07:32:20-03:00"
+ "actualizado": "2026-12-02T07:37:50-03:00"
 }
