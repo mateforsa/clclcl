@@ -1,0 +1,3 @@
+{ "beat": "b01", "frac": 0.6,
+  "overlay": { "y": 60, "kicker": "VIDEOJUEGOS",
+    "lines": [ { "t": "EL ESTUDIO DE", "size": 120 }, { "t": "DISHONORED,", "size": 128 }, { "t": "EN VENTA", "c": "yellow", "size": 140 }, { "t": "MARVEL'S BLADE DEPENDE DEL COMPRADOR", "size": 50, "c": "cyan" } ] } }

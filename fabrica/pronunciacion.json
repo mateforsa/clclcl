@@ -1475,5 +1475,150 @@
    "ACARA",
    "a ce a erre a"
   ]
+ },
+ "Milan": {
+  "dicho": "Mílan",
+  "estado": "probada",
+  "puntaje": 0.78,
+  "variantes": [
+   "Milán",
+   "Mílan",
+   "Milan",
+   "Milàn"
+  ]
+ },
+ "Tom Warren": {
+  "dicho": "Tom Uórren",
+  "estado": "probada",
+  "puntaje": 0.98,
+  "variantes": [
+   "Tom Uórren",
+   "Tom Wárren",
+   "Tom Warren",
+   "Tom Guórren"
+  ]
+ },
+ "The Verge": {
+  "dicho": "Dhe Verge",
+  "estado": "probada",
+  "puntaje": 0.72,
+  "variantes": [
+   "The Verge",
+   "de Verge",
+   "The Vérch",
+   "Dhe Verge"
+  ]
+ },
+ "Marvel's Blade": {
+  "dicho": "Márvels Blade",
+  "estado": "probada",
+  "puntaje": 0.81,
+  "variantes": [
+   "Márvels Bléid",
+   "Marvel's Blade",
+   "Márvels Blade",
+   "Márvel's Bléid"
+  ]
+ },
+ "Arkane Lyon": {
+  "dicho": "Árkein Lión",
+  "estado": "probada",
+  "puntaje": 0.78,
+  "variantes": [
+   "Árkein Lión",
+   "Árkein Lion",
+   "Árkein Lyon",
+   "Árkeyn Lión"
+  ]
+ },
+ "Dishonored": {
+  "dicho": "Dishonored",
+  "estado": "probada",
+  "puntaje": 0.91,
+  "variantes": [
+   "Disónord",
+   "Disónored",
+   "Dis-ónord",
+   "Disonórd",
+   "Dishonored"
+  ]
+ },
+ "Johan Cruyff": {
+  "dicho": "Yohan Croif",
+  "estado": "probada",
+  "puntaje": 0.79,
+  "variantes": [
+   "Yóhan Cróif",
+   "Yohan Croif",
+   "Johan Cruyff",
+   "Yójan Cráif"
+  ]
+ },
+ "Costacurta": {
+  "dicho": "Kostakúrta",
+  "estado": "probada",
+  "puntaje": 0.91,
+  "variantes": [
+   "Costacúrta",
+   "Costacurta",
+   "Costa Curta",
+   "Kostakúrta"
+  ]
+ },
+ "Game Pass": {
+  "dicho": "Guéim Pass",
+  "estado": "probada",
+  "puntaje": 0.78,
+  "variantes": [
+   "Guéim Pas",
+   "Game Pass",
+   "Guéim Pass",
+   "Gueim Pás"
+  ]
+ },
+ "Ubisoft": {
+  "dicho": "Ubisoft",
+  "estado": "probada",
+  "puntaje": 1.0,
+  "variantes": [
+   "Iubisóft",
+   "Ubisoft",
+   "Iúbisoft",
+   "Yubisóft"
+  ]
+ },
+ "Blade": {
+  "dicho": "Bleyd",
+  "estado": "probada",
+  "puntaje": 0.77,
+  "variantes": [
+   "Bleid",
+   "Bléid",
+   "Bleyd",
+   "Bléyd",
+   "Bleid,"
+  ]
+ },
+ "3DJuegos": {
+  "dicho": "3DJuegos",
+  "estado": "probada",
+  "puntaje": 0.81,
+  "variantes": [
+   "tres de juegos",
+   "Tres De Juegos",
+   "3DJuegos",
+   "tres dé juegos"
+  ]
+ },
+ "Marvel": {
+  "dicho": "Márvel",
+  "estado": "probada",
+  "puntaje": 0.96,
+  "variantes": [
+   "Márvel",
+   "Marvel",
+   "Márvol",
+   "Marvél"
+  ]
  }
 }
