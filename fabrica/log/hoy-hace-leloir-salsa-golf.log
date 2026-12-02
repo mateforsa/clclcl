@@ -2,3 +2,5 @@
 2026-12-02T02:41:27-03:00 [editor] Elegido en corrida 02:34
 2026-12-02T02:42:14-03:00 [guionista] guion escrito: 198 palabras, apertura tipo contradicción (6 palabras), cierre tipo elegir entre dos
 2026-12-02T02:42:14-03:00 [fabrica] etapa -> guion
+2026-12-02T02:42:57-03:00 [verificador] DEVUELTO: (1) P13 'en Buenos Aires, a los 81 años' solo en La Nación y sin atribuir; (2) P1 gancho 'La salsa golf tiene un Nobel' y P14 'la receta... la regaló' afirman como hecho lo que Infobae presenta como leyenda; (3) P11 casa y auto celeste solo Infobae, sin atribuir; (4) P10 'primera foto del premio': Infobae dice 'la primera fotografía del héroe' (en el laboratorio); (5) descripción IG 'según Infobae, inventó la salsa golf' sin decir leyenda
+2026-12-02T02:42:57-03:00 [fabrica] etapa -> guion (devuelto por el verificador: P13 BsAs/81 sin atribuir a La Nación; P1 y P14 presentan la leyenda como hecho; P11 sin atribuir; P10 'foto del premio' no es lo que dice Infobae; descripción IG sin 'leyenda')
