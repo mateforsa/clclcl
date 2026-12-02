@@ -4374,7 +4374,7 @@
     "https://www.perfil.com/economia/los-patentamientos-crecieron-en-noviembre-pero-acumulan-una-caida-del-115-en-el-ano-aoqdH2E6rZAZ"
    ],
    "puntaje": 8.0,
-   "etapa": "verificado",
+   "etapa": "voz",
    "creado": "2026-12-02T02:41:27-03:00",
    "historial": [
     {
@@ -4400,10 +4400,21 @@
      "etapa": "verificado",
      "cuando": "2026-12-02T02:43:51-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-02T02:44:02-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-02T02:44:03-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
-   "nota": ""
+   "nota": "",
+   "caracteres_voz": 1155
   }
  },
- "actualizado": "2026-12-02T02:43:51-03:00"
+ "actualizado": "2026-12-02T02:44:03-03:00"
 }
