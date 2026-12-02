@@ -4109,7 +4109,7 @@
     "La Nación (Instagram @lanacioncom 01/12)"
    ],
    "puntaje": 8.0,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-01T19:09:52-03:00",
    "historial": [
     {
@@ -4170,9 +4170,14 @@
      "etapa": "render",
      "cuando": "2026-12-02T00:46:31-03:00",
      "nota": "devuelto por el revisor: b07 (23,9 s) primer frame vacío, solo piso y línea de fajos"
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-02T00:58:49-03:00",
+     "nota": ""
     }
    ],
-   "nota": "devuelto por el revisor: b07 (23,9 s) primer frame vacío, solo piso y línea de fajos",
+   "nota": "",
    "caracteres_voz": 1105
   },
   "mercado-pago-banco": {
@@ -4212,5 +4217,5 @@
    "caracteres_voz": 1125
   }
  },
- "actualizado": "2026-12-02T00:57:37-03:00"
+ "actualizado": "2026-12-02T00:58:49-03:00"
 }

@@ -33,3 +33,5 @@
 2026-12-02T00:46:31-03:00 [fabrica] etapa -> render (devuelto por el revisor: b07 (23,9 s) primer frame vacío, solo piso y línea de fajos)
 2026-12-02T00:46:51-03:00 [productor] vuelvo por rechazo: b07 primer segundo vacío; reencuadro
 2026-12-02T00:50:10-03:00 [productor] b07 reencuadrado (figuras y fajos desde el frame 0), reloj b06 bajado; primer frame de los 16 planos revisado; máscara b07 sin choques; render
+2026-12-02T00:58:49-03:00 [productor] render listo: out/blangino-millon-empleados/blangino-millon-empleados.mp4, 70 s (69,8). Arreglo b07 del revisor
+2026-12-02T00:58:49-03:00 [fabrica] etapa -> revision
