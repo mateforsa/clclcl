@@ -4250,14 +4250,20 @@
     "DOE"
    ],
    "puntaje": 7.8,
-   "etapa": "idea",
+   "etapa": "descartado",
    "creado": "2026-12-02T01:36:20-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-02T01:36:20-03:00"
+    },
+    {
+     "etapa": "descartado",
+     "cuando": "2026-12-02T01:37:06-03:00",
+     "nota": "fuentes inaccesibles: proxy 403 en www.anl.gov y www.energy.gov"
     }
-   ]
+   ],
+   "nota": "fuentes inaccesibles: proxy 403 en www.anl.gov y www.energy.gov"
   },
   "torre-secado-leche-polvo": {
    "titulo": "Cómo la leche se vuelve polvo",
@@ -4267,15 +4273,21 @@
     "GEA"
    ],
    "puntaje": 7.5,
-   "etapa": "idea",
+   "etapa": "descartado",
    "creado": "2026-12-02T01:36:22-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-02T01:36:22-03:00"
+    },
+    {
+     "etapa": "descartado",
+     "cuando": "2026-12-02T01:37:03-03:00",
+     "nota": "no se pudieron leer las fuentes (403 del proxy en tetrapak.com y gea.com)"
     }
-   ]
+   ],
+   "nota": "no se pudieron leer las fuentes (403 del proxy en tetrapak.com y gea.com)"
   }
  },
- "actualizado": "2026-12-02T01:36:22-03:00"
+ "actualizado": "2026-12-02T01:37:06-03:00"
 }
