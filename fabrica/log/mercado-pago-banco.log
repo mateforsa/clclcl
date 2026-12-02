@@ -2,3 +2,8 @@
 2026-12-02T00:35:54-03:00 [jefe] Tema pedido por el dueño en el chat (02/12)
 2026-12-02T00:37:03-03:00 [guionista] guion escrito: 197 palabras, apertura tipo K antes/después (6 palabras), cierre tipo pregunta concreta para comentar; fuentes Infobae e iProfesional 01/12/2026; PRONUNCIACIÓN A CONFIRMAR: CVU, CBU, Infobae, De la Serna
 2026-12-02T00:37:04-03:00 [fabrica] etapa -> guion
+2026-12-02T00:37:40-03:00 [verificador] APROBADO: 17 datos, todos con fuente (Infobae e iProfesional 1/12/2026, bajadas en vivo)
+2026-12-02T00:37:40-03:00 [fabrica] etapa -> verificado
+2026-12-02T00:37:55-03:00 [fabrica] mercado-pago-banco: la voz gasta unos 1125 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-02T00:37:55-03:00 [fabrica] etapa -> esperando_ok_voz
+2026-12-02T00:37:56-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1125 caracteres
