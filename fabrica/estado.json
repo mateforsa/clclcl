@@ -4532,6 +4532,16 @@
      "etapa": "guion",
      "cuando": "2026-12-02T07:38:51-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T07:39:26-03:00",
+     "nota": "devuelto por el verificador: plano 7 'dos salidas' -> 'varias salidas' (las fuentes hablan de distintas/múltiples opciones, incluido el cierre); placa 12 sin atribución"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T07:39:43-03:00",
+     "nota": ""
     }
    ],
    "nota": ""
@@ -4560,10 +4570,15 @@
      "etapa": "guion",
      "cuando": "2026-12-02T07:39:09-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T07:39:39-03:00",
+     "nota": "devuelto por el verificador: Tokio solo en Infobae; usar Japon en plano 2, placa 2 y descripcion"
     }
    ],
-   "nota": ""
+   "nota": "devuelto por el verificador: Tokio solo en Infobae; usar Japon en plano 2, placa 2 y descripcion"
   }
  },
- "actualizado": "2026-12-02T07:39:09-03:00"
+ "actualizado": "2026-12-02T07:39:43-03:00"
 }

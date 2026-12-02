@@ -12,7 +12,7 @@ PRONUNCIACIÓN A CONFIRMAR (no están en el glosario, generar variantes numerada
 4. Lo que está en juego es Marvel's Blade, el juego del cazador de vampiros.
 5. Según Infobae, la crisis empezó en junio, con versiones de cierre y de cancelación.
 6. Según el mismo medio, 217 puestos de trabajo quedaron en riesgo.
-7. Microsoft miró dos salidas.
+7. Microsoft miró varias salidas.
 8. Una era una oferta de Ubisoft.
 9. La otra, que el estudio lo comprara su propia dirección.
 10. Pero según Warren, el trato que avanza es con un comprador de afuera, y su nombre no se conoce.
@@ -50,12 +50,12 @@ Fuera del guion a propósito: Deathloop y el cierre de Austin (una sola fuente c
 4. Marvel's Blade
 5. Junio: versiones de cierre y cancelación · según Infobae
 6. 217 puestos en riesgo · según Infobae
-7. Dos salidas
+7. Varias salidas
 8. Opción 1: Ubisoft
 9. Opción 2: la propia dirección del estudio
 10. Comprador externo: ??? · según Tom Warren
 11. Ley francesa: buscar comprador antes de cerrar · según 3DJuegos
-12. Consultas hasta el 13 de diciembre
+12. Consultas hasta el 13 de diciembre · según 3DJuegos
 13. 2028 · Game Pass desde el día 1 · según Tom Warren
 14. Otros héroes de Marvel · según Tom Warren
 15. EN VENTA · comprador: sin nombre

@@ -3,3 +3,5 @@
 2026-12-02T07:38:46-03:00 [fabrica] etapa -> guion
 2026-12-02T07:39:09-03:00 [guionista] corrección: datos solo de La Nación atribuidos en voz, cita recortada con puntos suspensivos; 195 palabras
 2026-12-02T07:39:09-03:00 [fabrica] etapa -> guion
+2026-12-02T07:39:39-03:00 [verificador] DEVUELTO: 'Tokio' (plano 2, placa 2, descripcion IG) solo figura en Infobae; La Nacion dice 'Japon'. Cambiar a 'en Japon' / 'Copa Intercontinental · Japon · 1994' / '32 años despues de la final en Japon'. Resto (16 datos y citas) OK en ambas fuentes o atribuido.
+2026-12-02T07:39:39-03:00 [fabrica] etapa -> guion (devuelto por el verificador: Tokio solo en Infobae; usar Japon en plano 2, placa 2 y descripcion)

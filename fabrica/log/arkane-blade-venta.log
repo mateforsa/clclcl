@@ -1,3 +1,7 @@
 2026-12-02T07:37:49-03:00 [fabrica] idea creada: Microsoft quiere vender el estudio de Dishonored para salvar Blade
 2026-12-02T07:38:51-03:00 [guionista] guion escrito: 191 palabras, apertura tipo titular 6 palabras (en venta), cierre tipo pregunta para comentar
 2026-12-02T07:38:51-03:00 [fabrica] etapa -> guion
+2026-12-02T07:39:26-03:00 [verificador] DEVUELTO: plano 7 'Microsoft miró dos salidas' DISTINTO (Infobae: 'distintas fórmulas'; 3DJuegos: 'múltiples opciones... desde el cierre definitivo'); cambiar a 'Microsoft miró varias salidas.' y placa 7 'Varias salidas'. Placa 12: agregar '· según 3DJuegos'. Resto OK (12 datos).
+2026-12-02T07:39:26-03:00 [fabrica] etapa -> guion (devuelto por el verificador: plano 7 'dos salidas' -> 'varias salidas' (las fuentes hablan de distintas/múltiples opciones, incluido el cierre); placa 12 sin atribución)
+2026-12-02T07:39:43-03:00 [guionista] correcciones del verificador: plano 7 varias salidas, placa 12 atribuida a 3DJuegos
+2026-12-02T07:39:43-03:00 [fabrica] etapa -> guion
