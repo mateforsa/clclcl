@@ -22,7 +22,7 @@ remix ([rímix|remix]), top 10 ([top diez|top 10]), Infobae.
 7. Segundo, Anuel AA. Tercero, Un Poco de Ruido, el grupo argentino más escuchado del país.
 8. En total, siete de los diez puestos son de artistas argentinos.
 9. Y entre el 1 de enero y el 15 de noviembre, cerca del 36 por ciento de la música que se escuchó acá fue argentina.
-10. La canción más escuchada del año tampoco es una original.
+10. La canción más escuchada del año ni siquiera es una original.
 11. Es un remix: Cuando No Era Cantante, de El Bogueto, con Anuel AA, Fuerza Regida y Yung Beef.
 12. Y afuera del país, Bad Bunny hizo historia.
 13. Según Infobae, fue el artista más escuchado del mundo por quinta vez, algo que ningún otro artista había logrado.

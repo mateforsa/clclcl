@@ -1,3 +1,8 @@
 2026-12-02T13:37:42-03:00 [fabrica] idea creada: Spotify Wrapped 2026: los Redondos y Airbag en el top 10 argentino
 2026-12-02T13:38:42-03:00 [guionista] guion escrito: 187 palabras, apertura tipo resultado sorpresa (Los Redondos, en el top 10.), cierre tipo pregunta concreta para comentar
 2026-12-02T13:38:42-03:00 [fabrica] etapa -> guion
+2026-12-02T13:39:13-03:00 [verificador] APROBADO: 16 datos, todos con fuente (La Nación atribuye a Spotify los datos de Argentina; récord y 19.500 M atribuidos a Infobae en la voz)
+2026-12-02T13:39:13-03:00 [fabrica] etapa -> verificado
+2026-12-02T13:39:35-03:00 [fabrica] spotify-wrapped-2026: la voz gasta unos 1046 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-02T13:39:36-03:00 [fabrica] etapa -> esperando_ok_voz
+2026-12-02T13:39:36-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1046 caracteres
