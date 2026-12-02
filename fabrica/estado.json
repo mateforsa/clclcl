@@ -3966,7 +3966,7 @@
     "https://www.perfil.com/economia/el-corralito-cumplio-hoy-25-anos-ay5qE4e7gbtX"
    ],
    "puntaje": 7.8,
-   "etapa": "voz",
+   "etapa": "render",
    "creado": "2026-12-01T19:03:11-03:00",
    "historial": [
     {
@@ -4007,6 +4007,11 @@
      "etapa": "voz",
      "cuando": "2026-12-01T19:05:52-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-02T00:43:11-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
@@ -4089,7 +4094,7 @@
     "La Nación (Instagram @lanacioncom 01/12)"
    ],
    "puntaje": 8.0,
-   "etapa": "revision",
+   "etapa": "render",
    "creado": "2026-12-01T19:09:52-03:00",
    "historial": [
     {
@@ -4145,9 +4150,14 @@
      "etapa": "revision",
      "cuando": "2026-12-02T00:42:31-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-02T00:46:31-03:00",
+     "nota": "devuelto por el revisor: b07 (23,9 s) primer frame vacío, solo piso y línea de fajos"
     }
    ],
-   "nota": "",
+   "nota": "devuelto por el revisor: b07 (23,9 s) primer frame vacío, solo piso y línea de fajos",
    "caracteres_voz": 1105
   },
   "mercado-pago-banco": {
@@ -4187,5 +4197,5 @@
    "caracteres_voz": 1125
   }
  },
- "actualizado": "2026-12-02T00:42:36-03:00"
+ "actualizado": "2026-12-02T00:46:31-03:00"
 }

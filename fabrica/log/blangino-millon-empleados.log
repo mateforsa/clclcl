@@ -29,3 +29,5 @@
 2026-12-02T00:35:53-03:00 [productor] b08 reencuadrado (figura entera, bajo y 420); b09/b10 cámara más atrás; stills y máscara cada 3 cuadros de b08-b10 y b14 sin choques; render
 2026-12-02T00:42:31-03:00 [productor] render listo: out/blangino-millon-empleados/blangino-millon-empleados.mp4, 70 s (69,8). Arreglo b08 del revisor
 2026-12-02T00:42:31-03:00 [fabrica] etapa -> revision
+2026-12-02T00:46:30-03:00 [revisor] DEVUELTO: b07 (23,9-25 s, 'Hacé la cuenta:') primer frame y primer segundo con escena vacía: solo piso y una línea fina de fajos, la gente queda tapada por la franja oscura. Resto PASA: 69,83 s, -14,2 LUFS, -4,1 dBTP, unión mínima 17 px, franja 290-390 oscura, b08 figura entera, b09/b14 placas sin tapar.
+2026-12-02T00:46:31-03:00 [fabrica] etapa -> render (devuelto por el revisor: b07 (23,9 s) primer frame vacío, solo piso y línea de fajos)

@@ -11,3 +11,6 @@
 2026-12-02T00:38:21-03:00 [productor] probando pronunciación: CVU, CBU, Infobae, De la Serna
 2026-12-02T00:41:56-03:00 [productor] generando voz (toma 1)
 2026-12-02T00:42:36-03:00 [oido] oído: 98 % de coincidencia; dudosos: CVU; diferencias: cvu→c b u; serna→cerna
+2026-12-02T00:42:57-03:00 [productor] voz lista (1 toma): 73,9 s -> atempo 1,05 y 40 ms menos por corte = 69,5 s
+2026-12-02T00:42:57-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: CVU (Whisper oye CBU; b y v suenan igual en castellano, variante ganadora 'ce, ve, u,')
+2026-12-02T00:42:57-03:00 [productor] De la Serna: Whisper oye 'Cerna' (homófono en rioplatense), se usó 'de la Serna,'
