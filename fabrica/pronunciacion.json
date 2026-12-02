@@ -1468,12 +1468,13 @@
  "ACARA": {
   "dicho": "Acara",
   "estado": "probada",
-  "puntaje": 0.81,
+  "puntaje": 0.96,
   "variantes": [
    "Acara",
    "Acára",
+   "A ca ra",
    "ACARA",
-   "A-ca-ra"
+   "a ce a erre a"
   ]
  }
 }
