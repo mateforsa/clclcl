@@ -4341,7 +4341,7 @@
     "https://www.lanacion.com.ar/lifestyle/nobel-federico-leloir-nid2487540/"
    ],
    "puntaje": 8.5,
-   "etapa": "voz",
+   "etapa": "revision",
    "creado": "2026-12-02T02:41:27-03:00",
    "historial": [
     {
@@ -4387,6 +4387,16 @@
      "etapa": "voz",
      "cuando": "2026-12-02T05:36:11-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-02T06:48:24-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-02T06:58:28-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
@@ -4473,5 +4483,5 @@
    "link_prueba": "https://www.instagram.com/reel/DgcPVuRvxfR/"
   }
  },
- "actualizado": "2026-12-02T06:32:46-03:00"
+ "actualizado": "2026-12-02T06:58:28-03:00"
 }

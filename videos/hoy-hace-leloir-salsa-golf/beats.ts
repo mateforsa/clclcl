@@ -77,7 +77,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('LANGOSTINOS + MAYONESA', W('b04', 'langostinos,'))] },
 
   // 5. Después de varias pruebas, mezcló mayonesa con ketchup.
-  { id: 'b05', set: 'room', cam: { from: [0.1, 0.4, 0.55], to: [-0.03, 0.33, 0.45], look: [0, 0.03, -0.05], fov: 44, shift: -0.06 }, keywords: ['pruebas,', 'mayonesa', 'ketchup.'],
+  { id: 'b05', set: 'room', cam: { from: [0.1, 0.4, 0.55], to: [-0.03, 0.33, 0.45], look: [0, 0.03, -0.05], fov: 44, shift: -0.06 }, keywords: ['ketchup.'],
     actors: [MESA,
       { type: 'bowl', pos: [0, 0, 0], enter: N, p: { r: 0.06, c: MAYO, kf: [[0, 0], [W('b05', 'ketchup.'), 0], [W('b05', 'ketchup.') + 0.9, 1]], stir: W('b05', 'ketchup.') } },
       { type: 'bottle', pos: [0.11, 0, -0.06], enter: N, p: { c: '#c8322a' } },
@@ -113,7 +113,7 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('NOBEL DE QUÍMICA · 1970', W('b08', '1970'))] },
 
   // 9. Fue por estudiar cómo el cuerpo transforma los azúcares.
-  { id: 'b09', set: 'room', cam: { from: [0.15, 0.6, 0.85], to: [0.02, 0.54, 0.7], look: [0, 0.3, BZ], fov: 44, shift: -0.06 }, keywords: ['estudiar', 'transforma', 'azúcares.'],
+  { id: 'b09', set: 'room', cam: { from: [0.15, 0.6, 0.85], to: [0.02, 0.54, 0.7], look: [0, 0.3, BZ], fov: 44, shift: -0.06 }, keywords: ['estudiar'],
     actors: [LAB, BENCH(),
       { type: 'sugar', pos: [0.02, BH, BZ], enter: N, p: { at: W('b09', 'estudiar'), dur: W('b09', 'azúcares.') - W('b09', 'estudiar') + 0.5 } },
     ],
