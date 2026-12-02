@@ -12,3 +12,4 @@
 2026-12-02T02:44:02-03:00 [fabrica] etapa -> esperando_ok_voz
 2026-12-02T02:44:03-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1155 caracteres
 2026-12-02T05:35:51-03:00 [productor] arranco producción (etapa voz): pruebo pronunciación de marcas
+2026-12-02T05:35:51-03:00 [fabrica] patentamientos-noviembre-2026: la voz gasta unos 1155 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
