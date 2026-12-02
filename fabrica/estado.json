@@ -4193,7 +4193,8 @@
     }
    ],
    "nota": "",
-   "caracteres_voz": 1105
+   "caracteres_voz": 1105,
+   "link_prueba": "https://www.instagram.com/reel/DgdfXHMq6C0/"
   },
   "mercado-pago-banco": {
    "titulo": "El Banco Central autorizó a Mercado Pago a ser banco",
@@ -4810,5 +4811,5 @@
    "caracteres_voz": 1046
   }
  },
- "actualizado": "2026-12-02T18:07:06-03:00"
+ "actualizado": "2026-12-02T18:12:19-03:00"
 }
