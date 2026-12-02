@@ -4521,14 +4521,20 @@
     "https://www.3djuegos.com/juegos/marvels-blade/noticias/hay-esperanza-para-padres-dishonored-arkane-esta-cerca-conocer-su-destino-podria-evitar-peor-finales"
    ],
    "puntaje": 7.5,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-02T07:37:49-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-02T07:37:49-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T07:38:51-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   },
   "bianchi-velez-milan-tokio": {
    "titulo": "El día que Vélez le ganó al Milan en Tokio",
@@ -4538,15 +4544,21 @@
     "https://www.infobae.com/deportes/2026/12/02/carlos-bianchi-reaparecio-y-dio-detalles-de-un-importante-hito-en-su-carrera-en-japon/"
    ],
    "puntaje": 7.5,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-02T07:37:50-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-02T07:37:50-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T07:38:46-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   }
  },
- "actualizado": "2026-12-02T07:37:50-03:00"
+ "actualizado": "2026-12-02T07:38:51-03:00"
 }
