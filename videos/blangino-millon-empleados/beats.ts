@@ -75,16 +75,16 @@ export const BEATS: BeatSpec[] = [
   // 6. Desde la medianoche, cada empleado tiene un millón extra en el banco.
   { id: 'b06', set: 'room', cam: { from: [-0.3, 1.4, 5.6], to: [0.1, 1.4, 4.9], look: [0, 1.0, 0], fov: 44, shift: -0.13 }, keywords: ['medianoche,', 'millón', 'banco.'],
     actors: [HALL,
-      { type: 'clock', pos: [-0.75, 1.35, -0.6], s: 0.75, p: { from: 0, at: W('b06', 'medianoche,') + 0.3 } },
+      { type: 'clock', pos: [-0.75, 1.1, -0.6], s: 0.75, p: { from: 0, at: W('b06', 'medianoche,') + 0.3 } },
       { type: 'phone', pos: [0.6, 1.1, -0.2], rot: [0, -0.25, 0], s: 0.8, p: { at: W('b06', 'millón'), ok: W('b06', 'banco.') } },
     ],
     overlays: [P1('DESDE LA MEDIANOCHE: +$1.000.000', W('b06', 'medianoche,'))] },
 
   // 7. Hacé la cuenta: más de 300 personas por un millón.
-  { id: 'b07', set: 'room', cam: { from: [0.0, 5.0, 4.6], to: [0.0, 4.6, 4.0], look: [0, 0, -1.2], fov: 44, shift: -0.13 }, keywords: ['cuenta:', '300', 'millón.'],
+  { id: 'b07', set: 'room', cam: { from: [0.0, 3.0, 5.6], to: [0.0, 2.8, 5.0], look: [0, 0.3, -1.3], fov: 44, shift: -0.06 }, keywords: ['cuenta:', '300', 'millón.'],
     actors: [HALL,
-      { type: 'grid', pos: [0, 0, 0.2], s: 0.55, p: { cols: 20, rows: 15, at: W('b07', 'más'), dur: W('b07', 'millón.') - W('b07', 'más'), from: 20 } },
-      { type: 'party', pos: [0, 0, -2.6], p: { cols: 9, gap: [0.42, 0.5], n: 18, seed: 9, sc: 0.6, seq: [[0, 'idle']] } },
+      { type: 'grid', pos: [0, 0, 0.2], s: 0.55, p: { cols: 20, rows: 15, at: W('b07', 'más'), dur: W('b07', 'millón.') - W('b07', 'más'), from: 100 } },
+      { type: 'party', pos: [0, 0, -2.2], p: { cols: 9, gap: [0.42, 0.5], n: 18, seed: 9, sc: 0.6, seq: [[0, 'idle']] } },
     ],
     overlays: [P1('300 x $1.000.000', W('b07', '300'))] },
 

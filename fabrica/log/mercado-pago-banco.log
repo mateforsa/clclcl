@@ -14,3 +14,4 @@
 2026-12-02T00:42:57-03:00 [productor] voz lista (1 toma): 73,9 s -> atempo 1,05 y 40 ms menos por corte = 69,5 s
 2026-12-02T00:42:57-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: CVU (Whisper oye CBU; b y v suenan igual en castellano, variante ganadora 'ce, ve, u,')
 2026-12-02T00:42:57-03:00 [productor] De la Serna: Whisper oye 'Cerna' (homófono en rioplatense), se usó 'de la Serna,'
+2026-12-02T00:47:43-03:00 [productor] beats.ts, props.tsx y entry.ts escritos; stills

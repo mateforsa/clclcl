@@ -31,3 +31,5 @@
 2026-12-02T00:42:31-03:00 [fabrica] etapa -> revision
 2026-12-02T00:46:30-03:00 [revisor] DEVUELTO: b07 (23,9-25 s, 'Hacé la cuenta:') primer frame y primer segundo con escena vacía: solo piso y una línea fina de fajos, la gente queda tapada por la franja oscura. Resto PASA: 69,83 s, -14,2 LUFS, -4,1 dBTP, unión mínima 17 px, franja 290-390 oscura, b08 figura entera, b09/b14 placas sin tapar.
 2026-12-02T00:46:31-03:00 [fabrica] etapa -> render (devuelto por el revisor: b07 (23,9 s) primer frame vacío, solo piso y línea de fajos)
+2026-12-02T00:46:51-03:00 [productor] vuelvo por rechazo: b07 primer segundo vacío; reencuadro
+2026-12-02T00:50:10-03:00 [productor] b07 reencuadrado (figuras y fajos desde el frame 0), reloj b06 bajado; primer frame de los 16 planos revisado; máscara b07 sin choques; render
