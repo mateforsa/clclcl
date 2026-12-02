@@ -1,0 +1,3 @@
+{ "beat": "b01", "frac": 0.9,
+  "overlay": { "kicker": "SPOTIFY WRAPPED 2026",
+    "lines": [ { "t": "LOS REDONDOS", "size": 122 }, { "t": "EN EL TOP 10", "c": "yellow", "size": 130 }, { "t": "#5 EN ARGENTINA · AIRBAG #9", "size": 60, "c": "cyan" } ] } }

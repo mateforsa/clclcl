@@ -6,3 +6,16 @@
 2026-12-02T13:39:47-03:00 [fabrica] buffett-murio-96: la voz gasta unos 1117 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-02T13:39:47-03:00 [fabrica] etapa -> esperando_ok_voz
 2026-12-02T13:39:47-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1117 caracteres
+2026-12-02T13:40:01-03:00 [productor] probando pronunciaciones: Buffett, Berkshire, Abel, Howard, Munger, Forbes
+2026-12-02T13:43:07-03:00 [productor] pronunciación elegida: Warren Báfet, Berkshire Hathaway, Greg Éybel, Háuard, Charlie Munger, Forbes
+2026-12-02T13:43:07-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Greg Abel (2 rondas; Whisper ≤75%, la ganadora 'Éibol' se transcribe Eibol; se usa 'Éybel')
+2026-12-02T13:43:07-03:00 [fabrica] buffett-murio-96: la voz gasta unos 1119 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-02T13:43:07-03:00 [productor] generando voz (toma 1)
+2026-12-02T13:43:47-03:00 [oido] oído: 98 % de coincidencia; dudosos: Buffett? (seguridad 54 %); diferencias: valuado→evaluado; por ciento→; buffett→baffet
+2026-12-02T13:43:55-03:00 [productor] Greg Abel se entiende bien en la toma (Whisper: Greg Abel); se retira el SIN RESOLVER anterior
+2026-12-02T13:43:55-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Buffett (frase final '¿Qué te dejó a vos Buffett?', Whisper oye 'Baffet', 54 %); no se regeneró para no gastar la segunda toma
+2026-12-02T13:44:05-03:00 [productor] voz lista: 69,1 s (atempo 1,025 sobre 70,8 s)
+2026-12-02T13:48:20-03:00 [productor] beats.ts, props.tsx y entry.ts escritos; sacando stills
+2026-12-02T14:01:30-03:00 [productor] stills OK; máscara magenta cada 3 frames: 0 de 691 cuadros fallan
+2026-12-02T14:01:33-03:00 [fabrica] etapa -> render
+2026-12-02T14:01:34-03:00 [productor] render en cola

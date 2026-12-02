@@ -4699,7 +4699,7 @@
     "https://www.ambito.com/negocios/la-millonaria-herencia-warren-buffett-quienes-administraran-su-fortuna-y-como-sera-el-futuro-berkshire-hathaway-n6351607"
    ],
    "puntaje": 8.5,
-   "etapa": "voz",
+   "etapa": "render",
    "creado": "2026-12-02T13:37:40-03:00",
    "historial": [
     {
@@ -4725,10 +4725,15 @@
      "etapa": "voz",
      "cuando": "2026-12-02T13:39:47-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-02T14:01:33-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
-   "caracteres_voz": 1117
+   "caracteres_voz": 1119
   },
   "spotify-wrapped-2026": {
    "titulo": "Spotify Wrapped 2026: los Redondos y Airbag en el top 10 argentino",
@@ -4738,7 +4743,7 @@
     "https://www.lanacion.com.ar/espectaculos/personajes/spotify-wrapped-2026-cuales-fueron-los-artistas-las-canciones-y-los-podcasts-mas-escuchados-en-la-nid02122026/"
    ],
    "puntaje": 8.0,
-   "etapa": "voz",
+   "etapa": "render",
    "creado": "2026-12-02T13:37:42-03:00",
    "historial": [
     {
@@ -4764,11 +4769,16 @@
      "etapa": "voz",
      "cuando": "2026-12-02T13:39:36-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-02T14:05:54-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 1046
   }
  },
- "actualizado": "2026-12-02T13:39:47-03:00"
+ "actualizado": "2026-12-02T14:05:54-03:00"
 }

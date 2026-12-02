@@ -1,0 +1,3 @@
+{ "beat": "b05", "frac": 0.9,
+  "overlay": { "y": 60, "kicker": "WARREN BUFFETT",
+    "lines": [ { "t": "MURIÓ A LOS 96", "size": 118 }, { "t": "DONAR MÁS DEL 99%", "c": "yellow", "size": 98 }, { "t": "QUÉ PASA CON SU FORTUNA", "size": 60, "c": "cyan" } ] } }

@@ -1620,5 +1620,160 @@
    "Márvol",
    "Marvél"
   ]
+ },
+ "Spotify": {
+  "dicho": "Spotify",
+  "estado": "probada",
+  "puntaje": 0.99,
+  "variantes": [
+   "Spotifái",
+   "Espotifái",
+   "Spótifai",
+   "Spotify"
+  ]
+ },
+ "Warren Buffett": {
+  "dicho": "Warren Báfet",
+  "estado": "probada",
+  "puntaje": 0.72,
+  "variantes": [
+   "Uórren Báfet",
+   "Uóren Bófet",
+   "Warren Báfet",
+   "Uárren Bófet",
+   "Warren Buffett"
+  ]
+ },
+ "Bad Bunny": {
+  "dicho": "Bad Bunny",
+  "estado": "probada",
+  "puntaje": 0.89,
+  "variantes": [
+   "Bad Báni",
+   "Bad Bóni",
+   "Bad Bunny",
+   "Bed Báni"
+  ]
+ },
+ "Berkshire Hathaway": {
+  "dicho": "Berkshire Hathaway",
+  "estado": "probada",
+  "puntaje": 0.84,
+  "variantes": [
+   "Bérkshir Játhauei",
+   "Bérkshair Jázauei",
+   "Bérksher Játhaguei",
+   "Berkshire Hathaway"
+  ]
+ },
+ "Airbag": {
+  "dicho": "Airbag",
+  "estado": "probada",
+  "puntaje": 0.83,
+  "variantes": [
+   "Airbag",
+   "Érbag",
+   "Erbág",
+   "Air bag",
+   "Éirbag"
+  ]
+ },
+ "Anuel AA": {
+  "dicho": "Anuél doble a",
+  "estado": "probada",
+  "puntaje": 0.76,
+  "variantes": [
+   "Anuél a a",
+   "Anuél doble a",
+   "Anuel AA",
+   "Anuél, a, a"
+  ]
+ },
+ "Greg Abel": {
+  "dicho": "Greg Éibol",
+  "estado": "probada",
+  "puntaje": 0.75,
+  "variantes": [
+   "Greg Éibol",
+   "Greg Éibl",
+   "Greg Éybel",
+   "Greg Abel",
+   "Gregg Éibel"
+  ]
+ },
+ "El Bogueto": {
+  "dicho": "El Bogueto",
+  "estado": "probada",
+  "puntaje": 0.65,
+  "variantes": [
+   "El Boguéto",
+   "El Bogueto",
+   "El Boghéto"
+  ]
+ },
+ "Howard": {
+  "dicho": "Háuard",
+  "estado": "probada",
+  "puntaje": 0.79,
+  "variantes": [
+   "Jáuard",
+   "Háuard",
+   "Áuard",
+   "Howard"
+  ]
+ },
+ "Yung Beef": {
+  "dicho": "Iang Biif",
+  "estado": "probada",
+  "puntaje": 0.62,
+  "variantes": [
+   "Yung Bif",
+   "Iang Biif",
+   "Yong Bif",
+   "Yung Beef"
+  ]
+ },
+ "Charlie Munger": {
+  "dicho": "Charlie Munger",
+  "estado": "probada",
+  "puntaje": 0.81,
+  "variantes": [
+   "Charli Mánguer",
+   "Chárli Mónguer",
+   "Charlie Munger",
+   "Chárli Mánger"
+  ]
+ },
+ "remix": {
+  "dicho": "rimíx",
+  "estado": "probada",
+  "puntaje": 0.97,
+  "variantes": [
+   "rímix",
+   "remix",
+   "rimíx"
+  ]
+ },
+ "Forbes": {
+  "dicho": "Forbes",
+  "estado": "probada",
+  "puntaje": 0.99,
+  "variantes": [
+   "Forbs",
+   "Fórbes",
+   "Forbes",
+   "Fórbs"
+  ]
+ },
+ "top 10": {
+  "dicho": "top diez",
+  "estado": "probada",
+  "puntaje": 0.64,
+  "variantes": [
+   "top diez",
+   "top, diez",
+   "tóp tén",
+   "top 10"
+  ]
  }
 }
