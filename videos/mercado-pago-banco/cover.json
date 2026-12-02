@@ -1,0 +1,3 @@
+{ "beat": "b01", "frac": 0.92,
+  "overlay": { "y": 56, "kicker": "ECONOMÍA",
+    "lines": [ { "t": "MERCADO PAGO", "size": 110 }, { "t": "YA PUEDE SER BANCO", "c": "yellow", "size": 86 }, { "t": "SUELDOS · PLAZOS FIJOS · PRÉSTAMOS", "size": 50, "c": "cyan" } ] } }
