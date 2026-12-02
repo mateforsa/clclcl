@@ -38,3 +38,6 @@
 2026-12-02T07:21:53-03:00 [productor] b07: cita en 3 placas de 34 px + 'SEGÚN INFOBAE' 30 px; resto de placas ≥20 px (Math.max(20, ...)); máscara b07 OK. Render
 2026-12-02T07:27:15-03:00 [productor] render listo: out/hoy-hace-leloir-salsa-golf/hoy-hace-leloir-salsa-golf.mp4, 69 s
 2026-12-02T07:27:15-03:00 [fabrica] etapa -> revision
+2026-12-02T07:30:37-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 69,03 s (timing 69,017); -14,6 LUFS, -4,3 dBTP; sin silencios/negros/congelados; uniones de subtítulos: mínimo 24 px en 187 frames; b07 cita en 3 placas legibles; portada '39 AÑOS SIN LELOIR'; 5 etiquetas. Observación: Leloir SIN RESOLVER ('le luar'), decide el dueño de oído; dura 69 s, al límite del tope.
+2026-12-02T07:30:37-03:00 [fabrica] etapa -> esperando_ok_final
+2026-12-02T07:32:20-03:00 [publicador] reel de prueba automático (madrugada) https://www.instagram.com/reel/DgcWJPyAYKa/
