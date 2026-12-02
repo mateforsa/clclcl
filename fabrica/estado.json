@@ -4824,7 +4824,7 @@
     "https://www.lanacion.com.ar/autos/un-suv-que-se-vende-en-la-argentina-saco-cero-estrellas-en-un-test-de-seguridad-nid02122026/"
    ],
    "puntaje": 8.0,
-   "etapa": "revision",
+   "etapa": "esperando_ok_final",
    "creado": "2026-12-02T19:37:52-03:00",
    "historial": [
     {
@@ -4859,6 +4859,11 @@
     {
      "etapa": "revision",
      "cuando": "2026-12-02T20:35:56-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-12-02T20:37:42-03:00",
      "nota": ""
     }
    ],
@@ -4950,5 +4955,5 @@
    "caracteres_voz": 1102
   }
  },
- "actualizado": "2026-12-02T20:35:56-03:00"
+ "actualizado": "2026-12-02T20:37:42-03:00"
 }

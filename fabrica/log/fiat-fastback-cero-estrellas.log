@@ -18,3 +18,6 @@
 2026-12-02T20:31:26-03:00 [fabrica] etapa -> render
 2026-12-02T20:35:56-03:00 [productor] render listo: out/fiat-fastback-cero-estrellas/fiat-fastback-cero-estrellas.mp4, 69 s
 2026-12-02T20:35:56-03:00 [fabrica] etapa -> revision
+2026-12-02T20:36:58-03:00 [oido] oído: 96 % de coincidencia; dudosos: Chery Tiggo 2; diferencias: ncap→n cup; por ciento→; auto probado→autoprobado; airbags→airbag; diez→10; chery tiggo→cheritigo
+2026-12-02T20:37:42-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 69,03 s (=timing); -14,2 LUFS, pico -4,3 dBTP, sin silencios/negros/congelados; subtítulos y 290-390 con huecos >=25 px en las 40 uniones dobles; placas hasta y~1430; 5 etiquetas; portada 1080x1920. Obs: Latin NCAP ('Latin N Cup') y Chery Tiggo 2 ('Cheritigo') SIN RESOLVER, decide el dueño de oído.
+2026-12-02T20:37:42-03:00 [fabrica] etapa -> esperando_ok_final
