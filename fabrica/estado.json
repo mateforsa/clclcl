@@ -4271,9 +4271,14 @@
      "etapa": "guion",
      "cuando": "2026-12-02T01:38:43-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T01:39:16-03:00",
+     "nota": "devuelto por el verificador: planos 4 (grafito), 6 (huelga/bosque), 7-8 (varas de cadmio), 9 (George Weil, invitados), 10 (Fermi mira los contadores), 12 y desc. IG (28 minutos), 14 (1943 desarmada y rearmada), 15 (bloque en el Museo de Ciencia e Industria) solo estan en Wikipedia; HISTORY.com no los dice. Regla: cada dato debe estar en History o en ambas. Buscar fuente History o reescribir sin esos datos."
     }
    ],
-   "nota": ""
+   "nota": "devuelto por el verificador: planos 4 (grafito), 6 (huelga/bosque), 7-8 (varas de cadmio), 9 (George Weil, invitados), 10 (Fermi mira los contadores), 12 y desc. IG (28 minutos), 14 (1943 desarmada y rearmada), 15 (bloque en el Museo de Ciencia e Industria) solo estan en Wikipedia; HISTORY.com no los dice. Regla: cada dato debe estar en History o en ambas. Buscar fuente History o reescribir sin esos datos."
   },
   "torre-secado-leche-polvo": {
    "titulo": "Cómo la leche se vuelve polvo",
@@ -4299,5 +4304,5 @@
    "nota": "no se pudieron leer las fuentes (403 del proxy en tetrapak.com y gea.com)"
   }
  },
- "actualizado": "2026-12-02T01:38:43-03:00"
+ "actualizado": "2026-12-02T01:39:16-03:00"
 }
