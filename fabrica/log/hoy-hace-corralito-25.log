@@ -26,3 +26,6 @@
 2026-12-02T00:50:24-03:00 [productor] render listo: out/hoy-hace-corralito-25/hoy-hace-corralito-25.mp4, 69 s
 2026-12-02T00:50:24-03:00 [fabrica] etapa -> revision
 2026-12-02T00:52:25-03:00 [oido] oído: 97 % de coincidencia; dudosos: ninguno; diferencias: cavallo→caballo; 000→mil; uno→1; uno→1; cambios→cambio; cavallo→caballo
+2026-12-02T00:53:41-03:00 [oido] oído: 97 % de coincidencia; dudosos: ninguno; diferencias: cavallo→caballo; 000→mil; uno→1; uno→1; cambios→cambio; cavallo→caballo
+2026-12-02T00:57:36-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 69,2 s (=timing 69,201); -14,7 LUFS, TP -4,4 dBTP, sin silencios >1,5 s ni black/freeze; 16 planos con contenido en el primer frame; huecos entre palabras >=33 px en las 181 uniones; placas de fuentes 5-8 y cita 14 con borde en 1434-1435 px; portada 1080x1920; 5 etiquetas. Observación: Cavallo se oye 'Caballo' (SIN RESOLVER, lo decide el dueño).
+2026-12-02T00:57:37-03:00 [fabrica] etapa -> esperando_ok_final

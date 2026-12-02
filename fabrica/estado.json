@@ -3966,7 +3966,7 @@
     "https://www.perfil.com/economia/el-corralito-cumplio-hoy-25-anos-ay5qE4e7gbtX"
    ],
    "puntaje": 7.8,
-   "etapa": "revision",
+   "etapa": "esperando_ok_final",
    "creado": "2026-12-01T19:03:11-03:00",
    "historial": [
     {
@@ -4016,6 +4016,11 @@
     {
      "etapa": "revision",
      "cuando": "2026-12-02T00:50:24-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-12-02T00:57:37-03:00",
      "nota": ""
     }
    ],
@@ -4207,5 +4212,5 @@
    "caracteres_voz": 1125
   }
  },
- "actualizado": "2026-12-02T00:52:25-03:00"
+ "actualizado": "2026-12-02T00:57:37-03:00"
 }
