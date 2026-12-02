@@ -138,7 +138,7 @@ export const BEATS: BeatSpec[] = [
   // 14. En el choque lateral, se rompió la silla infantil del maniquí de tres años.
   { id: 'b14', set: 'room', cam: CAM([3.0, 2.4, 4.8], [2.6, 2.3, 4.4], [0, 0.5, -0.6]), keywords: ['lateral,', 'rompió', 'infantil'],
     actors: [WORLD,
-      { type: 'side', pos: [0, 0, -0.6], p: { at: W('b14', 'lateral,') - 0.5, dur: 0.75, dz: 1.5, dent: 0.14, color: CARC[0], glass: 0.95,
+      { type: 'side', pos: [0, 0, -0.6], p: { at: W('b14', 'lateral,') - 0.5, dur: 0.75, dz: 0.8, dent: 0.14, color: CARC[0], glass: 0.95,
         seats: [{ x: 0.12, kind: 'adult' }, { x: -0.5, kind: 'seat', brk: W('b14', 'rompió') }] } },
     ],
     overlays: [P1('SE ROMPIÓ LA SILLA DEL MANIQUÍ DE 3 AÑOS', W('b14', 'rompió')), FU] },
@@ -154,7 +154,7 @@ export const BEATS: BeatSpec[] = [
   // 16. El golpe lateral ahora es a 60 kilómetros por hora.
   { id: 'b16', set: 'room', cam: CAM([-3.0, 2.4, 4.8], [-2.6, 2.3, 4.4], [0, 0.5, -0.8]), keywords: ['golpe', '60', 'kilómetros'],
     actors: [WORLD,
-      { type: 'side', pos: [0, 0, -0.8], p: { at: W('b16', '60') - 0.55, dur: 0.6, dz: 2.2, dent: 0.18, color: CARC[1], seats: ADULTS } },
+      { type: 'side', pos: [0, 0, -0.8], p: { at: W('b16', '60') - 0.55, dur: 0.6, dz: 0.9, dent: 0.18, color: CARC[1], seats: ADULTS } },
     ],
     overlays: [P1('LATERAL: 60 KM/H · BARRERA DE 1.400 KG', W('b16', '60')), FU] },
 
