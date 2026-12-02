@@ -3966,7 +3966,7 @@
     "https://www.perfil.com/economia/el-corralito-cumplio-hoy-25-anos-ay5qE4e7gbtX"
    ],
    "puntaje": 7.8,
-   "etapa": "esperando_ok_final",
+   "etapa": "listo",
    "creado": "2026-12-01T19:03:11-03:00",
    "historial": [
     {
@@ -4022,6 +4022,11 @@
      "etapa": "esperando_ok_final",
      "cuando": "2026-12-02T00:57:37-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "listo",
+     "cuando": "2026-12-02T13:23:33-03:00",
+     "nota": "aprobado por el dueño desde esperando_ok_final"
     }
    ],
    "nota": "",
@@ -4521,7 +4526,7 @@
     "https://www.3djuegos.com/juegos/marvels-blade/noticias/hay-esperanza-para-padres-dishonored-arkane-esta-cerca-conocer-su-destino-podria-evitar-peor-finales"
    ],
    "puntaje": 7.5,
-   "etapa": "esperando_ok_final",
+   "etapa": "listo",
    "creado": "2026-12-02T07:37:49-03:00",
    "historial": [
     {
@@ -4582,6 +4587,11 @@
      "etapa": "esperando_ok_final",
      "cuando": "2026-12-02T12:00:29-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "listo",
+     "cuando": "2026-12-02T13:23:33-03:00",
+     "nota": "aprobado por el dueño desde esperando_ok_final"
     }
    ],
    "nota": "",
@@ -4595,7 +4605,7 @@
     "https://www.infobae.com/deportes/2026/12/02/carlos-bianchi-reaparecio-y-dio-detalles-de-un-importante-hito-en-su-carrera-en-japon/"
    ],
    "puntaje": 7.5,
-   "etapa": "esperando_ok_final",
+   "etapa": "listo",
    "creado": "2026-12-02T07:37:50-03:00",
    "historial": [
     {
@@ -4671,11 +4681,16 @@
      "etapa": "esperando_ok_final",
      "cuando": "2026-12-02T13:10:47-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "listo",
+     "cuando": "2026-12-02T13:23:32-03:00",
+     "nota": "aprobado por el dueño desde esperando_ok_final"
     }
    ],
    "nota": "",
    "caracteres_voz": 1087
   }
  },
- "actualizado": "2026-12-02T13:10:47-03:00"
+ "actualizado": "2026-12-02T13:23:33-03:00"
 }
