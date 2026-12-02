@@ -7,3 +7,6 @@
 2026-12-02T19:40:13-03:00 [fabrica] etapa -> guion
 2026-12-02T19:40:31-03:00 [verificador] APROBADO: 22 datos, todos con fuente (Infobae y 3DJuegos)
 2026-12-02T19:40:32-03:00 [fabrica] etapa -> verificado
+2026-12-02T19:40:52-03:00 [fabrica] dan-houser-absurdaverse: la voz gasta unos 1102 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-02T19:40:52-03:00 [fabrica] etapa -> esperando_ok_voz
+2026-12-02T19:40:52-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1102 caracteres
