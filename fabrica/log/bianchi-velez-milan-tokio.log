@@ -7,3 +7,8 @@
 2026-12-02T07:39:39-03:00 [fabrica] etapa -> guion (devuelto por el verificador: Tokio solo en Infobae; usar Japon en plano 2, placa 2 y descripcion)
 2026-12-02T07:40:04-03:00 [guionista] corrección verificador: Tokio a Japón en voz, placa y descripción; hoja de datos 12, 15 y 16 actualizada; 195 palabras
 2026-12-02T07:40:04-03:00 [fabrica] etapa -> guion
+2026-12-02T07:40:29-03:00 [verificador] APROBADO: 16 datos, todos con fuente
+2026-12-02T07:40:29-03:00 [fabrica] etapa -> verificado
+2026-12-02T07:40:43-03:00 [fabrica] bianchi-velez-milan-tokio: la voz gasta unos 1087 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-02T07:40:43-03:00 [fabrica] etapa -> esperando_ok_voz
+2026-12-02T07:40:44-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1087 caracteres

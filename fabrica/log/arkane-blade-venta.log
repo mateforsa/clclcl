@@ -10,3 +10,4 @@
 2026-12-02T07:40:14-03:00 [fabrica] arkane-blade-venta: la voz gasta unos 1103 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-02T07:40:14-03:00 [fabrica] etapa -> esperando_ok_voz
 2026-12-02T07:40:14-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1103 caracteres
+2026-12-02T07:40:38-03:00 [productor] probando pronunciación de 10 términos
