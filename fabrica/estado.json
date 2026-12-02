@@ -4521,7 +4521,7 @@
     "https://www.3djuegos.com/juegos/marvels-blade/noticias/hay-esperanza-para-padres-dishonored-arkane-esta-cerca-conocer-su-destino-podria-evitar-peor-finales"
    ],
    "puntaje": 7.5,
-   "etapa": "revision",
+   "etapa": "esperando_ok_final",
    "creado": "2026-12-02T07:37:49-03:00",
    "historial": [
     {
@@ -4576,6 +4576,11 @@
     {
      "etapa": "revision",
      "cuando": "2026-12-02T11:58:14-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-12-02T12:00:29-03:00",
      "nota": ""
     }
    ],
@@ -4637,5 +4642,5 @@
    "caracteres_voz": 1087
   }
  },
- "actualizado": "2026-12-02T11:58:14-03:00"
+ "actualizado": "2026-12-02T12:00:29-03:00"
 }

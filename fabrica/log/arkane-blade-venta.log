@@ -30,3 +30,5 @@
 2026-12-02T11:47:42-03:00 [productor] b04: cámara atrás y cazador s 0,8 (cabeza ~y 760); primer frame de los 16 planos revisado; re-render
 2026-12-02T11:58:14-03:00 [productor] render listo: out/arkane-blade-venta/arkane-blade-venta.mp4, 70 s (69,77 s). b04: cabeza del cazador en y~750 a 12,8 s, libre del subtítulo de dos líneas. Voz sin regenerar.
 2026-12-02T11:58:14-03:00 [fabrica] etapa -> revision
+2026-12-02T12:00:29-03:00 [revisor] APROBADO: 1080x1920 30fps h264/aac 69,77 s (timing 69,755); -14,4 LUFS, TP -4,7 dBTP; sin negros/congelados/silencios; hueco mín. entre palabras 25 px; b04 cabeza del cazador y~757, libre del subtítulo; 16 primeros frames OK, franja 290-390 libre; portada OK; 5 etiquetas. SIN RESOLVER para el dueño: Arkane Lyon, Infobae (Whisper oye 'Infobike'), Blade
+2026-12-02T12:00:29-03:00 [fabrica] etapa -> esperando_ok_final
