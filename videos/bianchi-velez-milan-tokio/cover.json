@@ -1,0 +1,3 @@
+{ "beat": "b01", "frac": 0.9,
+  "overlay": { "y": 60, "kicker": "VÉLEZ · JAPÓN 1994",
+    "lines": [ { "t": "BIANCHI NO HIZO", "size": 118 }, { "t": "NI UN CAMBIO", "c": "yellow", "size": 140 }, { "t": "SU CONFESIÓN 32 AÑOS DESPUÉS", "size": 60, "c": "cyan" } ] } }

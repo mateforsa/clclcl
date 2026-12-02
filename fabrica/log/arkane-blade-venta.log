@@ -19,3 +19,5 @@
 2026-12-02T07:47:51-03:00 [productor] planos escritos (16, props propios: estudio, cartel en venta con formas, cazador sin cara); stills
 2026-12-02T07:49:52-03:00 [productor] stills revisados (16 planos), audio mezclado; lanzo render
 2026-12-02T07:49:52-03:00 [fabrica] etapa -> render
+2026-12-02T11:35:44-03:00 [productor] render listo: out/arkane-blade-venta/arkane-blade-venta.mp4, 70 s (69,77 s; voz atempo 1,035). Franja 290-390 p99,5 <= 10 de luma en 2093 cuadros (máscara magenta sobre el MP4 final); gancho visible desde el cuadro 0; sin pop (grow/none); tags y<=73,4% fuente >=20; CSS subtítulos de litio (32 px). PRONUNCIACIÓN SIN RESOLVER: Arkane Lyon. Portada instagram/portadas/arkane-blade-venta.jpg
+2026-12-02T11:35:44-03:00 [fabrica] etapa -> revision
