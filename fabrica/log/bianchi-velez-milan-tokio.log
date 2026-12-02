@@ -27,3 +27,4 @@
 2026-12-02T12:17:09-03:00 [oido] oído: 95 % de coincidencia; dudosos: 2 a 0, Costacurta; diferencias: velez→beles; velez→beles; trotta lo patea→trota a lopatea; costacurta→costa curta; 2→dos; 0→cero; once→11
 2026-12-02T12:17:30-03:00 [revisor] DEVUELTO: placa 'error de Costacurta → Asad · 2-0' (y≈1280-1350) tapa las piernas del jugador del Milan en ~44-48 s; placa 'Menos mal que le pegó mal' tapa piernas del jugador de Vélez en ~38-43 s. Pronunciación: '2 a 0' marcado por el chequeo (Whisper oye 'Dos a cero', probable falso positivo de normalización, confirmar o registrar).
 2026-12-02T12:17:30-03:00 [fabrica] etapa -> render (devuelto por el revisor: placas tapan jugadores a ~38-43 s y ~44-48 s)
+2026-12-02T12:17:55-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: 2 a 0 (falso positivo, se oye 'dos a cero')
