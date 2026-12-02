@@ -4190,7 +4190,7 @@
    "tema": "economia",
    "fuentes": [],
    "puntaje": 8.5,
-   "etapa": "voz",
+   "etapa": "revision",
    "creado": "2026-12-02T00:35:39-03:00",
    "historial": [
     {
@@ -4216,11 +4216,21 @@
      "etapa": "voz",
      "cuando": "2026-12-02T00:37:56-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-02T01:11:25-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-02T01:15:59-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 1125
   }
  },
- "actualizado": "2026-12-02T00:59:26-03:00"
+ "actualizado": "2026-12-02T01:15:59-03:00"
 }

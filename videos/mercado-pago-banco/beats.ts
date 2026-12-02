@@ -8,8 +8,8 @@ import timing from './timing.json';
 // Anclas: todas con W() = palabra EXACTA del timing (sin choques por prefijo: "de", "no", "los", "sueldos").
 const PANEL = 'rgba(10,14,24,.9)';
 const fit = (text: string, max: number, px = 760) => Math.min(max, Math.floor(px / (text.length * 0.72)));
-const P1 = (text: string, at: any, o: any = {}) => ({ type: 'tag' as const, text, at, x: 46, y: 70.5, color: PANEL, size: Math.max(20, fit(text, 46)), ...o });
-const P2 = (text: string, at: any, o: any = {}) => ({ type: 'tag' as const, text, at, x: 46, y: 74.2, color: PANEL, size: Math.max(20, fit(text, 40)), ...o });
+const P1 = (text: string, at: any, o: any = {}) => ({ type: 'tag' as const, text, at, x: 46, y: 69.8, color: PANEL, size: Math.max(20, fit(text, 46)), ...o });
+const P2 = (text: string, at: any, o: any = {}) => ({ type: 'tag' as const, text, at, x: 46, y: 73.0, color: PANEL, size: Math.max(20, fit(text, 40)), ...o });
 
 const B = (timing as any).beats as { id: string; start: number; end: number; words: { w: string; s: number; e: number }[] }[];
 const DUR = (id: string) => { const i = B.findIndex((x) => x.id === id); const e = B[i + 1] ? B[i + 1].start : (timing as any).duration; return e - B[i].start; };
@@ -115,7 +115,7 @@ export const BEATS: BeatSpec[] = [
   { id: 'b10', set: 'room', cam: { from: [-0.3, 2.4, 7.9], to: [0.1, 2.3, 7.3], look: [0, 0.6, -0.5], fov: 44, shift: SH }, keywords: ['Infobae,', '20 millones'],
     actors: [WORLD(),
       ...Array.from({ length: 12 }, (_, i) => { const r = Math.floor(i / 6), c = i % 6;
-        return { type: 'fig', pos: [-1.35 + c * 0.54 + r * 0.27, 0, -0.3 - r * 0.8] as any, s: 0.5, at: i < 2 ? undefined : W('b10', 'más') + (i - 2) * 0.07, enter: G,
+        return { type: 'fig', pos: [-1.35 + c * 0.54 + r * 0.27, 0, -0.3 - r * 0.8] as any, s: 0.5, at: i < 2 ? undefined : W('b10', 'más') + (i - 2) * 0.07, enter: i < 2 ? 'none' as const : G,
           p: { shirt: ['#2f8fd8', '#e0703a', '#3fae6a', '#c8475e', '#8a64d6', '#e0b13a'][i % 6], hair: ['#3a2a1a', '#1f1a17', '#6b4a2a', '#8a7a6a'][i % 4],
             skin: ['#d9a982', '#c48d68', '#e3bb96', '#a8724f'][(i * 3) % 4], phase: i * 0.7 } }; }),
     ],

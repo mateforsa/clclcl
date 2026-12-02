@@ -15,3 +15,7 @@
 2026-12-02T00:42:57-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: CVU (Whisper oye CBU; b y v suenan igual en castellano, variante ganadora 'ce, ve, u,')
 2026-12-02T00:42:57-03:00 [productor] De la Serna: Whisper oye 'Cerna' (homófono en rioplatense), se usó 'de la Serna,'
 2026-12-02T00:47:43-03:00 [productor] beats.ts, props.tsx y entry.ts escritos; stills
+2026-12-02T01:11:25-03:00 [productor] control previo OK: máscara magenta 0 cuadros con placa encima (2086); placas tag y 1290-1451 px -> P2 subida 8 px; figuras bajo y 420; primer cuadro de cada plano con objetos; uniones de subtítulos mín 26 px (CSS de litio); franja 290-390 luma máx 12 (Shade); keywords y anclas W() exactas; 3D con grow/fundido, sin pop; mezcla -14,8 LUFS. Lanzo render
+2026-12-02T01:11:25-03:00 [fabrica] etapa -> render
+2026-12-02T01:15:59-03:00 [productor] render listo: out/mercado-pago-banco/mercado-pago-banco.mp4, 70 s (69,53 s; 1080x1920 30 fps h264+aac; -14,8 LUFS). Voz: 1 toma ElevenLabs, atempo 1,05 + 40 ms menos por corte (73,9 -> 69,5 s). Portada: instagram/portadas/mercado-pago-banco.jpg. qc*.ts no entran al bundle (entry.ts no los importa)
+2026-12-02T01:15:59-03:00 [fabrica] etapa -> revision
