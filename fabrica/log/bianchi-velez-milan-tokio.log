@@ -31,3 +31,6 @@
 2026-12-02T12:24:20-03:00 [productor] rechazo: b10/b11 cámara y jugadores movidos, placas sobre césped vacío; máscara magenta b10-b11 OK; render
 2026-12-02T12:31:02-03:00 [productor] render listo: out/bianchi-velez-milan-tokio/bianchi-velez-milan-tokio.mp4, 68 s
 2026-12-02T12:31:02-03:00 [fabrica] etapa -> revision
+2026-12-02T12:31:51-03:00 [oido] oído: 95 % de coincidencia; dudosos: 2 a 0, Costacurta; diferencias: velez→beles; velez→beles; trotta lo patea→trota a lopatea; costacurta→costa curta; 2→dos; 0→cero; once→11
+2026-12-02T12:35:33-03:00 [revisor] DEVUELTO: b10 y b11 OK, pero siguen placas tapando piernas de figuras (placa en y≈1280-1350): b06 ~19 s 'una anécdota desconocida' sobre Bianchi; b07 ~25 s 'uno hipotecó su casa' sobre jugador de Vélez; b14 ~56 s 'Estaba tan metido en el partido' sobre Bianchi; b15 ~59,5 s 'no me di cuenta' sobre Bianchi. Resto medido PASA: -14,7 LUFS, TP -4,3, sin silencios/black/freeze, uniones min 21 px, placas bottom max 1445, franja libre.
+2026-12-02T12:35:33-03:00 [fabrica] etapa -> render (devuelto por el revisor: placas tapan figuras en b06 (~19 s), b07 (~25 s), b14 (~56 s), b15 (~59,5 s))
