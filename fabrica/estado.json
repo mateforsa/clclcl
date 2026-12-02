@@ -4336,14 +4336,20 @@
     "https://www.lanacion.com.ar/lifestyle/nobel-federico-leloir-nid2487540/"
    ],
    "puntaje": 8.5,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-02T02:41:27-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-02T02:41:27-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T02:42:14-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   },
   "patentamientos-noviembre-2026": {
    "titulo": "Cinco marcas perdieron casi 100.000 autos en 2026",
@@ -4353,15 +4359,21 @@
     "https://www.perfil.com/economia/los-patentamientos-crecieron-en-noviembre-pero-acumulan-una-caida-del-115-en-el-ano-aoqdH2E6rZAZ"
    ],
    "puntaje": 8.0,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-02T02:41:27-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-02T02:41:27-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T02:42:30-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   }
  },
- "actualizado": "2026-12-02T02:41:27-03:00"
+ "actualizado": "2026-12-02T02:42:30-03:00"
 }

@@ -373,5 +373,15 @@
   "video": "hoy-hace-chicago-pile-1",
   "inicio": "F52 objeto fuera de lugar (playbook 1, sección F): Un reactor nuclear bajo una tribuna. 6 palabras; golpe 2 lugar y fecha absoluta (Chicago, 2 de diciembre de 1942); no es Sos X; no repite G, E, H, A, K ni la mitad de la acción del corralito; video suelto, sin parte N, sin fechas relativas",
   "cierre": "Pregunta sí o no para comentar (¿Lo sabías? Respondé sí o no en los comentarios), tras callback al gancho (la era nuclear empezó en una cancha, debajo de una tribuna); sin Seguime, sin promesa"
+ },
+ {
+  "video": "hoy-hace-leloir-salsa-golf",
+  "inicio": "D contradicción / objeto fuera de lugar en 6 palabras (La salsa golf tiene un Nobel.); no es Sos X; video suelto, sin parte N, fecha absoluta",
+  "cierre": "Elegir entre dos (¿langostinos o papas fritas? Contalo en los comentarios), tras callback al gancho (un Nobel que regaló la receta); sin Seguime, sin promesa"
+ },
+ {
+  "video": "patentamientos-noviembre-2026",
+  "inicio": "Ironía mes contra año (hook bank 8, contraste): Noviembre subió. El año, no. 6 palabras, golpe 2 el número del mes (38.766), golpe 3 la caída anual (11,5%); no es Sos X; no repite F, K, A, comparación de porcentajes ni H; video suelto, sin parte N, sin fechas relativas",
+  "cierre": "Pregunta de dos opciones para comentar (¿Vos cambiaste el auto este año o lo postergaste? Contalo en los comentarios); sin Seguime, sin promesa"
  }
 ]
