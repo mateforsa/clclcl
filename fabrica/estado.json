@@ -4241,7 +4241,41 @@
    "nota": "reel de prueba automático (madrugada)",
    "caracteres_voz": 1125,
    "link_prueba": "https://www.instagram.com/reel/Dgbrki9BVXf/"
+  },
+  "hoy-hace-chicago-pile-1": {
+   "titulo": "El primer reactor nuclear se armó bajo una tribuna de fútbol americano",
+   "tema": "Hoy hace: 2/12/1942, Chicago Pile-1 de Fermi",
+   "fuentes": [
+    "Argonne",
+    "DOE"
+   ],
+   "puntaje": 7.8,
+   "etapa": "idea",
+   "creado": "2026-12-02T01:36:20-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-02T01:36:20-03:00"
+    }
+   ]
+  },
+  "torre-secado-leche-polvo": {
+   "titulo": "Cómo la leche se vuelve polvo",
+   "tema": "Armado de cero: torre de secado de leche en polvo",
+   "fuentes": [
+    "Tetra Pak",
+    "GEA"
+   ],
+   "puntaje": 7.5,
+   "etapa": "idea",
+   "creado": "2026-12-02T01:36:22-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-02T01:36:22-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-02T01:20:34-03:00"
+ "actualizado": "2026-12-02T01:36:22-03:00"
 }
