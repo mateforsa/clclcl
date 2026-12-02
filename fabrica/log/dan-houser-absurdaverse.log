@@ -43,3 +43,5 @@
 2026-12-02T20:19:09-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: GTA
 2026-12-02T20:19:09-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Naughty Dog
 2026-12-02T20:19:09-03:00 [fabrica] etapa -> revision
+2026-12-02T20:20:00-03:00 [revisor] APROBADO: 1080x1920 30fps h264/aac 69,57 s; -14,2 LUFS, TP -4,1 dBTP; sin silencios, negros ni congelados; 17 primeros frames de plano completos; sin logos; sincronía OK en 7 palabras muestreadas; uniones 23-31 px; portada legible; 5 etiquetas. Pronunciación SIN RESOLVER para decidir de oído: Lazlow Jones, Absurdaverse, A Better Paradise, Grand Theft Auto, GTA, Naughty Dog (GTA dio 94-95 % en las pruebas sueltas pero no se regeneró por falta de generaciones).
+2026-12-02T20:20:00-03:00 [fabrica] etapa -> esperando_ok_final
