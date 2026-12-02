@@ -22,3 +22,5 @@
 2026-12-02T17:35:05-03:00 [productor] render listo: out/spotify-wrapped-2026/spotify-wrapped-2026.mp4, 68,7 s; portada instagram/portadas/spotify-wrapped-2026.jpg
 2026-12-02T17:35:22-03:00 [fabrica] etapa -> revision
 2026-12-02T17:37:01-03:00 [oido] oído: 98 % de coincidencia; dudosos: Infobae, Yung Beef (seguridad 24 %), top 10 (seguridad 50 %); diferencias: por ciento→; bogueto→bogeto; yung→young; infobae→infovalle
+2026-12-02T17:39:44-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 68,71 s (timing 68,713); -14,3 LUFS, -4,4 dBTP; sin silencios/negros/congelados; uniones de subtítulos min 18 px (Anuel AA, 48,9 s); franja 290-390 sin figuras; placas bottom ~y1390, ninguna tapa figuras; 6 frames coinciden con parrafos.json; sin logos ni caras reales; portada 'LOS REDONDOS EN EL TOP 10' legible en miniatura; 5 etiquetas. Observaciones: SIN RESOLVER Yung Beef, Infobae, top 10 para el dueño; placa de créditos 46-52 s chica (~17 px de alto), legible; dura 68,7 s (dentro del tope).
+2026-12-02T17:39:44-03:00 [fabrica] etapa -> esperando_ok_final
