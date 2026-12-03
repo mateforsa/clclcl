@@ -10,3 +10,10 @@
 2026-12-03T01:41:18-03:00 [fabrica] ia-reembolsos-falsos: la voz gasta unos 1203 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-03T01:41:18-03:00 [fabrica] etapa -> esperando_ok_voz
 2026-12-03T01:41:19-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1203 caracteres
+2026-12-03T01:41:38-03:00 [productor] arranco: voz
+2026-12-03T01:41:38-03:00 [fabrica] ia-reembolsos-falsos: la voz gasta unos 1203 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-03T01:42:32-03:00 [oido] oído: 98 % de coincidencia; dudosos: Infobae; diferencias: por ciento→; infobae→infovalle; tazas→tasas; taza→tasa
+2026-12-03T01:43:17-03:00 [productor] voz 1: 77,6 s; Infobae se oye Infovalle, pruebo Infobaé (toma 2)
+2026-12-03T01:43:54-03:00 [oido] oído: 98 % de coincidencia; dudosos: Infobae (seguridad 49 %); diferencias: por ciento→; tazas→tasas; taza→tasa
+2026-12-03T01:43:59-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Infobae (toma 2 con 'Infobaé': Whisper lo oye bien pero con 49 % de seguridad). tazas/tasas es seseo, no se toca
+2026-12-03T04:35:46-03:00 [productor] voz lista: 2 tomas, atempo 1,05 + silencios recortados -> 69,7 s; beats.ts y props.tsx escritos, stills

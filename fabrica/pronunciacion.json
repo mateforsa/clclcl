@@ -1353,14 +1353,15 @@
   ]
  },
  "Infobae": {
-  "dicho": "Infobaye",
+  "dicho": "Ínfobae",
   "estado": "probada",
-  "puntaje": 0.82,
+  "puntaje": 0.56,
   "variantes": [
-   "Infobae",
    "Infobáe",
-   "Ínfo-bae",
-   "Infobaye"
+   "Infobaye",
+   "Ínfobae",
+   "Info Bae",
+   "Infobaé"
   ]
  },
  "De la Serna": {
@@ -2057,6 +2058,94 @@
    "cinco G",
    "cinco yi",
    "5G"
+  ]
+ },
+ "SMS": {
+  "dicho": "esemeése",
+  "estado": "probada",
+  "puntaje": 0.81,
+  "variantes": [
+   "ese eme ese",
+   "ése éme ése",
+   "es em es",
+   "esemeése"
+  ]
+ },
+ "Merry Christmas": {
+  "dicho": "Mérri Krísmas",
+  "estado": "probada",
+  "puntaje": 0.62,
+  "variantes": [
+   "Méri Krísmas",
+   "Mérri Krísmas",
+   "Méry Krístmas",
+   "Merry Krísmas"
+  ]
+ },
+ "Neil Papworth": {
+  "dicho": "Neil Papworth",
+  "estado": "probada",
+  "puntaje": 0.66,
+  "variantes": [
+   "Nil Pápuorth",
+   "Neel Pápworth",
+   "Neil Papworth",
+   "Níl Pápuorz"
+  ]
+ },
+ "Richard Jarvis": {
+  "dicho": "Ríchard Járvis",
+  "estado": "probada",
+  "puntaje": 0.98,
+  "variantes": [
+   "Ríchard Yárvis",
+   "Ríchard Járvis",
+   "Richard Jarvis",
+   "Ríchard Llárvis"
+  ]
+ },
+ "Vodafone": {
+  "dicho": "Vódafon",
+  "estado": "probada",
+  "puntaje": 0.83,
+  "variantes": [
+   "Vódafon",
+   "Vodafóun",
+   "Vodafone",
+   "Vóudafoun"
+  ]
+ },
+ "Sema": {
+  "dicho": "Sémma",
+  "estado": "probada",
+  "puntaje": 0.83,
+  "variantes": [
+   "Séma",
+   "Sémma",
+   "Ssema",
+   "Séhma"
+  ]
+ },
+ "Orbitel": {
+  "dicho": "Órvitel",
+  "estado": "probada",
+  "puntaje": 0.63,
+  "variantes": [
+   "Órbitel",
+   "Órbi Tel",
+   "Orbitel",
+   "Órvitel"
+  ]
+ },
+ "Papworth": {
+  "dicho": "Pápuorth",
+  "estado": "probada",
+  "puntaje": 0.47,
+  "variantes": [
+   "Papworth",
+   "Pápuorth",
+   "Neil Papworth",
+   "Pápworz"
   ]
  }
 }
