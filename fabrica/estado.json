@@ -5353,11 +5353,21 @@
      "etapa": "revision",
      "cuando": "2026-12-03T06:12:58-03:00",
      "nota": "render listo: out/leche-de-burra-200/leche-de-burra-200.mp4, 60 s (60,2 s; 1080x1920 30 fps; -14,5 LUFS). Medido sobre el MP4 (1806 cuadros, script en scratchpad): huecos entre palabras mín. 26 px (0 entre 12 y 25; CSS de litio); franja 290-390 p99,5 <= 21 de luma, 0-260 <= 23; placas tag borde inferior máx. 1411 px, fuente >= 22; banda 1240-1460: máscara magenta de píxeles no-pasto fuera de placas = 0 cuadros con objetos (2 cuadros marcados = primer cuadro de pop de placa 2D, b06 y b16); primer cuadro de los 16 planos con escena. Sin pop en 3D (grow), figuras sin cara, sin texto 3D ni logos. PRONUNCIACIÓN SIN RESOLVER: Equslac (Whisper oye Ecuslac)."
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-03T06:15:35-03:00",
+     "nota": "devuelto por el revisor: pronunciación US$100.000 marcada en 'Términos que NO se entienden'"
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-03T06:15:47-03:00",
+     "nota": "US$100.000 marcado sin resolver; completar revisión visual completa"
     }
    ],
-   "nota": "render listo: out/leche-de-burra-200/leche-de-burra-200.mp4, 60 s (60,2 s; 1080x1920 30 fps; -14,5 LUFS). Medido sobre el MP4 (1806 cuadros, script en scratchpad): huecos entre palabras mín. 26 px (0 entre 12 y 25; CSS de litio); franja 290-390 p99,5 <= 21 de luma, 0-260 <= 23; placas tag borde inferior máx. 1411 px, fuente >= 22; banda 1240-1460: máscara magenta de píxeles no-pasto fuera de placas = 0 cuadros con objetos (2 cuadros marcados = primer cuadro de pop de placa 2D, b06 y b16); primer cuadro de los 16 planos con escena. Sin pop en 3D (grow), figuras sin cara, sin texto 3D ni logos. PRONUNCIACIÓN SIN RESOLVER: Equslac (Whisper oye Ecuslac).",
+   "nota": "US$100.000 marcado sin resolver; completar revisión visual completa",
    "caracteres_voz": 976
   }
  },
- "actualizado": "2026-12-03T06:12:58-03:00"
+ "actualizado": "2026-12-03T06:15:47-03:00"
 }
