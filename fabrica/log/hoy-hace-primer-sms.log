@@ -7,3 +7,5 @@
 2026-12-03T01:40:15-03:00 [fabrica] etapa -> guion
 2026-12-03T01:40:36-03:00 [verificador] DEVUELTO: titulo 2 'El primer SMS salio de una computadora y no tuvo respuesta' DISTINTO: History y La Nacion dicen que la respuesta fue una llamada. Usar 'El primer SMS salio de una computadora y la respuesta fue una llamada'. Guion, placas y descripcion IG: todo OK.
 2026-12-03T01:40:36-03:00 [fabrica] etapa -> guion (devuelto por el verificador: titulo 2 dice 'no tuvo respuesta' (la respuesta fue una llamada))
+2026-12-03T01:41:05-03:00 [verificador] APROBADO: 16 datos, todos con fuente (History y La Nacion)
+2026-12-03T01:41:05-03:00 [fabrica] etapa -> verificado

@@ -70,7 +70,7 @@ PRONUNCIACIÓN A CONFIRMAR (ninguno está en el glosario; generar variantes nume
 ## Títulos
 
 1. El primer SMS de la historia decía "Merry Christmas"
-2. El primer SMS salió de una computadora y no tuvo respuesta
+2. El primer SMS salió de una computadora y la respuesta fue una llamada
 3. 3 de diciembre de 1992: el día del primer mensaje de texto
 
 ## Descripción de Instagram
