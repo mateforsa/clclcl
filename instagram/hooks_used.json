@@ -1,417 +1,427 @@
 [
- {
-  "video": "gta-vi",
-  "inicio": "E41 segunda persona",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "crowdstrike-zscaler",
-  "inicio": "E41 segunda persona",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "nvidia-huang",
-  "inicio": "E41 segunda persona",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "gta-vi-parte-2",
-  "inicio": "E41 segunda persona",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "anthropic-ipo",
-  "inicio": "E41 segunda persona",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "canva-despidos",
-  "inicio": "E41 segunda persona",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "semana-caidas",
-  "inicio": "B11 fecha exacta",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "shorts-1000-vistas",
-  "inicio": "E48 vos como usuario",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "maradona-22-junio",
-  "inicio": "E41 segunda persona",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "microsoft-codigo-rojo",
-  "inicio": "E41 segunda persona",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "gta-vi-xbox-ps5",
-  "inicio": "E41 segunda persona",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "anthropic-fundadores",
-  "inicio": "E41 segunda persona",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "argentina-recesion",
-  "inicio": "D31 contradicción",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "huawei-condena",
-  "inicio": "E41 segunda persona",
-  "cierre": "Seguime genérico"
- },
- {
-  "video": "gta-vi-online",
-  "inicio": "C21 pregunta que el espectador ya se hizo",
-  "cierre": "Continuación (parte 4, el día que anuncien el online) + pregunta de dos opciones"
- },
- {
-  "video": "starship-atrapada",
-  "inicio": "B11 fecha y hora exactas (en medio de la acción)",
-  "cierre": "Predicción 44 (¿sale en diciembre o se pasa a 2027?) + continuación 5"
- },
- {
-  "video": "bitcoin-salidas",
-  "inicio": "D31 contradicción",
-  "cierre": "Pregunta de dos opciones + motivo (cómo cierra noviembre)"
- },
- {
-  "video": "hoy-hace-26-nov",
-  "inicio": "I83 aniversario (Hoy, 26 de noviembre, hace 15 años)",
-  "cierre": "Continuación de serie + pedido de tema (fecha de cumpleaños)"
- },
- {
-  "video": "black-friday-oferta",
-  "inicio": "F51 objeto con su precio",
-  "cierre": "Guardar para el viernes + mandáselo al que está por comprar + pregunta de memoria"
- },
- {
-  "video": "colapinto-qatar",
-  "inicio": "G61 número raro",
-  "cierre": "Pregunta de predicción con un número + nombrar a los más cercanos"
- },
- {
-  "video": "ue-fondo-tech",
-  "inicio": "A8 la diferencia (de cada 100 dólares: 52, 40 y 5)",
-  "cierre": "Pregunta de dos opciones en una palabra (¿Alcanza o es poco?) + motivo (en febrero, si la plata aparece)"
- },
- {
-  "video": "meta-muse",
-  "inicio": "E48 vos como usuario (Abrís WhatsApp y le escribís a un bot)",
-  "cierre": "Pregunta de dos opciones (¿tarjeta a una IA o comprás vos?) + motivo (si Amazon firma)"
- },
- {
-  "video": "champions-25-nov",
-  "inicio": "A7 el marcador (PSG dos, Roma dos)",
-  "cierre": "Pregunta de opciones con un nombre (¿Soulé, Lautaro o Julián?) + motivo para seguir (resultados de cada fecha)"
- },
- {
-  "video": "hilux-amarok",
-  "inicio": "A10 el ya pasó / despedida (este mes dejan de fabricarse las dos camionetas que conoce todo el país)",
-  "cierre": "Pregunta de dos opciones en una palabra (¿Hilux o Amarok?) + motivo para seguir (mostrar las nuevas cuando salgan)"
- },
- {
-  "video": "dolar-tres-precios",
-  "inicio": "G70 un precio en pesos (un dólar, tres precios el mismo día)",
-  "cierre": "Pregunta de una palabra (¿Vos cuál mirás? ¿Oficial, blue o MEP?) + motivo para seguir (un número de la economía por día en un minuto)"
- },
- {
-  "video": "gta-vi-hacker",
-  "inicio": "F52 objeto fuera de lugar (Un Fire Stick. Con esto se robó GTA VI)",
-  "cierre": "Continuación de serie con motivo (lo que siga con GTA VI) + pregunta neutra de una palabra (¿Sabías cómo lo hizo?)"
- },
- {
-  "video": "spacex-starmind",
-  "inicio": "A2 antes y después en dos frases (funcionan unos 17.000 satélites; autorizaron a una sola empresa hasta un millón)",
-  "cierre": "Pregunta de un número (¿Cuántos creés que llegan a volar? Dejá tu número) + continuación (lo revisamos cuando despegue el primero)"
- },
- {
-  "video": "libertadores-final-2026",
-  "inicio": "E43 el anónimo (Dos hinchas de Estudiantes salieron de La Plata en bicicleta)",
-  "cierre": "Pregunta de experiencia propia (¿Cuál fue el viaje más largo que hiciste por tu club? Contalo abajo), sin Seguime"
- },
- {
-  "video": "gta-vi-leonida",
-  "inicio": "G67 un cero (Cero versiones de GTA VI para PC)",
-  "cierre": "H79 pedido de compartir con destinatario (Mandáselo al que lo espera en PC), sin Seguime ni pregunta; el plano anterior vuelve al cero del inicio"
- },
- {
-  "video": "hoy-hace-dreamcast",
-  "inicio": "D33 contradicción (En 1998 esta consola ya traía módem para jugar por internet. Y fue la última de Sega)",
-  "cierre": "Pregunta de memoria personal (¿Vos tuviste una? Contá a qué jugabas.), sin Seguime ni promesa de mañana"
- },
- {
-  "video": "anthropic-ipo-v2",
-  "inicio": "J93 el titular (Los diarios titularon: la mayor salida a bolsa de la historia. 81.300 millones. Les faltó una parte.)",
-  "cierre": "Predicción de sí o no (¿Vuelve arriba de 83 este año? Escribí sí o no.), sin Seguime; el plano anterior vuelve al gancho con los 21 centavos"
- },
- {
-  "video": "crowdstrike-zscaler-v2",
-  "inicio": "E48 vos como usuario (Llegás al aeropuerto y tu vuelo no sale. Julio de 2024): consecuencia humana primero, el nombre de la empresa recién en el plano 4",
-  "cierre": "Continuación con motivo concreto (playbook 3 n.º 5: Cuando decidan los reguladores, te lo cuento acá), sin Seguime ni pregunta; el plano anterior vuelve a la pantalla azul del inicio"
- },
- {
-  "video": "colapinto-qatar-v2",
-  "inicio": "B11 fecha y hora exactas (Domingo 29, una de la tarde. Colapinto larga en Qatar, donde nunca sumó un punto)",
-  "cierre": "Pregunta de predicción con un solo número (¿En qué puesto termina Colapinto en Qatar? Dejá un solo número en los comentarios) + premio: los más cercanos salen nombrados en el video del resultado, sin Seguime"
- },
- {
-  "video": "bitcoin-salidas-v2",
-  "inicio": "A2 antes y después en dos frases, con plata del que mira (100 dólares en Bitcoin en su máximo. El jueves 26 eran unos 48)",
-  "cierre": "Playbook 4 n.º 26 completar la frase (Completá la frase: con esos 100 dólares, yo hubiera...), vuelve a los 100 dólares del inicio; sin Seguime"
- },
- {
-  "video": "huawei-condena-v2",
-  "inicio": "B11 fecha y lugar en medio de la acción, con la persona primero (Aeropuerto de Vancouver, diciembre de 2018. Canadá detiene a Meng Wanzhou...)",
-  "cierre": "Continuación con fecha concreta, playbook 3.1 (Seguime y ese día te cuento cómo termina), tras callback a la persona del gancho (Meng ya está libre. La pena de Huawei llega el 14 de septiembre de 2027)"
- },
- {
-  "video": "microsoft-codigo-rojo-v2",
-  "inicio": "C26 la pregunta cotidiana (¿El 12 de noviembre se te cortó el mail del trabajo? No era tu compu.)",
-  "cierre": "H79 pedido de compartir con destinatario y motivo con fecha (Mandáselo al de sistemas de tu trabajo, tras el plazo del 31 de diciembre para reclamar el descuento), sin Seguime ni pregunta"
- },
- {
-  "video": "starship-atrapada-v2",
-  "inicio": "J100 comparación con algo conocido (Es como agarrar una mosca con palitos chinos. Pero la mosca mide unos 50 metros y viene del espacio)",
-  "cierre": "Pregunta de debate (¿Qué parte te costó creer? Te leo.), sin Seguime ni promesa de continuación"
- },
- {
-  "video": "meta-muse-v2",
-  "inicio": "F54 algo que crece en pantalla desde el cuadro 0 (Un carrito que se llena solo. Lo arma un bot de Meta)",
-  "cierre": "Predicción de sí o no (¿Firman antes de fin de año? Sí o no, dejá tu apuesta), sin Seguime ni promesa de contarlo"
- },
- {
-  "video": "canva-despidos-v2",
-  "inicio": "C30 la pregunta que se responde al final (¿La inteligencia artificial dejó sin puesto a 1.271 personas en Canva? Si trabajás, es tu pregunta. Respuesta al final.)",
-  "cierre": "Pregunta de una palabra sobre el trabajo propio (Y en tu trabajo, ¿ya cambió algo? Contalo en una palabra.), sin Seguime; vuelve al plano 2 (es tu pregunta)"
- },
- {
-  "video": "rockstar-sindicato-no",
-  "inicio": "J91 cita real y corta, con autor («Si quieren un sindicato, van a tener un sindicato.» Lo dijo la jefa de publicación de Rockstar), contradicha en el plano 4 (tres de cada cuatro dijeron que no); no es Sos X",
-  "cierre": "Continuación con motivo concreto, playbook 3 n.º 5 (Cuando salga el fallo, te lo cuento acá), tras callback a la cita (El equipo ya votó. Falta que hable el tribunal); sin Seguime ni pregunta"
- },
- {
-  "video": "kioscos-53000",
-  "inicio": "G64 una fracción (Casi uno de cada dos kioscos del país cerró en tres años. Más de 53.000, según la Unión de Kiosqueros), con contradicción en el plano 3 (Pero hay algo que se vende cada vez más: el alfajor); no es Sos X",
-  "cierre": "Playbook 4 n.º 69 pregunta a los de adentro del rubro (Si tenés o tuviste un kiosco, contá qué es lo que más sale hoy), tras callback a las persianas del gancho (Más de 53.000 persianas bajas. Y el alfajor, cada vez más vendido); sin Seguime, sin predicción ni continuación"
- },
- {
-  "video": "colapinto-fp1-qatar",
-  "inicio": "A8 la diferencia (Mismo Alpine, misma pista: Gasly, puesto 10. Colapinto, puesto 12. Medio segundo entre los dos), con giro en el plano 4 (Pero lo que pesa para el domingo es otra cosa: las gomas); no es Sos X",
-  "cierre": "Playbook 4 n.º 2 elegir entre dos con nombres (¿Quién termina adelante el domingo: Colapinto o Lindblad?), tras los 3 puntos de diferencia en el campeonato; vuelve a la comparación de dos pilotos del gancho; sin Seguime, sin pedir un número ni promesa de continuación"
- },
- {
-  "video": "ludopatia-sponsors-futbol",
-  "inicio": "E47 el que dijo que no (playbook 1 sección E, gancho 29): Lanús le dijo que no a 750.000 dólares por año. Se los ofrecía una empresa del juego. Y renovó con Mapei, por medio millón. Contradicción en el plano 4 (Ahora una ley les va a sacar esa elección a todos); no es Sos X",
-  "cierre": "Playbook 4 n.º 29 tu club (Comentá tu club, y vemos cuántos tienen que cambiar la camiseta), tras callback a la cuenta de Lanús del gancho (Lanús ya hizo esa cuenta: 250.000 dólares menos por año); sin Seguime, sin predicción ni continuación"
- },
- {
-  "video": "de-donde-vienen-tus-cosas",
-  "inicio": "H76 orden de mirar algo (playbook 1 sección H), aplicada al objeto que el espectador tiene en la mano: Mirá el celular en el que ves esto. Golpe 2: hasta hace poco, 9 de cada 10 celulares, teles y aires salían de Tierra del Fuego. Golpe 3, promesa: Lo que tenés en la mano tiene domicilio. Hay cuatro más. Primera vez que se usa la sección H como inicio; no es Sos X",
-  "cierre": "Pedido de buscar algo propio y contarlo, con juego (playbook 4, Memoria personal / Juego): Agarrá lo primero que tengas cerca, fijate dónde se hizo y contalo en los comentarios. A ver quién encuentra el lugar más raro. Vuelve a la mano del gancho; sin Seguime, sin ¿qué ciudad sumarías?, sin predicción ni continuación"
- },
- {
-  "video": "ypf-burford-ciadi",
-  "inicio": "J99 el error común (Si creés que el juicio por YPF se terminó en marzo, te falta un dato), con contradicción en el plano 4 (Pero el fondo Burford abrió otro reclamo, en otro tribunal); primera vez que se usa J99; no es Sos X",
-  "cierre": "Continuación con fecha concreta, playbook 3 n.º 1 adaptado (La Argentina tiene hasta el 2 de diciembre para responder ese pedido en la Corte Suprema de Estados Unidos. Ese día te cuento qué dijo), tras callback a los dos números del gancho (En Nueva York eran 16.000 millones. Ahora son 14.400, en otro tribunal); sin Seguime ni pregunta"
- },
- {
-  "video": "cosecha-record-171",
-  "inicio": "D31 contradicción invertida (La soja bajó. Y aun así la Argentina cosechó más granos que nunca), golpe 2 con la cifra atribuida (171 millones de toneladas, según la Secretaría de Agricultura) y la única pregunta del cuerpo en el plano 4 (¿quién empujó el récord?), que contesta el plano 5 (el maíz); primera vez que se usa la sección D en los últimos diez; no es Sos X",
-  "cierre": "Pedido de sumar el lugar propio con dos datos (Contá qué se siembra cerca de donde vivís: el pueblo y el cultivo), formato Argentina productiva de referencias.md, tras callback a la soja del gancho (aunque bajó, sigue siendo la que más dólares trae); sin Seguime, sin predicción, sin continuación, sin comentá tu club ni pregunta a los del rubro"
- },
- {
-  "video": "libertadores-plata-final",
-  "inicio": "F53 dos objetos en una balanza (Dos jugadores de Palmeiras de un lado de la balanza. Todo Estudiantes del otro. Y valen más los dos, según Transfermarkt), con contradicción en el plano 5 (Y el Flaco López es argentino); primera F en los últimos nueve; no es Sos X; no repite el E43 de libertadores-final-2026",
-  "cierre": "Playbook 4 Predicción n.º 41 adaptado, resultado exacto con plazo (Dejá abajo tu resultado exacto antes de las cinco del sábado), tras callback a la balanza del gancho (En la balanza gana Palmeiras. En la cancha, se define el sábado); sin Seguime, sin ¿quién gana? de dos opciones, sin continuación"
- },
- {
-  "video": "fp2-qatar-general",
-  "inicio": "G63 un tiempo (Trece minutos extra: eso se estiró la segunda práctica de Qatar), golpe 2 (Dos banderas rojas, y aun así Mercedes volvió a hacer el 1-2) y contradicción en el plano 3 (Sin que ninguno de sus autos cerrara una vuelta con blandas); no es Sos X; no repite el A8 de colapinto-fp1-qatar",
-  "cierre": "Playbook 4 Un número (n.º 16/18 adaptado): ¿Cuántas décimas le saca a McLaren el sábado? Dejá tu número, apoyado en las siete décimas de Norris, tras callback al gancho (Dos rojas, trece minutos extra, y Mercedes igual adelante); sin Seguime, sin elegir entre dos, sin continuación ni resultado exacto"
- },
- {
-  "video": "colapinto-fp2-qatar",
-  "inicio": "J91 cita real y corta, con autor («Corre como si fuera domingo». Carlos Sainz lo dijo de Colapinto, después de la segunda práctica de Qatar), golpe 2 la escena (curva 1 por adentro), golpe 3 «Oh, wow» de Russell; contradicción en el plano 6 (Pero en la tabla terminó en el puesto 15); no es Sos X; no repite el A8 de colapinto-fp1-qatar ni el B11 de colapinto-qatar-v2",
-  "cierre": "Playbook 4 n.º 67 adaptado, qué hubieras hecho vos (En una práctica, ¿vos te tirabas por adentro? Contalo abajo), tras callback a la cita del gancho con la clasificación (El sábado a las tres de la tarde clasifican. Ahí sí, todos corren como si fuera domingo); sin Seguime, sin elegir entre dos pilotos ni pedir un número"
- },
- {
-  "video": "gta-v-nivel-del-mar",
-  "inicio": "I82 salto adelante (Año 2300. Se inunda el puerto de Los Santos, la ciudad de GTA V), golpe 2 la aclaración (es una simulación de dos científicos alemanes sobre el mapa del juego, que imita a Los Ángeles) y golpe 3 la contradicción (Rockstar se negó a darles los datos originales: usaron el mapa de un fan); primera sección I en los últimos trece; no es Sos X; no repite el J91 de colapinto-fp2-qatar ni el G63 de fp2-qatar-general",
-  "cierre": "Playbook 4 Etiquetar y compartir n.º 94 adaptado (Mandáselo al que todavía pasea por Los Santos), callback a la ciudad del gancho tras el aviso de que no es una predicción; sin Seguime, sin pregunta, sin número, sin predicción ni continuación"
- },
- {
-  "video": "exportaciones-agro-5717",
-  "inicio": "A8 la diferencia (playbook 1 sección A): En octubre, la tonelada de carne bovina fresca se exportó a 15.397 dólares. Y algo se vendió a más del doble. Golpe 3 la revelación atribuida (Aceite esencial de cítricos: 32.449 dólares, según la Secretaría de Agricultura); contradicción en el plano 15 (récord de toneladas en el año, pero no de dólares: segundo valor de la historia); primera sección A en los últimos ocho; no es Sos X; no repite el I82 de gta-v-nivel-del-mar ni el J91 de colapinto-fp2-qatar",
-  "cierre": "Playbook 4 Juego n.º 90 Adiviná el precio con el n.º 15 sin buscar (¿Cuánto vale su tonelada? Dejá tu número sin buscar. La respuesta, en la descripción), tras callback a la lista de lo mejor pagado del gancho (Justo debajo de la carne, en esa lista, está la lana peinada); respuesta US$ 13.034 solo en la descripción; sin Seguime, sin sumar el lugar propio, sin mandáselo, sin predicción ni continuación"
- },
- {
-  "video": "hoy-hace-independiente-juventus-1973",
-  "inicio": "F52 objeto fuera de lugar (playbook 1, sección F): Un VHS negro llega por correo desde Italia. En el lomo: Juventus contra Independiente. Golpe 2: Adentro hay un gol perdido desde 1973. Golpe 3, el aniversario: Roma, 28 de noviembre. Hoy hace 53 años. No repite el A8 de exportaciones-agro-5717 ni el I82 de gta-v-nivel-del-mar (el hoy hace va como golpe 3, no como apertura); la última F fue F53 cinco videos atrás; no es Sos X",
-  "cierre": "Playbook 4 Memoria personal n.º 34 adaptado (¿Alguien en tu casa lo vio en vivo? Contalo abajo), tras callback al VHS negro del gancho (En 2007 le tocaron el timbre: el VHS negro, con el golazo del Bocha); sin Seguime, sin predicción, sin continuación, sin número ni elegir entre dos"
- },
- {
-  "video": "dolares-octubre-3020",
-  "inicio": "B11 fecha exacta en medio de la acción (playbook 1, sección B): Octubre de 2026. Un millón setecientas mil personas compran dólares en la Argentina. Golpe 2 el monto atribuido (Suman 3.020 millones, según el Banco Central) y golpe 3 la contradicción con el calendario (Y con ese mes, el año ya le ganó a todo 2025); primera sección B en los últimos quince; no es Sos X; no repite el F52 de hoy-hace-independiente-juventus-1973 ni el A8 de exportaciones-agro-5717",
-  "cierre": "Playbook 4 Elegir entre dos n.º 2 con pedido de una palabra n.º 21 (¿Y vos? ¿Colchón o banco? Una palabra), tras callback a las dos pilas del gancho (La pila nueva ya es más alta, y le quedan dos meses para crecer); sin Seguime, sin adivinar precio, sin memoria personal, sin predicción ni continuación"
- },
- {
-  "video": "hoy-hace-magallanes-pacifico",
-  "inicio": "D33 contradicción (playbook 1, sección D): Magallanes lo llamó Pacífico porque el agua estaba en calma. Y en ese mar tan calmo, sus marineros terminaron masticando cuero. Golpe 3, el aniversario: Hoy hace 506 años, el 28 de noviembre de 1520, sus naves salían a ese océano (el hoy hace va como golpe 3, no como apertura); la última D fue D31 en cosecha-record-171, siete videos atrás; no es Sos X; no repite el B11 de dolares-octubre-3020, el F52 de hoy-hace-independiente-juventus-1973 ni el A8 de exportaciones-agro-5717",
-  "cierre": "Playbook 4 Juego n.º 88 Verdadero o falso (Verdadero o falso: Magallanes completó la vuelta al mundo. Respondé abajo, sin buscar), respuesta (falso) solo en la descripción, tras callback al mar calmo del gancho (506 años después, ese mar del hambre se sigue llamando Pacífico); primer verdadero o falso del canal; sin Seguime, sin elegir entre dos, sin memoria personal, sin adivinar precio, sin predicción ni continuación"
- },
- {
-  "video": "reels-1000-vistas",
-  "inicio": "C21 la pregunta que el espectador ya se hizo, con tres números (¿Tu reel se clava en 300, 1.000 o 1.500 vistas? Instagram explicó por qué); primera sección C en los últimos quince; no es Sos X; no repite la apertura de shorts-1000-vistas (Subís un Short. Llega a 1.000 vistas y se frena) ni el D33 de hoy-hace-magallanes-pacifico",
-  "cierre": "Playbook 4 Etiquetar y compartir n.º 91 (Mandáselo al que sube reels) unido a un pedido de número propio (contame cuántas vistas tiene tu último), tras callback a los números del gancho (Vas a leer que el corte está en 1.000. Instagram nunca publicó ese número); sin Seguime, sin elegir entre dos, sin verdadero o falso, sin predicción ni continuación"
- },
- {
-  "video": "litio-pileta-salar",
-  "inicio": "I88 de playbook 1 sección I adaptado, dos caminos con dos tiempos (Más de un año en una pileta, o unos días en una máquina), golpe 2 el tema con atribución (Así puede salir el litio de la Puna, según La Nación); formato objeto por dentro inspirado en @induscoreig; no es Sos X; no repite el C21 de reels-1000-vistas ni el D33 de hoy-hace-magallanes-pacifico; la última I fue I82 en gta-v-nivel-del-mar, seis videos atrás",
-  "cierre": "Playbook 4 n.º 69 pregunta a los de adentro del rubro (¿Trabajás en un salar? Contá abajo cuál usan en el tuyo), tras callback a la comparación del gancho (La pileta tarda más de un año. La máquina, días); la última 69 fue kioscos-53000, trece videos atrás; sin Seguime, sin mandáselo, sin verdadero o falso, sin predicción ni continuación"
- },
- {
-  "video": "atucha-olla-72-tornillos",
-  "inicio": "B16 el lugar (playbook 1 sección B), objetos en serie en medio de la escena (Una esfera de hormigón de 56 metros. Abajo, 72 tornillos aprietan una tapa), golpe 2 el tema con atribución (Así es Atucha por dentro, según Infobae en 2019); formato objeto por dentro inspirado en @induscoreig; no es Sos X; no repite el I88 de litio-pileta-salar, el C21 de reels-1000-vistas ni el D33 de hoy-hace-magallanes-pacifico; la última B fue B11 en dolares-octubre-3020, cuatro videos atrás; evita G y F por potabilizadora-san-martin en paralelo",
-  "cierre": "Playbook 4 n.º 69 pregunta a los de adentro del rubro (¿Trabajás en energía? Contá abajo qué parte de una central conocés por dentro), pedido por el editor, tras callback a la tapa del gancho (Y abajo de la esfera, 72.000 toneladas aprietan una tapa); ojo: repite el n.º 69 de litio-pileta-salar, el próximo video tiene que usar otro tipo de cierre; sin Seguime, sin elegir entre dos, sin verdadero o falso, sin predicción ni continuación"
- },
- {
-  "video": "potabilizadora-san-martin",
-  "inicio": "E48 vos como usuario (playbook 1, sección E): Abrís la canilla en Buenos Aires. Golpe 2 el dato enorme con cautela por fuentes viejas (Esa agua puede haber arrancado a 1.200 metros de la costa, adentro del Río de la Plata) y golpe 3 la torre y el caño de 5,4 m; formato instalación por dentro inspirado en @induscoreig; primera sección E en los últimos trece; no es Sos X; no repite el I88 de litio-pileta-salar, el C21 de reels-1000-vistas ni el D33 de hoy-hace-magallanes-pacifico",
-  "cierre": "Playbook 4 n.º 69 pregunta a los de adentro del rubro (¿Trabajás en una planta de agua? Contá abajo en qué etapa), pedido por el encargo pese a que litio-pileta-salar y atucha-olla-72-tornillos usaron el mismo número justo antes (cambia la frase; tres 69 seguidos, el próximo tiene que rotar), tras callback a la torre del gancho (Si vivís en la Ciudad, tu canilla puede empezar a 1.200 metros adentro del río); sin Seguime, sin mandáselo, sin verdadero o falso, sin predicción ni continuación"
- },
- {
-  "video": "fenix-plataforma-austral",
-  "inicio": "H76 adaptado, orden sobre la imagen (playbook 1 sección H): Mirá ese punto en el mar, a 60 kilómetros de Tierra del Fuego. Golpe 2 el dato atribuido (Es una plataforma de 4.000 toneladas, y según La Nación da el equivalente al 8% del gas argentino) y golpe 3 la contradicción (Se llama Fénix. Y no la hicieron acá); formato instalación por dentro inspirado en @induscoreig; la última H fue H76 unos quince videos atrás; no es Sos X; no repite el E48 de potabilizadora-san-martin, el B16 de atucha-olla-72-tornillos ni el I88 de litio-pileta-salar",
-  "cierre": "Playbook 4 Un número n.º 17 adaptado (¿Cuántas de estas tres sabías: Italia, los pozos de costado o la otra plataforma? Dejá el número), tras callback a la imagen del gancho (4.000 toneladas de Italia, paradas en 70 metros de agua); corta la racha de tres n.º 69 (¿Trabajás en...? Contá abajo); sin Seguime, sin mandáselo, sin elegir entre dos, sin verdadero o falso, sin predicción ni continuación"
- },
- {
-  "video": "aluar-parque-eolico-fabrica",
-  "inicio": "G63 un tiempo (playbook 1 sección G): Seis horas. Es lo máximo que aguanta sin luz esta fábrica de Puerto Madryn. Golpe 3 el dato atribuido (Según Ámbito, con un corte más largo se le dañan los equipos) y re-gancho de la cuarta provincia en consumo; formato instalación por dentro inspirado en @induscoreig; la última G fue G63 en fp2-qatar-general, unos trece videos atrás; no es Sos X; no repite el H76 de fenix-plataforma-austral, el E48 de potabilizadora-san-martin, el B16 de atucha-olla-72-tornillos ni el I88 de litio-pileta-salar",
-  "cierre": "Playbook 4 Predicción n.º 49 adaptado a sí o no (Aluar dice que tiene lugar para 1.500 megavatios más. ¿Los termina construyendo? Sí o no, abajo), tras callback a las seis horas del gancho (no puede pasar más de 6 horas sin luz); no es el n.º 69 (¿Trabajás en...?) de los tres anteriores ni el Un número de fenix-plataforma-austral; sin Seguime, sin mandáselo, sin juego"
- },
- {
-  "video": "ramal-c14-socompa",
-  "inicio": "F52 objeto fuera de lugar (playbook 1, sección F): Parte de una locomotora sigue en la cordillera de Salta, a más de 4.000 metros. Golpe 2 la contradicción (Y cada tren que pasa por ahí toca bocina) y golpe 3 el tema (Es el ramal C14, de Salta a Socompa); formato instalación por dentro inspirado en @induscoreig; ninguna F en los últimos siete (la última fue F52 en hoy-hace-independiente-juventus-1973); no es Sos X; no repite el G63 de aluar-parque-eolico-fabrica ni el H76 de fenix-plataforma-austral",
-  "cierre": "Playbook 4 Memoria personal n.º 40 adaptado (¿Subiste alguna vez al Tren a las Nubes? Contá en qué año), tras callback a la bocina del gancho (En Quebrada del Agua, la bocina sigue sonando); la última memoria personal fue hoy-hace-independiente-juventus-1973; sin Seguime, sin ¿Trabajás en...?, sin sí o no, sin dejá el número, sin mandáselo, sin predicción ni continuación"
- },
- {
-  "video": "gta-vi-xbox-one-nube",
-  "inicio": "A8 la diferencia (playbook 1, sección A) adaptada a dos latencias: GTA 6 en la Series S: 175,2 milisegundos. En una Xbox One S, por la nube: 184,5. Golpe 3 la contradicción (Y esa consola no puede instalar el juego); la última A fue A8 en exportaciones-agro-5717, once videos atrás; cambiada de F52 porque ramal-c14-socompa, en paralelo, usa F52; no es Sos X; no repite el G63 de aluar-parque-eolico-fabrica, el H76 de fenix-plataforma-austral ni el E48 de potabilizadora-san-martin; video suelto, sin parte N",
-  "cierre": "Playbook 4 Elegir entre dos n.º 2 (¿Nube o consola nueva? Elegí una, abajo), tras callback a la consola y los 9 milisegundos del gancho (Una consola de hace 10 años, a 9 milisegundos de la nueva); la última de dos opciones fue dolares-octubre-3020, diez videos atrás; sin memoria personal (la usa ramal-c14-socompa), sin Seguime, sin sí o no, sin número, sin n.º 69, sin mandáselo, sin verdadero o falso"
- },
- {
-  "video": "deuda-enero-1800-bcra",
-  "inicio": "J91 cita real y corta, con autor (playbook 1 sección J): «Algunos hacen la cuenta mal». Lo dijo Caputo, sobre la deuda de enero. Golpe 2 el dato enorme atribuido (Según el ministro, hay que pagar 4.370 millones de dólares) y golpe 3 la promesa visual (Y lo arma en cuatro bloques); la última J fue J91 en colapinto-fp2-qatar, catorce videos atrás; no es Sos X; no repite el A8 de gta-vi-xbox-one-nube, el F52 de ramal-c14-socompa ni el G63 de aluar-parque-eolico-fabrica",
-  "cierre": "Playbook 4 Corrección y debate sano n.º 70 adaptado a pregunta concreta sobre el dato (El primer bloque depende de diciembre. ¿Cuál de los cuatro te sorprendió más? Contalo en los comentarios), tras callback a la pila de bloques del gancho; sin Seguime ni continuación (pedido del coordinador); sin tomar partido; no repite el n.º 56 de malvinas-sea-lion-rechazo (en paralelo) ni los últimos veinte: sin elegir entre dos, sin número, sin memoria personal, sin predicción, sin ¿Trabajás en...?, sin mandáselo, sin verdadero o falso"
- },
- {
-  "video": "malvinas-sea-lion-rechazo",
-  "inicio": "B11 fecha exacta en medio de la acción (playbook 1, sección B): Sábado 28 de noviembre, Hamburgo. 21 jueces del Tribunal del Mar votan un pedido argentino. Golpe 2 el resultado (18 a 3. El pedido se rechaza) y golpe 3 el tema (Buscaba frenar Sea Lion); la última B fue B16 en atucha-olla-72-tornillos, siete videos atrás; no es Sos X; no repite el A8 de gta-vi-xbox-one-nube, el F52 de ramal-c14-socompa, el G63 de aluar-parque-eolico-fabrica ni el H76 de fenix-plataforma-austral; video suelto, sin parte N; tono neutral, sin fechas relativas",
-  "cierre": "Playbook 4 Pedido de tema n.º 56 adaptado (¿Qué parte querés que explique? Dejala abajo), tras callback al marcador del gancho (18 a 3 fue sobre la pausa. Sobre el fondo, todavía no votó nadie); pregunta abierta que no pide tomar partido; sin Seguime, sin sí o no, sin elegir entre dos, sin predicción, sin memoria personal, sin n.º 69, sin mandáselo, sin verdadero o falso"
- },
- {
-  "video": "gta-vi-efecto-otros-juegos",
-  "inicio": "D34 contradicción invertida (playbook 1, sección D, 'Lo prohibieron. Y vendió más.'): 007 First Light estaba a mitad de precio, y vendió un 33% menos. Golpe 2 el contraste (Gran Turismo 7, esa misma semana, casi duplicó sus ventas) y golpe 3 el tema (La semana de GTA 6); la última D fue D33 en hoy-hace-magallanes-pacifico, unos doce videos atrás; no es Sos X; no repite el A8 de gta-vi-xbox-one-nube, el J91 de deuda-enero-1800-bcra ni el B11 de malvinas-sea-lion-rechazo; video suelto, sin parte N",
-  "cierre": "Playbook 4 Una palabra n.º 24 adaptado (Si compraste la consola por GTA 6, ¿qué otro juego te llevaste? Nombrá uno, abajo), tras callback a los dos juegos del gancho (Un juego a mitad de precio vendió menos, y uno de autos casi el doble); la última Una palabra fue en dolares-octubre-3020; sin Seguime, sin elegir entre dos, sin corrección y debate, sin pedido de tema, sin n.º 69, sin predicción, sin memoria personal, sin mandáselo, sin verdadero o falso"
- },
- {
-  "video": "argentina-lng-firma-hoy",
-  "inicio": "C25 adaptado, la pregunta imposible que se entiende al toque (playbook 1 sección C): ¿Cómo metés el gas de Vaca Muerta en un barco? Golpe 2 la respuesta física (160 grados bajo cero, unas 600 veces menos) y golpe 3 la noticia con fecha exacta y el número atribuido (El lunes 30 de noviembre, YPF, ENI y XRG firman... Según La Nación, 50.750 millones de dólares en 24 años); formato cómo funciona por dentro inspirado en @induscoreig; la última C fue C21 en reels-1000-vistas, unos diez videos atrás; no es Sos X; no repite el B11 de malvinas-sea-lion-rechazo, el J91 de deuda-enero-1800-bcra, el A8 de gta-vi-xbox-one-nube, el F52 de ramal-c14-socompa ni el G63 de aluar-parque-eolico-fabrica; video suelto, sin parte N; sin hoy ni mañana ni firmó",
-  "cierre": "Playbook 4 n.º 100 adaptado, guardar y volver en una fecha (Guardalo y volvé a mediados de 2030, a ver si llegó), tras callback a la imagen del gancho (524 kilómetros para achicar el gas unas 600 veces); no es pregunta (la única pregunta es el gancho); primera vez del n.º 100; sin Seguime, sin pedido de tema, sin debate, sin elegir entre dos, sin memoria personal, sin predicción, sin número, sin n.º 69, sin mandáselo, sin verdadero o falso"
- },
- {
-  "video": "salarios-72-canasta",
-  "inicio": "G64 una fracción (playbook 1, sección G): Siete de cada diez argentinos con trabajo ganan menos de un millón y medio por mes. Golpe 2 qué es la cifra y quién lo dice (Era la canasta de una familia de cuatro, según un informe de la UBA) y golpe 3 la contradicción (Y entre los asalariados en blanco, casi seis de cada diez); la última G fue G63 en aluar-parque-eolico-fabrica, nueve videos atrás; no es Sos X; no repite el C25 de argentina-lng-firma-hoy, el D34 de gta-vi-efecto-otros-juegos ni el B11 de malvinas-sea-lion-rechazo",
-  "cierre": "Playbook 4 Corrección y debate sano n.º 68 adaptado (¿En tu rubro se nota? Contalo abajo), tras callback a la balanza del gancho (Un sueldo contra la canasta de cuatro: siete de cada diez no llegan); pide experiencia por rubro, sin opinión política; no es el n.º 69 ¿Trabajás en...?, ni el n.º 100 de argentina-lng-firma-hoy, ni el n.º 24 de gta-vi-efecto-otros-juegos; sin Seguime, sin continuación, sin mandáselo"
- },
- {
-  "video": "spacex-tesla-fusion",
-  "inicio": "E50 el que decide (playbook 1, sección E), adaptado a la persona que manda en las dos empresas y no puede decidir sola: Elon Musk dirige SpaceX y Tesla. Quiere juntarlas en una, pero no puede decidirlo solo. Golpe 2 la noticia atribuida (Según The Wall Street Journal, fusión solo con acciones que podría cerrarse antes de fin de año) y golpe 3 los números (1,8 y 1,6 billones); el hueco se cierra en el plano 5 (la mayoría de todas las acciones de Tesla); la última E fue E48 en potabilizadora-san-martin, unos once videos atrás; tercera persona, no es Sos X; no repite el C25 de argentina-lng-firma-hoy, el D34 de gta-vi-efecto-otros-juegos, el B11 de malvinas-sea-lion-rechazo ni el J91 de deuda-enero-1800-bcra; video suelto, sin parte N; sin fechas relativas",
-  "cierre": "Playbook 4 Elegir entre dos n.º 2 adaptado a un voto (Si tuvieras acciones de Tesla, ¿votarías sí o no? Dejalo abajo), tras callback al gancho (Musk dirige las dos, pero la última palabra la tienen los accionistas de Tesla); pregunta concreta sobre el dato de la mayoría de las acciones, sin tomar partido y sin prometer seguimiento ni avisos (reemplaza el Comentá FUSIÓN y te aviso, pedido del coordinador); la última de dos opciones fue gta-vi-xbox-one-nube, cinco videos atrás; sin Seguime, sin palabra clave, sin debate, sin un número, sin una palabra, sin memoria personal, sin predicción, sin guardar y volver, sin mandáselo, sin verdadero o falso"
- },
- {
-  "video": "subte-1966-diciembre",
-  "inicio": "G62 un número chico que pesa (playbook 1, sección G): 79 pesos. Parece poco. Golpe 2 qué es (lo que sube cada viaje en subte desde el 1 de diciembre) y golpe 3 los precios (1.887 a 1.966, a 34 de los 2.000); no es Sos X; no repite E50 ni C25; video suelto, sin parte N; sin fechas relativas",
-  "cierre": "Playbook 4 Un número adaptado (¿Cuánto gastás por semana entre subte y colectivo? Dejá el número en los comentarios), tras callback al gancho (158 pesos más por día ida y vuelta); invita a comentar, sin Seguime, sin promesa de seguimiento ni avisos"
- },
- {
-  "video": "bitcoin-59000-caida-32",
-  "inicio": "H orden o desafío (playbook 1, sección H): Nombrá los dos activos grandes que más cayeron en 2026. Uno es el oro. Golpe 2 la revelación (Bitcoin, cerca de 32%, según Charlie Bilello) y golpe 3 la contradicción (se suponía que se movían al revés); no es Sos X; no repite E50, G64, C25, D34, B11, J91, A8 ni F52 de los últimos videos; video suelto, sin parte N, sin fechas relativas",
-  "cierre": "Playbook 4 Un número n.º 14 adaptado (¿A cuánto estaba Bitcoin la primera vez que oíste hablar de él? Dejá el número abajo), callback a los mínimos históricos que recordó Zhao; sin Seguime, sin promesa de seguimiento, sin consejo de inversión, no es elegir entre dos (spacex-tesla-fusion)"
- },
- {
-  "video": "hoy-hace-corralito-25",
-  "inicio": "Mitad de la acción con la regla dicha como anuncio en presente (Diciembre de 2001. Desde el lunes, nadie puede sacar más de 250 pesos por semana de su cuenta); golpe 2 quién y cuándo con fecha absoluta (Cavallo, sábado 1 de diciembre de 2001) y golpe 3 la efeméride (25 años del corralito); no es Sos X; no repite G62, H, E50, G64, C25, D34, B11 ni J91; video suelto, sin parte N, sin fechas relativas",
-  "cierre": "Pregunta de memoria personal concreta (¿Vos o tu familia lo vivieron? Contá en los comentarios qué pasó con tu plata), tras callback al gancho (250 pesos por semana, durante un año); sin Seguime, sin promesa de seguimiento, sin tomar partido"
- },
- {
-  "video": "gta-vi-40-por-ciento-consolas",
-  "inicio": "Comparación injusta de dos porcentajes (hook bank 10): Un solo juego se llevó más del 40 por ciento. El segundo, ni el 7. Golpe 2 qué se mide (horas jugadas) y golpe 3 el nombre (GTA 6); no es Sos X; no repite D34, H, G62, E50, G64, C25, B11 ni la mitad de la acción del corralito; video suelto, sin parte N, sin fechas relativas",
-  "cierre": "Playbook 4 Un número adaptado (¿Cuántas horas le metiste vos esos primeros días? Dejá el número en los comentarios), tras callback al 40 contra 7; sin Seguime, sin promesa de seguimiento"
- },
- {
-  "video": "blangino-millon-empleados",
-  "inicio": "A resultado primero (playbook 1, sección A): Un millón de pesos. A cada empleado. Hecho y número en 6 palabras, placa $1.000.000 desde el frame 0; golpe 2: más de 300 y ninguno ganó un sorteo; no es Sos X; no repite H, G, D, C, E, ni comparación de porcentajes; video suelto, sin parte N, sin fechas relativas",
-  "cierre": "Etiquetar y compartir (playbook 4): Etiquetá a tu jefe. A ver qué te contesta. Tras callback al fundador (vivan todo lo que puedan); sin Seguime, sin promesa de seguimiento"
- },
- {
-  "video": "mercado-pago-banco",
-  "inicio": "K antes/después en 6 palabras (Mercado Pago ya puede ser banco.), golpe 2 fecha absoluta (1 de diciembre de 2026, licencia del Banco Central), golpe 3 lo que antes no podía; no es Sos X; no repite A, B, C, D, E, F, G, H ni J de los últimos videos; video suelto, sin parte N, sin fechas relativas",
-  "cierre": "Pregunta concreta para comentar (¿Cobrarías tu sueldo en Mercado Pago? Contalo en los comentarios); sin Seguime, sin promesa de seguimiento, sin consejo financiero"
- },
- {
-  "video": "hoy-hace-chicago-pile-1",
-  "inicio": "F52 objeto fuera de lugar (playbook 1, sección F): Un reactor nuclear bajo una tribuna. 6 palabras; golpe 2 lugar y fecha absoluta (Chicago, 2 de diciembre de 1942); no es Sos X; no repite G, E, H, A, K ni la mitad de la acción del corralito; video suelto, sin parte N, sin fechas relativas",
-  "cierre": "Pregunta sí o no para comentar (¿Lo sabías? Respondé sí o no en los comentarios), tras callback al gancho (la era nuclear empezó en una cancha, debajo de una tribuna); sin Seguime, sin promesa"
- },
- {
-  "video": "hoy-hace-leloir-salsa-golf",
-  "inicio": "D contradicción atribuida, 8 palabras (Dicen que la salsa golf tiene un Nobel.); no es Sos X; video suelto, sin parte N, fecha absoluta",
-  "cierre": "Elegir entre dos (¿langostinos o papas fritas? Contalo en los comentarios), tras callback al gancho (si la leyenda es cierta, un Nobel que regaló la receta); sin Seguime, sin promesa"
- },
- {
-  "video": "patentamientos-noviembre-2026",
-  "inicio": "Ironía mes contra año (hook bank 8, contraste): Noviembre subió. El año, no. 6 palabras, golpe 2 el número del mes (38.766), golpe 3 la caída anual (11,5%); no es Sos X; no repite F, K, A, comparación de porcentajes ni H; video suelto, sin parte N, sin fechas relativas",
-  "cierre": "Pregunta de dos opciones para comentar (¿Vos cambiaste el auto este año o lo postergaste? Contalo en los comentarios); sin Seguime, sin promesa"
- },
- {
-  "video": "bianchi-velez-milan-tokio",
-  "inicio": "Confesión/resultado primero en 6 palabras (Bianchi no hizo ni un cambio.), golpe 2 lugar y año (Intercontinental 1994, Tokio), golpe 3 el rival (Milan, 4 a 0 al Barcelona de Cruyff); no es Sos X; video suelto, sin parte N, sin fechas relativas",
-  "cierre": "Pregunta concreta para comentar (¿Vos viste esa final? Contá en los comentarios dónde estabas); sin Seguime, sin promesa"
- },
- {
-  "video": "arkane-blade-venta",
-  "inicio": "Titular en 6 palabras, objeto en venta (El estudio de Dishonored, en venta.); golpe 2 quién y qué (Arkane Lyon, Microsoft negocia venderlo) y golpe 3 la fuente (Tom Warren, The Verge); no es Sos X; no repite la ironía de patentamientos ni D, F, K, A de los últimos; video suelto, sin parte N, sin fechas relativas",
-  "cierre": "Pregunta concreta para comentar (¿Quién te gustaría que lo compre? Dejalo en los comentarios), tras callback al gancho (sigue en venta, comprador sin nombre); sin Seguime, sin promesa de contar el desenlace"
- },
- {
-  "video": "spotify-wrapped-2026",
-  "inicio": "Resultado sorpresa en 6 palabras (Los Redondos, en el top 10.); golpe 2 qué ranking (Argentina, Spotify 2026, según la plataforma); no es Sos X; video suelto, sin parte N, sin fechas relativas",
-  "cierre": "Pregunta concreta para comentar (¿Quién fue tu número uno? Contalo abajo.); sin Seguime, sin promesa"
- },
- {
-  "video": "buffett-murio-96",
-  "inicio": "Número primero (hook bank 6, odd number), 5 palabras: 96 años. Murió Warren Buffett.; golpe 2 quién lo anuncia y fecha absoluta (Berkshire Hathaway, martes 1/12/2026), golpe 3 el contraste (fortuna de 157.500 millones según Forbes, pero se comprometió a donar más del 99%); no es Sos X; no repite titular ni ironía de los últimos; video suelto, sin parte N",
-  "cierre": "Pregunta concreta y personal para comentar (¿Qué te dejó a vos Buffett? Contalo en los comentarios); sin Seguime, sin promesa"
- },
- {
-  "video": "fiat-fastback-cero-estrellas",
-  "inicio": "Resultado primero + ironía de lugar en 6 palabras (Cero estrellas. Y se vende acá.); golpe 2 qué auto y dónde se fabrica (Fiat Fastback, SUV, Brasil), golpe 3 quién lo probó (Latin NCAP); no es Sos X; no repite el G67 'cero versiones' (formato distinto: resultado de test + lugar); video suelto, sin parte N, sin fechas relativas",
-  "cierre": "Pregunta concreta para comentar (¿Vos mirás las estrellas antes de comprar un auto? Contalo en los comentarios); sin Seguime, sin promesa"
- },
- {
-  "video": "dan-houser-absurdaverse",
-  "inicio": "Titular de acción en 5 palabras (El cofundador de Rockstar arma equipo.); golpe 2 quién y desde cuándo (Dan Houser, dejó Rockstar en 2020), golpe 3 el proyecto (mundo abierto sin título); callback al cierre (ya armó equipo, el juego no se vio); no es Sos X; no repite número primero ni resultado sorpresa de los últimos; video suelto, sin parte N, sin fechas relativas",
-  "cierre": "Pregunta concreta para comentar (¿Qué esperás de un juego de Houser lejos de Rockstar? Contalo en los comentarios); sin Seguime, sin promesa"
- }
+  {
+    "video": "gta-vi",
+    "inicio": "E41 segunda persona",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "crowdstrike-zscaler",
+    "inicio": "E41 segunda persona",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "nvidia-huang",
+    "inicio": "E41 segunda persona",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "gta-vi-parte-2",
+    "inicio": "E41 segunda persona",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "anthropic-ipo",
+    "inicio": "E41 segunda persona",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "canva-despidos",
+    "inicio": "E41 segunda persona",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "semana-caidas",
+    "inicio": "B11 fecha exacta",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "shorts-1000-vistas",
+    "inicio": "E48 vos como usuario",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "maradona-22-junio",
+    "inicio": "E41 segunda persona",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "microsoft-codigo-rojo",
+    "inicio": "E41 segunda persona",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "gta-vi-xbox-ps5",
+    "inicio": "E41 segunda persona",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "anthropic-fundadores",
+    "inicio": "E41 segunda persona",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "argentina-recesion",
+    "inicio": "D31 contradicción",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "huawei-condena",
+    "inicio": "E41 segunda persona",
+    "cierre": "Seguime genérico"
+  },
+  {
+    "video": "gta-vi-online",
+    "inicio": "C21 pregunta que el espectador ya se hizo",
+    "cierre": "Continuación (parte 4, el día que anuncien el online) + pregunta de dos opciones"
+  },
+  {
+    "video": "starship-atrapada",
+    "inicio": "B11 fecha y hora exactas (en medio de la acción)",
+    "cierre": "Predicción 44 (¿sale en diciembre o se pasa a 2027?) + continuación 5"
+  },
+  {
+    "video": "bitcoin-salidas",
+    "inicio": "D31 contradicción",
+    "cierre": "Pregunta de dos opciones + motivo (cómo cierra noviembre)"
+  },
+  {
+    "video": "hoy-hace-26-nov",
+    "inicio": "I83 aniversario (Hoy, 26 de noviembre, hace 15 años)",
+    "cierre": "Continuación de serie + pedido de tema (fecha de cumpleaños)"
+  },
+  {
+    "video": "black-friday-oferta",
+    "inicio": "F51 objeto con su precio",
+    "cierre": "Guardar para el viernes + mandáselo al que está por comprar + pregunta de memoria"
+  },
+  {
+    "video": "colapinto-qatar",
+    "inicio": "G61 número raro",
+    "cierre": "Pregunta de predicción con un número + nombrar a los más cercanos"
+  },
+  {
+    "video": "ue-fondo-tech",
+    "inicio": "A8 la diferencia (de cada 100 dólares: 52, 40 y 5)",
+    "cierre": "Pregunta de dos opciones en una palabra (¿Alcanza o es poco?) + motivo (en febrero, si la plata aparece)"
+  },
+  {
+    "video": "meta-muse",
+    "inicio": "E48 vos como usuario (Abrís WhatsApp y le escribís a un bot)",
+    "cierre": "Pregunta de dos opciones (¿tarjeta a una IA o comprás vos?) + motivo (si Amazon firma)"
+  },
+  {
+    "video": "champions-25-nov",
+    "inicio": "A7 el marcador (PSG dos, Roma dos)",
+    "cierre": "Pregunta de opciones con un nombre (¿Soulé, Lautaro o Julián?) + motivo para seguir (resultados de cada fecha)"
+  },
+  {
+    "video": "hilux-amarok",
+    "inicio": "A10 el ya pasó / despedida (este mes dejan de fabricarse las dos camionetas que conoce todo el país)",
+    "cierre": "Pregunta de dos opciones en una palabra (¿Hilux o Amarok?) + motivo para seguir (mostrar las nuevas cuando salgan)"
+  },
+  {
+    "video": "dolar-tres-precios",
+    "inicio": "G70 un precio en pesos (un dólar, tres precios el mismo día)",
+    "cierre": "Pregunta de una palabra (¿Vos cuál mirás? ¿Oficial, blue o MEP?) + motivo para seguir (un número de la economía por día en un minuto)"
+  },
+  {
+    "video": "gta-vi-hacker",
+    "inicio": "F52 objeto fuera de lugar (Un Fire Stick. Con esto se robó GTA VI)",
+    "cierre": "Continuación de serie con motivo (lo que siga con GTA VI) + pregunta neutra de una palabra (¿Sabías cómo lo hizo?)"
+  },
+  {
+    "video": "spacex-starmind",
+    "inicio": "A2 antes y después en dos frases (funcionan unos 17.000 satélites; autorizaron a una sola empresa hasta un millón)",
+    "cierre": "Pregunta de un número (¿Cuántos creés que llegan a volar? Dejá tu número) + continuación (lo revisamos cuando despegue el primero)"
+  },
+  {
+    "video": "libertadores-final-2026",
+    "inicio": "E43 el anónimo (Dos hinchas de Estudiantes salieron de La Plata en bicicleta)",
+    "cierre": "Pregunta de experiencia propia (¿Cuál fue el viaje más largo que hiciste por tu club? Contalo abajo), sin Seguime"
+  },
+  {
+    "video": "gta-vi-leonida",
+    "inicio": "G67 un cero (Cero versiones de GTA VI para PC)",
+    "cierre": "H79 pedido de compartir con destinatario (Mandáselo al que lo espera en PC), sin Seguime ni pregunta; el plano anterior vuelve al cero del inicio"
+  },
+  {
+    "video": "hoy-hace-dreamcast",
+    "inicio": "D33 contradicción (En 1998 esta consola ya traía módem para jugar por internet. Y fue la última de Sega)",
+    "cierre": "Pregunta de memoria personal (¿Vos tuviste una? Contá a qué jugabas.), sin Seguime ni promesa de mañana"
+  },
+  {
+    "video": "anthropic-ipo-v2",
+    "inicio": "J93 el titular (Los diarios titularon: la mayor salida a bolsa de la historia. 81.300 millones. Les faltó una parte.)",
+    "cierre": "Predicción de sí o no (¿Vuelve arriba de 83 este año? Escribí sí o no.), sin Seguime; el plano anterior vuelve al gancho con los 21 centavos"
+  },
+  {
+    "video": "crowdstrike-zscaler-v2",
+    "inicio": "E48 vos como usuario (Llegás al aeropuerto y tu vuelo no sale. Julio de 2024): consecuencia humana primero, el nombre de la empresa recién en el plano 4",
+    "cierre": "Continuación con motivo concreto (playbook 3 n.º 5: Cuando decidan los reguladores, te lo cuento acá), sin Seguime ni pregunta; el plano anterior vuelve a la pantalla azul del inicio"
+  },
+  {
+    "video": "colapinto-qatar-v2",
+    "inicio": "B11 fecha y hora exactas (Domingo 29, una de la tarde. Colapinto larga en Qatar, donde nunca sumó un punto)",
+    "cierre": "Pregunta de predicción con un solo número (¿En qué puesto termina Colapinto en Qatar? Dejá un solo número en los comentarios) + premio: los más cercanos salen nombrados en el video del resultado, sin Seguime"
+  },
+  {
+    "video": "bitcoin-salidas-v2",
+    "inicio": "A2 antes y después en dos frases, con plata del que mira (100 dólares en Bitcoin en su máximo. El jueves 26 eran unos 48)",
+    "cierre": "Playbook 4 n.º 26 completar la frase (Completá la frase: con esos 100 dólares, yo hubiera...), vuelve a los 100 dólares del inicio; sin Seguime"
+  },
+  {
+    "video": "huawei-condena-v2",
+    "inicio": "B11 fecha y lugar en medio de la acción, con la persona primero (Aeropuerto de Vancouver, diciembre de 2018. Canadá detiene a Meng Wanzhou...)",
+    "cierre": "Continuación con fecha concreta, playbook 3.1 (Seguime y ese día te cuento cómo termina), tras callback a la persona del gancho (Meng ya está libre. La pena de Huawei llega el 14 de septiembre de 2027)"
+  },
+  {
+    "video": "microsoft-codigo-rojo-v2",
+    "inicio": "C26 la pregunta cotidiana (¿El 12 de noviembre se te cortó el mail del trabajo? No era tu compu.)",
+    "cierre": "H79 pedido de compartir con destinatario y motivo con fecha (Mandáselo al de sistemas de tu trabajo, tras el plazo del 31 de diciembre para reclamar el descuento), sin Seguime ni pregunta"
+  },
+  {
+    "video": "starship-atrapada-v2",
+    "inicio": "J100 comparación con algo conocido (Es como agarrar una mosca con palitos chinos. Pero la mosca mide unos 50 metros y viene del espacio)",
+    "cierre": "Pregunta de debate (¿Qué parte te costó creer? Te leo.), sin Seguime ni promesa de continuación"
+  },
+  {
+    "video": "meta-muse-v2",
+    "inicio": "F54 algo que crece en pantalla desde el cuadro 0 (Un carrito que se llena solo. Lo arma un bot de Meta)",
+    "cierre": "Predicción de sí o no (¿Firman antes de fin de año? Sí o no, dejá tu apuesta), sin Seguime ni promesa de contarlo"
+  },
+  {
+    "video": "canva-despidos-v2",
+    "inicio": "C30 la pregunta que se responde al final (¿La inteligencia artificial dejó sin puesto a 1.271 personas en Canva? Si trabajás, es tu pregunta. Respuesta al final.)",
+    "cierre": "Pregunta de una palabra sobre el trabajo propio (Y en tu trabajo, ¿ya cambió algo? Contalo en una palabra.), sin Seguime; vuelve al plano 2 (es tu pregunta)"
+  },
+  {
+    "video": "rockstar-sindicato-no",
+    "inicio": "J91 cita real y corta, con autor («Si quieren un sindicato, van a tener un sindicato.» Lo dijo la jefa de publicación de Rockstar), contradicha en el plano 4 (tres de cada cuatro dijeron que no); no es Sos X",
+    "cierre": "Continuación con motivo concreto, playbook 3 n.º 5 (Cuando salga el fallo, te lo cuento acá), tras callback a la cita (El equipo ya votó. Falta que hable el tribunal); sin Seguime ni pregunta"
+  },
+  {
+    "video": "kioscos-53000",
+    "inicio": "G64 una fracción (Casi uno de cada dos kioscos del país cerró en tres años. Más de 53.000, según la Unión de Kiosqueros), con contradicción en el plano 3 (Pero hay algo que se vende cada vez más: el alfajor); no es Sos X",
+    "cierre": "Playbook 4 n.º 69 pregunta a los de adentro del rubro (Si tenés o tuviste un kiosco, contá qué es lo que más sale hoy), tras callback a las persianas del gancho (Más de 53.000 persianas bajas. Y el alfajor, cada vez más vendido); sin Seguime, sin predicción ni continuación"
+  },
+  {
+    "video": "colapinto-fp1-qatar",
+    "inicio": "A8 la diferencia (Mismo Alpine, misma pista: Gasly, puesto 10. Colapinto, puesto 12. Medio segundo entre los dos), con giro en el plano 4 (Pero lo que pesa para el domingo es otra cosa: las gomas); no es Sos X",
+    "cierre": "Playbook 4 n.º 2 elegir entre dos con nombres (¿Quién termina adelante el domingo: Colapinto o Lindblad?), tras los 3 puntos de diferencia en el campeonato; vuelve a la comparación de dos pilotos del gancho; sin Seguime, sin pedir un número ni promesa de continuación"
+  },
+  {
+    "video": "ludopatia-sponsors-futbol",
+    "inicio": "E47 el que dijo que no (playbook 1 sección E, gancho 29): Lanús le dijo que no a 750.000 dólares por año. Se los ofrecía una empresa del juego. Y renovó con Mapei, por medio millón. Contradicción en el plano 4 (Ahora una ley les va a sacar esa elección a todos); no es Sos X",
+    "cierre": "Playbook 4 n.º 29 tu club (Comentá tu club, y vemos cuántos tienen que cambiar la camiseta), tras callback a la cuenta de Lanús del gancho (Lanús ya hizo esa cuenta: 250.000 dólares menos por año); sin Seguime, sin predicción ni continuación"
+  },
+  {
+    "video": "de-donde-vienen-tus-cosas",
+    "inicio": "H76 orden de mirar algo (playbook 1 sección H), aplicada al objeto que el espectador tiene en la mano: Mirá el celular en el que ves esto. Golpe 2: hasta hace poco, 9 de cada 10 celulares, teles y aires salían de Tierra del Fuego. Golpe 3, promesa: Lo que tenés en la mano tiene domicilio. Hay cuatro más. Primera vez que se usa la sección H como inicio; no es Sos X",
+    "cierre": "Pedido de buscar algo propio y contarlo, con juego (playbook 4, Memoria personal / Juego): Agarrá lo primero que tengas cerca, fijate dónde se hizo y contalo en los comentarios. A ver quién encuentra el lugar más raro. Vuelve a la mano del gancho; sin Seguime, sin ¿qué ciudad sumarías?, sin predicción ni continuación"
+  },
+  {
+    "video": "ypf-burford-ciadi",
+    "inicio": "J99 el error común (Si creés que el juicio por YPF se terminó en marzo, te falta un dato), con contradicción en el plano 4 (Pero el fondo Burford abrió otro reclamo, en otro tribunal); primera vez que se usa J99; no es Sos X",
+    "cierre": "Continuación con fecha concreta, playbook 3 n.º 1 adaptado (La Argentina tiene hasta el 2 de diciembre para responder ese pedido en la Corte Suprema de Estados Unidos. Ese día te cuento qué dijo), tras callback a los dos números del gancho (En Nueva York eran 16.000 millones. Ahora son 14.400, en otro tribunal); sin Seguime ni pregunta"
+  },
+  {
+    "video": "cosecha-record-171",
+    "inicio": "D31 contradicción invertida (La soja bajó. Y aun así la Argentina cosechó más granos que nunca), golpe 2 con la cifra atribuida (171 millones de toneladas, según la Secretaría de Agricultura) y la única pregunta del cuerpo en el plano 4 (¿quién empujó el récord?), que contesta el plano 5 (el maíz); primera vez que se usa la sección D en los últimos diez; no es Sos X",
+    "cierre": "Pedido de sumar el lugar propio con dos datos (Contá qué se siembra cerca de donde vivís: el pueblo y el cultivo), formato Argentina productiva de referencias.md, tras callback a la soja del gancho (aunque bajó, sigue siendo la que más dólares trae); sin Seguime, sin predicción, sin continuación, sin comentá tu club ni pregunta a los del rubro"
+  },
+  {
+    "video": "libertadores-plata-final",
+    "inicio": "F53 dos objetos en una balanza (Dos jugadores de Palmeiras de un lado de la balanza. Todo Estudiantes del otro. Y valen más los dos, según Transfermarkt), con contradicción en el plano 5 (Y el Flaco López es argentino); primera F en los últimos nueve; no es Sos X; no repite el E43 de libertadores-final-2026",
+    "cierre": "Playbook 4 Predicción n.º 41 adaptado, resultado exacto con plazo (Dejá abajo tu resultado exacto antes de las cinco del sábado), tras callback a la balanza del gancho (En la balanza gana Palmeiras. En la cancha, se define el sábado); sin Seguime, sin ¿quién gana? de dos opciones, sin continuación"
+  },
+  {
+    "video": "fp2-qatar-general",
+    "inicio": "G63 un tiempo (Trece minutos extra: eso se estiró la segunda práctica de Qatar), golpe 2 (Dos banderas rojas, y aun así Mercedes volvió a hacer el 1-2) y contradicción en el plano 3 (Sin que ninguno de sus autos cerrara una vuelta con blandas); no es Sos X; no repite el A8 de colapinto-fp1-qatar",
+    "cierre": "Playbook 4 Un número (n.º 16/18 adaptado): ¿Cuántas décimas le saca a McLaren el sábado? Dejá tu número, apoyado en las siete décimas de Norris, tras callback al gancho (Dos rojas, trece minutos extra, y Mercedes igual adelante); sin Seguime, sin elegir entre dos, sin continuación ni resultado exacto"
+  },
+  {
+    "video": "colapinto-fp2-qatar",
+    "inicio": "J91 cita real y corta, con autor («Corre como si fuera domingo». Carlos Sainz lo dijo de Colapinto, después de la segunda práctica de Qatar), golpe 2 la escena (curva 1 por adentro), golpe 3 «Oh, wow» de Russell; contradicción en el plano 6 (Pero en la tabla terminó en el puesto 15); no es Sos X; no repite el A8 de colapinto-fp1-qatar ni el B11 de colapinto-qatar-v2",
+    "cierre": "Playbook 4 n.º 67 adaptado, qué hubieras hecho vos (En una práctica, ¿vos te tirabas por adentro? Contalo abajo), tras callback a la cita del gancho con la clasificación (El sábado a las tres de la tarde clasifican. Ahí sí, todos corren como si fuera domingo); sin Seguime, sin elegir entre dos pilotos ni pedir un número"
+  },
+  {
+    "video": "gta-v-nivel-del-mar",
+    "inicio": "I82 salto adelante (Año 2300. Se inunda el puerto de Los Santos, la ciudad de GTA V), golpe 2 la aclaración (es una simulación de dos científicos alemanes sobre el mapa del juego, que imita a Los Ángeles) y golpe 3 la contradicción (Rockstar se negó a darles los datos originales: usaron el mapa de un fan); primera sección I en los últimos trece; no es Sos X; no repite el J91 de colapinto-fp2-qatar ni el G63 de fp2-qatar-general",
+    "cierre": "Playbook 4 Etiquetar y compartir n.º 94 adaptado (Mandáselo al que todavía pasea por Los Santos), callback a la ciudad del gancho tras el aviso de que no es una predicción; sin Seguime, sin pregunta, sin número, sin predicción ni continuación"
+  },
+  {
+    "video": "exportaciones-agro-5717",
+    "inicio": "A8 la diferencia (playbook 1 sección A): En octubre, la tonelada de carne bovina fresca se exportó a 15.397 dólares. Y algo se vendió a más del doble. Golpe 3 la revelación atribuida (Aceite esencial de cítricos: 32.449 dólares, según la Secretaría de Agricultura); contradicción en el plano 15 (récord de toneladas en el año, pero no de dólares: segundo valor de la historia); primera sección A en los últimos ocho; no es Sos X; no repite el I82 de gta-v-nivel-del-mar ni el J91 de colapinto-fp2-qatar",
+    "cierre": "Playbook 4 Juego n.º 90 Adiviná el precio con el n.º 15 sin buscar (¿Cuánto vale su tonelada? Dejá tu número sin buscar. La respuesta, en la descripción), tras callback a la lista de lo mejor pagado del gancho (Justo debajo de la carne, en esa lista, está la lana peinada); respuesta US$ 13.034 solo en la descripción; sin Seguime, sin sumar el lugar propio, sin mandáselo, sin predicción ni continuación"
+  },
+  {
+    "video": "hoy-hace-independiente-juventus-1973",
+    "inicio": "F52 objeto fuera de lugar (playbook 1, sección F): Un VHS negro llega por correo desde Italia. En el lomo: Juventus contra Independiente. Golpe 2: Adentro hay un gol perdido desde 1973. Golpe 3, el aniversario: Roma, 28 de noviembre. Hoy hace 53 años. No repite el A8 de exportaciones-agro-5717 ni el I82 de gta-v-nivel-del-mar (el hoy hace va como golpe 3, no como apertura); la última F fue F53 cinco videos atrás; no es Sos X",
+    "cierre": "Playbook 4 Memoria personal n.º 34 adaptado (¿Alguien en tu casa lo vio en vivo? Contalo abajo), tras callback al VHS negro del gancho (En 2007 le tocaron el timbre: el VHS negro, con el golazo del Bocha); sin Seguime, sin predicción, sin continuación, sin número ni elegir entre dos"
+  },
+  {
+    "video": "dolares-octubre-3020",
+    "inicio": "B11 fecha exacta en medio de la acción (playbook 1, sección B): Octubre de 2026. Un millón setecientas mil personas compran dólares en la Argentina. Golpe 2 el monto atribuido (Suman 3.020 millones, según el Banco Central) y golpe 3 la contradicción con el calendario (Y con ese mes, el año ya le ganó a todo 2025); primera sección B en los últimos quince; no es Sos X; no repite el F52 de hoy-hace-independiente-juventus-1973 ni el A8 de exportaciones-agro-5717",
+    "cierre": "Playbook 4 Elegir entre dos n.º 2 con pedido de una palabra n.º 21 (¿Y vos? ¿Colchón o banco? Una palabra), tras callback a las dos pilas del gancho (La pila nueva ya es más alta, y le quedan dos meses para crecer); sin Seguime, sin adivinar precio, sin memoria personal, sin predicción ni continuación"
+  },
+  {
+    "video": "hoy-hace-magallanes-pacifico",
+    "inicio": "D33 contradicción (playbook 1, sección D): Magallanes lo llamó Pacífico porque el agua estaba en calma. Y en ese mar tan calmo, sus marineros terminaron masticando cuero. Golpe 3, el aniversario: Hoy hace 506 años, el 28 de noviembre de 1520, sus naves salían a ese océano (el hoy hace va como golpe 3, no como apertura); la última D fue D31 en cosecha-record-171, siete videos atrás; no es Sos X; no repite el B11 de dolares-octubre-3020, el F52 de hoy-hace-independiente-juventus-1973 ni el A8 de exportaciones-agro-5717",
+    "cierre": "Playbook 4 Juego n.º 88 Verdadero o falso (Verdadero o falso: Magallanes completó la vuelta al mundo. Respondé abajo, sin buscar), respuesta (falso) solo en la descripción, tras callback al mar calmo del gancho (506 años después, ese mar del hambre se sigue llamando Pacífico); primer verdadero o falso del canal; sin Seguime, sin elegir entre dos, sin memoria personal, sin adivinar precio, sin predicción ni continuación"
+  },
+  {
+    "video": "reels-1000-vistas",
+    "inicio": "C21 la pregunta que el espectador ya se hizo, con tres números (¿Tu reel se clava en 300, 1.000 o 1.500 vistas? Instagram explicó por qué); primera sección C en los últimos quince; no es Sos X; no repite la apertura de shorts-1000-vistas (Subís un Short. Llega a 1.000 vistas y se frena) ni el D33 de hoy-hace-magallanes-pacifico",
+    "cierre": "Playbook 4 Etiquetar y compartir n.º 91 (Mandáselo al que sube reels) unido a un pedido de número propio (contame cuántas vistas tiene tu último), tras callback a los números del gancho (Vas a leer que el corte está en 1.000. Instagram nunca publicó ese número); sin Seguime, sin elegir entre dos, sin verdadero o falso, sin predicción ni continuación"
+  },
+  {
+    "video": "litio-pileta-salar",
+    "inicio": "I88 de playbook 1 sección I adaptado, dos caminos con dos tiempos (Más de un año en una pileta, o unos días en una máquina), golpe 2 el tema con atribución (Así puede salir el litio de la Puna, según La Nación); formato objeto por dentro inspirado en @induscoreig; no es Sos X; no repite el C21 de reels-1000-vistas ni el D33 de hoy-hace-magallanes-pacifico; la última I fue I82 en gta-v-nivel-del-mar, seis videos atrás",
+    "cierre": "Playbook 4 n.º 69 pregunta a los de adentro del rubro (¿Trabajás en un salar? Contá abajo cuál usan en el tuyo), tras callback a la comparación del gancho (La pileta tarda más de un año. La máquina, días); la última 69 fue kioscos-53000, trece videos atrás; sin Seguime, sin mandáselo, sin verdadero o falso, sin predicción ni continuación"
+  },
+  {
+    "video": "atucha-olla-72-tornillos",
+    "inicio": "B16 el lugar (playbook 1 sección B), objetos en serie en medio de la escena (Una esfera de hormigón de 56 metros. Abajo, 72 tornillos aprietan una tapa), golpe 2 el tema con atribución (Así es Atucha por dentro, según Infobae en 2019); formato objeto por dentro inspirado en @induscoreig; no es Sos X; no repite el I88 de litio-pileta-salar, el C21 de reels-1000-vistas ni el D33 de hoy-hace-magallanes-pacifico; la última B fue B11 en dolares-octubre-3020, cuatro videos atrás; evita G y F por potabilizadora-san-martin en paralelo",
+    "cierre": "Playbook 4 n.º 69 pregunta a los de adentro del rubro (¿Trabajás en energía? Contá abajo qué parte de una central conocés por dentro), pedido por el editor, tras callback a la tapa del gancho (Y abajo de la esfera, 72.000 toneladas aprietan una tapa); ojo: repite el n.º 69 de litio-pileta-salar, el próximo video tiene que usar otro tipo de cierre; sin Seguime, sin elegir entre dos, sin verdadero o falso, sin predicción ni continuación"
+  },
+  {
+    "video": "potabilizadora-san-martin",
+    "inicio": "E48 vos como usuario (playbook 1, sección E): Abrís la canilla en Buenos Aires. Golpe 2 el dato enorme con cautela por fuentes viejas (Esa agua puede haber arrancado a 1.200 metros de la costa, adentro del Río de la Plata) y golpe 3 la torre y el caño de 5,4 m; formato instalación por dentro inspirado en @induscoreig; primera sección E en los últimos trece; no es Sos X; no repite el I88 de litio-pileta-salar, el C21 de reels-1000-vistas ni el D33 de hoy-hace-magallanes-pacifico",
+    "cierre": "Playbook 4 n.º 69 pregunta a los de adentro del rubro (¿Trabajás en una planta de agua? Contá abajo en qué etapa), pedido por el encargo pese a que litio-pileta-salar y atucha-olla-72-tornillos usaron el mismo número justo antes (cambia la frase; tres 69 seguidos, el próximo tiene que rotar), tras callback a la torre del gancho (Si vivís en la Ciudad, tu canilla puede empezar a 1.200 metros adentro del río); sin Seguime, sin mandáselo, sin verdadero o falso, sin predicción ni continuación"
+  },
+  {
+    "video": "fenix-plataforma-austral",
+    "inicio": "H76 adaptado, orden sobre la imagen (playbook 1 sección H): Mirá ese punto en el mar, a 60 kilómetros de Tierra del Fuego. Golpe 2 el dato atribuido (Es una plataforma de 4.000 toneladas, y según La Nación da el equivalente al 8% del gas argentino) y golpe 3 la contradicción (Se llama Fénix. Y no la hicieron acá); formato instalación por dentro inspirado en @induscoreig; la última H fue H76 unos quince videos atrás; no es Sos X; no repite el E48 de potabilizadora-san-martin, el B16 de atucha-olla-72-tornillos ni el I88 de litio-pileta-salar",
+    "cierre": "Playbook 4 Un número n.º 17 adaptado (¿Cuántas de estas tres sabías: Italia, los pozos de costado o la otra plataforma? Dejá el número), tras callback a la imagen del gancho (4.000 toneladas de Italia, paradas en 70 metros de agua); corta la racha de tres n.º 69 (¿Trabajás en...? Contá abajo); sin Seguime, sin mandáselo, sin elegir entre dos, sin verdadero o falso, sin predicción ni continuación"
+  },
+  {
+    "video": "aluar-parque-eolico-fabrica",
+    "inicio": "G63 un tiempo (playbook 1 sección G): Seis horas. Es lo máximo que aguanta sin luz esta fábrica de Puerto Madryn. Golpe 3 el dato atribuido (Según Ámbito, con un corte más largo se le dañan los equipos) y re-gancho de la cuarta provincia en consumo; formato instalación por dentro inspirado en @induscoreig; la última G fue G63 en fp2-qatar-general, unos trece videos atrás; no es Sos X; no repite el H76 de fenix-plataforma-austral, el E48 de potabilizadora-san-martin, el B16 de atucha-olla-72-tornillos ni el I88 de litio-pileta-salar",
+    "cierre": "Playbook 4 Predicción n.º 49 adaptado a sí o no (Aluar dice que tiene lugar para 1.500 megavatios más. ¿Los termina construyendo? Sí o no, abajo), tras callback a las seis horas del gancho (no puede pasar más de 6 horas sin luz); no es el n.º 69 (¿Trabajás en...?) de los tres anteriores ni el Un número de fenix-plataforma-austral; sin Seguime, sin mandáselo, sin juego"
+  },
+  {
+    "video": "ramal-c14-socompa",
+    "inicio": "F52 objeto fuera de lugar (playbook 1, sección F): Parte de una locomotora sigue en la cordillera de Salta, a más de 4.000 metros. Golpe 2 la contradicción (Y cada tren que pasa por ahí toca bocina) y golpe 3 el tema (Es el ramal C14, de Salta a Socompa); formato instalación por dentro inspirado en @induscoreig; ninguna F en los últimos siete (la última fue F52 en hoy-hace-independiente-juventus-1973); no es Sos X; no repite el G63 de aluar-parque-eolico-fabrica ni el H76 de fenix-plataforma-austral",
+    "cierre": "Playbook 4 Memoria personal n.º 40 adaptado (¿Subiste alguna vez al Tren a las Nubes? Contá en qué año), tras callback a la bocina del gancho (En Quebrada del Agua, la bocina sigue sonando); la última memoria personal fue hoy-hace-independiente-juventus-1973; sin Seguime, sin ¿Trabajás en...?, sin sí o no, sin dejá el número, sin mandáselo, sin predicción ni continuación"
+  },
+  {
+    "video": "gta-vi-xbox-one-nube",
+    "inicio": "A8 la diferencia (playbook 1, sección A) adaptada a dos latencias: GTA 6 en la Series S: 175,2 milisegundos. En una Xbox One S, por la nube: 184,5. Golpe 3 la contradicción (Y esa consola no puede instalar el juego); la última A fue A8 en exportaciones-agro-5717, once videos atrás; cambiada de F52 porque ramal-c14-socompa, en paralelo, usa F52; no es Sos X; no repite el G63 de aluar-parque-eolico-fabrica, el H76 de fenix-plataforma-austral ni el E48 de potabilizadora-san-martin; video suelto, sin parte N",
+    "cierre": "Playbook 4 Elegir entre dos n.º 2 (¿Nube o consola nueva? Elegí una, abajo), tras callback a la consola y los 9 milisegundos del gancho (Una consola de hace 10 años, a 9 milisegundos de la nueva); la última de dos opciones fue dolares-octubre-3020, diez videos atrás; sin memoria personal (la usa ramal-c14-socompa), sin Seguime, sin sí o no, sin número, sin n.º 69, sin mandáselo, sin verdadero o falso"
+  },
+  {
+    "video": "deuda-enero-1800-bcra",
+    "inicio": "J91 cita real y corta, con autor (playbook 1 sección J): «Algunos hacen la cuenta mal». Lo dijo Caputo, sobre la deuda de enero. Golpe 2 el dato enorme atribuido (Según el ministro, hay que pagar 4.370 millones de dólares) y golpe 3 la promesa visual (Y lo arma en cuatro bloques); la última J fue J91 en colapinto-fp2-qatar, catorce videos atrás; no es Sos X; no repite el A8 de gta-vi-xbox-one-nube, el F52 de ramal-c14-socompa ni el G63 de aluar-parque-eolico-fabrica",
+    "cierre": "Playbook 4 Corrección y debate sano n.º 70 adaptado a pregunta concreta sobre el dato (El primer bloque depende de diciembre. ¿Cuál de los cuatro te sorprendió más? Contalo en los comentarios), tras callback a la pila de bloques del gancho; sin Seguime ni continuación (pedido del coordinador); sin tomar partido; no repite el n.º 56 de malvinas-sea-lion-rechazo (en paralelo) ni los últimos veinte: sin elegir entre dos, sin número, sin memoria personal, sin predicción, sin ¿Trabajás en...?, sin mandáselo, sin verdadero o falso"
+  },
+  {
+    "video": "malvinas-sea-lion-rechazo",
+    "inicio": "B11 fecha exacta en medio de la acción (playbook 1, sección B): Sábado 28 de noviembre, Hamburgo. 21 jueces del Tribunal del Mar votan un pedido argentino. Golpe 2 el resultado (18 a 3. El pedido se rechaza) y golpe 3 el tema (Buscaba frenar Sea Lion); la última B fue B16 en atucha-olla-72-tornillos, siete videos atrás; no es Sos X; no repite el A8 de gta-vi-xbox-one-nube, el F52 de ramal-c14-socompa, el G63 de aluar-parque-eolico-fabrica ni el H76 de fenix-plataforma-austral; video suelto, sin parte N; tono neutral, sin fechas relativas",
+    "cierre": "Playbook 4 Pedido de tema n.º 56 adaptado (¿Qué parte querés que explique? Dejala abajo), tras callback al marcador del gancho (18 a 3 fue sobre la pausa. Sobre el fondo, todavía no votó nadie); pregunta abierta que no pide tomar partido; sin Seguime, sin sí o no, sin elegir entre dos, sin predicción, sin memoria personal, sin n.º 69, sin mandáselo, sin verdadero o falso"
+  },
+  {
+    "video": "gta-vi-efecto-otros-juegos",
+    "inicio": "D34 contradicción invertida (playbook 1, sección D, 'Lo prohibieron. Y vendió más.'): 007 First Light estaba a mitad de precio, y vendió un 33% menos. Golpe 2 el contraste (Gran Turismo 7, esa misma semana, casi duplicó sus ventas) y golpe 3 el tema (La semana de GTA 6); la última D fue D33 en hoy-hace-magallanes-pacifico, unos doce videos atrás; no es Sos X; no repite el A8 de gta-vi-xbox-one-nube, el J91 de deuda-enero-1800-bcra ni el B11 de malvinas-sea-lion-rechazo; video suelto, sin parte N",
+    "cierre": "Playbook 4 Una palabra n.º 24 adaptado (Si compraste la consola por GTA 6, ¿qué otro juego te llevaste? Nombrá uno, abajo), tras callback a los dos juegos del gancho (Un juego a mitad de precio vendió menos, y uno de autos casi el doble); la última Una palabra fue en dolares-octubre-3020; sin Seguime, sin elegir entre dos, sin corrección y debate, sin pedido de tema, sin n.º 69, sin predicción, sin memoria personal, sin mandáselo, sin verdadero o falso"
+  },
+  {
+    "video": "argentina-lng-firma-hoy",
+    "inicio": "C25 adaptado, la pregunta imposible que se entiende al toque (playbook 1 sección C): ¿Cómo metés el gas de Vaca Muerta en un barco? Golpe 2 la respuesta física (160 grados bajo cero, unas 600 veces menos) y golpe 3 la noticia con fecha exacta y el número atribuido (El lunes 30 de noviembre, YPF, ENI y XRG firman... Según La Nación, 50.750 millones de dólares en 24 años); formato cómo funciona por dentro inspirado en @induscoreig; la última C fue C21 en reels-1000-vistas, unos diez videos atrás; no es Sos X; no repite el B11 de malvinas-sea-lion-rechazo, el J91 de deuda-enero-1800-bcra, el A8 de gta-vi-xbox-one-nube, el F52 de ramal-c14-socompa ni el G63 de aluar-parque-eolico-fabrica; video suelto, sin parte N; sin hoy ni mañana ni firmó",
+    "cierre": "Playbook 4 n.º 100 adaptado, guardar y volver en una fecha (Guardalo y volvé a mediados de 2030, a ver si llegó), tras callback a la imagen del gancho (524 kilómetros para achicar el gas unas 600 veces); no es pregunta (la única pregunta es el gancho); primera vez del n.º 100; sin Seguime, sin pedido de tema, sin debate, sin elegir entre dos, sin memoria personal, sin predicción, sin número, sin n.º 69, sin mandáselo, sin verdadero o falso"
+  },
+  {
+    "video": "salarios-72-canasta",
+    "inicio": "G64 una fracción (playbook 1, sección G): Siete de cada diez argentinos con trabajo ganan menos de un millón y medio por mes. Golpe 2 qué es la cifra y quién lo dice (Era la canasta de una familia de cuatro, según un informe de la UBA) y golpe 3 la contradicción (Y entre los asalariados en blanco, casi seis de cada diez); la última G fue G63 en aluar-parque-eolico-fabrica, nueve videos atrás; no es Sos X; no repite el C25 de argentina-lng-firma-hoy, el D34 de gta-vi-efecto-otros-juegos ni el B11 de malvinas-sea-lion-rechazo",
+    "cierre": "Playbook 4 Corrección y debate sano n.º 68 adaptado (¿En tu rubro se nota? Contalo abajo), tras callback a la balanza del gancho (Un sueldo contra la canasta de cuatro: siete de cada diez no llegan); pide experiencia por rubro, sin opinión política; no es el n.º 69 ¿Trabajás en...?, ni el n.º 100 de argentina-lng-firma-hoy, ni el n.º 24 de gta-vi-efecto-otros-juegos; sin Seguime, sin continuación, sin mandáselo"
+  },
+  {
+    "video": "spacex-tesla-fusion",
+    "inicio": "E50 el que decide (playbook 1, sección E), adaptado a la persona que manda en las dos empresas y no puede decidir sola: Elon Musk dirige SpaceX y Tesla. Quiere juntarlas en una, pero no puede decidirlo solo. Golpe 2 la noticia atribuida (Según The Wall Street Journal, fusión solo con acciones que podría cerrarse antes de fin de año) y golpe 3 los números (1,8 y 1,6 billones); el hueco se cierra en el plano 5 (la mayoría de todas las acciones de Tesla); la última E fue E48 en potabilizadora-san-martin, unos once videos atrás; tercera persona, no es Sos X; no repite el C25 de argentina-lng-firma-hoy, el D34 de gta-vi-efecto-otros-juegos, el B11 de malvinas-sea-lion-rechazo ni el J91 de deuda-enero-1800-bcra; video suelto, sin parte N; sin fechas relativas",
+    "cierre": "Playbook 4 Elegir entre dos n.º 2 adaptado a un voto (Si tuvieras acciones de Tesla, ¿votarías sí o no? Dejalo abajo), tras callback al gancho (Musk dirige las dos, pero la última palabra la tienen los accionistas de Tesla); pregunta concreta sobre el dato de la mayoría de las acciones, sin tomar partido y sin prometer seguimiento ni avisos (reemplaza el Comentá FUSIÓN y te aviso, pedido del coordinador); la última de dos opciones fue gta-vi-xbox-one-nube, cinco videos atrás; sin Seguime, sin palabra clave, sin debate, sin un número, sin una palabra, sin memoria personal, sin predicción, sin guardar y volver, sin mandáselo, sin verdadero o falso"
+  },
+  {
+    "video": "subte-1966-diciembre",
+    "inicio": "G62 un número chico que pesa (playbook 1, sección G): 79 pesos. Parece poco. Golpe 2 qué es (lo que sube cada viaje en subte desde el 1 de diciembre) y golpe 3 los precios (1.887 a 1.966, a 34 de los 2.000); no es Sos X; no repite E50 ni C25; video suelto, sin parte N; sin fechas relativas",
+    "cierre": "Playbook 4 Un número adaptado (¿Cuánto gastás por semana entre subte y colectivo? Dejá el número en los comentarios), tras callback al gancho (158 pesos más por día ida y vuelta); invita a comentar, sin Seguime, sin promesa de seguimiento ni avisos"
+  },
+  {
+    "video": "bitcoin-59000-caida-32",
+    "inicio": "H orden o desafío (playbook 1, sección H): Nombrá los dos activos grandes que más cayeron en 2026. Uno es el oro. Golpe 2 la revelación (Bitcoin, cerca de 32%, según Charlie Bilello) y golpe 3 la contradicción (se suponía que se movían al revés); no es Sos X; no repite E50, G64, C25, D34, B11, J91, A8 ni F52 de los últimos videos; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Playbook 4 Un número n.º 14 adaptado (¿A cuánto estaba Bitcoin la primera vez que oíste hablar de él? Dejá el número abajo), callback a los mínimos históricos que recordó Zhao; sin Seguime, sin promesa de seguimiento, sin consejo de inversión, no es elegir entre dos (spacex-tesla-fusion)"
+  },
+  {
+    "video": "hoy-hace-corralito-25",
+    "inicio": "Mitad de la acción con la regla dicha como anuncio en presente (Diciembre de 2001. Desde el lunes, nadie puede sacar más de 250 pesos por semana de su cuenta); golpe 2 quién y cuándo con fecha absoluta (Cavallo, sábado 1 de diciembre de 2001) y golpe 3 la efeméride (25 años del corralito); no es Sos X; no repite G62, H, E50, G64, C25, D34, B11 ni J91; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Pregunta de memoria personal concreta (¿Vos o tu familia lo vivieron? Contá en los comentarios qué pasó con tu plata), tras callback al gancho (250 pesos por semana, durante un año); sin Seguime, sin promesa de seguimiento, sin tomar partido"
+  },
+  {
+    "video": "gta-vi-40-por-ciento-consolas",
+    "inicio": "Comparación injusta de dos porcentajes (hook bank 10): Un solo juego se llevó más del 40 por ciento. El segundo, ni el 7. Golpe 2 qué se mide (horas jugadas) y golpe 3 el nombre (GTA 6); no es Sos X; no repite D34, H, G62, E50, G64, C25, B11 ni la mitad de la acción del corralito; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Playbook 4 Un número adaptado (¿Cuántas horas le metiste vos esos primeros días? Dejá el número en los comentarios), tras callback al 40 contra 7; sin Seguime, sin promesa de seguimiento"
+  },
+  {
+    "video": "blangino-millon-empleados",
+    "inicio": "A resultado primero (playbook 1, sección A): Un millón de pesos. A cada empleado. Hecho y número en 6 palabras, placa $1.000.000 desde el frame 0; golpe 2: más de 300 y ninguno ganó un sorteo; no es Sos X; no repite H, G, D, C, E, ni comparación de porcentajes; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Etiquetar y compartir (playbook 4): Etiquetá a tu jefe. A ver qué te contesta. Tras callback al fundador (vivan todo lo que puedan); sin Seguime, sin promesa de seguimiento"
+  },
+  {
+    "video": "mercado-pago-banco",
+    "inicio": "K antes/después en 6 palabras (Mercado Pago ya puede ser banco.), golpe 2 fecha absoluta (1 de diciembre de 2026, licencia del Banco Central), golpe 3 lo que antes no podía; no es Sos X; no repite A, B, C, D, E, F, G, H ni J de los últimos videos; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Pregunta concreta para comentar (¿Cobrarías tu sueldo en Mercado Pago? Contalo en los comentarios); sin Seguime, sin promesa de seguimiento, sin consejo financiero"
+  },
+  {
+    "video": "hoy-hace-chicago-pile-1",
+    "inicio": "F52 objeto fuera de lugar (playbook 1, sección F): Un reactor nuclear bajo una tribuna. 6 palabras; golpe 2 lugar y fecha absoluta (Chicago, 2 de diciembre de 1942); no es Sos X; no repite G, E, H, A, K ni la mitad de la acción del corralito; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Pregunta sí o no para comentar (¿Lo sabías? Respondé sí o no en los comentarios), tras callback al gancho (la era nuclear empezó en una cancha, debajo de una tribuna); sin Seguime, sin promesa"
+  },
+  {
+    "video": "hoy-hace-leloir-salsa-golf",
+    "inicio": "D contradicción atribuida, 8 palabras (Dicen que la salsa golf tiene un Nobel.); no es Sos X; video suelto, sin parte N, fecha absoluta",
+    "cierre": "Elegir entre dos (¿langostinos o papas fritas? Contalo en los comentarios), tras callback al gancho (si la leyenda es cierta, un Nobel que regaló la receta); sin Seguime, sin promesa"
+  },
+  {
+    "video": "patentamientos-noviembre-2026",
+    "inicio": "Ironía mes contra año (hook bank 8, contraste): Noviembre subió. El año, no. 6 palabras, golpe 2 el número del mes (38.766), golpe 3 la caída anual (11,5%); no es Sos X; no repite F, K, A, comparación de porcentajes ni H; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Pregunta de dos opciones para comentar (¿Vos cambiaste el auto este año o lo postergaste? Contalo en los comentarios); sin Seguime, sin promesa"
+  },
+  {
+    "video": "bianchi-velez-milan-tokio",
+    "inicio": "Confesión/resultado primero en 6 palabras (Bianchi no hizo ni un cambio.), golpe 2 lugar y año (Intercontinental 1994, Tokio), golpe 3 el rival (Milan, 4 a 0 al Barcelona de Cruyff); no es Sos X; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Pregunta concreta para comentar (¿Vos viste esa final? Contá en los comentarios dónde estabas); sin Seguime, sin promesa"
+  },
+  {
+    "video": "arkane-blade-venta",
+    "inicio": "Titular en 6 palabras, objeto en venta (El estudio de Dishonored, en venta.); golpe 2 quién y qué (Arkane Lyon, Microsoft negocia venderlo) y golpe 3 la fuente (Tom Warren, The Verge); no es Sos X; no repite la ironía de patentamientos ni D, F, K, A de los últimos; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Pregunta concreta para comentar (¿Quién te gustaría que lo compre? Dejalo en los comentarios), tras callback al gancho (sigue en venta, comprador sin nombre); sin Seguime, sin promesa de contar el desenlace"
+  },
+  {
+    "video": "spotify-wrapped-2026",
+    "inicio": "Resultado sorpresa en 6 palabras (Los Redondos, en el top 10.); golpe 2 qué ranking (Argentina, Spotify 2026, según la plataforma); no es Sos X; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Pregunta concreta para comentar (¿Quién fue tu número uno? Contalo abajo.); sin Seguime, sin promesa"
+  },
+  {
+    "video": "buffett-murio-96",
+    "inicio": "Número primero (hook bank 6, odd number), 5 palabras: 96 años. Murió Warren Buffett.; golpe 2 quién lo anuncia y fecha absoluta (Berkshire Hathaway, martes 1/12/2026), golpe 3 el contraste (fortuna de 157.500 millones según Forbes, pero se comprometió a donar más del 99%); no es Sos X; no repite titular ni ironía de los últimos; video suelto, sin parte N",
+    "cierre": "Pregunta concreta y personal para comentar (¿Qué te dejó a vos Buffett? Contalo en los comentarios); sin Seguime, sin promesa"
+  },
+  {
+    "video": "fiat-fastback-cero-estrellas",
+    "inicio": "Resultado primero + ironía de lugar en 6 palabras (Cero estrellas. Y se vende acá.); golpe 2 qué auto y dónde se fabrica (Fiat Fastback, SUV, Brasil), golpe 3 quién lo probó (Latin NCAP); no es Sos X; no repite el G67 'cero versiones' (formato distinto: resultado de test + lugar); video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Pregunta concreta para comentar (¿Vos mirás las estrellas antes de comprar un auto? Contalo en los comentarios); sin Seguime, sin promesa"
+  },
+  {
+    "video": "dan-houser-absurdaverse",
+    "inicio": "Titular de acción en 5 palabras (El cofundador de Rockstar arma equipo.); golpe 2 quién y desde cuándo (Dan Houser, dejó Rockstar en 2020), golpe 3 el proyecto (mundo abierto sin título); callback al cierre (ya armó equipo, el juego no se vio); no es Sos X; no repite número primero ni resultado sorpresa de los últimos; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Pregunta concreta para comentar (¿Qué esperás de un juego de Houser lejos de Rockstar? Contalo en los comentarios); sin Seguime, sin promesa"
+  },
+  {
+    "video": "boca-copa-quinta-supera-river",
+    "inicio": "Marcador de tabla en 4 palabras (Boca, 5. River, 3.); golpe 2 qué tabla (campeones de la Copa Argentina), golpe 3 fecha absoluta y resultado (2/12/2026, 3-0 a Platense); no es Sos X; no repite número primero, resultado sorpresa ni titular de acción de los últimos; video suelto, sin parte N",
+    "cierre": "Pregunta concreta con número para comentar (¿Cuántos títulos termina sumando Boca en 2026? Dejá tu número en los comentarios); sin Seguime, sin promesa"
+  },
+  {
+    "video": "meta-muse-charm-299",
+    "inicio": "Precio contra objeto en 5 palabras (Un llavero de 299 dólares.); golpe 2 qué y de quién (Muse Charm, Meta), re-gancho la estimación de septiembre según Ámbito (100 a 200) contra el precio real; no es Sos X; no repite número primero de Buffett ni titular de acción; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Pregunta concreta para comentar (¿Lo comprarías? Contalo en los comentarios.), tras callback al llavero de 299; sin Seguime, sin promesa"
+  }
 ]

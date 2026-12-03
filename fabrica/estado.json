@@ -4965,7 +4965,7 @@
    "caracteres_voz": 1102
   },
   "boca-copa-quinta-supera-river": {
-   "titulo": "Boca supera a River: quinta Copa Argentina y tres títulos en un mes",
+   "titulo": "Boca 5, River 3: quinta Copa Argentina y tres títulos en un mes",
    "tema": "futbol",
    "fuentes": [
     "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-de-campeones-de-la-copa-argentina-tras-el-titulo-de-boca-nid02122026/",
@@ -4973,14 +4973,20 @@
     "https://www.infobae.com/america/agencias/2026/12/03/3-0-boca-golea-a-platense-y-conquista-su-tercer-trofeo-del-ano-con-la-copa-argentina/"
    ],
    "puntaje": 8.0,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-02T23:37:55-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-02T23:37:55-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T23:38:47-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   },
   "meta-muse-charm-299": {
    "titulo": "El Tamagotchi de Zuckerberg sale a US$ 299",
@@ -4990,15 +4996,21 @@
     "https://www.ambito.com/negocios/cuanto-sale-el-muse-charm-el-tamagotchi-mark-zuckerberg-n6326739"
    ],
    "puntaje": 7.3,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-02T23:37:55-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-02T23:37:55-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T23:38:49-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   }
  },
- "actualizado": "2026-12-02T23:37:55-03:00"
+ "actualizado": "2026-12-02T23:39:01-03:00"
 }
