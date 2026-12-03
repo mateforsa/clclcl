@@ -17,3 +17,5 @@
 2026-12-02T23:42:27-03:00 [oido] oído: 98 % de coincidencia; dudosos: EFE; diferencias: alan→alain; bareiro→vareiro; efe→f
 2026-12-02T23:42:31-03:00 [productor] voz lista (1 toma, ~63.7 s). PRONUNCIACIÓN SIN RESOLVER: EFE (Whisper oye 'F', que es como suena 'efe'; la variante 'E, F, E' deletrea, no se usó)
 2026-12-02T23:47:00-03:00 [productor] beats.ts, entry.ts y props.tsx escritos; stills
+2026-12-03T00:31:46-03:00 [productor] QC máscara magenta cada 3 cuadros, 15 planos: 0/641 cuadros con figura en banda de placas 1240-1460; figuras y<=1200. events + mezcla listos. Render
+2026-12-03T00:31:46-03:00 [fabrica] etapa -> render
