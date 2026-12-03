@@ -27,7 +27,13 @@ const G = (type: string, pos: [number, number, number], at: number, p: any = {},
 const CLIENT = { shirt: '#3b6ad0', hair: '#2a1a12', skin: '#d9a77e', pants: '#241659' };
 const OWNER = { shirt: '#e06a8a', hair: '#5a3020', skin: '#e8bc94', pants: '#2d1a6e' };
 
-export const BEATS: BeatSpec[] = [
+// Encuadre: ADJ[id] = [factor de distancia, shift vertical] medido con la máscara (3D entre y 440 y 1225 px).
+const ADJ: Record<string, [number, number]> = {'b01': [1.311, -0.0386], 'b02': [1.075, -0.0662], 'b03': [1.02, -0.0603], 'b04': [1.02, -0.069], 'b05': [1.174, -0.0877], 'b06': [1.164, -0.043], 'b07': [1.061, -0.0787], 'b08': [1.02, -0.0404], 'b09': [1.169, -0.0958], 'b10': [1.195, -0.042], 'b11': [1.082, -0.0719], 'b12': [1.164, -0.0317], 'b13': [1.038, -0.0684], 'b14': [1.137, -0.0774], 'b15': [1.158, -0.0241]};
+const fitCam = (s: BeatSpec): BeatSpec => { const a = ADJ[s.id]; if (!a) return s; const [d, sh] = a; const L = s.cam.look;
+  const sc = (v: [number, number, number]): [number, number, number] => [L[0] + (v[0] - L[0]) * d, L[1] + (v[1] - L[1]) * d, L[2] + (v[2] - L[2]) * d];
+  return { ...s, cam: { ...s.cam, from: sc(s.cam.from), to: sc(s.cam.to), shift: sh } }; };
+
+const RAW: BeatSpec[] = [
   // 1. Fotos falsas para cobrar reembolsos.
   { id: 'b01', set: 'void', cam: { from: [0.5, 1.5, 5.6], to: [0.1, 1.4, 5.0], look: [0, 0.95, 0], fov: 44 }, keywords: ['falsas', 'reembolsos.'],
     actors: [WORLD,
@@ -40,7 +46,7 @@ export const BEATS: BeatSpec[] = [
   // 2. Clientes que piden que les devuelvan la plata con fotos de productos rotos hechas con inteligencia artificial.
   { id: 'b02', set: 'void', cam: { from: [-0.8, 1.6, 7.2], to: [-0.2, 1.5, 6.6], look: [0, 0.9, 0], fov: 44 }, keywords: ['plata', 'inteligencia'],
     actors: [WORLD,
-      { type: 'person', pos: [-0.95, 0, 0], rot: [0, 0.35, 0], p: { ...CLIENT, pose: 'hold' } },
+      { type: 'figure', pos: [-0.95, 0, 0], rot: [0, 0.35, 0], p: { ...CLIENT, pose: 'hold' } },
       { type: 'pic', pos: [-0.62, 1.15, 0.45], s: 0.55, rot: [0, 0.2, 0], p: { kind: 'mugs', fake: true, fakeAt: W('b02', 'inteligencia') } },
       { type: 'counter', pos: [0.75, 0, -0.2], p: { w: 1.5 } },
       G('cash', [0.75, 0.85, -0.2], W('b02', 'plata')),
@@ -76,8 +82,8 @@ export const BEATS: BeatSpec[] = [
   // 6. Y le devolvieron la plata.
   { id: 'b06', set: 'void', cam: { from: [0.7, 1.6, 6.4], to: [0.2, 1.5, 5.9], look: [0, 0.85, 0], fov: 44 }, keywords: ['plata.'],
     actors: [WORLD,
-      { type: 'person', pos: [-0.85, 0, 0.1], rot: [0, 0.4, 0], p: { ...CLIENT, pose: 'idle' }, out: W('b06', 'plata.') },
-      { type: 'person', pos: [-0.85, 0, 0.1], rot: [0, 0.4, 0], at: W('b06', 'plata.'), enter: 'none', p: { ...CLIENT, pose: 'cheer' } },
+      { type: 'figure', pos: [-0.65, 0, 0.1], rot: [0, 0.4, 0], p: { ...CLIENT, pose: 'idle' }, out: W('b06', 'plata.') },
+      { type: 'figure', pos: [-0.65, 0, 0.1], rot: [0, 0.4, 0], at: W('b06', 'plata.'), enter: 'none', p: { ...CLIENT, pose: 'cheer' } },
       { type: 'counter', pos: [0.6, 0, -0.3], p: { w: 1.4 } },
       { type: 'cash', pos: [0.6, 0.85, -0.3], p: { n: 2 } },
       G('cash', [0.6, 0.99, -0.3], W('b06', 'devolvieron'), { n: 3 }),
@@ -88,7 +94,7 @@ export const BEATS: BeatSpec[] = [
   { id: 'b07', set: 'void', cam: { from: [-0.5, 1.4, 6.0], to: [0.1, 1.5, 5.5], look: [0, 0.8, 0], fov: 44 }, keywords: ['fraudes', '15'],
     actors: [WORLD,
       { type: 'rise', pos: [0.1, 0, 0], p: { base: 1.0, h: 1.15, at: W('b07', '15') } },
-      { type: 'pic', pos: [-1.05, 0.75, 0.3], rot: [0, 0.3, 0], s: 0.6, p: { kind: 'mugs', fake: true, fakeAt: 0 } },
+      { type: 'pic', pos: [-0.85, 0.75, 0.1], rot: [0, 0.3, 0], s: 0.6, p: { kind: 'mugs', fake: true, fakeAt: 0 } },
     ],
     overlays: [P1('+15% EN 2025', W('b07', '15')), P2('SEGÚN UNA FIRMA DE DETECCIÓN DE FRAUDES, CITADA POR XATAKA', W('b07', 'firma'))] },
 
@@ -96,7 +102,7 @@ export const BEATS: BeatSpec[] = [
   { id: 'b08', set: 'void', cam: { from: [0.8, 1.8, 7.4], to: [0.2, 1.7, 6.8], look: [0, 0.8, 0], fov: 44 }, keywords: ['Infobae', 'comercios'],
     actors: [WORLD,
       { type: 'counter', pos: [0, 0, -0.5], p: { w: 2.4 } },
-      { type: 'person', pos: [0, 0, -1.2], p: { ...OWNER, pose: 'idle' } },
+      { type: 'figure', pos: [0, 0, -1.2], p: { ...OWNER, pose: 'idle' } },
       { type: 'mug', pos: [-0.8, 0.85, -0.45] },
       { type: 'mug', pos: [-0.4, 0.85, -0.45], p: { c: C.gold } },
       G('parcel', [0.75, 0.85, -0.5], W('b08', 'comercios'), { w: 0.55, h: 0.38, d: 0.4 }),
@@ -106,9 +112,9 @@ export const BEATS: BeatSpec[] = [
   // 9. La fundadora de un taller de cerámica recibió fotos de sus tazas rotas que, sospecha, eran falsas.
   { id: 'b09', set: 'void', cam: { from: [-0.6, 1.7, 5.8], to: [-0.1, 1.6, 5.3], look: [0, 1.0, 0], fov: 44 }, keywords: ['cerámica', 'tazas'],
     actors: [WORLD,
-      { type: 'person', pos: [-0.75, 0, -0.4], rot: [0, 0.3, 0], p: { ...OWNER, pose: 'idle' } },
+      { type: 'figure', pos: [-0.75, 0, -0.4], rot: [0, 0.3, 0], p: { ...OWNER, pose: 'idle' } },
       { type: 'mug', pos: [-0.2, 0, 0.3] },
-      { type: 'mug', pos: [-1.2, 0, 0.35], p: { c: C.gold } },
+      { type: 'mug', pos: [-1.0, 0, 0.35], p: { c: C.gold } },
       G('pic', [0.65, 1.05, 0.0], W('b09', 'fotos'), { kind: 'mugs', fake: true, fakeAt: W('b09', 'falsas.') }, { rot: [0, -0.25, 0] }),
     ],
     overlays: [P1('TALLER DE CERÁMICA · FOTOS DE TAZAS ROTAS', W('b09', 'taller'))] },
@@ -119,13 +125,13 @@ export const BEATS: BeatSpec[] = [
       { type: 'mug', pos: [-0.55, 0, 0.2], p: { brokeAt: -1 } },
       { type: 'pic', pos: [0.6, 0.85, -0.2], rot: [-0.15, -0.2, 0], s: 0.9, p: { kind: 'mugs', fake: true, fakeAt: 0 } },
     ],
-    overlays: [P1('"LOS FRAGMENTOS EN LA IMAGEN NO LLEGABAN A SUMAR UNA TAZA"', W('b10', '"Los'))] },
+    overlays: [P1('"LOS FRAGMENTOS EN LA IMAGEN', W('b10', '"Los')), P2('NO LLEGABAN A SUMAR UNA TAZA"', W('b10', 'no'))] },
 
   // 11. Pidió más fotos y no hubo respuesta.
   { id: 'b11', set: 'void', cam: { from: [0.6, 1.6, 6.0], to: [0.1, 1.5, 5.5], look: [0, 0.95, 0], fov: 44 }, keywords: ['fotos', 'respuesta.'],
     actors: [WORLD,
-      { type: 'person', pos: [-0.6, 0, -0.2], rot: [0, 0.4, 0], p: { ...OWNER, pose: 'hold' }, out: W('b11', 'no') },
-      { type: 'person', pos: [-0.6, 0, -0.2], rot: [0, 0.4, 0], at: W('b11', 'no'), enter: 'none', p: { ...OWNER, pose: 'shrug' } },
+      { type: 'figure', pos: [-0.45, 0, -0.2], rot: [0, 0.4, 0], p: { ...OWNER, pose: 'hold' }, out: W('b11', 'no') },
+      { type: 'figure', pos: [-0.45, 0, -0.2], rot: [0, 0.4, 0], at: W('b11', 'no'), enter: 'none', p: { ...OWNER, pose: 'shrug' } },
       { type: 'dots', pos: [0.6, 1.55, -0.2], p: { offAt: W('b11', 'respuesta.') } },
     ],
     overlays: [P1('SIN RESPUESTA', W('b11', 'respuesta.'))] },
@@ -153,7 +159,7 @@ export const BEATS: BeatSpec[] = [
   // 14. Porque, según ella, "intentarlo es fácil".
   { id: 'b14', set: 'void', cam: { from: [-0.4, 1.6, 5.2], to: [0.1, 1.6, 4.7], look: [0, 1.0, 0], fov: 44 }, keywords: ['"intentarlo', 'fácil".'],
     actors: [WORLD,
-      { type: 'person', pos: [-0.65, 0, -0.3], rot: [0, 0.35, 0], p: { ...CLIENT, pose: 'type' } },
+      { type: 'figure', pos: [-0.65, 0, -0.3], rot: [0, 0.35, 0], p: { ...CLIENT, pose: 'type' } },
       { type: 'pic', pos: [0.55, 1.05, 0.0], rot: [0, -0.25, 0], p: { kind: 'eggs', broken: 7, fake: true, fakeAt: W('b14', '"intentarlo') } },
     ],
     overlays: [P1('"INTENTARLO ES FÁCIL"', W('b14', '"intentarlo'))] },
@@ -168,3 +174,4 @@ export const BEATS: BeatSpec[] = [
     ],
     overlays: [P1('¿LE CREERÍAS A LA FOTO?', W('b15', 'creerías'))] },
 ];
+export const BEATS: BeatSpec[] = RAW.map(fitCam);

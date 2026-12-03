@@ -1,0 +1,3 @@
+{ "beat": "b01", "frac": 0.6,
+  "overlay": { "kicker": "3 DE DICIEMBRE DE 1992",
+    "lines": [ { "t": "EL PRIMER SMS", "size": 128 }, { "t": "\"MERRY CHRISTMAS\"", "size": 88, "c": "yellow" }, { "t": "34 AÑOS · DESDE UNA COMPUTADORA", "size": 50, "c": "cyan" } ] } }

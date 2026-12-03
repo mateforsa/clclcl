@@ -5101,7 +5101,7 @@
     "https://www.lanacion.com.ar/tecnologia/como-un-saludo-navideno-adelantado-via-sms-inauguro-hace-30-anos-una-nueva-forma-de-comunicacion-nid03122022/"
    ],
    "puntaje": 8.0,
-   "etapa": "voz",
+   "etapa": "render",
    "creado": "2026-12-03T01:38:24-03:00",
    "historial": [
     {
@@ -5142,6 +5142,11 @@
      "etapa": "voz",
      "cuando": "2026-12-03T01:41:31-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-03T04:44:52-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
@@ -5197,5 +5202,5 @@
    "caracteres_voz": 1203
   }
  },
- "actualizado": "2026-12-03T04:35:46-03:00"
+ "actualizado": "2026-12-03T04:44:52-03:00"
 }
