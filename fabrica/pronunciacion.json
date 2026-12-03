@@ -1992,5 +1992,17 @@
    "Rók-stédi",
    "Rocstédi"
   ]
+ },
+ "EFE": {
+  "dicho": "E, F, E",
+  "estado": "probada",
+  "puntaje": 0.9,
+  "variantes": [
+   "efe",
+   "Efe",
+   "éfe",
+   "la efe",
+   "E, F, E"
+  ]
  }
 }
