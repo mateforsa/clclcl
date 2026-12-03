@@ -10,3 +10,16 @@
 2026-12-02T23:41:24-03:00 [fabrica] meta-muse-charm-299: la voz gasta unos 1044 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-02T23:41:24-03:00 [fabrica] etapa -> esperando_ok_voz
 2026-12-02T23:41:24-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1044 caracteres
+2026-12-02T23:41:38-03:00 [productor] arranco: pruebo pronunciación de Charm, Bloomberg, Tamagotchi, 5G
+2026-12-02T23:43:51-03:00 [productor] pronunciación probada: Charm, Blumberg, Tamagóchi, cinco G. Genero voz (toma 1)
+2026-12-02T23:43:52-03:00 [fabrica] meta-muse-charm-299: la voz gasta unos 1043 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-02T23:44:54-03:00 [oido] oído: 98 % de coincidencia; dudosos: Muse (seguridad 29 %), Muse Charm (seguridad 29 %); diferencias: dolares→; 2→dos; llavero→chavero
+2026-12-02T23:44:59-03:00 [productor] voz toma 1: 65,5 s, Whisper 98 %. Muse/Charm transcriptos bien (seguridad baja, forma del glosario); 'llavero' suena con yeísmo rioplatense. No regenero.
+2026-12-02T23:45:50-03:00 [productor] oír marcó Muse (29 %). Probé Miúz/Miús/Mius/Miuz/Muse: gana Muse (87 %). Genero voz (toma 2, última)
+2026-12-02T23:46:48-03:00 [oido] oído: 98 % de coincidencia; dudosos: Muse (seguridad 55 %), Muse Charm (seguridad 55 %); diferencias: 2→dos; muse→musee; meta no→metano; →dolares
+2026-12-02T23:46:52-03:00 [productor] voz toma 2 (última): Whisper 98 %, Muse sube a 55 % pero sigue marcado (una vez oye 'musee'). Sin más generaciones. PRONUNCIACIÓN SIN RESOLVER: Muse
+2026-12-02T23:49:39-03:00 [productor] beats.ts, props.tsx y entry.ts escritos; stills
+2026-12-03T00:13:36-03:00 [productor] QC máscara magenta (bundle de control fuera del repo): 1969 cuadros, 0 en banda de placas 1240-1460, 0 planos con primer cuadro vacío; planos 2/4/6 corregidos (tocaban y<420) y re-medidos: 0. Uniones de subtítulos mín ~26 px. Mezcla
+2026-12-03T00:13:41-03:00 [fabrica] etapa -> render
+2026-12-03T00:22:19-03:00 [productor] render listo: out/meta-muse-charm-299/meta-muse-charm-299.mp4, 66 s (65,65 s; 1080x1920 30 fps h264+aac; -14,0 LUFS). Voz: 2 tomas (Charm, Blumberg, Tamagóchi, cinco G probadas; Muse cambiado de Miúz a Muse). PRONUNCIACIÓN SIN RESOLVER: Muse. Sin atempo (<70 s). Máscara magenta: 0 cuadros con objeto en banda 1240-1460 y 0 sobre y 420 tras la corrección; ningún plano arranca vacío; sin pop, sin texto 3D ni logos; subtítulos CSS de litio (unión mín ~26 px); Shade en la franja (fondo p50 luma 9). Placas tag fuente >=22 px, borde inf. <=1361 px. qc*.ts fuera del repo (bundle en scratchpad). Portada instagram/portadas/meta-muse-charm-299.jpg (sin 'hoy').
+2026-12-03T00:22:19-03:00 [fabrica] etapa -> revision

@@ -5022,7 +5022,7 @@
     "https://www.ambito.com/negocios/cuanto-sale-el-muse-charm-el-tamagotchi-mark-zuckerberg-n6326739"
    ],
    "puntaje": 7.3,
-   "etapa": "voz",
+   "etapa": "revision",
    "creado": "2026-12-02T23:37:55-03:00",
    "historial": [
     {
@@ -5058,11 +5058,21 @@
      "etapa": "voz",
      "cuando": "2026-12-02T23:41:24-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-03T00:13:41-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-03T00:22:19-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
-   "caracteres_voz": 1044
+   "caracteres_voz": 1043
   }
  },
- "actualizado": "2026-12-02T23:41:24-03:00"
+ "actualizado": "2026-12-03T00:22:19-03:00"
 }

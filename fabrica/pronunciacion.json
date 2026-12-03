@@ -221,16 +221,15 @@
   "nota": "el dueño (27/11): se dice ALPIN, no Alpáin"
  },
  "Muse": {
-  "dicho": "Miúz",
+  "dicho": "Muse",
   "estado": "probada",
-  "puntaje": 0.59,
+  "puntaje": 0.87,
   "variantes": [
-   "Mius",
+   "Miúz",
    "Miús",
+   "Mius",
    "Miuz",
-   "Miúus",
-   "Muse",
-   "Miúz"
+   "Muse"
   ]
  },
  "Signal": {
@@ -2003,6 +2002,61 @@
    "éfe",
    "la efe",
    "E, F, E"
+  ]
+ },
+ "Villa, Velasco y Bareiro": {
+  "dicho": "Sebastián Vílla, Alan Velásco y Adam Baréiro",
+  "estado": "probada",
+  "puntaje": 0.6,
+  "variantes": [
+   "Sebastián Villa, Alan Velasco y Adam Bareiro",
+   "Sebastián Vílla, Alan Velásco y Adam Baréiro",
+   "Sebastián Villa, Alan Velasco y Ádam Bareiro",
+   "Sebastián Biya, Alan Velasco y Adam Bareiro"
+  ]
+ },
+ "Charm": {
+  "dicho": "Charm",
+  "estado": "probada",
+  "puntaje": 0.81,
+  "variantes": [
+   "Charm",
+   "Chárm",
+   "Chárrm",
+   "Charm Charm"
+  ]
+ },
+ "Bloomberg": {
+  "dicho": "Blumberg",
+  "estado": "probada",
+  "puntaje": 0.99,
+  "variantes": [
+   "Blúmberg",
+   "Bloomberg",
+   "Blúmberj",
+   "Blumberg"
+  ]
+ },
+ "Tamagotchi": {
+  "dicho": "Tamagóchi,",
+  "estado": "probada",
+  "puntaje": 0.75,
+  "variantes": [
+   "Tamagotchi",
+   "Tamagóchi",
+   "Támagochi",
+   "Tamagóchi,"
+  ]
+ },
+ "5G": {
+  "dicho": "cinco G",
+  "estado": "probada",
+  "puntaje": 0.97,
+  "variantes": [
+   "cinco ge",
+   "cinco G",
+   "cinco yi",
+   "5G"
   ]
  }
 }
