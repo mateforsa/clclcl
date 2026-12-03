@@ -1,0 +1,3 @@
+{ "beat": "b01", "frac": 0.92,
+  "overlay": { "y": 62, 
+    "lines": [ { "t": "SE TRIPLICARON", "size": 118 }, { "t": "US$ 44.000 M", "c": "yellow", "size": 128 }, { "t": "RÉCORD DE LA ERA MILEI · BCRA", "size": 60, "c": "cyan" } ] } }

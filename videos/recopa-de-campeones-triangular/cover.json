@@ -1,0 +1,3 @@
+{ "beat": "b05", "frac": 0.95,
+  "overlay": { "y": 60, "kicker": "FÚTBOL ARGENTINO",
+    "lines": [ { "t": "SIN EMPATES" }, { "t": "RECOPA DE CAMPEONES", "size": 84, "c": "yellow" }, { "t": "EMPATE = PENALES · 3, 2, 1 O 0 PUNTOS", "size": 50, "c": "cyan" } ] } }

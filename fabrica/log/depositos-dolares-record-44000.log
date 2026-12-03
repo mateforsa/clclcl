@@ -12,3 +12,9 @@
 2026-12-03T06:39:50-03:00 [fabrica] etapa -> verificado
 2026-12-03T06:39:50-03:00 [fabrica] etapa -> esperando_ok_voz
 2026-12-03T06:40:00-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~855 caracteres
+2026-12-03T06:40:24-03:00 [productor] arranca voz (Infobae del glosario)
+2026-12-03T06:40:24-03:00 [fabrica] depositos-dolares-record-44000: la voz gasta unos 855 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-03T06:40:32-03:00 [productor] voz generada (1/2), 54 s
+2026-12-03T06:41:03-03:00 [oido] oído: 97 % de coincidencia; dudosos: ninguno; diferencias: milei→milay; milei→milay; →a; 1 000→mil
+2026-12-03T06:41:06-03:00 [productor] oir: 97 %, Milei se oye 'Miléi' (Whisper escribe Milay: pronunciación correcta), sin regenerar
+2026-12-03T06:42:52-03:00 [productor] beats.ts, props.tsx y entry.ts escritos; stills
