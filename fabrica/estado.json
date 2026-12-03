@@ -5387,7 +5387,7 @@
     "https://www.ambito.com/deportes/recopa-campeones-el-nuevo-nombre-del-torneo-futbol-argentino-2027-y-los-cambios-la-reglamentacion-n6325382"
    ],
    "puntaje": 7.3,
-   "etapa": "esperando_ok_voz",
+   "etapa": "voz",
    "creado": "2026-12-03T06:37:55-03:00",
    "historial": [
     {
@@ -5408,10 +5408,25 @@
      "etapa": "esperando_ok_voz",
      "cuando": "2026-12-03T06:39:06-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "verificado",
+     "cuando": "2026-12-03T06:39:45-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-03T06:39:45-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-03T06:39:56-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
    "nota": "",
-   "caracteres_voz": 1124
+   "caracteres_voz": 945
   },
   "depositos-dolares-record-44000": {
    "titulo": "Los depósitos en dólares tocaron US$ 44.000 M: récord de la era Milei",
@@ -5421,7 +5436,7 @@
     "https://www.lanacion.com.ar/economia/alimentados-por-las-compras-los-depositos-privados-dan-un-gran-salto-y-marcan-otro-record-nid01122026/"
    ],
    "puntaje": 7.0,
-   "etapa": "esperando_ok_voz",
+   "etapa": "voz",
    "creado": "2026-12-03T06:37:56-03:00",
    "historial": [
     {
@@ -5442,11 +5457,31 @@
      "etapa": "esperando_ok_voz",
      "cuando": "2026-12-03T06:39:19-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-03T06:39:50-03:00",
+     "nota": "ajuste de gancho (no causal) pedido por coordinador"
+    },
+    {
+     "etapa": "verificado",
+     "cuando": "2026-12-03T06:39:50-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-03T06:39:50-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-03T06:40:00-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
    "nota": "",
    "caracteres_voz": 852
   }
  },
- "actualizado": "2026-12-03T06:39:20-03:00"
+ "actualizado": "2026-12-03T06:40:00-03:00"
 }

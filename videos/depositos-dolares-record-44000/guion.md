@@ -1,4 +1,4 @@
-# Los dólares en los bancos se triplicaron con Milei: casi US$44.000 millones
+# Desde que asumió Milei, los dólares en los bancos se triplicaron: casi US$44.000 millones
 
 Video vertical 1080x1920, 30 fps, ~0:50, 12 planos. Ángulo: la multiplicación (×3 desde diciembre de 2023), no el precio del dólar ni la compra de dólares (ya hechos en dolar-tres-precios y dolares-octubre-3020).
 Inicio: titular de transformación en 9 palabras ("se triplicaron"); no es Sos X, ni precio, ni fecha primero. Cierre: elegir entre dos (banco o colchón) + comentarios.
@@ -6,7 +6,7 @@ Cifra: las fuentes difieren (US$43.945 M / 43.988 M / 43.989 M): el guion dice "
 
 ## Guion final (una línea por plano)
 
-1. Los dólares en los bancos argentinos se triplicaron con Milei.
+1. Desde que asumió Milei, los dólares en los bancos se triplicaron.
 2. Según el Banco Central, el 26 de noviembre los depósitos privados en dólares llegaron a casi 44.000 millones.
 3. En diciembre de 2023, cuando asumió Milei, eran unos 14.000 millones.
 4. Hacé la cuenta: 44 dividido 14 da poco más de 3.
@@ -37,7 +37,7 @@ Límites: chequeado con resúmenes de búsqueda; no se abrió la serie del BCRA.
 
 ## Placas por plano
 
-1. "×3 CON MILEI"
+1. "×3 DESDE DIC. 2023"
 2. "casi US$44.000 M · depósitos privados en dólares · BCRA, 26/11/2026"
 3. "dic. 2023: unos US$14.000 M"
 4. "44 ÷ 14 = 3,1"
@@ -52,14 +52,14 @@ Límites: chequeado con resúmenes de búsqueda; no se abrió la serie del BCRA.
 
 ## Títulos
 
-1. Los dólares en los bancos se triplicaron con Milei
+1. Desde que asumió Milei, los dólares en los bancos se triplicaron
 2. Casi US$44.000 millones: el máximo de la era Milei
 3. ¿Banco o colchón? Lo que dicen los depósitos en dólares
 
 ## Descripción de Instagram
 
 ```
-Los dólares en los bancos argentinos se triplicaron con Milei.
+Desde que asumió Milei, los dólares en los bancos se triplicaron.
 
 Según el Banco Central, el 26 de noviembre de 2026 los depósitos privados en dólares llegaron a casi US$44.000 millones. En diciembre de 2023 eran unos US$14.000 millones. Según Infobae, es el nivel más alto de su gobierno, y en la semana previa entraron más de US$1.000 millones.
 
