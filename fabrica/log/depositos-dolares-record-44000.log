@@ -20,3 +20,5 @@
 2026-12-03T06:42:52-03:00 [productor] beats.ts, props.tsx y entry.ts escritos; stills
 2026-12-03T07:07:51-03:00 [productor] máscara magenta (bundle de control en scratchpad, 1643 cuadros): 0 en banda 1240-1460, 0 sobre y 420, 0 primeros cuadros vacíos. Mezcla lista. Lanzo render
 2026-12-03T07:07:52-03:00 [fabrica] etapa -> render
+2026-12-03T09:35:33-03:00 [productor] render listo: out/depositos-dolares-record-44000/depositos-dolares-record-44000.mp4, 55 s (54,77 s; 1080x1920 30fps; -14,4 LUFS). Máscara magenta 1643 cuadros: 0 en banda 1240-1460, 0 sobre y 420, 0 planos con primer cuadro vacío. Placas tag y 1222-1387 px, fuente >=22. Franja 290-390 p50 luma max 45 (Shade). Uniones de subtítulos NO medidas (render de control falló por WebGL); CSS de litio aplicado. Voz 1 toma, Infobae del glosario, Milei ok. Portada instagram/portadas/depositos-dolares-record-44000.jpg sin 'hoy'.
+2026-12-03T09:35:53-03:00 [fabrica] etapa -> revision (render 55 s; máscara 0/0/0; uniones de subtítulos sin medir)
