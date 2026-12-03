@@ -10,3 +10,9 @@
 2026-12-03T05:40:15-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~976 caracteres
 2026-12-03T05:40:43-03:00 [productor] arranco: créditos y prueba de pronunciación de Equslac
 2026-12-03T05:40:43-03:00 [fabrica] leche-de-burra-200: la voz gasta unos 976 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-03T05:41:49-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Equslac (2 rondas, 9 variantes; Whisper siempre oye 'Ecuslac', igual sonido pero con c, 64-69 %; mantengo [Écuslac.|Equslac.]; el dueño confirma de oído)
+2026-12-03T05:42:34-03:00 [oido] oído: 97 % de coincidencia; dudosos: US$100.000; diferencias: equslac→ecuslac; losinno→lozino; la→las; us→; 000→mil dolares; 000→mil
+2026-12-03T05:42:37-03:00 [productor] voz generada (1 toma, 59,8 s). Oído: US$100.000 marcado solo porque Whisper escribe 'cien mil dólares' (lo dicho es correcto); Losinno→lozino mismo sonido; Equslac→Ecuslac. Sin regenerar.
+2026-12-03T05:46:09-03:00 [productor] planos escritos (16, tambo de burras sin cara, placas tag); stills
+2026-12-03T05:49:36-03:00 [productor] stills revisados (figuras sin cara, nada sobre el velo), audio mezclado; lanzo render
+2026-12-03T05:49:36-03:00 [fabrica] etapa -> render

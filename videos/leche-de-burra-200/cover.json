@@ -1,0 +1,3 @@
+{ "beat": "b01", "frac": 0.92,
+  "overlay": { "y": 60, "kicker": "CÓRDOBA",
+    "lines": [ { "t": "200 BURRAS", "size": 140 }, { "t": "EN UN TAMBO", "c": "yellow", "size": 128 }, { "t": "SU LECHE YA LA TOMAN UNOS 70 CHICOS", "size": 50, "c": "cyan" } ] } }

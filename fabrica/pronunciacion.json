@@ -2147,5 +2147,38 @@
    "Neil Papworth",
    "Pápworz"
   ]
+ },
+ "Equslac": {
+  "dicho": "Écusslac.",
+  "estado": "probada",
+  "puntaje": 0.69,
+  "variantes": [
+   "Écuslac.",
+   "Écusslac.",
+   "Ecuslác.",
+   "É-cus-lac."
+  ]
+ },
+ "Galperin": {
+  "dicho": "Galperín,",
+  "estado": "probada",
+  "puntaje": 0.94,
+  "variantes": [
+   "Galperín",
+   "Galpérin",
+   "Galperín,",
+   "Gal perín"
+  ]
+ },
+ "Stanford": {
+  "dicho": "Stánford",
+  "estado": "probada",
+  "puntaje": 0.81,
+  "variantes": [
+   "Estánford",
+   "Stanford",
+   "Estánfor",
+   "Stánford"
+  ]
  }
 }

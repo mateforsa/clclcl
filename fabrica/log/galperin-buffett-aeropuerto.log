@@ -9,3 +9,8 @@
 2026-12-03T05:40:24-03:00 [fabrica] galperin-buffett-aeropuerto: la voz gasta unos 1136 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-03T05:40:24-03:00 [verificador] créditos estimados: galperin-buffett-aeropuerto: la voz gasta unos 1136 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json. 
 2026-12-03T05:40:38-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1136 caracteres
+2026-12-03T05:40:58-03:00 [productor] arranco: créditos y voz
+2026-12-03T05:40:58-03:00 [fabrica] galperin-buffett-aeropuerto: la voz gasta unos 1136 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-03T05:43:00-03:00 [productor] pronunciación: Galperín (2 rondas, 93-94%), Estánford (2 rondas, 92/79%); genero voz 1/2
+2026-12-03T05:43:31-03:00 [oido] oído: 98 % de coincidencia; dudosos: ninguno; diferencias: noventa→90; diez→10; al→a la; mira→mirad
+2026-12-03T05:47:27-03:00 [productor] voz 1 toma (72,4 s → atempo 1,04 → 69,6 s); beats/props escritos; stills
