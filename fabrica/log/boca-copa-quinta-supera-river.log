@@ -11,3 +11,4 @@
 2026-12-02T23:40:28-03:00 [fabrica] boca-copa-quinta-supera-river: la voz gasta unos 1007 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-02T23:40:28-03:00 [fabrica] etapa -> esperando_ok_voz
 2026-12-02T23:40:28-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1007 caracteres
+2026-12-02T23:40:42-03:00 [productor] probando pronunciación: EFE, Villa, Velasco, Bareiro
