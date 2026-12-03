@@ -19,3 +19,5 @@
 2026-12-02T23:47:00-03:00 [productor] beats.ts, entry.ts y props.tsx escritos; stills
 2026-12-03T00:31:46-03:00 [productor] QC máscara magenta cada 3 cuadros, 15 planos: 0/641 cuadros con figura en banda de placas 1240-1460; figuras y<=1200. events + mezcla listos. Render
 2026-12-03T00:31:46-03:00 [fabrica] etapa -> render
+2026-12-03T00:39:32-03:00 [productor] render listo: out/boca-copa-quinta-supera-river/boca-copa-quinta-supera-river.mp4, 64 s; portada instagram/portadas/boca-copa-quinta-supera-river.jpg (sin 'supera' ni 'hoy')
+2026-12-03T00:39:33-03:00 [fabrica] etapa -> revision
