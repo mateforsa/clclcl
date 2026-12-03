@@ -5387,7 +5387,7 @@
     "https://www.ambito.com/deportes/recopa-campeones-el-nuevo-nombre-del-torneo-futbol-argentino-2027-y-los-cambios-la-reglamentacion-n6325382"
    ],
    "puntaje": 7.3,
-   "etapa": "revision",
+   "etapa": "publicado",
    "creado": "2026-12-03T06:37:55-03:00",
    "historial": [
     {
@@ -5448,10 +5448,21 @@
      "etapa": "revision",
      "cuando": "2026-12-03T10:02:26-03:00",
      "nota": "Rechazo corregido: jugadores de los costados movidos hacia adentro (b01,b05,b10,b11,b14) y copas de b13. Máscara magenta: 0 px en banda 1240-1460, 0 cuadros tocando bordes laterales, figuras desde y 508. Placas: borde inferior máx 1442 px medido en el MP4; fuente mínima 22 px (configurada). Portada sin 'hoy'. Voz sin regenerar."
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-12-03T10:06:14-03:00",
+     "nota": "1080x1920 30fps h264+aac 60.03 s (timing 60.029); -14.1 LUFS, TP -3.9 dBTP; sin silencios/negro/freeze; hueco mínimo entre palabras activas 38 px (1801 cuadros); placas hasta y 1441; jugadores enteros en los costados; portada 1080x1920 sin 'hoy'; 5 etiquetas. Observación: 'preferís' PRONUNCIACIÓN SIN RESOLVER, decide el dueño de oído."
+    },
+    {
+     "etapa": "publicado",
+     "cuando": "2026-12-03T10:08:39-03:00",
+     "nota": "reel de prueba automático (madrugada) https://www.instagram.com/reel/DgfMzjkBeL9/"
     }
    ],
-   "nota": "Rechazo corregido: jugadores de los costados movidos hacia adentro (b01,b05,b10,b11,b14) y copas de b13. Máscara magenta: 0 px en banda 1240-1460, 0 cuadros tocando bordes laterales, figuras desde y 508. Placas: borde inferior máx 1442 px medido en el MP4; fuente mínima 22 px (configurada). Portada sin 'hoy'. Voz sin regenerar.",
-   "caracteres_voz": 945
+   "nota": "reel de prueba automático (madrugada)",
+   "caracteres_voz": 945,
+   "link_prueba": "https://www.instagram.com/reel/DgfMzjkBeL9/"
   },
   "depositos-dolares-record-44000": {
    "titulo": "Los depósitos en dólares tocaron US$ 44.000 M: récord de la era Milei",
@@ -5523,5 +5534,5 @@
    "caracteres_voz": 855
   }
  },
- "actualizado": "2026-12-03T10:02:26-03:00"
+ "actualizado": "2026-12-03T10:08:39-03:00"
 }
