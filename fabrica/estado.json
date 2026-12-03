@@ -5175,7 +5175,7 @@
     "https://www.xataka.com/robotica-e-ia/ia-genera-fotos-indistinguibles-realidad-asi-que-gente-esta-usandola-para-cobrar-devoluciones-falsas"
    ],
    "puntaje": 7.8,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-03T01:38:26-03:00",
    "historial": [
     {
@@ -5216,11 +5216,16 @@
      "etapa": "render",
      "cuando": "2026-12-03T04:47:08-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-03T05:00:06-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 1203
   }
  },
- "actualizado": "2026-12-03T04:56:12-03:00"
+ "actualizado": "2026-12-03T05:00:06-03:00"
 }

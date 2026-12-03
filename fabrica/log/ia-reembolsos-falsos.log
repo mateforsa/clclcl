@@ -19,3 +19,5 @@
 2026-12-03T04:35:46-03:00 [productor] voz lista: 2 tomas, atempo 1,05 + silencios recortados -> 69,7 s; beats.ts y props.tsx escritos, stills
 2026-12-03T04:47:07-03:00 [productor] control previo: máscara magenta en los 2091 frames: 0 en banda de placas (y 1240-1460), 0 sobre y 420, 0 vacíos, 0 primeros frames vacíos; keywords exactas; audio mezclado. Lanzo render
 2026-12-03T04:47:08-03:00 [fabrica] etapa -> render
+2026-12-03T05:00:05-03:00 [productor] render listo: out/ia-reembolsos-falsos/ia-reembolsos-falsos.mp4, 70 s (69,7 s; 1080x1920 30 fps). Máscara 2091 frames: 0 en banda de placas, 0 sobre y 420, 0 vacíos. Placas tag (sin pill) borde inf. ~1418 px, fuente mín 22 px. CSS de litio en subtítulos, Shade en todos los planos, figuras sin cara (Figure propia), sin pop, sin texto 3D ni logos. Foto falsa = pixelado + barrido de brillo. qc fuera del repo. Portada: instagram/portadas/ia-reembolsos-falsos.jpg (sin 'hoy')
+2026-12-03T05:00:06-03:00 [fabrica] etapa -> revision
