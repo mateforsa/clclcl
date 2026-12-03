@@ -5451,7 +5451,7 @@
     "https://www.lanacion.com.ar/economia/alimentados-por-las-compras-los-depositos-privados-dan-un-gran-salto-y-marcan-otro-record-nid01122026/"
    ],
    "puntaje": 7.0,
-   "etapa": "revision",
+   "etapa": "render",
    "creado": "2026-12-03T06:37:56-03:00",
    "historial": [
     {
@@ -5502,11 +5502,16 @@
      "etapa": "revision",
      "cuando": "2026-12-03T09:35:53-03:00",
      "nota": "render 55 s; máscara 0/0/0; uniones de subtítulos sin medir"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-03T09:40:12-03:00",
+     "nota": "devuelto por el revisor: láminas planas/flotantes y cámara quieta en plano 'Hacé la cuenta' ~17,5-20,5 s"
     }
    ],
-   "nota": "render 55 s; máscara 0/0/0; uniones de subtítulos sin medir",
+   "nota": "devuelto por el revisor: láminas planas/flotantes y cámara quieta en plano 'Hacé la cuenta' ~17,5-20,5 s",
    "caracteres_voz": 855
   }
  },
- "actualizado": "2026-12-03T09:38:18-03:00"
+ "actualizado": "2026-12-03T09:40:12-03:00"
 }
