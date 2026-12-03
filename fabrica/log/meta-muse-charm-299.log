@@ -1,3 +1,5 @@
 2026-12-02T23:37:55-03:00 [fabrica] idea creada: El Tamagotchi de Zuckerberg sale a US$ 299
 2026-12-02T23:38:49-03:00 [guionista] guion escrito: 166 palabras, apertura tipo precio contra objeto (Un llavero de 299 dólares.), cierre tipo pregunta concreta (¿Lo comprarías?). Pronunciación a confirmar: Charm, Bloomberg, Tamagotchi, 5G
 2026-12-02T23:38:49-03:00 [fabrica] etapa -> guion
+2026-12-02T23:39:39-03:00 [verificador] DEVUELTO: p1 'Un llavero' (fuentes: se lleva/cuelga como llavero, no es llavero) y 299 solo en Infobae sin atribuir en p1/p12/p15; p3 pantalla 2 pulgadas solo Ambito; p6 camaras y 5G solo Ambito; p7 Bloomberg dice 'lanzaria' (condicional), guion afirma 'se vende'; p8 compra via Muse solo Infobae y 'por internet' sin fuente; p10 'septiembre' solo Infobae y 'sin precio' solo Ambito; p14 Tamagotchi solo Ambito sin atribuir en voz; descripcion IG repite p10 y specs sin atribuir
+2026-12-02T23:39:39-03:00 [fabrica] etapa -> guion (devuelto por el verificador: atribuir datos de una sola fuente (p3,p6,p8,p10,p14), condicional Bloomberg p7, gancho llavero y 299 sin atribuir)

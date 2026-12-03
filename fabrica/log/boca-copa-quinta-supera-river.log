@@ -2,3 +2,7 @@
 2026-12-02T23:38:47-03:00 [guionista] guion escrito: 180 palabras, apertura tipo marcador de tabla (Boca, 5. River, 3.), cierre tipo pregunta concreta con número para comentar; 3-0 confirmado por Ámbito, EFE y La Nación; aclarado que Boca ya lideraba y estira a dos
 2026-12-02T23:38:47-03:00 [fabrica] etapa -> guion
 2026-12-02T23:39:01-03:00 [fabrica] título -> Boca 5, River 3: quinta Copa Argentina y tres títulos en un mes
+2026-12-02T23:39:20-03:00 [verificador] DEVUELTO: 14 datos OK con 2+ fuentes; falla 1: '77 títulos en su historia' (frase 12, placa 12, descripción) solo está en EFE/Infobae; La Nación y Ámbito no lo dicen. Atribuir en voz: 'Según la agencia EFE, con esta copa Boca suma 77 títulos en su historia.' y en descripción 'el número 77 de su historia, según EFE'.
+2026-12-02T23:39:20-03:00 [fabrica] etapa -> guion (devuelto por el verificador: 77 títulos con una sola fuente (EFE); atribuir en voz y descripción)
+2026-12-02T23:39:42-03:00 [guionista] corrección: 77 títulos atribuido a EFE en voz, placa 12 y descripción; hoja de datos actualizada
+2026-12-02T23:39:42-03:00 [fabrica] etapa -> guion

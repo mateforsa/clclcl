@@ -4984,6 +4984,16 @@
      "etapa": "guion",
      "cuando": "2026-12-02T23:38:47-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T23:39:20-03:00",
+     "nota": "devuelto por el verificador: 77 títulos con una sola fuente (EFE); atribuir en voz y descripción"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T23:39:42-03:00",
+     "nota": ""
     }
    ],
    "nota": ""
@@ -5007,10 +5017,15 @@
      "etapa": "guion",
      "cuando": "2026-12-02T23:38:49-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T23:39:39-03:00",
+     "nota": "devuelto por el verificador: atribuir datos de una sola fuente (p3,p6,p8,p10,p14), condicional Bloomberg p7, gancho llavero y 299 sin atribuir"
     }
    ],
-   "nota": ""
+   "nota": "devuelto por el verificador: atribuir datos de una sola fuente (p3,p6,p8,p10,p14), condicional Bloomberg p7, gancho llavero y 299 sin atribuir"
   }
  },
- "actualizado": "2026-12-02T23:39:01-03:00"
+ "actualizado": "2026-12-02T23:39:42-03:00"
 }

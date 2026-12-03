@@ -17,12 +17,12 @@ Nota de exactitud: Boca ya era el máximo ganador (4 contra 3 de River). Con est
 9. Pero el número más raro es otro.
 10. Tres títulos en 25 días.
 11. Primero la Tabla Anual, después la Copa Sudamericana y ahora la Copa Argentina.
-12. Con esta copa, Boca suma 77 títulos en su historia.
+12. Según la agencia EFE, con esta copa Boca suma 77 títulos en su historia.
 13. Y la temporada no terminó, porque Boca sigue en las semifinales del Torneo Clausura.
 14. ¿Cuántos títulos termina sumando Boca en 2026?
 15. Dejá tu número en los comentarios.
 
-180 palabras dichas, unos 60 a 65 segundos.
+183 palabras dichas, unos 60 a 65 segundos.
 
 Pronunciación: River -> "Ríber" (glosario, probada). El resto son nombres en castellano (Platense, Villa, Velasco, Bareiro, Santiago del Estero); no hay términos a confirmar.
 
@@ -41,7 +41,7 @@ Pronunciación: River -> "Ríber" (glosario, probada). El resto son nombres en c
 | El resto de los campeones ganó una sola vez | 8 | La Nación; EFE |
 | Tercer título en 25 días | 10 | La Nación ("tercer título en apenas 25 días"); EFE ("tercer trofeo en 25 días"); Ámbito ("menos de un mes") |
 | Los otros dos: Tabla Anual y Copa Sudamericana | 11 | Ámbito; EFE; La Nación |
-| 77 títulos en la historia del club | 12 | La Nación ("el 77°"); EFE ("77 coronas") |
+| 77 títulos en la historia del club (atribuido en voz y placa: "según EFE") | 12 | EFE vía Infobae ("77 coronas"). La Nación también lo publica ("el 77°") |
 | Boca en semifinales del Torneo Clausura | 13 | Ámbito; EFE; La Nación |
 
 ## Placas por plano
@@ -57,7 +57,7 @@ Pronunciación: River -> "Ríber" (glosario, probada). El resto son nombres en c
 9. (sin placa)
 10. "3 TÍTULOS EN 25 DÍAS"
 11. "TABLA ANUAL · SUDAMERICANA · COPA ARGENTINA"
-12. "77 TÍTULOS"
+12. "77 TÍTULOS (SEGÚN EFE)"
 13. "SEMIFINAL DEL CLAUSURA"
 14. "¿CUÁNTOS EN 2026?"
 15. "DEJÁ TU NÚMERO"
@@ -75,7 +75,7 @@ Fuente en pantalla al pie, planos 1 a 13: "Fuentes: La Nación, EFE, Ámbito".
 ```
 Boca 5, River 3: así quedó la tabla de la Copa Argentina.
 El miércoles 2 de diciembre de 2026, Boca le ganó 3 a 0 a Platense en Santiago del Estero y sumó su quinta Copa Argentina (1969, 2012, 2015, 2020 y 2026). River tiene 3 y nadie más la ganó dos veces.
-Fue su tercer título en 25 días, después de la Tabla Anual y la Copa Sudamericana, y el número 77 de su historia.
+Fue su tercer título en 25 días, después de la Tabla Anual y la Copa Sudamericana, y el número 77 de su historia, según EFE.
 ¿Cuántos títulos termina sumando Boca en 2026? Dejá tu número en los comentarios.
 Fuentes: La Nación, EFE, Ámbito.
 #boca #copaargentina #river #futbolargentino #historiasquenosabias
