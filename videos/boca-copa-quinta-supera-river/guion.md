@@ -22,9 +22,9 @@ Nota de exactitud: Boca ya era el máximo ganador (4 contra 3 de River). Con est
 14. ¿Cuántos títulos termina sumando Boca en 2026?
 15. Dejá tu número en los comentarios.
 
-183 palabras dichas, unos 60 a 65 segundos.
+184 palabras dichas, unos 60 a 65 segundos.
 
-Pronunciación: River -> "Ríber" (glosario, probada). El resto son nombres en castellano (Platense, Villa, Velasco, Bareiro, Santiago del Estero); no hay términos a confirmar.
+Pronunciación: River -> "Ríber" (glosario, probada). El resto son nombres en castellano (Platense, Villa, Velasco, Bareiro, Santiago del Estero); EFE: PRONUNCIACIÓN A CONFIRMAR (no está en el glosario; se escribió "[efe|EFE]", generar variantes).
 
 ## Hoja de datos y fuentes
 
@@ -68,7 +68,7 @@ Fuente en pantalla al pie, planos 1 a 13: "Fuentes: La Nación, EFE, Ámbito".
 
 - Portada: "BOCA 5 · RIVER 3"
 - Alternativa 1: "Tres títulos en 25 días"
-- Alternativa 2: "77 títulos: la quinta Copa Argentina de Boca"
+- Alternativa 2: "La quinta Copa Argentina de Boca"
 
 ## Descripción de Instagram
 
