@@ -443,5 +443,15 @@
     "video": "galperin-buffett-aeropuerto",
     "inicio": "Confesión/error de un nombre conocido en 6 palabras (Marcos Galperin no reconoció a Warren Buffett.); golpe 2 la consecuencia atribuida (según él, una charla de Buffett lo inspiró a fundar Mercado Libre), golpe 3 fecha absoluta (2/12/2026); no es Sos X; no repite número, precio, marcador, cita ni tema directo de los últimos; video suelto, sin parte N, sin fechas relativas",
     "cierre": "Compartir (Mandáselo a alguien que esté arrancando.), tras callback (mirá bien quién tenés al lado); sin Seguime, sin pregunta, sin promesa"
+  },
+  {
+    "video": "recopa-de-campeones-triangular",
+    "inicio": "Regla rara en 5 palabras (Un torneo argentino sin empates.); golpe 2 nombre + Boca adentro, golpe 3 título oficial 2027; no es Sos X; no repite nombre conocido, número ni confesión de los últimos; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Pregunta para comentar (¿Te gusta este sistema o preferís el empate de siempre? Te leo.); sin Seguime, sin promesa"
+  },
+  {
+    "video": "depositos-dolares-record-44000",
+    "inicio": "Titular de transformación en 9 palabras (Los dólares en los bancos argentinos se triplicaron con Milei.); golpe 2 la cifra atribuida al BCRA con fecha absoluta (26/11), golpe 3 la cuenta 44÷14; no es Sos X; no repite precio, marcador ni confesión de los últimos; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Elegir entre dos (¿Tus dólares están en el banco o en el colchón? Contalo en los comentarios.); sin Seguime, sin promesa"
   }
 ]
