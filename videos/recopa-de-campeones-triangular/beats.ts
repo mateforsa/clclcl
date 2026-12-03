@@ -145,7 +145,7 @@ const RAW: BeatSpec[] = [
   // Con esta copa, el fútbol argentino reparte ocho títulos en 2027.
   { id: 'b13', set: 'void', cam: { from: [0.0, 1.6, 6.4], to: [0.3, 1.5, 5.9], look: [0, 0.5, 0], fov: 44 }, keywords: ['ocho', 'títulos', '2027.'],
     actors: [WORLD,
-      ...[0, 1, 2, 3, 4, 5, 6, 7].map((i) => ({ type: 'cup', pos: [(i % 4 - 1.5) * 0.7 + (i < 4 ? 0.35 : 0) - 0.17, 0, i < 4 ? -0.6 : 0.3] as any, s: 0.6,
+      ...[0, 1, 2, 3, 4, 5, 6, 7].map((i) => ({ type: 'cup', pos: [(i % 4 - 1.5) * 0.56 + (i < 4 ? 0.28 : 0) - 0.14, 0, i < 4 ? -0.6 : 0.3] as any, s: 0.6,
         p: { spin: 0.5, at: i < 4 ? undefined : W('b13', 'ocho') + (i - 4) * 0.2 } })),
     ],
     overlays: [P1('b13', '8 títulos en 2027'), FU('b13')] },

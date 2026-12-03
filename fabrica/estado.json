@@ -5387,7 +5387,7 @@
     "https://www.ambito.com/deportes/recopa-campeones-el-nuevo-nombre-del-torneo-futbol-argentino-2027-y-los-cambios-la-reglamentacion-n6325382"
    ],
    "puntaje": 7.3,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-03T06:37:55-03:00",
    "historial": [
     {
@@ -5438,9 +5438,19 @@
      "etapa": "render",
      "cuando": "2026-12-03T09:38:18-03:00",
      "nota": "devuelto por el revisor: figura cortada por el borde derecho: el jugador de Boca de la derecha queda cortado (brazo/hombro fuera de cuadro) en el plano 40-45 s (visto en s41 y s44; en las hojas QC también en s38-40). Hay que reencuadrar o correrlo hacia adentro. Lo demás medido pasa: 1080x1920 30fps h264+aac 60.03 s (timing 60.029), -14.1 LUFS, TP -3.9 dBTP, sin silencios/negro/freeze, 5 etiquetas; preferís SIN RESOLVER queda para el dueño."
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-03T09:52:29-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-03T10:02:26-03:00",
+     "nota": "Rechazo corregido: jugadores de los costados movidos hacia adentro (b01,b05,b10,b11,b14) y copas de b13. Máscara magenta: 0 px en banda 1240-1460, 0 cuadros tocando bordes laterales, figuras desde y 508. Placas: borde inferior máx 1442 px medido en el MP4; fuente mínima 22 px (configurada). Portada sin 'hoy'. Voz sin regenerar."
     }
    ],
-   "nota": "devuelto por el revisor: figura cortada por el borde derecho: el jugador de Boca de la derecha queda cortado (brazo/hombro fuera de cuadro) en el plano 40-45 s (visto en s41 y s44; en las hojas QC también en s38-40). Hay que reencuadrar o correrlo hacia adentro. Lo demás medido pasa: 1080x1920 30fps h264+aac 60.03 s (timing 60.029), -14.1 LUFS, TP -3.9 dBTP, sin silencios/negro/freeze, 5 etiquetas; preferís SIN RESOLVER queda para el dueño.",
+   "nota": "Rechazo corregido: jugadores de los costados movidos hacia adentro (b01,b05,b10,b11,b14) y copas de b13. Máscara magenta: 0 px en banda 1240-1460, 0 cuadros tocando bordes laterales, figuras desde y 508. Placas: borde inferior máx 1442 px medido en el MP4; fuente mínima 22 px (configurada). Portada sin 'hoy'. Voz sin regenerar.",
    "caracteres_voz": 945
   },
   "depositos-dolares-record-44000": {
@@ -5513,5 +5523,5 @@
    "caracteres_voz": 855
   }
  },
- "actualizado": "2026-12-03T09:40:39-03:00"
+ "actualizado": "2026-12-03T10:02:26-03:00"
 }
