@@ -4973,7 +4973,7 @@
     "https://www.infobae.com/america/agencias/2026/12/03/3-0-boca-golea-a-platense-y-conquista-su-tercer-trofeo-del-ano-con-la-copa-argentina/"
    ],
    "puntaje": 8.0,
-   "etapa": "guion",
+   "etapa": "verificado",
    "creado": "2026-12-02T23:37:55-03:00",
    "historial": [
     {
@@ -4993,6 +4993,11 @@
     {
      "etapa": "guion",
      "cuando": "2026-12-02T23:39:42-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "verificado",
+     "cuando": "2026-12-02T23:40:03-03:00",
      "nota": ""
     }
    ],
@@ -5027,5 +5032,5 @@
    "nota": "devuelto por el verificador: atribuir datos de una sola fuente (p3,p6,p8,p10,p14), condicional Bloomberg p7, gancho llavero y 299 sin atribuir"
   }
  },
- "actualizado": "2026-12-02T23:39:42-03:00"
+ "actualizado": "2026-12-02T23:40:03-03:00"
 }
