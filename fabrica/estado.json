@@ -5387,7 +5387,7 @@
     "https://www.ambito.com/deportes/recopa-campeones-el-nuevo-nombre-del-torneo-futbol-argentino-2027-y-los-cambios-la-reglamentacion-n6325382"
    ],
    "puntaje": 7.3,
-   "etapa": "voz",
+   "etapa": "render",
    "creado": "2026-12-03T06:37:55-03:00",
    "historial": [
     {
@@ -5423,6 +5423,11 @@
      "etapa": "voz",
      "cuando": "2026-12-03T06:39:56-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-03T07:06:01-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
@@ -5436,7 +5441,7 @@
     "https://www.lanacion.com.ar/economia/alimentados-por-las-compras-los-depositos-privados-dan-un-gran-salto-y-marcan-otro-record-nid01122026/"
    ],
    "puntaje": 7.0,
-   "etapa": "voz",
+   "etapa": "render",
    "creado": "2026-12-03T06:37:56-03:00",
    "historial": [
     {
@@ -5477,11 +5482,16 @@
      "etapa": "voz",
      "cuando": "2026-12-03T06:40:00-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-03T07:07:52-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 855
   }
  },
- "actualizado": "2026-12-03T06:44:58-03:00"
+ "actualizado": "2026-12-03T07:07:52-03:00"
 }

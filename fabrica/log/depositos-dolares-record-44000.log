@@ -18,3 +18,5 @@
 2026-12-03T06:41:03-03:00 [oido] oído: 97 % de coincidencia; dudosos: ninguno; diferencias: milei→milay; milei→milay; →a; 1 000→mil
 2026-12-03T06:41:06-03:00 [productor] oir: 97 %, Milei se oye 'Miléi' (Whisper escribe Milay: pronunciación correcta), sin regenerar
 2026-12-03T06:42:52-03:00 [productor] beats.ts, props.tsx y entry.ts escritos; stills
+2026-12-03T07:07:51-03:00 [productor] máscara magenta (bundle de control en scratchpad, 1643 cuadros): 0 en banda 1240-1460, 0 sobre y 420, 0 primeros cuadros vacíos. Mezcla lista. Lanzo render
+2026-12-03T07:07:52-03:00 [fabrica] etapa -> render

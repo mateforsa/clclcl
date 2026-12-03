@@ -19,3 +19,5 @@
 2026-12-03T06:41:19-03:00 [oido] oído: 96 % de coincidencia; dudosos: Infobae (seguridad 58 %); diferencias: noventa→90; 3→tres; 0→cero; 2→dos; 1→uno; preferis→preferirse
 2026-12-03T06:41:22-03:00 [productor] voz lista (1 toma, 96%). Infobae en forma del glosario (Ínfobae, Whisper 58%). PRONUNCIACIÓN SIN RESOLVER: preferís (Whisper oyó 'preferirse')
 2026-12-03T06:44:58-03:00 [productor] beats.ts y props escritos; sacando stills
+2026-12-03T07:06:01-03:00 [fabrica] etapa -> render
+2026-12-03T07:06:02-03:00 [productor] stills ok, máscara magenta: 0 px en banda 1240-1460, figuras desde y 508; render lanzado
