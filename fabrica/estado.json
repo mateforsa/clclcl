@@ -5317,7 +5317,7 @@
     "https://www.forbesargentina.com/negocios/descubrieron-super-alimento-crece-mundo-son-unicos-lo-industrializan-argentina-quieren-ganar-otros-mercados-n76025"
    ],
    "puntaje": 7.8,
-   "etapa": "revision",
+   "etapa": "publicado",
    "creado": "2026-12-03T05:38:04-03:00",
    "historial": [
     {
@@ -5363,11 +5363,22 @@
      "etapa": "revision",
      "cuando": "2026-12-03T06:15:47-03:00",
      "nota": "US$100.000 marcado sin resolver; completar revisión visual completa"
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-12-03T06:17:29-03:00",
+     "nota": "revisor: todo PASA (60,2 s, -14,5 LUFS). Para el dueño: oír Equslac y US$100.000 (SIN RESOLVER); en la portada las burras se superponen un poco."
+    },
+    {
+     "etapa": "publicado",
+     "cuando": "2026-12-03T06:19:32-03:00",
+     "nota": "reel de prueba automático (madrugada) https://www.instagram.com/reel/Dgeymu3ButO/"
     }
    ],
-   "nota": "US$100.000 marcado sin resolver; completar revisión visual completa",
-   "caracteres_voz": 976
+   "nota": "reel de prueba automático (madrugada)",
+   "caracteres_voz": 976,
+   "link_prueba": "https://www.instagram.com/reel/Dgeymu3ButO/"
   }
  },
- "actualizado": "2026-12-03T06:15:47-03:00"
+ "actualizado": "2026-12-03T06:19:32-03:00"
 }

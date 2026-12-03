@@ -24,3 +24,6 @@
 2026-12-03T06:15:35-03:00 [fabrica] etapa -> render (devuelto por el revisor: pronunciación US$100.000 marcada en 'Términos que NO se entienden')
 2026-12-03T06:15:47-03:00 [jefe] PRONUNCIACIÓN SIN RESOLVER: US$100.000 (Whisper oye '100 mil dólares', probable falso positivo del script; queda para el dueño de oído)
 2026-12-03T06:15:47-03:00 [fabrica] etapa -> revision (US$100.000 marcado sin resolver; completar revisión visual completa)
+2026-12-03T06:17:29-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 60,21 s (=timing 60,214); -14,5 LUFS, TP -4,7; sin silencios/negro/congelados; huecos entre palabras min 26 px; placas legibles <=1411; figuras 450-1050, banda 1240-1460 libre; sin caras/logos/texto 3D; portada ok sin 'hoy'; 5 etiquetas. Pronunciación SIN RESOLVER: Equslac, US$100.000 (dueño decide).
+2026-12-03T06:17:29-03:00 [fabrica] etapa -> esperando_ok_final (revisor: todo PASA (60,2 s, -14,5 LUFS). Para el dueño: oír Equslac y US$100.000 (SIN RESOLVER); en la portada las burras se superponen un poco.)
+2026-12-03T06:19:32-03:00 [publicador] reel de prueba automático (madrugada) https://www.instagram.com/reel/Dgeymu3ButO/
