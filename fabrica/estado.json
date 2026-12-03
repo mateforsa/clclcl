@@ -4973,7 +4973,7 @@
     "https://www.infobae.com/america/agencias/2026/12/03/3-0-boca-golea-a-platense-y-conquista-su-tercer-trofeo-del-ano-con-la-copa-argentina/"
    ],
    "puntaje": 8.0,
-   "etapa": "verificado",
+   "etapa": "voz",
    "creado": "2026-12-02T23:37:55-03:00",
    "historial": [
     {
@@ -4999,9 +4999,20 @@
      "etapa": "verificado",
      "cuando": "2026-12-02T23:40:03-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-02T23:40:28-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-02T23:40:28-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
-   "nota": ""
+   "nota": "",
+   "caracteres_voz": 1007
   },
   "meta-muse-charm-299": {
    "titulo": "El Tamagotchi de Zuckerberg sale a US$ 299",
@@ -5027,10 +5038,15 @@
      "etapa": "guion",
      "cuando": "2026-12-02T23:39:39-03:00",
      "nota": "devuelto por el verificador: atribuir datos de una sola fuente (p3,p6,p8,p10,p14), condicional Bloomberg p7, gancho llavero y 299 sin atribuir"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-02T23:40:23-03:00",
+     "nota": ""
     }
    ],
-   "nota": "devuelto por el verificador: atribuir datos de una sola fuente (p3,p6,p8,p10,p14), condicional Bloomberg p7, gancho llavero y 299 sin atribuir"
+   "nota": ""
   }
  },
- "actualizado": "2026-12-02T23:40:03-03:00"
+ "actualizado": "2026-12-02T23:40:28-03:00"
 }

@@ -41,7 +41,7 @@ Pronunciación: River -> "Ríber" (glosario, probada). El resto son nombres en c
 | El resto de los campeones ganó una sola vez | 8 | La Nación; EFE |
 | Tercer título en 25 días | 10 | La Nación ("tercer título en apenas 25 días"); EFE ("tercer trofeo en 25 días"); Ámbito ("menos de un mes") |
 | Los otros dos: Tabla Anual y Copa Sudamericana | 11 | Ámbito; EFE; La Nación |
-| 77 títulos en la historia del club (atribuido en voz y placa: "según EFE") | 12 | EFE vía Infobae ("77 coronas"). La Nación también lo publica ("el 77°") |
+| 77 títulos en la historia del club (atribuido en voz y placa: "según EFE") | 12 | EFE vía Infobae ("77 coronas"); sin segunda fuente |
 | Boca en semifinales del Torneo Clausura | 13 | Ámbito; EFE; La Nación |
 
 ## Placas por plano

@@ -3,3 +3,5 @@
 2026-12-02T23:38:49-03:00 [fabrica] etapa -> guion
 2026-12-02T23:39:39-03:00 [verificador] DEVUELTO: p1 'Un llavero' (fuentes: se lleva/cuelga como llavero, no es llavero) y 299 solo en Infobae sin atribuir en p1/p12/p15; p3 pantalla 2 pulgadas solo Ambito; p6 camaras y 5G solo Ambito; p7 Bloomberg dice 'lanzaria' (condicional), guion afirma 'se vende'; p8 compra via Muse solo Infobae y 'por internet' sin fuente; p10 'septiembre' solo Infobae y 'sin precio' solo Ambito; p14 Tamagotchi solo Ambito sin atribuir en voz; descripcion IG repite p10 y specs sin atribuir
 2026-12-02T23:39:39-03:00 [fabrica] etapa -> guion (devuelto por el verificador: atribuir datos de una sola fuente (p3,p6,p8,p10,p14), condicional Bloomberg p7, gancho llavero y 299 sin atribuir)
+2026-12-02T23:40:23-03:00 [guionista] guion corregido tras verificador: atribuciones Ámbito/Infobae/Bloomberg, 3/12 en condicional, apertura nueva (299 dólares, para colgar del llavero.), sin placas que llamen llavero al aparato
+2026-12-02T23:40:23-03:00 [fabrica] etapa -> guion
