@@ -1,2 +1,10 @@
 2026-12-03T05:38:04-03:00 [fabrica] idea creada: 200 burras y una leche para chicos con patologías
 2026-12-03T05:38:05-03:00 [editor] elegido: sorpresa 8, vigencia 7, compartible 8, 3D 8 = 7.8 porque un negocio argentino único con 200 burras industrializa leche para chicos con patologías; número concreto y muy mostrable en low-poly.
+2026-12-03T05:40:00-03:00 [guionista] guion escrito: 176 palabras, apertura tipo número + imagen (200 burras), cierre tipo elegir entre dos (sí o no)
+2026-12-03T05:40:00-03:00 [fabrica] etapa -> guion
+2026-12-03T05:40:00-03:00 [verificador] APROBADO (vuelta 1): 16 datos; con 2 fuentes (La Nación + Forbes): Equslac, fundadores, viaje a China, APLV, UNRC y UNVM, liofilizada en frío, franquicias, Colombia; atribuidos en voz a La Nación/Talano: 200 burras (Forbes dice rodeo de 300), 70 chicos, 12 finalistas de 130+, US$100.000, 25.000 chicos. Sin fechas relativas, sin comillas parafraseadas, gancho atribuido, 176 palabras (~60 s), apertura y cierre no repetidos, 5 etiquetas
+2026-12-03T05:40:00-03:00 [fabrica] etapa -> verificado
+2026-12-03T05:40:01-03:00 [fabrica] etapa -> esperando_ok_voz
+2026-12-03T05:40:01-03:00 [fabrica] leche-de-burra-200: la voz gasta unos 976 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-03T05:40:03-03:00 [fabrica] en esperando_ok_voz; créditos estimados: ~976 caracteres de ElevenLabs (saldo no legible)
+2026-12-03T05:40:15-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~976 caracteres

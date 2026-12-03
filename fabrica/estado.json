@@ -5257,14 +5257,31 @@
     "https://eleconomista.com.ar/negocios/marcos-galperin-fondo-uno-empresarios-mas-exitosos-argentina-hablo-todo-n78179/amp"
    ],
    "puntaje": 7.8,
-   "etapa": "idea",
+   "etapa": "esperando_ok_voz",
    "creado": "2026-12-03T05:38:04-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-03T05:38:04-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-03T05:40:07-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "verificado",
+     "cuando": "2026-12-03T05:40:24-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-03T05:40:24-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": "",
+   "caracteres_voz": 1136
   },
   "leche-de-burra-200": {
    "titulo": "200 burras y una leche para chicos con patologías",
@@ -5274,15 +5291,37 @@
     "https://www.forbesargentina.com/negocios/descubrieron-super-alimento-crece-mundo-son-unicos-lo-industrializan-argentina-quieren-ganar-otros-mercados-n76025"
    ],
    "puntaje": 7.8,
-   "etapa": "idea",
+   "etapa": "voz",
    "creado": "2026-12-03T05:38:04-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-03T05:38:04-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-03T05:40:00-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "verificado",
+     "cuando": "2026-12-03T05:40:00-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-03T05:40:01-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-03T05:40:15-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
-   ]
+   ],
+   "nota": "",
+   "caracteres_voz": 976
   }
  },
- "actualizado": "2026-12-03T05:38:05-03:00"
+ "actualizado": "2026-12-03T05:40:24-03:00"
 }

@@ -433,5 +433,15 @@
     "video": "ia-reembolsos-falsos",
     "inicio": "Tema directo en 5 palabras (Fotos falsas para cobrar reembolsos.); golpe 2 qué es (fotos de productos rotos hechas con IA), golpe 3 caso concreto con fecha absoluta (Xataka, diciembre de 2025, 24 huevos); no es Sos X; no repite precio primero, marcador ni titular de acción de los últimos; video suelto, sin parte N, sin fechas relativas",
     "cierre": "Pregunta concreta para comentar (¿Vos le creerías a la foto de un producto roto? Contalo en los comentarios.); sin Seguime, sin promesa"
+  },
+  {
+    "video": "leche-de-burra-200",
+    "inicio": "Número + imagen en 8 palabras (Un tambo de 200 burras en Córdoba, según La Nación.); golpe 2 la contradicción (no ordeñan vacas: ordeñan burras), golpe 3 el dato humano (unos 70 chicos ya la toman); no es Sos X; no repite cita/objeto ni tema directo de los últimos; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Elegir entre dos (Si tu hijo fuera alérgico a la leche de vaca, ¿probarías la de burra? Sí o no, te leo.); sin Seguime, sin promesa"
+  },
+  {
+    "video": "galperin-buffett-aeropuerto",
+    "inicio": "Confesión/error de un nombre conocido en 6 palabras (Marcos Galperin no reconoció a Warren Buffett.); golpe 2 la consecuencia atribuida (según él, una charla de Buffett lo inspiró a fundar Mercado Libre), golpe 3 fecha absoluta (2/12/2026); no es Sos X; no repite número, precio, marcador, cita ni tema directo de los últimos; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Compartir (Mandáselo a alguien que esté arrancando.), tras callback (mirá bien quién tenés al lado); sin Seguime, sin pregunta, sin promesa"
   }
 ]
