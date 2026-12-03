@@ -5152,9 +5152,19 @@
      "etapa": "revision",
      "cuando": "2026-12-03T04:52:04-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-03T04:56:01-03:00",
+     "nota": "devuelto por el revisor: Papworth dudoso (58 %) sin marcar SIN RESOLVER"
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-03T04:56:12-03:00",
+     "nota": "Papworth marcado sin resolver (tope de 2 voces). Falta completar puntos 3-6."
     }
    ],
-   "nota": "",
+   "nota": "Papworth marcado sin resolver (tope de 2 voces). Falta completar puntos 3-6.",
    "caracteres_voz": 1023
   },
   "ia-reembolsos-falsos": {
@@ -5212,5 +5222,5 @@
    "caracteres_voz": 1203
   }
  },
- "actualizado": "2026-12-03T04:52:04-03:00"
+ "actualizado": "2026-12-03T04:56:12-03:00"
 }

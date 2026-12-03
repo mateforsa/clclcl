@@ -26,3 +26,8 @@
 2026-12-03T04:44:52-03:00 [fabrica] etapa -> render
 2026-12-03T04:52:04-03:00 [productor] render listo: out/hoy-hace-primer-sms/hoy-hace-primer-sms.mp4, 65 s (1080x1920 30fps, -14,4 LUFS). 2 tomas de voz. Máscara magenta cada 3 cuadros (650): 0 en banda 1240-1460, 0 sobre y 420. Velo Shade, CSS de subtítulos de litio, placas tag (borde inf. ~1420 px, fuente >=22), sin pop en 3D, figuras sin cara, sin logos ni texto 3D. qc fuera del repo (scratchpad). Portada sin 'hoy': instagram/portadas/hoy-hace-primer-sms.jpg
 2026-12-03T04:52:04-03:00 [fabrica] etapa -> revision
+2026-12-03T04:54:46-03:00 [oido] oído: 100 % de coincidencia; dudosos: "Merry Christmas" (seguridad 19 %), Papworth (seguridad 58 %); diferencias: →neil
+2026-12-03T04:56:00-03:00 [revisor] DEVUELTO: pronunciación de 'Papworth' (s≈10 y s≈52) sigue dudosa en Whisper (58 %) y no está marcada PRONUNCIACIÓN SIN RESOLVER; probar variante y regenerar o marcarla. Formato, audio, black/freeze/silencio, portada y etiquetas PASAN.
+2026-12-03T04:56:01-03:00 [fabrica] etapa -> render (devuelto por el revisor: Papworth dudoso (58 %) sin marcar SIN RESOLVER)
+2026-12-03T04:56:12-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Papworth (ya se usaron las 2 generaciones de voz; queda para que el dueño lo juzgue de oído)
+2026-12-03T04:56:12-03:00 [fabrica] etapa -> revision (Papworth marcado sin resolver (tope de 2 voces). Falta completar puntos 3-6.)
