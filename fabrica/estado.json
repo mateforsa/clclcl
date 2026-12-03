@@ -5378,7 +5378,41 @@
    "nota": "reel de prueba automático (madrugada)",
    "caracteres_voz": 976,
    "link_prueba": "https://www.instagram.com/reel/Dgeymu3ButO/"
+  },
+  "recopa-de-campeones-triangular": {
+   "titulo": "Recopa de Campeones: el triangular sin empates que juega Boca",
+   "tema": "fútbol",
+   "fuentes": [
+    "https://www.infobae.com/deportes/2026/12/03/tras-ganarle-a-platense-boca-juniors-saco-boleto-para-la-recopa-de-campeones-el-triangular-que-tendra-un-llamativo-sistema-de-puntos/",
+    "https://www.ambito.com/deportes/recopa-campeones-el-nuevo-nombre-del-torneo-futbol-argentino-2027-y-los-cambios-la-reglamentacion-n6325382"
+   ],
+   "puntaje": 7.3,
+   "etapa": "idea",
+   "creado": "2026-12-03T06:37:55-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-03T06:37:55-03:00"
+    }
+   ]
+  },
+  "depositos-dolares-record-44000": {
+   "titulo": "Los depósitos en dólares tocaron US$ 44.000 M: récord de la era Milei",
+   "tema": "economía",
+   "fuentes": [
+    "https://www.infobae.com/economia/2026/12/03/mas-dolares-en-los-bancos-los-depositos-en-moneda-extranjera-tocaron-un-nuevo-maximo-en-la-era-milei/",
+    "https://www.lanacion.com.ar/economia/alimentados-por-las-compras-los-depositos-privados-dan-un-gran-salto-y-marcan-otro-record-nid01122026/"
+   ],
+   "puntaje": 7.0,
+   "etapa": "idea",
+   "creado": "2026-12-03T06:37:56-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-03T06:37:56-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-03T06:19:32-03:00"
+ "actualizado": "2026-12-03T06:37:56-03:00"
 }
