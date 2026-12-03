@@ -5,12 +5,12 @@ Video suelto, sin parte N. 170 palabras dichas (unos 55-60 s). Sin logos: Vodafo
 ## Guion final (una línea por plano)
 
 1. El primer SMS decía "Merry Christmas".
-2. Y el que lo recibió no pudo contestarlo.
+2. Y el que lo recibió no podía responder con otro mensaje.
 3. 3 de diciembre de 1992, Inglaterra.
 4. Neil Papworth, ingeniero de 22 años, trabajaba en Sema, la empresa que armaba el sistema de mensajes de Vodafone.
 5. Tenía que probar que funcionaba.
 6. Pero no usó un celular: lo mandó desde una computadora.
-7. Del otro lado estaba Richard Jarvis, de Vodafone, en una fiesta de Navidad adelantada.
+7. Del otro lado estaba Richard Jarvis, de Vodafone, en una fiesta de Navidad.
 8. Según La Nación, tenía encima un Orbitel 901, un modelo tipo valija.
 9. El mensaje llegó.
 10. Pero ese teléfono podía recibir textos, no mandarlos.
@@ -51,7 +51,7 @@ PRONUNCIACIÓN A CONFIRMAR (ninguno está en el glosario; generar variantes nume
 ## Placas por plano
 
 1. EL PRIMER SMS: "MERRY CHRISTMAS"
-2. NO PUDO CONTESTAR
+2. NO PODÍA RESPONDER CON UN SMS
 3. 3 DE DICIEMBRE DE 1992 · INGLATERRA
 4. NEIL PAPWORTH · INGENIERO, 22 AÑOS · SEMA / VODAFONE
 5. LA PRUEBA
@@ -76,7 +76,7 @@ PRONUNCIACIÓN A CONFIRMAR (ninguno está en el glosario; generar variantes nume
 ## Descripción de Instagram
 
 ```
-El primer SMS de la historia decía "Merry Christmas". Y el que lo recibió no pudo contestarlo.
+El primer SMS de la historia decía "Merry Christmas". Y el que lo recibió no podía responder con otro mensaje.
 
 El 3 de diciembre de 1992, Neil Papworth, un ingeniero de 22 años, lo mandó desde una computadora al celular de Richard Jarvis, de Vodafone, que estaba en una fiesta de Navidad.
 Ese teléfono, un Orbitel 901 según La Nación, podía recibir mensajes pero no enviarlos. La respuesta llegó por llamada.

@@ -3,3 +3,5 @@
 2026-12-03T01:39:16-03:00 [fabrica] etapa -> guion
 2026-12-03T01:39:55-03:00 [verificador] DEVUELTO: (1) gancho exagera: 'no pudo contestarlo' (frase 2, placa 2, descripcion IG) DISTINTO: History y La Nacion dicen que no podia responder con SMS; si contesto, con una llamada. Usar 'Y el que lo recibio no podia responder con otro mensaje.' / placa 'NO PODIA RESPONDER CON UN SMS'. (2) 'fiesta de Navidad adelantada' (frase 7): 'adelantada' solo en La Nacion; quitar 'adelantada' o atribuir. Resto OK.
 2026-12-03T01:39:55-03:00 [fabrica] etapa -> guion (devuelto por el verificador: gancho 'no pudo contestarlo' exagera (contesto por llamada); 'adelantada' solo en La Nacion)
+2026-12-03T01:40:15-03:00 [guionista] correcciones del verificador: frase 2, placa 2, descripción, frase 7 sin 'adelantada'; 172 palabras
+2026-12-03T01:40:15-03:00 [fabrica] etapa -> guion
