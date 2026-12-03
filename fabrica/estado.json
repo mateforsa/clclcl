@@ -5112,9 +5112,14 @@
      "etapa": "guion",
      "cuando": "2026-12-03T01:39:16-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-03T01:39:55-03:00",
+     "nota": "devuelto por el verificador: gancho 'no pudo contestarlo' exagera (contesto por llamada); 'adelantada' solo en La Nacion"
     }
    ],
-   "nota": ""
+   "nota": "devuelto por el verificador: gancho 'no pudo contestarlo' exagera (contesto por llamada); 'adelantada' solo en La Nacion"
   },
   "ia-reembolsos-falsos": {
    "titulo": "Piden reembolsos con fotos de productos rotos hechas con IA",
@@ -5140,5 +5145,5 @@
    "nota": ""
   }
  },
- "actualizado": "2026-12-03T01:39:39-03:00"
+ "actualizado": "2026-12-03T01:39:55-03:00"
 }
