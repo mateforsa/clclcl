@@ -1,0 +1,3 @@
+{ "beat": "b05", "frac": 0.9,
+  "overlay": { "kicker": "FOTOS HECHAS CON IA",
+    "lines": [ { "t": "FOTOS FALSAS" , "size": 128 }, { "t": "PARA COBRAR", "c": "yellow", "size": 128 }, { "t": "REEMBOLSOS", "size": 110, "c": "cyan" } ] } }

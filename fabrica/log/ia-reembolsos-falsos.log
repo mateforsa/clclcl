@@ -17,3 +17,5 @@
 2026-12-03T01:43:54-03:00 [oido] oído: 98 % de coincidencia; dudosos: Infobae (seguridad 49 %); diferencias: por ciento→; tazas→tasas; taza→tasa
 2026-12-03T01:43:59-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Infobae (toma 2 con 'Infobaé': Whisper lo oye bien pero con 49 % de seguridad). tazas/tasas es seseo, no se toca
 2026-12-03T04:35:46-03:00 [productor] voz lista: 2 tomas, atempo 1,05 + silencios recortados -> 69,7 s; beats.ts y props.tsx escritos, stills
+2026-12-03T04:47:07-03:00 [productor] control previo: máscara magenta en los 2091 frames: 0 en banda de placas (y 1240-1460), 0 sobre y 420, 0 vacíos, 0 primeros frames vacíos; keywords exactas; audio mezclado. Lanzo render
+2026-12-03T04:47:08-03:00 [fabrica] etapa -> render

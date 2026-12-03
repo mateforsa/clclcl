@@ -5101,7 +5101,7 @@
     "https://www.lanacion.com.ar/tecnologia/como-un-saludo-navideno-adelantado-via-sms-inauguro-hace-30-anos-una-nueva-forma-de-comunicacion-nid03122022/"
    ],
    "puntaje": 8.0,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-03T01:38:24-03:00",
    "historial": [
     {
@@ -5147,6 +5147,11 @@
      "etapa": "render",
      "cuando": "2026-12-03T04:44:52-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-03T04:52:04-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
@@ -5160,7 +5165,7 @@
     "https://www.xataka.com/robotica-e-ia/ia-genera-fotos-indistinguibles-realidad-asi-que-gente-esta-usandola-para-cobrar-devoluciones-falsas"
    ],
    "puntaje": 7.8,
-   "etapa": "voz",
+   "etapa": "render",
    "creado": "2026-12-03T01:38:26-03:00",
    "historial": [
     {
@@ -5196,11 +5201,16 @@
      "etapa": "voz",
      "cuando": "2026-12-03T01:41:19-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-03T04:47:08-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 1203
   }
  },
- "actualizado": "2026-12-03T04:44:52-03:00"
+ "actualizado": "2026-12-03T04:52:04-03:00"
 }
