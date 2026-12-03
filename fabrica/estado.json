@@ -5101,7 +5101,7 @@
     "https://www.lanacion.com.ar/tecnologia/como-un-saludo-navideno-adelantado-via-sms-inauguro-hace-30-anos-una-nueva-forma-de-comunicacion-nid03122022/"
    ],
    "puntaje": 8.0,
-   "etapa": "verificado",
+   "etapa": "voz",
    "creado": "2026-12-03T01:38:24-03:00",
    "historial": [
     {
@@ -5132,9 +5132,20 @@
      "etapa": "verificado",
      "cuando": "2026-12-03T01:41:05-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-03T01:41:30-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-03T01:41:31-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
-   "nota": ""
+   "nota": "",
+   "caracteres_voz": 1023
   },
   "ia-reembolsos-falsos": {
    "titulo": "Piden reembolsos con fotos de productos rotos hechas con IA",
@@ -5186,5 +5197,5 @@
    "caracteres_voz": 1203
   }
  },
- "actualizado": "2026-12-03T01:41:19-03:00"
+ "actualizado": "2026-12-03T01:41:31-03:00"
 }
