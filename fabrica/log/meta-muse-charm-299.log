@@ -5,3 +5,5 @@
 2026-12-02T23:39:39-03:00 [fabrica] etapa -> guion (devuelto por el verificador: atribuir datos de una sola fuente (p3,p6,p8,p10,p14), condicional Bloomberg p7, gancho llavero y 299 sin atribuir)
 2026-12-02T23:40:23-03:00 [guionista] guion corregido tras verificador: atribuciones Ámbito/Infobae/Bloomberg, 3/12 en condicional, apertura nueva (299 dólares, para colgar del llavero.), sin placas que llamen llavero al aparato
 2026-12-02T23:40:23-03:00 [fabrica] etapa -> guion
+2026-12-02T23:41:00-03:00 [verificador] APROBADO: 14 datos, todos con fuente (dos fuentes o atribuidos en voz; 299 atribuido a Bloomberg en p7)
+2026-12-02T23:41:00-03:00 [fabrica] etapa -> verificado
