@@ -7,3 +7,6 @@
 2026-12-02T23:40:23-03:00 [fabrica] etapa -> guion
 2026-12-02T23:41:00-03:00 [verificador] APROBADO: 14 datos, todos con fuente (dos fuentes o atribuidos en voz; 299 atribuido a Bloomberg en p7)
 2026-12-02T23:41:00-03:00 [fabrica] etapa -> verificado
+2026-12-02T23:41:24-03:00 [fabrica] meta-muse-charm-299: la voz gasta unos 1044 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-02T23:41:24-03:00 [fabrica] etapa -> esperando_ok_voz
+2026-12-02T23:41:24-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1044 caracteres
