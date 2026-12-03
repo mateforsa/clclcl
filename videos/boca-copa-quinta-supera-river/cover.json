@@ -1,0 +1,3 @@
+{ "beat": "b01", "frac": 0.9,
+  "overlay": { "y": 60, "kicker": "COPA ARGENTINA",
+    "lines": [ { "t": "BOCA 5", "c": "yellow", "size": 150 }, { "t": "RIVER 3", "size": 150 }, { "t": "TRES TÍTULOS EN 25 DÍAS", "size": 68, "c": "cyan" } ] } }
