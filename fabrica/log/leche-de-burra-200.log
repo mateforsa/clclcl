@@ -8,3 +8,5 @@
 2026-12-03T05:40:01-03:00 [fabrica] leche-de-burra-200: la voz gasta unos 976 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-03T05:40:03-03:00 [fabrica] en esperando_ok_voz; créditos estimados: ~976 caracteres de ElevenLabs (saldo no legible)
 2026-12-03T05:40:15-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~976 caracteres
+2026-12-03T05:40:43-03:00 [productor] arranco: créditos y prueba de pronunciación de Equslac
+2026-12-03T05:40:43-03:00 [fabrica] leche-de-burra-200: la voz gasta unos 976 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
