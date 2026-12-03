@@ -5092,7 +5092,41 @@
    ],
    "nota": "",
    "caracteres_voz": 1043
+  },
+  "hoy-hace-primer-sms": {
+   "titulo": "El primer SMS de la historia decía Merry Christmas",
+   "tema": "efemeride",
+   "fuentes": [
+    "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
+    "https://www.lanacion.com.ar/tecnologia/como-un-saludo-navideno-adelantado-via-sms-inauguro-hace-30-anos-una-nueva-forma-de-comunicacion-nid03122022/"
+   ],
+   "puntaje": 8.0,
+   "etapa": "idea",
+   "creado": "2026-12-03T01:38:24-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-03T01:38:24-03:00"
+    }
+   ]
+  },
+  "ia-reembolsos-falsos": {
+   "titulo": "Piden reembolsos con fotos de productos rotos hechas con IA",
+   "tema": "tecnologia",
+   "fuentes": [
+    "https://www.infobae.com/america/mundo/2026/12/02/pequenos-comercios-de-reino-unido-denuncian-reembolsos-fraudulentos-con-fotos-generadas-por-inteligencia-artificial/",
+    "https://www.xataka.com/robotica-e-ia/ia-genera-fotos-indistinguibles-realidad-asi-que-gente-esta-usandola-para-cobrar-devoluciones-falsas"
+   ],
+   "puntaje": 7.8,
+   "etapa": "idea",
+   "creado": "2026-12-03T01:38:26-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-03T01:38:26-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-03T00:44:03-03:00"
+ "actualizado": "2026-12-03T01:38:26-03:00"
 }
