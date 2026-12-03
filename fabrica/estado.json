@@ -5257,7 +5257,7 @@
     "https://eleconomista.com.ar/negocios/marcos-galperin-fondo-uno-empresarios-mas-exitosos-argentina-hablo-todo-n78179/amp"
    ],
    "puntaje": 7.8,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-03T05:38:04-03:00",
    "historial": [
     {
@@ -5288,9 +5288,14 @@
      "etapa": "render",
      "cuando": "2026-12-03T05:52:46-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-03T06:06:45-03:00",
+     "nota": "render listo: out/galperin-buffett-aeropuerto/galperin-buffett-aeropuerto.mp4, 70 s (69,60 s; 1080x1920 30fps h264+aac; -14,5 LUFS). Voz 1 toma ElevenLabs + atempo 1,04 (72,4->69,6 s). Pronunciación 2 rondas: Galperín (93-94%), Estánford (92/79%, Whisper oye Stanford). Máscara magenta 696 cuadros (cada 3): 0 en banda 1240-1460, 0 sobre y 420. Subtítulos CSS de litio: hueco mín. entre palabras 19 px (MP4). Velo Shade franja 290-390 luma p50 14. Placas tag fuente >=22, texto hasta y 1404 (borde ~1420). Sin pop, figuras sin cara, sin logos ni texto 3D. qc fuera del repo. Portada instagram/portadas/galperin-buffett-aeropuerto.jpg sin 'hoy'."
     }
    ],
-   "nota": "",
+   "nota": "render listo: out/galperin-buffett-aeropuerto/galperin-buffett-aeropuerto.mp4, 70 s (69,60 s; 1080x1920 30fps h264+aac; -14,5 LUFS). Voz 1 toma ElevenLabs + atempo 1,04 (72,4->69,6 s). Pronunciación 2 rondas: Galperín (93-94%), Estánford (92/79%, Whisper oye Stanford). Máscara magenta 696 cuadros (cada 3): 0 en banda 1240-1460, 0 sobre y 420. Subtítulos CSS de litio: hueco mín. entre palabras 19 px (MP4). Velo Shade franja 290-390 luma p50 14. Placas tag fuente >=22, texto hasta y 1404 (borde ~1420). Sin pop, figuras sin cara, sin logos ni texto 3D. qc fuera del repo. Portada instagram/portadas/galperin-buffett-aeropuerto.jpg sin 'hoy'.",
    "caracteres_voz": 1136
   },
   "leche-de-burra-200": {
@@ -5338,5 +5343,5 @@
    "caracteres_voz": 976
   }
  },
- "actualizado": "2026-12-03T05:52:46-03:00"
+ "actualizado": "2026-12-03T06:06:45-03:00"
 }
