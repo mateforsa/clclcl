@@ -23,3 +23,5 @@
 2026-12-03T09:35:33-03:00 [productor] render listo: out/depositos-dolares-record-44000/depositos-dolares-record-44000.mp4, 55 s (54,77 s; 1080x1920 30fps; -14,4 LUFS). Máscara magenta 1643 cuadros: 0 en banda 1240-1460, 0 sobre y 420, 0 planos con primer cuadro vacío. Placas tag y 1222-1387 px, fuente >=22. Franja 290-390 p50 luma max 45 (Shade). Uniones de subtítulos NO medidas (render de control falló por WebGL); CSS de litio aplicado. Voz 1 toma, Infobae del glosario, Milei ok. Portada instagram/portadas/depositos-dolares-record-44000.jpg sin 'hoy'.
 2026-12-03T09:35:53-03:00 [fabrica] etapa -> revision (render 55 s; máscara 0/0/0; uniones de subtítulos sin medir)
 2026-12-03T09:37:18-03:00 [oido] oído: 97 % de coincidencia; dudosos: ninguno; diferencias: milei→milay; milei→milay; →a; 1 000→mil
+2026-12-03T09:37:47-03:00 [oido] oído: 97 % de coincidencia; dudosos: ninguno; diferencias: milei→milay; milei→milay; →a; 1 000→mil
+2026-12-03T09:38:12-03:00 [oido] oído: 97 % de coincidencia; dudosos: ninguno; diferencias: milei→milay; milei→milay; →a; 1 000→mil
