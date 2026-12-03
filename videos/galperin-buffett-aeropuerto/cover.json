@@ -1,0 +1,3 @@
+{ "beat": "b01", "frac": 0.5,
+  "overlay": { "kicker": "MARCOS GALPERIN",
+    "lines": [ { "t": "NO RECONOCIÓ", "size": 128 }, { "t": "A WARREN BUFFETT", "size": 100, "c": "yellow" }, { "t": "Y, SEGÚN ÉL, LO INSPIRÓ A FUNDAR MERCADO LIBRE", "size": 40, "c": "cyan" } ] } }

@@ -14,3 +14,5 @@
 2026-12-03T05:43:00-03:00 [productor] pronunciación: Galperín (2 rondas, 93-94%), Estánford (2 rondas, 92/79%); genero voz 1/2
 2026-12-03T05:43:31-03:00 [oido] oído: 98 % de coincidencia; dudosos: ninguno; diferencias: noventa→90; diez→10; al→a la; mira→mirad
 2026-12-03T05:47:27-03:00 [productor] voz 1 toma (72,4 s → atempo 1,04 → 69,6 s); beats/props escritos; stills
+2026-12-03T05:52:46-03:00 [productor] stills ok; máscara magenta cada 3 cuadros (696): 0 en banda 1240-1460, 0 sobre y 420; audio mezclado. Lanzo render
+2026-12-03T05:52:46-03:00 [fabrica] etapa -> render

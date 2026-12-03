@@ -5257,7 +5257,7 @@
     "https://eleconomista.com.ar/negocios/marcos-galperin-fondo-uno-empresarios-mas-exitosos-argentina-hablo-todo-n78179/amp"
    ],
    "puntaje": 7.8,
-   "etapa": "voz",
+   "etapa": "render",
    "creado": "2026-12-03T05:38:04-03:00",
    "historial": [
     {
@@ -5283,6 +5283,11 @@
      "etapa": "voz",
      "cuando": "2026-12-03T05:40:38-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-03T05:52:46-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
@@ -5333,5 +5338,5 @@
    "caracteres_voz": 976
   }
  },
- "actualizado": "2026-12-03T05:49:36-03:00"
+ "actualizado": "2026-12-03T05:52:46-03:00"
 }
