@@ -5247,7 +5247,42 @@
    "nota": "reel de prueba automático (madrugada)",
    "caracteres_voz": 1203,
    "link_prueba": "https://www.instagram.com/reel/DgeqHM_zKgq/"
+  },
+  "galperin-buffett-aeropuerto": {
+   "titulo": "La charla con Buffett que ayudó a crear Mercado Libre",
+   "tema": "negocios y tecnología",
+   "fuentes": [
+    "https://www.infobae.com/economia/2026/12/02/el-dia-que-galperin-hablo-10-minutos-con-warren-buffet-sin-saber-quien-era-y-como-eso-influyo-en-el-nacimiento-de-mercado-libre/",
+    "https://www.cronista.com/infotechnology/online/asi-fue-el-dia-que-warren-buffett-ayudo-a-crear-una-de-las-empresas-mas-grandes-del-pais/",
+    "https://eleconomista.com.ar/negocios/marcos-galperin-fondo-uno-empresarios-mas-exitosos-argentina-hablo-todo-n78179/amp"
+   ],
+   "puntaje": 7.8,
+   "etapa": "idea",
+   "creado": "2026-12-03T05:38:04-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-03T05:38:04-03:00"
+    }
+   ]
+  },
+  "leche-de-burra-200": {
+   "titulo": "200 burras y una leche para chicos con patologías",
+   "tema": "negocios y tecnología",
+   "fuentes": [
+    "https://www.lanacion.com.ar/economia/campo/tiene-200-burras-desarrollo-una-leche-para-chicos-con-patologias-y-ya-esta-entre-las-12-empresas-mas-nid02122026/",
+    "https://www.forbesargentina.com/negocios/descubrieron-super-alimento-crece-mundo-son-unicos-lo-industrializan-argentina-quieren-ganar-otros-mercados-n76025"
+   ],
+   "puntaje": 7.8,
+   "etapa": "idea",
+   "creado": "2026-12-03T05:38:04-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-03T05:38:04-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-03T05:05:29-03:00"
+ "actualizado": "2026-12-03T05:38:05-03:00"
 }
