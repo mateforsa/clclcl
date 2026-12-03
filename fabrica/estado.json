@@ -5122,9 +5122,14 @@
      "etapa": "guion",
      "cuando": "2026-12-03T01:40:15-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-03T01:40:36-03:00",
+     "nota": "devuelto por el verificador: titulo 2 dice 'no tuvo respuesta' (la respuesta fue una llamada)"
     }
    ],
-   "nota": ""
+   "nota": "devuelto por el verificador: titulo 2 dice 'no tuvo respuesta' (la respuesta fue una llamada)"
   },
   "ia-reembolsos-falsos": {
    "titulo": "Piden reembolsos con fotos de productos rotos hechas con IA",
@@ -5150,10 +5155,15 @@
      "etapa": "guion",
      "cuando": "2026-12-03T01:40:15-03:00",
      "nota": "devuelto por el verificador: plano 9 \"ceramista\" no figura en Infobae; usar \"La fundadora de un taller de cerámica\""
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-03T01:40:38-03:00",
+     "nota": ""
     }
    ],
-   "nota": "devuelto por el verificador: plano 9 \"ceramista\" no figura en Infobae; usar \"La fundadora de un taller de cerámica\""
+   "nota": ""
   }
  },
- "actualizado": "2026-12-03T01:40:15-03:00"
+ "actualizado": "2026-12-03T01:40:38-03:00"
 }

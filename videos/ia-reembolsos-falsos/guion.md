@@ -16,7 +16,7 @@ Sin logos: medios, aseguradoras y herramientas solo como texto plano.
 | 6 | 0:22 | Y le devolvieron la plata. |
 | 7 | 0:24 | Según la misma nota, una firma de detección de fraudes midió que este uso creció un 15 por ciento en 2025. |
 | 8 | 0:31 | El 2 de diciembre de 2026, Infobae publicó casos de pequeños comercios del Reino Unido. |
-| 9 | 0:37 | Una ceramista recibió fotos de sus tazas rotas que, sospecha, eran falsas. |
+| 9 | 0:37 | La fundadora de un taller de cerámica recibió fotos de sus tazas rotas que, sospecha, eran falsas. |
 | 10 | 0:41 | "Los fragmentos en la imagen no llegaban a sumar una taza", dijo. |
 | 11 | 0:45 | Pidió más fotos y no hubo respuesta. |
 | 12 | 0:47 | Según una federación de pequeñas empresas de Gales, 9 de cada 10 están preocupadas por el avance de la inteligencia artificial. |
@@ -24,7 +24,7 @@ Sin logos: medios, aseguradoras y herramientas solo como texto plano.
 | 14 | 0:59 | Porque, según ella, "intentarlo es fácil". |
 | 15 | 1:01 | ¿Vos le creerías a la foto de un producto roto? Contalo en los comentarios. |
 
-195 palabras dichas, unos 62-65 s.
+200 palabras dichas, unos 63-67 s.
 
 Pronunciación: Xataka e Infobae salen del glosario ([Ksatáka|Xataka], [Infobaye|Infobae], probadas). No hay otros nombres extranjeros, siglas ni marcas en la voz (se evitaron BBC, Gemini, Forter, Admiral, Naetive Studio y los nombres propios de las personas). Ninguna PRONUNCIACIÓN A CONFIRMAR.
 
@@ -59,7 +59,7 @@ Pronunciación: Xataka e Infobae salen del glosario ([Ksatáka|Xataka], [Infobay
 | 6 | Reembolso aprobado |
 | 7 | +15% en 2025 (según una firma de detección de fraudes, citada por Xataka) |
 | 8 | Infobae · 2/12/2026 · Reino Unido |
-| 9 | Una ceramista · fotos de tazas rotas |
+| 9 | Taller de cerámica · fotos de tazas rotas |
 | 10 | "Los fragmentos en la imagen no llegaban a sumar una taza" |
 | 11 | Sin respuesta |
 | 12 | 9 de cada 10 pequeñas empresas, preocupadas (FSB Gales) |
