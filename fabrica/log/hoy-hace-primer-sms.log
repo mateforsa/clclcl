@@ -31,3 +31,6 @@
 2026-12-03T04:56:01-03:00 [fabrica] etapa -> render (devuelto por el revisor: Papworth dudoso (58 %) sin marcar SIN RESOLVER)
 2026-12-03T04:56:12-03:00 [productor] PRONUNCIACIÓN SIN RESOLVER: Papworth (ya se usaron las 2 generaciones de voz; queda para que el dueño lo juzgue de oído)
 2026-12-03T04:56:12-03:00 [fabrica] etapa -> revision (Papworth marcado sin resolver (tope de 2 voces). Falta completar puntos 3-6.)
+2026-12-03T05:01:35-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 65,0 s (timing 64,998); -14,4 LUFS, TP -4,7 dBTP, sin silencios/negros/congelados; 16 planos con cámara en movimiento; huecos entre palabras ≥23 px (ninguno 11-22); velo arriba lum. mediana 14; texto de placas hasta y=1409, letra ~33 px; keywords = beats.ts; figuras debajo de y≈520; portada 1080x1920 sin 'hoy'; 5 etiquetas. Pronunciación sin resolver para el dueño: Merry Christmas, Papworth.
+2026-12-03T05:01:35-03:00 [fabrica] etapa -> esperando_ok_final (Revisor OK. Dueño: escuchar 'Merry Christmas' y 'Papworth' (sin resolver por Whisper).)
+2026-12-03T05:03:30-03:00 [publicador] reel de prueba automático (madrugada) https://www.instagram.com/reel/Dgep7LEJuND/

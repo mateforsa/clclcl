@@ -5101,7 +5101,7 @@
     "https://www.lanacion.com.ar/tecnologia/como-un-saludo-navideno-adelantado-via-sms-inauguro-hace-30-anos-una-nueva-forma-de-comunicacion-nid03122022/"
    ],
    "puntaje": 8.0,
-   "etapa": "revision",
+   "etapa": "publicado",
    "creado": "2026-12-03T01:38:24-03:00",
    "historial": [
     {
@@ -5162,10 +5162,21 @@
      "etapa": "revision",
      "cuando": "2026-12-03T04:56:12-03:00",
      "nota": "Papworth marcado sin resolver (tope de 2 voces). Falta completar puntos 3-6."
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-12-03T05:01:35-03:00",
+     "nota": "Revisor OK. Dueño: escuchar 'Merry Christmas' y 'Papworth' (sin resolver por Whisper)."
+    },
+    {
+     "etapa": "publicado",
+     "cuando": "2026-12-03T05:03:30-03:00",
+     "nota": "reel de prueba automático (madrugada) https://www.instagram.com/reel/Dgep7LEJuND/"
     }
    ],
-   "nota": "Papworth marcado sin resolver (tope de 2 voces). Falta completar puntos 3-6.",
-   "caracteres_voz": 1023
+   "nota": "reel de prueba automático (madrugada)",
+   "caracteres_voz": 1023,
+   "link_prueba": "https://www.instagram.com/reel/Dgep7LEJuND/"
   },
   "ia-reembolsos-falsos": {
    "titulo": "Piden reembolsos con fotos de productos rotos hechas con IA",
@@ -5175,7 +5186,7 @@
     "https://www.xataka.com/robotica-e-ia/ia-genera-fotos-indistinguibles-realidad-asi-que-gente-esta-usandola-para-cobrar-devoluciones-falsas"
    ],
    "puntaje": 7.8,
-   "etapa": "revision",
+   "etapa": "publicado",
    "creado": "2026-12-03T01:38:26-03:00",
    "historial": [
     {
@@ -5221,11 +5232,22 @@
      "etapa": "revision",
      "cuando": "2026-12-03T05:00:06-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-12-03T05:01:47-03:00",
+     "nota": "AVISO: dura 69,7 s, al límite del tope de 70 s. Revisar de oído 'Infobae' (sin resolver)"
+    },
+    {
+     "etapa": "publicado",
+     "cuando": "2026-12-03T05:05:29-03:00",
+     "nota": "reel de prueba automático (madrugada) https://www.instagram.com/reel/DgeqHM_zKgq/"
     }
    ],
-   "nota": "",
-   "caracteres_voz": 1203
+   "nota": "reel de prueba automático (madrugada)",
+   "caracteres_voz": 1203,
+   "link_prueba": "https://www.instagram.com/reel/DgeqHM_zKgq/"
   }
  },
- "actualizado": "2026-12-03T05:00:06-03:00"
+ "actualizado": "2026-12-03T05:05:29-03:00"
 }

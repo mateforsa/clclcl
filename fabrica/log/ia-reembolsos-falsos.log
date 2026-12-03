@@ -21,3 +21,6 @@
 2026-12-03T04:47:08-03:00 [fabrica] etapa -> render
 2026-12-03T05:00:05-03:00 [productor] render listo: out/ia-reembolsos-falsos/ia-reembolsos-falsos.mp4, 70 s (69,7 s; 1080x1920 30 fps). Máscara 2091 frames: 0 en banda de placas, 0 sobre y 420, 0 vacíos. Placas tag (sin pill) borde inf. ~1418 px, fuente mín 22 px. CSS de litio en subtítulos, Shade en todos los planos, figuras sin cara (Figure propia), sin pop, sin texto 3D ni logos. Foto falsa = pixelado + barrido de brillo. qc fuera del repo. Portada: instagram/portadas/ia-reembolsos-falsos.jpg (sin 'hoy')
 2026-12-03T05:00:06-03:00 [fabrica] etapa -> revision
+2026-12-03T05:01:47-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac, 69,70 s (timing 69,688); -14,5 LUFS, TP -4,3 dBTP, sin silencios/negros/congelados; hueco mínimo entre palabras 25 px; placas borde inf ~1420 px, fuente >=22 px (b07 y b12 ok); banda 1240-1460 libre; portada ok sin 'hoy'; 5 etiquetas. Observación: Infobae PRONUNCIACIÓN SIN RESOLVER, decide el dueño
+2026-12-03T05:01:47-03:00 [fabrica] etapa -> esperando_ok_final (AVISO: dura 69,7 s, al límite del tope de 70 s. Revisar de oído 'Infobae' (sin resolver))
+2026-12-03T05:05:29-03:00 [publicador] reel de prueba automático (madrugada) https://www.instagram.com/reel/DgeqHM_zKgq/
