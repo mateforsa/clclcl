@@ -5257,7 +5257,7 @@
     "https://eleconomista.com.ar/negocios/marcos-galperin-fondo-uno-empresarios-mas-exitosos-argentina-hablo-todo-n78179/amp"
    ],
    "puntaje": 7.8,
-   "etapa": "revision",
+   "etapa": "publicado",
    "creado": "2026-12-03T05:38:04-03:00",
    "historial": [
     {
@@ -5293,10 +5293,21 @@
      "etapa": "revision",
      "cuando": "2026-12-03T06:06:45-03:00",
      "nota": "render listo: out/galperin-buffett-aeropuerto/galperin-buffett-aeropuerto.mp4, 70 s (69,60 s; 1080x1920 30fps h264+aac; -14,5 LUFS). Voz 1 toma ElevenLabs + atempo 1,04 (72,4->69,6 s). Pronunciación 2 rondas: Galperín (93-94%), Estánford (92/79%, Whisper oye Stanford). Máscara magenta 696 cuadros (cada 3): 0 en banda 1240-1460, 0 sobre y 420. Subtítulos CSS de litio: hueco mín. entre palabras 19 px (MP4). Velo Shade franja 290-390 luma p50 14. Placas tag fuente >=22, texto hasta y 1404 (borde ~1420). Sin pop, figuras sin cara, sin logos ni texto 3D. qc fuera del repo. Portada instagram/portadas/galperin-buffett-aeropuerto.jpg sin 'hoy'."
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-12-03T06:10:01-03:00",
+     "nota": "revisor: todo PASA; dura 69,6 s (al límite de 70)"
+    },
+    {
+     "etapa": "publicado",
+     "cuando": "2026-12-03T06:12:58-03:00",
+     "nota": "reel de prueba automático (madrugada) https://www.instagram.com/reel/Dgex1afxq_Q/"
     }
    ],
-   "nota": "render listo: out/galperin-buffett-aeropuerto/galperin-buffett-aeropuerto.mp4, 70 s (69,60 s; 1080x1920 30fps h264+aac; -14,5 LUFS). Voz 1 toma ElevenLabs + atempo 1,04 (72,4->69,6 s). Pronunciación 2 rondas: Galperín (93-94%), Estánford (92/79%, Whisper oye Stanford). Máscara magenta 696 cuadros (cada 3): 0 en banda 1240-1460, 0 sobre y 420. Subtítulos CSS de litio: hueco mín. entre palabras 19 px (MP4). Velo Shade franja 290-390 luma p50 14. Placas tag fuente >=22, texto hasta y 1404 (borde ~1420). Sin pop, figuras sin cara, sin logos ni texto 3D. qc fuera del repo. Portada instagram/portadas/galperin-buffett-aeropuerto.jpg sin 'hoy'.",
-   "caracteres_voz": 1136
+   "nota": "reel de prueba automático (madrugada)",
+   "caracteres_voz": 1136,
+   "link_prueba": "https://www.instagram.com/reel/Dgex1afxq_Q/"
   },
   "leche-de-burra-200": {
    "titulo": "200 burras y una leche para chicos con patologías",
@@ -5306,7 +5317,7 @@
     "https://www.forbesargentina.com/negocios/descubrieron-super-alimento-crece-mundo-son-unicos-lo-industrializan-argentina-quieren-ganar-otros-mercados-n76025"
    ],
    "puntaje": 7.8,
-   "etapa": "render",
+   "etapa": "revision",
    "creado": "2026-12-03T05:38:04-03:00",
    "historial": [
     {
@@ -5337,11 +5348,16 @@
      "etapa": "render",
      "cuando": "2026-12-03T05:49:36-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-03T06:12:58-03:00",
+     "nota": "render listo: out/leche-de-burra-200/leche-de-burra-200.mp4, 60 s (60,2 s; 1080x1920 30 fps; -14,5 LUFS). Medido sobre el MP4 (1806 cuadros, script en scratchpad): huecos entre palabras mín. 26 px (0 entre 12 y 25; CSS de litio); franja 290-390 p99,5 <= 21 de luma, 0-260 <= 23; placas tag borde inferior máx. 1411 px, fuente >= 22; banda 1240-1460: máscara magenta de píxeles no-pasto fuera de placas = 0 cuadros con objetos (2 cuadros marcados = primer cuadro de pop de placa 2D, b06 y b16); primer cuadro de los 16 planos con escena. Sin pop en 3D (grow), figuras sin cara, sin texto 3D ni logos. PRONUNCIACIÓN SIN RESOLVER: Equslac (Whisper oye Ecuslac)."
     }
    ],
-   "nota": "",
+   "nota": "render listo: out/leche-de-burra-200/leche-de-burra-200.mp4, 60 s (60,2 s; 1080x1920 30 fps; -14,5 LUFS). Medido sobre el MP4 (1806 cuadros, script en scratchpad): huecos entre palabras mín. 26 px (0 entre 12 y 25; CSS de litio); franja 290-390 p99,5 <= 21 de luma, 0-260 <= 23; placas tag borde inferior máx. 1411 px, fuente >= 22; banda 1240-1460: máscara magenta de píxeles no-pasto fuera de placas = 0 cuadros con objetos (2 cuadros marcados = primer cuadro de pop de placa 2D, b06 y b16); primer cuadro de los 16 planos con escena. Sin pop en 3D (grow), figuras sin cara, sin texto 3D ni logos. PRONUNCIACIÓN SIN RESOLVER: Equslac (Whisper oye Ecuslac).",
    "caracteres_voz": 976
   }
  },
- "actualizado": "2026-12-03T06:06:45-03:00"
+ "actualizado": "2026-12-03T06:12:58-03:00"
 }
