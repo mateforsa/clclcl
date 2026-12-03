@@ -48,12 +48,13 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('DIC. 2023: UNOS US$14.000 M', W('b03', 'diciembre'))] },
 
   // 4. Hacé la cuenta: 44 dividido 14 da poco más de 3.
-  { id: 'b04', set: 'room', cam: { from: [-0.3, 2.20, 8.00], to: [0.1, 2.10, 7.50], look: [0.0, 0.45, 0.0], fov: 44, shift: SH }, keywords: ['44', '14', '3.'],
+  { id: 'b04', set: 'room', cam: { from: [-0.9, 2.3, 8.0], to: [0.4, 1.9, 6.7], look: [0.0, 0.45, 0], fov: 44, shift: SH }, keywords: ['44', '14', '3.'],
     actors: [WORLD(),
-      { type: 'pile', pos: [-0.75, 0, 0], p: { h: H44 } },
-      { type: 'pile', pos: [0.5, 0, 0], p: { h: H14, from: 0.001, grow: [W('b04', '14'), 0.5] } },
-      { type: 'pile', pos: [0.5, H14 + 0.005, 0], p: { h: H14, from: 0.001, grow: [W('b04', 'da'), 0.5] } },
-      { type: 'pile', pos: [0.5, 2 * H14 + 0.01, 0], p: { h: H14, from: 0.001, grow: [W('b04', 'más'), 0.5] } },
+      { type: 'pile', pos: [-1.0, 0, 0], p: { h: H44 } },
+      ...[-0.05, 0.5, 1.05].map((x) => ({ type: 'pile', pos: [x, 0, 0] as any, s: 0.8, p: { h: H14 / 0.8 } })),
+      { type: 'halo', pos: [-0.05, 0, 0], p: { r: 0.24, at: W('b04', '14') } },
+      { type: 'halo', pos: [0.5, 0, 0], p: { r: 0.24, at: W('b04', 'da') } },
+      { type: 'halo', pos: [1.05, 0, 0], p: { r: 0.24, at: W('b04', 'más') } },
     ],
     overlays: [P1('44 ÷ 14 = 3,1', W('b04', '44'))] },
 
