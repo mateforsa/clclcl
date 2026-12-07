@@ -5567,7 +5567,7 @@
     "Noticias Caracol"
    ],
    "puntaje": 7.3,
-   "etapa": "revision",
+   "etapa": "render",
    "creado": "2026-12-07T05:37:45-03:00",
    "historial": [
     {
@@ -5613,11 +5613,16 @@
      "etapa": "revision",
      "cuando": "2026-12-07T06:29:08-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-07T06:31:56-03:00",
+     "nota": "devuelto por el revisor: plano 13 (50,6-52,4 s) huellas blancas aparecen de golpe en y 1363-1708, dentro de la franja 1240-1460 y tapadas a medias por la placa; subirlas por encima de y 1240 o sacarlas"
     }
    ],
-   "nota": "",
+   "nota": "devuelto por el revisor: plano 13 (50,6-52,4 s) huellas blancas aparecen de golpe en y 1363-1708, dentro de la franja 1240-1460 y tapadas a medias por la placa; subirlas por encima de y 1240 o sacarlas",
    "caracteres_voz": 1104
   }
  },
- "actualizado": "2026-12-07T06:29:08-03:00"
+ "actualizado": "2026-12-07T06:31:56-03:00"
 }
