@@ -5567,7 +5567,7 @@
     "Noticias Caracol"
    ],
    "puntaje": 7.3,
-   "etapa": "revision",
+   "etapa": "publicado",
    "creado": "2026-12-07T05:37:45-03:00",
    "historial": [
     {
@@ -5623,11 +5623,22 @@
      "etapa": "revision",
      "cuando": "2026-12-07T06:53:05-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_final",
+     "cuando": "2026-12-07T06:54:05-03:00",
+     "nota": "revisor: todo PASA; el dueño decide de oído Evans, Harrison, History, Cernan, Schmitt, Space.com (SIN RESOLVER)"
+    },
+    {
+     "etapa": "publicado",
+     "cuando": "2026-12-07T06:56:26-03:00",
+     "nota": "reel de prueba automático (madrugada) https://www.instagram.com/reel/DgpJ_CcTgZT/"
     }
    ],
-   "nota": "",
-   "caracteres_voz": 1104
+   "nota": "reel de prueba automático (madrugada)",
+   "caracteres_voz": 1104,
+   "link_prueba": "https://www.instagram.com/reel/DgpJ_CcTgZT/"
   }
  },
- "actualizado": "2026-12-07T06:53:05-03:00"
+ "actualizado": "2026-12-07T06:56:26-03:00"
 }
