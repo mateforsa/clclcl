@@ -15,3 +15,6 @@
 2026-12-07T07:43:22-03:00 [fabrica] central-elimina-boca-quinta: la voz gasta unos 920 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
 2026-12-07T07:43:22-03:00 [fabrica] etapa -> esperando_ok_voz
 2026-12-07T07:43:22-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~920 caracteres
+2026-12-07T08:03:36-03:00 [fabrica] central-elimina-boca-quinta: la voz gasta unos 920 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-07T08:03:37-03:00 [productor] arranco: voz (toma 1)
+2026-12-07T08:03:40-03:00 [productor] BLOQUEADO: ElevenLabs sin cuota (quedan 316 créditos, el párrafo 1 pide 405; total ~920). No se generó voz. Video queda en etapa voz hasta recargar créditos.
