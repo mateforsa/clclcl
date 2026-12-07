@@ -5647,7 +5647,7 @@
     "https://library.hbs.edu/working-knowledge/gen-ai-has-many-fans-but-few-consumers-pay-for-it"
    ],
    "puntaje": 8.3,
-   "etapa": "voz",
+   "etapa": "revision",
    "creado": "2026-12-07T07:37:09-03:00",
    "historial": [
     {
@@ -5673,6 +5673,16 @@
      "etapa": "voz",
      "cuando": "2026-12-07T07:39:41-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-07T07:57:25-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "revision",
+     "cuando": "2026-12-07T08:03:01-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
@@ -5738,5 +5748,5 @@
    "caracteres_voz": 920
   }
  },
- "actualizado": "2026-12-07T07:43:22-03:00"
+ "actualizado": "2026-12-07T08:03:01-03:00"
 }

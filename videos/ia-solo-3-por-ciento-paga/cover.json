@@ -1,0 +1,3 @@
+{ "beat": "b01", "frac": 0.92,
+  "overlay": { "kicker": "IA", "y": 64,
+    "lines": [ { "t": "3 DE CADA 100", "size": 128 }, { "t": "PAGAN POR LA IA", "c": "yellow", "size": 112 }, { "t": "+10% DE PRECIO → −46% DE DEMANDA", "size": 48, "c": "cyan" } ] } }
