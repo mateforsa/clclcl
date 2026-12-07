@@ -5686,7 +5686,7 @@
     "https://noticiasargentinas.com/deportes/torneo-clausura--boca--que-va-por-la-quintuple-corona--visita-a-rosario-central-por-un-lugar-en-la-final_a6b13fed0201e707c67136b89"
    ],
    "puntaje": 7.3,
-   "etapa": "verificado",
+   "etapa": "voz",
    "creado": "2026-12-07T07:37:10-03:00",
    "historial": [
     {
@@ -5722,10 +5722,21 @@
      "etapa": "verificado",
      "cuando": "2026-12-07T07:43:04-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-07T07:43:22-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-07T07:43:22-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
-   "nota": ""
+   "nota": "",
+   "caracteres_voz": 920
   }
  },
- "actualizado": "2026-12-07T07:43:04-03:00"
+ "actualizado": "2026-12-07T07:43:22-03:00"
 }
