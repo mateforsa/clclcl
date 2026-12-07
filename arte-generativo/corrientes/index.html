@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrientes — arte generativo</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0d0f14; overflow: hidden; }
+  body { display: grid; place-items: center; }
+  canvas { display: block; max-width: 100vw; max-height: 100vh; }
+  #panel {
+    position: fixed; left: 14px; bottom: 14px; padding: 10px 12px;
+    font: 11px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: #d9d4c7; background: rgba(13, 15, 20, .72); border: 1px solid rgba(217, 212, 199, .15);
+    border-radius: 4px; backdrop-filter: blur(6px); user-select: none; white-space: pre;
+  }
+  #panel.hidden { display: none; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="panel"></div>
+<script>
+'use strict';
+/* =====================================================================
+   CORRIENTES — campo de curl noise con domain warping
+   Pass 0 atmósfera · Pass 1 campo vectorial · Pass 2 partículas
+   Pass 3 bloom simulado · Pass 4 viñeta, grano en luminancia, paspartú
+   ===================================================================== */
+
+const params = new URLSearchParams(location.search);
+
+const CONFIG = {
+  seed: params.has('seed') ? parseInt(params.get('seed'), 16) : 0x5eed1a,
+  width: params.has('w') ? +params.get('w') : null,   // null → ventana
+  height: params.has('h') ? +params.get('h') : null,
+  pixelDensity: params.has('dpr') ? +params.get('dpr') : Math.min(window.devicePixelRatio || 1, 2),
+  record: params.has('record'),                       // modo cuadro a cuadro (sin rAF)
+  fps: 30,
+
+  particles: 3400,
+  substeps: 3,
+  noise: { freq: 1.35, octaves: 3, lacunarity: 2.03, gain: 0.5, warp: 0.6, timeScale: 0.045 },
+  drift: { angle: -0.62, strength: 0.22 },   // corriente dominante (rad, fracción de la velocidad)
+  speed: 0.075,          // fracción de M por segundo
+  lineWidth: 0.0016,     // fracción de M
+  trailFade: 0.035,      // alpha del velo de fondo por cuadro
+  life: [2.5, 7.0],      // segundos
+
+  margin: 0.085,         // paspartú, fracción de M
+  focal: [0.618, 0.382], // punto áureo dentro del área de obra
+  accentRatio: 0.11,
+
+  // Paletas en OKLCH [L, C, H]
+  palette: {
+    ground:     [0.175, 0.028, 258],  // 60 % atmósfera
+    groundGlow: [0.235, 0.040, 238],
+    structA:    [0.46, 0.055, 232],   // 30 % estructura (gradiente en OKLab)
+    structB:    [0.80, 0.035, 196],
+    accent:     [0.79, 0.150, 62],    // 10 % acento cálido
+    mat:        [0.935, 0.014, 86],   // paspartú algodón
+  },
+  jitter: { L: 0.035, C: 0.014, H: 7 },
+
+  bloom: { scale: 0.25, blur: 0.010, alpha: 0.42 },
+  grain: { amount: 0.13, sigma: 0.24 },
+  vignette: 0.42,
+};
+
+/* ---------------------------------------------------------------------
+   PRNG determinista: sfc32, sembrado con splitmix32
+   --------------------------------------------------------------------- */
+function splitmix32(a) {
+  return () => {
+    a |= 0; a = (a + 0x9e3779b9) | 0;
+    let t = a ^ (a >>> 16); t = Math.imul(t, 0x21f0aaad);
+    t ^= t >>> 15; t = Math.imul(t, 0x735a2d97);
+    return (t ^ (t >>> 15)) >>> 0;
+  };
+}
+function sfc32(seed) {
+  const sm = splitmix32(seed);
+  let a = sm(), b = sm(), c = sm(), d = sm();
+  return () => {
+    a >>>= 0; b >>>= 0; c >>>= 0; d >>>= 0;
+    const t = (a + b | 0) + d | 0;
+    d = d + 1 | 0; a = b ^ (b >>> 9); b = c + (c << 3) | 0;
+    c = (c << 21) | (c >>> 11); c = c + t | 0;
+    return (t >>> 0) / 4294967296;
+  };
+}
+const gauss = (rnd) => { // Box–Muller
+  const u = 1 - rnd(), v = rnd();
+  return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+};
+
+/* ---------------------------------------------------------------------
+   Simplex noise 3D (Gustavson) con permutación sembrada
+   --------------------------------------------------------------------- */
+function makeSimplex3(rnd) {
+  const grad = new Float32Array([1,1,0,-1,1,0,1,-1,0,-1,-1,0,1,0,1,-1,0,1,1,0,-1,-1,0,-1,0,1,1,0,-1,1,0,1,-1,0,-1,-1]);
+  const p = new Uint8Array(256);
+  for (let i = 0; i < 256; i++) p[i] = i;
+  for (let i = 255; i > 0; i--) { const j = (rnd() * (i + 1)) | 0; const t = p[i]; p[i] = p[j]; p[j] = t; }
+  const perm = new Uint8Array(512), pm12 = new Uint8Array(512);
+  for (let i = 0; i < 512; i++) { perm[i] = p[i & 255]; pm12[i] = perm[i] % 12; }
+  const F3 = 1 / 3, G3 = 1 / 6;
+  return function (x, y, z) {
+    const s = (x + y + z) * F3;
+    const i = Math.floor(x + s), j = Math.floor(y + s), k = Math.floor(z + s);
+    const t = (i + j + k) * G3;
+    const x0 = x - (i - t), y0 = y - (j - t), z0 = z - (k - t);
+    let i1, j1, k1, i2, j2, k2;
+    if (x0 >= y0) {
+      if (y0 >= z0) { i1=1;j1=0;k1=0;i2=1;j2=1;k2=0; }
+      else if (x0 >= z0) { i1=1;j1=0;k1=0;i2=1;j2=0;k2=1; }
+      else { i1=0;j1=0;k1=1;i2=1;j2=0;k2=1; }
+    } else {
+      if (y0 < z0) { i1=0;j1=0;k1=1;i2=0;j2=1;k2=1; }
+      else if (x0 < z0) { i1=0;j1=1;k1=0;i2=0;j2=1;k2=1; }
+      else { i1=0;j1=1;k1=0;i2=1;j2=1;k2=0; }
+    }
+    const x1 = x0 - i1 + G3, y1 = y0 - j1 + G3, z1 = z0 - k1 + G3;
+    const x2 = x0 - i2 + 2 * G3, y2 = y0 - j2 + 2 * G3, z2 = z0 - k2 + 2 * G3;
+    const x3 = x0 - 1 + 3 * G3, y3 = y0 - 1 + 3 * G3, z3 = z0 - 1 + 3 * G3;
+    const ii = i & 255, jj = j & 255, kk = k & 255;
+    let n = 0, tt, g;
+    tt = 0.6 - x0*x0 - y0*y0 - z0*z0;
+    if (tt > 0) { g = pm12[ii + perm[jj + perm[kk]]] * 3; tt *= tt; n += tt * tt * (grad[g]*x0 + grad[g+1]*y0 + grad[g+2]*z0); }
+    tt = 0.6 - x1*x1 - y1*y1 - z1*z1;
+    if (tt > 0) { g = pm12[ii + i1 + perm[jj + j1 + perm[kk + k1]]] * 3; tt *= tt; n += tt * tt * (grad[g]*x1 + grad[g+1]*y1 + grad[g+2]*z1); }
+    tt = 0.6 - x2*x2 - y2*y2 - z2*z2;
+    if (tt > 0) { g = pm12[ii + i2 + perm[jj + j2 + perm[kk + k2]]] * 3; tt *= tt; n += tt * tt * (grad[g]*x2 + grad[g+1]*y2 + grad[g+2]*z2); }
+    tt = 0.6 - x3*x3 - y3*y3 - z3*z3;
+    if (tt > 0) { g = pm12[ii + 1 + perm[jj + 1 + perm[kk + 1]]] * 3; tt *= tt; n += tt * tt * (grad[g]*x3 + grad[g+1]*y3 + grad[g+2]*z3); }
+    return 32 * n; // ~[-1, 1]
+  };
+}
+
+/* ---------------------------------------------------------------------
+   Color perceptual: OKLCH ⇄ OKLab ⇄ sRGB, con recorte de gamut por croma
+   --------------------------------------------------------------------- */
+const lchToLab = ([L, C, H]) => { const r = H * Math.PI / 180; return [L, C * Math.cos(r), C * Math.sin(r)]; };
+const labToLch = ([L, a, b]) => [L, Math.hypot(a, b), (Math.atan2(b, a) * 180 / Math.PI + 360) % 360];
+function labToLinear([L, a, b]) {
+  const l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3;
+  const m = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3;
+  const s = (L - 0.0894841775 * a - 1.2914855480 * b) ** 3;
+  return [
+     4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s,
+    -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s,
+    -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s,
+  ];
+}
+const inGamut = (rgb) => rgb.every((v) => v >= -1e-4 && v <= 1 + 1e-4);
+const encode = (v) => { v = Math.min(1, Math.max(0, v)); return v <= 0.0031308 ? 12.92 * v : 1.055 * v ** (1 / 2.4) - 0.055; };
+function lchToRgb255(lch) {
+  let [L, C, H] = lch; L = Math.min(1, Math.max(0, L));
+  let lin = labToLinear(lchToLab([L, C, H]));
+  if (!inGamut(lin)) { // búsqueda binaria de croma: preserva L y H
+    let lo = 0, hi = C;
+    for (let i = 0; i < 18; i++) { const mid = (lo + hi) / 2; if (inGamut(labToLinear(lchToLab([L, mid, H])))) lo = mid; else hi = mid; }
+    lin = labToLinear(lchToLab([L, lo, H]));
+  }
+  return lin.map((v) => Math.round(encode(v) * 255));
+}
+const mixLab = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+const rgbStr = ([r, g, b], a = 1) => `rgba(${r},${g},${b},${a})`;
+
+/* =====================================================================
+   ESTADO
+   ===================================================================== */
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const panel = document.getElementById('panel');
+let S = null;          // estado de la obra actual
+let rafId = 0, paused = false, lastT = 0, fpsSmooth = 0;
+
+function setup() {
+  const dpr = CONFIG.pixelDensity;
+  const cssW = CONFIG.width ?? window.innerWidth;
+  const cssH = CONFIG.height ?? window.innerHeight;
+  const W = Math.round(cssW * dpr), H = Math.round(cssH * dpr);
+  canvas.width = W; canvas.height = H;
+  if (CONFIG.record) { canvas.style.width = cssW + 'px'; canvas.style.height = cssH + 'px'; }
+  const M = Math.min(W, H);
+
+  // Flujos PRNG independientes: la simulación no se altera por el grano ni el papel
+  const rndSim = sfc32(CONFIG.seed);
+  const rndNoise = sfc32(CONFIG.seed ^ 0xa5a5a5a5);
+  const rndPost = sfc32(CONFIG.seed ^ 0x1234567);
+  const noise = makeSimplex3(rndNoise);
+
+  // Área de obra dentro del paspartú
+  const mg = Math.round(CONFIG.margin * M);
+  const art = { x: mg, y: mg, w: W - 2 * mg, h: H - 2 * mg };
+  art.M = Math.min(art.w, art.h);
+
+  const artCanvas = new OffscreenCanvas(art.w, art.h);
+  const actx = artCanvas.getContext('2d');
+  const bw = Math.max(1, Math.round(art.w * CONFIG.bloom.scale)), bh = Math.max(1, Math.round(art.h * CONFIG.bloom.scale));
+  const bloomCanvas = new OffscreenCanvas(bw, bh);
+  const bctx = bloomCanvas.getContext('2d');
+
+  const P = CONFIG.palette;
+  const lab = Object.fromEntries(Object.entries(P).map(([k, v]) => [k, lchToLab(v)]));
+  const rgb = Object.fromEntries(Object.entries(P).map(([k, v]) => [k, lchToRgb255(v)]));
+
+  const S0 = { W, H, M, dpr, art, artCanvas, actx, bloomCanvas, bctx, noise, rndSim, rndPost, lab, rgb, frame: 0 };
+  S0.paper = makePaper(S0, sfc32(CONFIG.seed ^ 0x7777));
+  S0.grainTiles = makeGrain(S0, rndPost);
+  S0.vignette = makeVignette(S0);
+  S0.particles = Array.from({ length: CONFIG.particles }, () => spawn({}, S0, true));
+  pass0_atmosphere(S0, 1);
+  return S0;
+}
+
+/* ---------------------------------------------------------------------
+   Pass 1 — campo vectorial
+   ψ(p,t) = fBm(p + w·(n₁(p,t), n₂(p,t)), t)   (domain warping)
+   v = ∇×ψ = (∂ψ/∂y, −∂ψ/∂x)                   (divergencia nula)
+   --------------------------------------------------------------------- */
+function fbm(noise, x, y, z) {
+  const { octaves, lacunarity, gain } = CONFIG.noise;
+  let sum = 0, amp = 0.5, f = 1;
+  for (let o = 0; o < octaves; o++) { sum += amp * noise(x * f, y * f, z + o * 17.3); f *= lacunarity; amp *= gain; }
+  return sum;
+}
+function psi(S, x, y, t) {
+  const { freq, warp } = CONFIG.noise;
+  const px = x * freq, py = y * freq;
+  const wx = px + warp * S.noise(px + 5.2, py + 1.3, t * 0.7);
+  const wy = py + warp * S.noise(px - 3.7, py + 9.2, t * 0.7 + 4.1);
+  return fbm(S.noise, wx, wy, t);
+}
+const EPS = 1e-3;
+function curl(S, x, y, t, out) {
+  const dy = (psi(S, x, y + EPS, t) - psi(S, x, y - EPS, t)) / (2 * EPS);
+  const dx = (psi(S, x + EPS, y, t) - psi(S, x - EPS, y, t)) / (2 * EPS);
+  out[0] = dy; out[1] = -dx;
+  return out;
+}
+
+/* ---------------------------------------------------------------------
+   Partículas: coordenadas normalizadas a art.M (independencia de resolución)
+   --------------------------------------------------------------------- */
+function spawn(p, S, initial = false) {
+  const r = S.rndSim, a = S.art, ax = a.w / a.M, ay = a.h / a.M;
+  p.accent = r() < CONFIG.accentRatio;
+  if (p.accent) { // acento concentrado en el punto áureo (distribución gaussiana)
+    p.x = Math.min(ax, Math.max(0, CONFIG.focal[0] * ax + gauss(r) * 0.13));
+    p.y = Math.min(ay, Math.max(0, CONFIG.focal[1] * ay + gauss(r) * 0.13));
+  } else { p.x = r() * ax; p.y = r() * ay; }
+  p.px = p.x; p.py = p.y;
+  p.maxLife = CONFIG.life[0] + r() * (CONFIG.life[1] - CONFIG.life[0]);
+  p.life = initial ? r() * p.maxLife * 0.35 : 0;
+  // ley de potencias en el grosor: muchos finos, pocos gruesos
+  p.w = CONFIG.lineWidth * a.M * (0.45 + 2.4 * r() ** 3.2);
+
+  // Color: gradiente estructural en OKLab guiado por el ruido (campos cromáticos coherentes) + jitter ΔL ΔC ΔH
+  let base;
+  if (p.accent) base = labToLch(S.lab.accent);
+  else {
+    const t = Math.min(1, Math.max(0, 0.5 + 0.9 * S.noise(p.x * 0.9, p.y * 0.9, 91.7)));
+    base = labToLch(mixLab(S.lab.structA, S.lab.structB, t ** 1.4));
+  }
+  const J = CONFIG.jitter;
+  p.rgb = lchToRgb255([base[0] + gauss(r) * J.L, Math.max(0, base[1] + gauss(r) * J.C), base[2] + gauss(r) * J.H]);
+  p.alpha = p.accent ? 0.5 : 0.22 + r() * 0.2;
+  return p;
+}
+
+/* ---------------------------------------------------------------------
+   Pass 0 — atmósfera: velo de fondo con gradiente radial hacia el foco
+   --------------------------------------------------------------------- */
+function pass0_atmosphere(S, alpha) {
+  const { actx, art } = S;
+  const fx = CONFIG.focal[0] * art.w, fy = CONFIG.focal[1] * art.h;
+  const g = actx.createRadialGradient(fx, fy, 0, fx, fy, art.M * 0.95);
+  g.addColorStop(0, rgbStr(S.rgb.groundGlow, alpha));
+  g.addColorStop(1, rgbStr(S.rgb.ground, alpha));
+  actx.globalCompositeOperation = 'source-over';
+  actx.fillStyle = g;
+  actx.fillRect(0, 0, art.w, art.h);
+}
+
+/* ---------------------------------------------------------------------
+   Pass 1 + 2 — integración (Euler semi-implícito en subpasos) y trazo
+   --------------------------------------------------------------------- */
+const vtmp = new Float64Array(2);
+function pass12_particles(S, dt) {
+  const { actx, art } = S;
+  const t = (S.frame / CONFIG.fps) * CONFIG.noise.timeScale;
+  const k = CONFIG.speed / CONFIG.noise.freq;
+  const dxD = Math.cos(CONFIG.drift.angle) * CONFIG.drift.strength * CONFIG.speed;
+  const dyD = Math.sin(CONFIG.drift.angle) * CONFIG.drift.strength * CONFIG.speed;
+  const h = dt / CONFIG.substeps;
+  const ax = art.w / art.M, ay = art.h / art.M, sc = art.M;
+  actx.lineCap = 'round';
+  actx.globalCompositeOperation = 'source-over';
+
+  for (const p of S.particles) {
+    p.px = p.x; p.py = p.y;
+    for (let s = 0; s < CONFIG.substeps; s++) {
+      curl(S, p.x, p.y, t, vtmp);
+      p.x += (vtmp[0] * k + dxD) * h;
+      p.y += (vtmp[1] * k + dyD) * h;
+    }
+    p.life += dt;
+    const out = p.x < 0 || p.y < 0 || p.x > ax || p.y > ay;
+    if (out || p.life >= p.maxLife) { spawn(p, S); continue; }
+    // presión simulada: el trazo nace y muere afinándose
+    const pr = Math.sin(Math.PI * p.life / p.maxLife);
+    actx.strokeStyle = rgbStr(p.rgb, p.alpha * pr);
+    actx.lineWidth = p.w * (0.35 + 0.65 * pr);
+    actx.beginPath();
+    actx.moveTo(p.px * sc, p.py * sc);
+    actx.lineTo(p.x * sc, p.y * sc);
+    actx.stroke();
+  }
+}
+
+/* ---------------------------------------------------------------------
+   Pass 3 — bloom simulado: buffer reducido + desenfoque, compuesto en screen
+   --------------------------------------------------------------------- */
+function pass3_bloom(S) {
+  const { bctx, bloomCanvas, artCanvas, art } = S;
+  bctx.globalCompositeOperation = 'copy';
+  bctx.filter = `blur(${Math.max(1, CONFIG.bloom.blur * art.M * CONFIG.bloom.scale).toFixed(2)}px)`;
+  bctx.drawImage(artCanvas, 0, 0, bloomCanvas.width, bloomCanvas.height);
+  bctx.filter = 'none';
+}
+
+/* ---------------------------------------------------------------------
+   Pass 4 — post: viñeta óptica, paspartú, grano gaussiano en luminancia
+   --------------------------------------------------------------------- */
+function makeVignette(S) {
+  const { art } = S;
+  const c = new OffscreenCanvas(art.w, art.h), x = c.getContext('2d');
+  const g = x.createRadialGradient(art.w / 2, art.h / 2, art.M * 0.25, art.w / 2, art.h / 2, Math.hypot(art.w, art.h) * 0.62);
+  g.addColorStop(0, 'rgba(255,255,255,1)');
+  const v = Math.round(255 * (1 - CONFIG.vignette));
+  g.addColorStop(1, `rgba(${v},${v},${v},1)`);
+  x.fillStyle = g; x.fillRect(0, 0, art.w, art.h);
+  return c;
+}
+function makePaper(S, rnd) {
+  // Paspartú de algodón: fibras de baja frecuencia + poro fino, sólo en L
+  const { W, H, M } = S;
+  const n = makeSimplex3(rnd);
+  const c = new OffscreenCanvas(W, H), x = c.getContext('2d');
+  const img = x.createImageData(W, H), d = img.data;
+  const base = CONFIG.palette.mat, cache = new Map();
+  for (let j = 0; j < H; j++) {
+    for (let i = 0; i < W; i++) {
+      const u = i / M, v = j / M;
+      const fiber = n(u * 3, v * 40, 0) * 0.006 + n(u * 14, v * 14, 3) * 0.006;
+      const pore = (rnd() - 0.5) * 0.012;
+      const L = Math.round((base[0] + fiber + pore) * 400); // cuantización: memoiza la conversión
+      let col = cache.get(L);
+      if (!col) { col = lchToRgb255([L / 400, base[1], base[2]]); cache.set(L, col); }
+      const o = (j * W + i) * 4;
+      d[o] = col[0]; d[o + 1] = col[1]; d[o + 2] = col[2]; d[o + 3] = 255;
+    }
+  }
+  x.putImageData(img, 0, 0);
+  return c;
+}
+function makeGrain(S, rnd) {
+  // Teselas de grano gris (128 ± σ) para componer en overlay: altera luminancia, no tinte
+  const size = 256, tiles = [];
+  for (let t = 0; t < 4; t++) {
+    const c = new OffscreenCanvas(size, size), x = c.getContext('2d');
+    const img = x.createImageData(size, size), d = img.data;
+    for (let i = 0; i < d.length; i += 4) {
+      const v = Math.max(0, Math.min(255, 128 + gauss(rnd) * CONFIG.grain.sigma * 128));
+      d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255;
+    }
+    x.putImageData(img, 0, 0);
+    tiles.push(c);
+  }
+  return tiles;
+}
+
+function pass4_composite(S) {
+  const { W, H, M, art } = S;
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.globalAlpha = 1;
+  ctx.globalCompositeOperation = 'source-over';
+  ctx.drawImage(S.paper, 0, 0);
+
+  // obra + bloom + viñeta
+  ctx.drawImage(S.artCanvas, art.x, art.y);
+  ctx.globalCompositeOperation = 'screen';
+  ctx.globalAlpha = CONFIG.bloom.alpha;
+  ctx.drawImage(S.bloomCanvas, art.x, art.y, art.w, art.h);
+  ctx.globalAlpha = 1;
+  ctx.globalCompositeOperation = 'multiply';
+  ctx.drawImage(S.vignette, art.x, art.y);
+
+  // bisel del corte del paspartú: sombra interior + filo iluminado
+  ctx.globalCompositeOperation = 'source-over';
+  const b = Math.max(1, M * 0.0022);
+  ctx.fillStyle = 'rgba(0,0,0,0.28)';
+  ctx.fillRect(art.x, art.y, art.w, b); ctx.fillRect(art.x, art.y, b, art.h);
+  ctx.strokeStyle = 'rgba(255,253,245,0.55)';
+  ctx.lineWidth = b;
+  ctx.strokeRect(art.x - b / 2, art.y - b / 2, art.w + b, art.h + b);
+
+  // placa: título y semilla
+  const fs = M * 0.0125;
+  ctx.font = `500 ${fs}px ui-monospace, SFMono-Regular, Menlo, monospace`;
+  ctx.fillStyle = rgbStr(lchToRgb255([0.55, 0.012, 86]));
+  ctx.textBaseline = 'middle';
+  ctx.textAlign = 'right';
+  ctx.fillText(`CORRIENTES — 0x${CONFIG.seed.toString(16).toUpperCase()}`, art.x + art.w, art.y + art.h + (H - art.y - art.h) / 2);
+
+  // grano gaussiano en luminancia sobre todo el plano (incluye papel)
+  const tile = S.grainTiles[S.frame % S.grainTiles.length];
+  const ox = Math.floor(S.rndPost() * 256), oy = Math.floor(S.rndPost() * 256);
+  const gs = Math.max(1, Math.round(S.dpr)); // el grano escala con la densidad, no con M
+  ctx.globalCompositeOperation = 'overlay';
+  ctx.globalAlpha = CONFIG.grain.amount * 2;
+  ctx.imageSmoothingEnabled = false;
+  for (let y = -oy * gs; y < H; y += 256 * gs) for (let x = -ox * gs; x < W; x += 256 * gs) ctx.drawImage(tile, x, y, 256 * gs, 256 * gs);
+  ctx.imageSmoothingEnabled = true;
+  ctx.globalAlpha = 1;
+  ctx.globalCompositeOperation = 'source-over';
+}
+
+/* =====================================================================
+   LOOP
+   ===================================================================== */
+function renderFrame() {
+  const dt = 1 / CONFIG.fps;                 // paso fijo: determinista e independiente del framerate real
+  pass0_atmosphere(S, CONFIG.trailFade);
+  pass12_particles(S, dt);
+  pass3_bloom(S);
+  pass4_composite(S);
+  S.frame++;
+}
+
+function updatePanel(fps) {
+  panel.textContent =
+    `CORRIENTES · seed 0x${CONFIG.seed.toString(16).toUpperCase()}\n` +
+    `${S.W}×${S.H}px · ${CONFIG.particles} partículas · ${fps.toFixed(0)} fps\n` +
+    `cuadro ${S.frame}${paused ? ' · PAUSA' : ''}\n` +
+    `[R] semilla  [S] PNG  [Space] pausa  [H] panel`;
+}
+
+function loop(now) {
+  rafId = requestAnimationFrame(loop);
+  if (!paused) renderFrame();
+  const d = now - lastT; lastT = now;
+  if (d > 0) fpsSmooth += (1000 / d - fpsSmooth) * 0.05;
+  if (S.frame % 10 === 0 || paused) updatePanel(fpsSmooth);
+}
+
+function restart() {
+  cancelAnimationFrame(rafId);
+  S = setup();
+  updatePanel(0);
+  if (!CONFIG.record) rafId = requestAnimationFrame(loop);
+}
+
+function exportPNG() {
+  canvas.toBlob((blob) => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `corrientes_0x${CONFIG.seed.toString(16)}_f${S.frame}_${S.W}x${S.H}.png`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }, 'image/png');
+}
+
+window.addEventListener('keydown', (e) => {
+  if (e.code === 'KeyR') { CONFIG.seed = splitmix32(CONFIG.seed)() || 1; restart(); } // cadena de semillas reproducible
+  else if (e.code === 'KeyS') exportPNG();
+  else if (e.code === 'Space') { paused = !paused; updatePanel(fpsSmooth); e.preventDefault(); }
+  else if (e.code === 'KeyH') panel.classList.toggle('hidden');
+});
+let resizeT = 0;
+window.addEventListener('resize', () => {
+  if (CONFIG.width || CONFIG.record) return;
+  clearTimeout(resizeT); resizeT = setTimeout(restart, 250);
+});
+
+if (CONFIG.record) panel.classList.add('hidden');
+restart();
+window.renderFrame = renderFrame; // API para el render cuadro a cuadro
+window.__ready = true;
+</script>
+</body>
+</html>
