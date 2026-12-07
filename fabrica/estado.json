@@ -5638,7 +5638,41 @@
    "nota": "reel de prueba automático (madrugada)",
    "caracteres_voz": 1104,
    "link_prueba": "https://www.instagram.com/reel/DgpJ_CcTgZT/"
+  },
+  "ia-solo-3-por-ciento-paga": {
+   "titulo": "Solo 3 de cada 100 pagan por la IA: y si sube 10%, la demanda cae a la mitad",
+   "tema": "negocios y tecnología",
+   "fuentes": [
+    "https://infobae.com/estados-unidos/2026/12/06/solo-3-de-cada-100-estadounidenses-pagan-por-usar-inteligencia-artificial-segun-un-estudio-de-harvard",
+    "https://library.hbs.edu/working-knowledge/gen-ai-has-many-fans-but-few-consumers-pay-for-it"
+   ],
+   "puntaje": 8.3,
+   "etapa": "idea",
+   "creado": "2026-12-07T07:37:09-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-07T07:37:09-03:00"
+    }
+   ]
+  },
+  "central-elimina-boca-quinta": {
+   "titulo": "Central 2, Boca 0: se cayó la quíntuple corona a un paso de la final",
+   "tema": "fútbol",
+   "fuentes": [
+    "https://www.lanacion.com.ar/deportes/futbol/rosario-central-vs-boca-en-vivo-nid06122026/",
+    "https://noticiasargentinas.com/deportes/torneo-clausura--boca--que-va-por-la-quintuple-corona--visita-a-rosario-central-por-un-lugar-en-la-final_a6b13fed0201e707c67136b89"
+   ],
+   "puntaje": 7.3,
+   "etapa": "idea",
+   "creado": "2026-12-07T07:37:10-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-07T07:37:10-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-07T06:56:26-03:00"
+ "actualizado": "2026-12-07T07:37:10-03:00"
 }
