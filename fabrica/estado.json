@@ -5647,7 +5647,7 @@
     "https://library.hbs.edu/working-knowledge/gen-ai-has-many-fans-but-few-consumers-pay-for-it"
    ],
    "puntaje": 8.3,
-   "etapa": "guion",
+   "etapa": "voz",
    "creado": "2026-12-07T07:37:09-03:00",
    "historial": [
     {
@@ -5658,9 +5658,25 @@
      "etapa": "guion",
      "cuando": "2026-12-07T07:38:38-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "verificado",
+     "cuando": "2026-12-07T07:39:22-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-07T07:39:41-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-07T07:39:41-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
-   "nota": ""
+   "nota": "",
+   "caracteres_voz": 942
   },
   "central-elimina-boca-quinta": {
    "titulo": "Central 2, Boca 0: se cayó la quíntuple corona a un paso de la final",
@@ -5686,5 +5702,5 @@
    "nota": ""
   }
  },
- "actualizado": "2026-12-07T07:38:50-03:00"
+ "actualizado": "2026-12-07T07:39:41-03:00"
 }
