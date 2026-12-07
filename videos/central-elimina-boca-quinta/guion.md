@@ -13,17 +13,17 @@ Nota de fuentes: el desarrollo del partido (VAR, penal, minuto, gol de Pizarro, 
 3. Boca llegaba con la vitrina llena.
 4. En pocas semanas había ganado la Tabla Anual, la Copa Sudamericana y la Copa Argentina.
 5. El Clausura iba a ser su cuarto título del año.
-6. Pero en el Gigante de Arroyito, a los 11 minutos, el partido cambió.
+6. Pero en el Gigante de Arroyito el partido cambió.
 7. Según La Nación, el árbitro Facundo Tello revisó el VAR y cobró penal por una falta de Álvaro Montero sobre Enzo Copetti.
-8. Ángel Di María lo pateó y puso el 1 a 0.
+8. A los 11 minutos, Ángel Di María lo pateó y puso el 1 a 0.
 9. A los 5 minutos del segundo tiempo llegó el otro.
-10. Vicente Pizarro le pegó de primera, la pelota tocó el palo y entró.
-11. Después del partido, Di María dijo: «A muchos no les va a gustar esto».
+10. Vicente Pizarro le pegó de primera y la metió.
+11. Después del partido, Di María dijo que a muchos no les iba a gustar.
 12. Ahora Central juega la final con River.
 13. Es el sábado 12 de diciembre, en el Estadio Único de La Plata.
 14. Ese día te cuento quién se queda con el Clausura.
 
-180 palabras dichas, unos 60 segundos.
+176 palabras dichas (vuelta 2), unos 60 segundos.
 
 Pronunciación: River -> "[Ríber.|River.]" (glosario, probada). VAR: PRONUNCIACIÓN A CONFIRMAR (no está en el glosario; se escribió "[var|VAR]", generar variantes, por ejemplo "var" y "ve a erre"). El resto son nombres en castellano.
 
@@ -31,13 +31,13 @@ Pronunciación: River -> "[Ríber.|River.]" (glosario, probada). VAR: PRONUNCIAC
 
 | Dato | Frase del guion | Fuentes |
 |---|---|---|
-| Rosario Central 2, Boca 0, semifinal del Clausura 2026 | 1, 2 | La Nación (https://www.lanacion.com.ar/deportes/futbol/rosario-central-vs-boca-en-vivo-nid06122026/) |
+| Rosario Central 2, Boca 0, semifinal del Clausura 2026 | 1, 2 | La Nación (https://www.lanacion.com.ar/deportes/futbol/rosario-central-vs-boca-en-vivo-nid06122026/); Opinando San Nicolás (https://www.opinandosannicolas.ar/2026/12/rosario-central-boca-resultado-semifinal-torneo-clausura-2026/) |
 | Domingo 6/12/2026, Gigante de Arroyito, árbitro Facundo Tello | 2, 6, 7 | La Nación (misma URL); previa de Canal 26 (https://www.canal26.com/deportes/2026/12/03/boca-va-por-su-cuarto-titulo-del-2026-cuando-juega-la-semifinal-del-torneo-clausura-ante-rosario-central/); La Capital (https://www.lacapital.com.ar/c10295158) |
 | Tres títulos en 25 días: Tabla Anual, Sudamericana, Copa Argentina | 1, 3, 4 | La Nación (https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-de-campeones-de-la-copa-argentina-tras-el-titulo-de-boca-nid02122026/); EFE vía Infobae (https://www.infobae.com/america/agencias/2026/12/03/3-0-boca-golea-a-platense-y-conquista-su-tercer-trofeo-del-ano-con-la-copa-argentina/) |
 | El Clausura era el cuarto título del año | 1, 5 | La Nación ("cuarta celebración"); Canal 26 (título de la previa) |
-| Penal a los 11 min tras revisión de VAR, falta de Montero sobre Copetti, lo convierte Di María | 6, 7, 8 | La Nación (crónica del partido) |
-| Pizarro, 5 min del segundo tiempo, de primera, palo y adentro | 9, 10 | La Nación (crónica del partido) |
-| Cita de Di María "A muchos no les va a gustar esto" | 11 | La Nación (crónica del partido) |
+| Penal cobrado a los 9 min tras revisión de VAR (falta de Montero sobre Copetti), convertido por Di María a los 11 | 7, 8 | La Nación (crónica); Infobae (https://www.infobae.com/deportes/2026/12/07/la-lupa-sobre-el-penal-que-adelanto-a-rosario-central-frente-a-boca-por-la-semifinal-del-torneo-clausura/) |
+| Pizarro, 5 min del segundo tiempo, de primera ("tocó el palo" se sacó: una sola fuente) | 9, 10 | La Nación (crónica); Opinando San Nicolás (https://www.opinandosannicolas.ar/2026/12/rosario-central-boca-resultado-semifinal-torneo-clausura-2026/) |
+| Di María dijo que a muchos no les iba a gustar (paráfrasis sin comillas: la cita textual varía entre medios) | 11 | La Nación (crónica); Opinando San Nicolás (misma URL de arriba) |
 | Final con River, sábado 12/12, Estadio Único de La Plata | 12, 13 | La Nación (crónica del partido) |
 
 ## Placas por plano
@@ -47,17 +47,17 @@ Pronunciación: River -> "[Ríber.|River.]" (glosario, probada). VAR: PRONUNCIAC
 3. (sin placa: vitrina con tres trofeos)
 4. "TABLA ANUAL · SUDAMERICANA · COPA ARGENTINA"
 5. "¿EL 4.º DEL AÑO?"
-6. "GIGANTE DE ARROYITO · MIN 11"
+6. "GIGANTE DE ARROYITO · MIN 9"
 7. "VAR · PENAL" y muñecos con placas "MONTERO" y "COPETTI"; al pie "Según La Nación"
-8. "DI MARÍA · 1 - 0"
+8. "MIN 11 · DI MARÍA · 1 - 0"
 9. "SEGUNDO TIEMPO · MIN 5"
 10. "PIZARRO · 2 - 0"
-11. "«A MUCHOS NO LES VA A GUSTAR ESTO»" y abajo "ÁNGEL DI MARÍA"
+11. "DI MARÍA: A MUCHOS NO LES IBA A GUSTAR"
 12. "FINAL: CENTRAL vs. RIVER"
 13. "SÁBADO 12/12 · ESTADIO ÚNICO DE LA PLATA"
 14. "12/12"
 
-Fuente en pantalla al pie, planos 1 a 13: "Fuentes: La Nación, EFE, Canal 26".
+Fuente en pantalla al pie, planos 1 a 13: "Fuentes: La Nación, Infobae, EFE, Opinando San Nicolás".
 
 ## Títulos
 
@@ -72,6 +72,6 @@ Tres títulos en 25 días. Y el cuarto se cortó en Rosario.
 El domingo 6 de diciembre de 2026, Rosario Central le ganó 2 a 0 a Boca en la semifinal del Torneo Clausura, en el Gigante de Arroyito. Según La Nación, Di María abrió de penal tras revisión del VAR y Vicente Pizarro marcó el segundo.
 Boca venía de ganar la Tabla Anual, la Copa Sudamericana y la Copa Argentina.
 Central juega la final con River el sábado 12 de diciembre en el Estadio Único de La Plata.
-Fuentes: La Nación, EFE, Canal 26.
+Fuentes: La Nación, Infobae, EFE, Opinando San Nicolás.
 #rosariocentral #boca #torneoclausura #futbolargentino #historiasquenosabias
 ```

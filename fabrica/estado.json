@@ -5702,10 +5702,15 @@
      "etapa": "guion",
      "cuando": "2026-12-07T07:41:00-03:00",
      "nota": "devuelto por el verificador: penal cobrado a los 9 y convertido a los 11 (no cobrado a los 11); cita de Di Maria con versiones distintas, atribuir o parafrasear sin comillas; palo del gol de Pizarro solo en La Nacion"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-07T07:41:37-03:00",
+     "nota": ""
     }
    ],
-   "nota": "devuelto por el verificador: penal cobrado a los 9 y convertido a los 11 (no cobrado a los 11); cita de Di Maria con versiones distintas, atribuir o parafrasear sin comillas; palo del gol de Pizarro solo en La Nacion"
+   "nota": ""
   }
  },
- "actualizado": "2026-12-07T07:41:20-03:00"
+ "actualizado": "2026-12-07T07:41:45-03:00"
 }
