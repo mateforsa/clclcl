@@ -91,12 +91,14 @@ export const BEATS: BeatSpec[] = [
     overlays: [P1('PRECIO +10%', W('b08', 'precio')), P2('DEMANDA −46%', W('b08', 'demanda'), { size: 34 })] },
 
   // 9. Una suba chica, y casi la mitad se va.
-  { id: 'b09', set: 'room', cam: { from: [0.4, 2.0, 6.2], to: [-0.1, 1.85, 5.6], ...CAMS }, keywords: ['chica,', 'mitad'],
-    actors: [WORLD(),
-      ...[-0.9, -0.45, 0, 0.45, 0.9].map((x, i) => ({ type: 'fig', pos: [x, 0, 0.5] as any, rot: [0, PI, 0] as any, s: 0.45,
-        p: { shirt: ['#2f8fd8', '#e0703a', '#3fae6a', '#c8475e', '#8a64d6'][i], phase: i } })),
-      ...[-0.68, -0.22, 0.22, 0.68].map((x, i) => ({ type: 'fig', pos: [x, 0, -0.1] as any, rot: [0, PI, 0] as any, s: 0.45,
-        p: { shirt: ['#e0b13a', '#2fb5b0', '#d65a9a', '#5c7fe0'][i], phase: i + 2, go: { at: W('b09', 'mitad') - 0.2 + i * 0.12, v: 0.9 } } })),
+  { id: 'b09', set: 'room', cam: { from: [0.3, 2.0, 6.2], to: [-0.1, 1.85, 5.8], ...CAMS }, keywords: ['chica,', 'mitad'],
+    actors: [WORLD({ lamp: [0, 0.8] }),
+      // 5 se quedan mirando a cámara; 5 (los de afuera de cada fila) salen caminando por los costados antes de 36,0 s.
+      ...[[0, 0.5, 0], [-1.0, -0.3, 0], [-0.5, -0.3, 0], [0, -0.3, 0], [0.5, -0.3, 0],
+          [-0.45, 0.5, -1], [-0.9, 0.5, -1], [0.45, 0.5, 1], [0.9, 0.5, 1], [1.0, -0.3, 1]].map(([x, z, dir], i) => ({ type: 'fig', pos: [x, 0, z] as any,
+        rot: [0, dir === 0 ? 0 : (dir * PI) / 2, 0] as any, s: 0.45,
+        p: { shirt: ['#2f8fd8', '#e0703a', '#3fae6a', '#c8475e', '#8a64d6', '#e0b13a', '#2fb5b0', '#d65a9a', '#5c7fe0', '#b8743a'][i], phase: i,
+          go: dir === 0 ? undefined : { at: W('b09', 'chica,') + 0.2, v: 2.3 } } })),
     ],
     overlays: [P1('CASI LA MITAD', W('b09', 'mitad'))] },
 
