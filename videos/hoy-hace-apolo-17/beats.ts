@@ -140,7 +140,7 @@ const RAW: BeatSpec[] = [
     actors: [MOON(16),
       { type: 'lem', pos: [0, 0, -0.6] },
       { type: 'astro', pos: [0, 0, 0.8], rot: [0, 3.14, 0], p: { pose: 'climb' }, move: { to: [0, 0.42, 0.78], at: W('b13', 'sube'), dur: 1.4 } },
-      { type: 'prints', pos: [0.1, 0, 2.4], p: { n: 6, at: W('b13', 'huellas'), every: 0.08, glow: 1.2 } },
+      { type: 'prints', pos: [0.75, 0, 1.3], rot: [0, 0.5, 0], p: { n: 5, dz: 0.28, glow: 1.2 } },
     ],
     overlays: [P1('b13', 'ÚLTIMAS HUELLAS EN LA LUNA')] },
 
@@ -191,7 +191,7 @@ const FIT: Record<string, { fov?: number; shift?: number }> = {
   b10: { fov: 56.10, shift: -0.0219 },
   b11: { fov: 44.00, shift: 0.0583 },
   b12: { fov: 58.42, shift: -0.0504 },
-  b13: { fov: 63.50, shift: -0.0240 },
+  b13: { fov: 63.50, shift: -0.0195 },
   b14: { fov: 55.32, shift: -0.0605 },
   b15: { fov: 62.13, shift: -0.0125 },
   b16: { fov: 56.88, shift: -0.0397 },

@@ -255,7 +255,7 @@ export const Prints: React.FC<P> = ({ t, p }) => {
   const { n = 8, dz = 0.32, at, every = 0.2, glow = 0 } = p;
   return (<group>{Array.from({ length: n }, (_, i) => { const k = at === undefined ? 1 : clamp((t - at - i * every) / 0.2); if (k <= 0) return null;
     return <mesh key={i} rotation={[-PI / 2, 0, 0]} position={[(i % 2 ? 0.09 : -0.09), 0.012, -i * dz]} scale={[0.07, 0.12, 1]}>
-      <circleGeometry args={[1, 8]} /><meshStandardMaterial color={glow ? '#cfe6ff' : '#3c3d45'} emissive={glow ? '#5aa8ff' : '#000'} emissiveIntensity={glow * k} transparent opacity={k} /></mesh>; })}</group>);
+      <circleGeometry args={[1, 8]} />{qc() ? <meshBasicMaterial color="#ff00ff" toneMapped={false} /> : <meshStandardMaterial color={glow ? '#cfe6ff' : '#3c3d45'} emissive={glow ? '#5aa8ff' : '#000'} emissiveIntensity={glow * k} transparent opacity={k} />}</mesh>; })}</group>);
 };
 
 /* Trazos en el polvo (sin letras legibles): aparecen de a uno */
