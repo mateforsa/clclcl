@@ -306,9 +306,9 @@ export const Spot: React.FC<P> = ({ t, p }) => { const k = grow(t, p.at, 0.4);
 /* Fila de 12 astronautas en miniatura: crecen desde el piso de a uno (p.at, p.every). p.hi = índices resaltados */
 export const Twelve: React.FC<P> = ({ t, p }) => {
   const { at, every = 0.12, hi = [] } = p;
-  return (<group>{Array.from({ length: 12 }, (_, i) => { const row = i < 6 ? 0 : 1; const col = i % 6; const x = (col - 2.5) * 0.36 + (row ? 0.18 : 0), z = row ? -0.55 : 0;
+  return (<group>{Array.from({ length: 12 }, (_, i) => { const row = i < 6 ? 0 : 1; const col = i % 6; const x = (col - 2.5) * 0.4 + (row ? 0.2 : 0), z = row ? -0.55 : 0;
     const k = at === undefined ? 1 : eo(clamp((t - at - i * every) / 0.4)); if (k <= 0.001) return null;
-    return <group key={i} position={[x, 0, z]} scale={[0.55, 0.55 * k, 0.55]}><Astro t={t} tt={0} p={{ pose: 'idle', ph: i, stripe: hi.includes(i) ? '#e05050' : undefined }} /></group>; })}</group>);
+    return <group key={i} position={[x, 0, z]} scale={[0.46, 0.46 * k, 0.46]}><Astro t={t} tt={0} p={{ pose: 'idle', ph: i, stripe: hi.includes(i) ? '#e05050' : undefined }} /></group>; })}</group>);
 };
 
 /* Cápsula con tres paracaídas que baja al agua (p.at, p.dur, p.h) */
