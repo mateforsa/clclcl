@@ -16,3 +16,5 @@
 2026-12-07T05:49:43-03:00 [productor] beats.ts, entry.ts y props.tsx escritos (plataforma de noche, Luna, espacio, océano; astronautas con visor sin cara, sin texto 3D); stills
 2026-12-07T06:04:54-03:00 [productor] QC máscara magenta: figuras entre y 424 y 1216 px y x ≤ 912 en los 17 planos; franja de subtítulos con velo oscuro; audio mezclado; arranca render
 2026-12-07T06:05:13-03:00 [fabrica] etapa -> render
+2026-12-07T06:11:56-03:00 [productor] render listo: out/hoy-hace-apolo-17/hoy-hace-apolo-17.mp4, 70 s (69,78 s; 1080x1920 30 fps h264+aac). Portada: instagram/portadas/hoy-hace-apolo-17.jpg (sin 'hoy'). Observaciones: plano 8 la esfera lunar queda bajo el piso del set y se ve el piso violeta; placa del plano 6 en fuente chica (≥24 px). PRONUNCIACIÓN SIN RESOLVER: Evans, Harrison, History (ver arriba)
+2026-12-07T06:11:56-03:00 [fabrica] etapa -> revision
