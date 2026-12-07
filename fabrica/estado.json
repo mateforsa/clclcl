@@ -5567,7 +5567,7 @@
     "Noticias Caracol"
    ],
    "puntaje": 7.3,
-   "etapa": "voz",
+   "etapa": "render",
    "creado": "2026-12-07T05:37:45-03:00",
    "historial": [
     {
@@ -5593,11 +5593,16 @@
      "etapa": "voz",
      "cuando": "2026-12-07T05:41:09-03:00",
      "nota": "voz sin OK (regla voz_sin_ok del dueño)"
+    },
+    {
+     "etapa": "render",
+     "cuando": "2026-12-07T06:05:13-03:00",
+     "nota": ""
     }
    ],
    "nota": "",
    "caracteres_voz": 1104
   }
  },
- "actualizado": "2026-12-07T05:41:22-03:00"
+ "actualizado": "2026-12-07T06:05:13-03:00"
 }

@@ -1,0 +1,3 @@
+{ "beat": "b05", "frac": 0.9,
+  "overlay": { "y": 58, "kicker": "APOLO 17",
+    "lines": [ { "t": "LA ÚLTIMA VEZ", "size": 128 }, { "t": "QUE ALGUIEN", "size": 128 }, { "t": "PISÓ LA LUNA", "c": "yellow", "size": 128 }, { "t": "7/12/1972", "size": 72, "c": "cyan" } ] } }
