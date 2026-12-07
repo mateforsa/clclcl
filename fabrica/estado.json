@@ -5647,14 +5647,20 @@
     "https://library.hbs.edu/working-knowledge/gen-ai-has-many-fans-but-few-consumers-pay-for-it"
    ],
    "puntaje": 8.3,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-07T07:37:09-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-07T07:37:09-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-07T07:38:38-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   },
   "central-elimina-boca-quinta": {
    "titulo": "Central 2, Boca 0: se cayó la quíntuple corona a un paso de la final",
@@ -5664,15 +5670,21 @@
     "https://noticiasargentinas.com/deportes/torneo-clausura--boca--que-va-por-la-quintuple-corona--visita-a-rosario-central-por-un-lugar-en-la-final_a6b13fed0201e707c67136b89"
    ],
    "puntaje": 7.3,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-07T07:37:10-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-07T07:37:10-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-07T07:38:50-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   }
  },
- "actualizado": "2026-12-07T07:37:10-03:00"
+ "actualizado": "2026-12-07T07:38:50-03:00"
 }

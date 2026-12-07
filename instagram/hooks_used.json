@@ -458,5 +458,15 @@
     "video": "hoy-hace-apolo-17",
     "inicio": "Efeméride 'hoy hace' + número + hecho (Hoy hace 54 años despegó el último viaje con gente a la Luna.); golpe 2 la contradicción (nadie volvió a pisarla), golpe 3 fecha absoluta y hora (7/12/1972, 00:33); no es Sos X; no repite número+imagen, confesión, regla rara ni titular de transformación de los últimos; video suelto, sin parte N; 'hoy hace' solo en la voz de apertura, portada con fecha absoluta",
     "cierre": "Pregunta concreta de memoria (12 caminaron en la Luna. ¿Cuántos podés nombrar? Escribilos en los comentarios.), callback al número 12; sin Seguime, sin promesa, sin elegir entre dos"
+  },
+  {
+    "video": "ia-solo-3-por-ciento-paga",
+    "inicio": "Proporción concreta + contradicción (Solo 3 de cada 100 estadounidenses pagan por usar inteligencia artificial. Los otros 97 no ponen un peso.); golpe 3 fuente y fecha absoluta (Harvard, abril de 2026); no es Sos X; no repite efeméride, confesión, regla rara ni titular de transformación de los últimos; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Pregunta concreta con número para comentar (¿Cuánto pagarías por mes antes de pasarte a una gratis? Escribí el número.), tras callback al 3 de cada 100; sin Seguime, sin promesa, sin elegir entre dos"
+  },
+  {
+    "video": "central-elimina-boca-quinta",
+    "inicio": "Racha cortada en 2 golpes (Tres títulos en 25 días. Y el cuarto se cortó en Rosario.); golpe 2 marcador con fecha absoluta (6/12/2026, Central 2-0 Boca); no es Sos X; no repite efeméride, confesión, regla rara ni titular de transformación de los últimos; video suelto, sin parte N, sin fechas relativas",
+    "cierre": "Promesa con fecha (Ese día te cuento quién se queda con el Clausura.), callback a la final del 12/12; sin Seguime, sin pregunta, sin elegir entre dos"
   }
 ]
