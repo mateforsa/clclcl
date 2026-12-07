@@ -23,3 +23,5 @@
 2026-12-07T08:08:25-03:00 [productor] vuelta 2: plano 9 rehecho, 5 de 10 salen caminando por los costados (desde 'y', 34,9 s) antes de 36,0 s; re-render
 2026-12-07T08:15:50-03:00 [productor] render listo: out/ia-solo-3-por-ciento-paga/ia-solo-3-por-ciento-paga.mp4, 58 s (57,8 s). Vuelta 2, plano 9: 5 de 10 figuras salen caminando por los costados desde 34,45 s y quedan fuera de cuadro desde 35,77 s (f1073); los otros 5 quedan quietos, sin cruces. Máscara magenta b09 al 0/25/50/75/99 % y en f1060-1079: 0 en banda 1240-1460, 0 sobre y 420, figuras y 640-1048. Voz no regenerada; huecos de subtítulos sin cambio (mín. 25 px).
 2026-12-07T08:15:50-03:00 [fabrica] etapa -> revision
+2026-12-07T08:16:43-03:00 [revisor] APROBADO: 57,8 s 1080x1920 30fps h264+aac; -14,5 LUFS, -4,3 dBTP; sin negro/freeze/silencio; plano 9 rehecho: 5 de 10 salen caminando por los costados 34,45-35,77 s, iluminados, por delante de la fila de atrás sin atravesar, nada en y 1240-1460 salvo la placa, sin pop; resto idéntico al render anterior; Whisper 97%, 5 etiquetas, portada OK.
+2026-12-07T08:16:43-03:00 [fabrica] etapa -> esperando_ok_final
