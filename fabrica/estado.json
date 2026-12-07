@@ -5567,15 +5567,21 @@
     "Noticias Caracol"
    ],
    "puntaje": 7.3,
-   "etapa": "idea",
+   "etapa": "guion",
    "creado": "2026-12-07T05:37:45-03:00",
    "historial": [
     {
      "etapa": "idea",
      "cuando": "2026-12-07T05:37:45-03:00"
+    },
+    {
+     "etapa": "guion",
+     "cuando": "2026-12-07T05:40:04-03:00",
+     "nota": ""
     }
-   ]
+   ],
+   "nota": ""
   }
  },
- "actualizado": "2026-12-07T05:37:45-03:00"
+ "actualizado": "2026-12-07T05:40:04-03:00"
 }
