@@ -24,3 +24,4 @@
 2026-12-03T00:40:53-03:00 [oido] oído: 98 % de coincidencia; dudosos: EFE; diferencias: alan→alain; bareiro→vareiro; efe→f
 2026-12-03T00:44:02-03:00 [revisor] APROBADO: 1080x1920 30fps h264+aac 64,1 s (=timing); -14,7 LUFS, pico -3,7 dBTP; sin silencios/negros/congelados; subtítulos fuera de franjas, coinciden con guion; portada ok; 5 etiquetas. Observación: EFE SIN RESOLVER (Whisper oye 'F'), decide el dueño de oído; en b08 (38,5 s) el pedestal de la derecha toca el borde, el trofeo queda entero.
 2026-12-03T00:44:03-03:00 [fabrica] etapa -> esperando_ok_final
+2026-12-07T05:35:32-03:00 [dueño] APROBADO (esperando_ok_final -> listo)

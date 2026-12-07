@@ -4973,7 +4973,7 @@
     "https://www.infobae.com/america/agencias/2026/12/03/3-0-boca-golea-a-platense-y-conquista-su-tercer-trofeo-del-ano-con-la-copa-argentina/"
    ],
    "puntaje": 8.0,
-   "etapa": "esperando_ok_final",
+   "etapa": "listo",
    "creado": "2026-12-02T23:37:55-03:00",
    "historial": [
     {
@@ -5024,6 +5024,11 @@
      "etapa": "esperando_ok_final",
      "cuando": "2026-12-03T00:44:03-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "listo",
+     "cuando": "2026-12-07T05:35:32-03:00",
+     "nota": "aprobado por el dueño desde esperando_ok_final"
     }
    ],
    "nota": "",
@@ -5037,7 +5042,7 @@
     "https://www.ambito.com/negocios/cuanto-sale-el-muse-charm-el-tamagotchi-mark-zuckerberg-n6326739"
    ],
    "puntaje": 7.3,
-   "etapa": "esperando_ok_final",
+   "etapa": "listo",
    "creado": "2026-12-02T23:37:55-03:00",
    "historial": [
     {
@@ -5088,6 +5093,11 @@
      "etapa": "esperando_ok_final",
      "cuando": "2026-12-03T00:27:34-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "listo",
+     "cuando": "2026-12-07T05:35:53-03:00",
+     "nota": "aprobado por el dueño desde esperando_ok_final"
     }
    ],
    "nota": "",
@@ -5548,7 +5558,24 @@
    "nota": "reel de prueba automático (madrugada)",
    "caracteres_voz": 855,
    "link_prueba": "https://www.instagram.com/reel/DgfNOxztOfo/"
+  },
+  "hoy-hace-apolo-17": {
+   "titulo": "Hoy hace 54 años: la última vez que alguien pisó la Luna",
+   "tema": "Apolo 17, 7/12/1972: última misión tripulada a la Luna; desde entonces nadie volvió",
+   "fuentes": [
+    "La Nación",
+    "Noticias Caracol"
+   ],
+   "puntaje": 7.3,
+   "etapa": "idea",
+   "creado": "2026-12-07T05:37:45-03:00",
+   "historial": [
+    {
+     "etapa": "idea",
+     "cuando": "2026-12-07T05:37:45-03:00"
+    }
+   ]
   }
  },
- "actualizado": "2026-12-03T10:12:13-03:00"
+ "actualizado": "2026-12-07T05:37:45-03:00"
 }
