@@ -5567,7 +5567,7 @@
     "Noticias Caracol"
    ],
    "puntaje": 7.3,
-   "etapa": "guion",
+   "etapa": "voz",
    "creado": "2026-12-07T05:37:45-03:00",
    "historial": [
     {
@@ -5578,10 +5578,26 @@
      "etapa": "guion",
      "cuando": "2026-12-07T05:40:04-03:00",
      "nota": ""
+    },
+    {
+     "etapa": "verificado",
+     "cuando": "2026-12-07T05:40:51-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "esperando_ok_voz",
+     "cuando": "2026-12-07T05:41:09-03:00",
+     "nota": ""
+    },
+    {
+     "etapa": "voz",
+     "cuando": "2026-12-07T05:41:09-03:00",
+     "nota": "voz sin OK (regla voz_sin_ok del dueño)"
     }
    ],
-   "nota": ""
+   "nota": "",
+   "caracteres_voz": 1104
   }
  },
- "actualizado": "2026-12-07T05:40:04-03:00"
+ "actualizado": "2026-12-07T05:41:22-03:00"
 }

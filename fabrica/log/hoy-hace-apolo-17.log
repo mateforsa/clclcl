@@ -2,3 +2,10 @@
 2026-12-07T05:37:45-03:00 [editor] elegido: sorpresa 7, vigencia 8, compartible 7, 3D 7 (7.3) porque es efeméride exacta de hoy, sin repetido en videos/ ni estado, y se cuenta bien en low-poly (cohete, módulo, Luna, contador de 54 años); 3D no más alto porque existe material real de la NASA
 2026-12-07T05:40:04-03:00 [guionista] guion escrito: 199 palabras, apertura tipo efeméride hoy hace + contradicción, cierre tipo pregunta concreta de memoria (¿cuántos de los 12 podés nombrar?). Ojo: La Nación no menciona Apolo 17 y Caracol no abrió; datos respaldados con NASA, History.com, Space.com, Wikipedia
 2026-12-07T05:40:04-03:00 [fabrica] etapa -> guion
+2026-12-07T05:40:50-03:00 [verificador] APROBADO: 17 datos, todos con fuente (demora 2h40 y primer lanzamiento nocturno confirmados por NASA SP-4029 y Aviation Week; iniciales hija por History.com y AP)
+2026-12-07T05:40:51-03:00 [fabrica] etapa -> verificado
+2026-12-07T05:41:09-03:00 [fabrica] hoy-hace-apolo-17: la voz gasta unos 1104 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
+2026-12-07T05:41:09-03:00 [fabrica] etapa -> esperando_ok_voz
+2026-12-07T05:41:09-03:00 [fabrica] voz SIN OK del dueño (regla voz_sin_ok): ~1104 caracteres
+2026-12-07T05:41:22-03:00 [productor] arranco: créditos y voz
+2026-12-07T05:41:22-03:00 [fabrica] hoy-hace-apolo-17: la voz gasta unos 1104 caracteres de ElevenLabs. AVISO: no se puede leer el saldo (la clave no tiene ese permiso); anotalo en fabrica/config.json.
