@@ -1,0 +1,223 @@
+{
+  "_info": "Elenco de EL CONSORCIO. 'tts' es como se escribe en ElevenLabs para que suene bien. 'suena' es solo referencia interna: NUNCA va en pantalla. Catálogo de pelo/ropa/nariz/accesorios en src/personajes/Personaje.tsx.",
+  "personajes": [
+    {
+      "id": "pacoGerte", "nombre": "Paco Gerte", "tts": "Paco Guerte", "suena": "para cogerte",
+      "rol": "El encargado. Sabe todo.", "depto": "PB", "zarpe": 3, "mujer": false,
+      "paleta": { "piel": "#e8a774", "pelo": "#2b2118", "ropa": "#2f63b8", "ropa2": "#d9d2c0", "pantalon": "#2f63b8", "zapatos": "#3a2a1e", "acento": "#f2c230" },
+      "cuerpo": { "ancho": 1.12, "alto": 0.95, "panza": 0.6, "cabeza": [1.04, 0.98] },
+      "pelo": "pelado_costados", "ropa": "mameluco", "nariz": "papa", "cejas": 1.3,
+      "accesorios": ["bigote_grueso"], "pose_firma": "escoba"
+    },
+    {
+      "id": "jorgeNitales", "nombre": "Jorge Nitales", "tts": "Jorge Nitales", "suena": "genitales",
+      "rol": "El administrador. Cobra de más.", "depto": "Administración", "zarpe": 2, "mujer": false,
+      "paleta": { "piel": "#f0c39a", "pelo": "#1c1c24", "ropa": "#7a4fc4", "ropa2": "#e8c43a", "pantalon": "#7a4fc4", "zapatos": "#111111", "acento": "#ffd84a" },
+      "cuerpo": { "ancho": 1.0, "alto": 1.05, "panza": 0.2, "cabeza": [0.94, 1.06] },
+      "pelo": "engominado", "ropa": "traje", "nariz": "puntiaguda", "cejas": 1.0,
+      "accesorios": ["maletin", "diente_oro", "bigote_fino"], "pose_firma": "señalar"
+    },
+    {
+      "id": "remiroTuculo", "nombre": "Remiro Tuculo", "tts": "Remiro Tu Culo", "suena": "re miro tu culo",
+      "rol": "El del 2°C. Vive pegado a la mirilla.", "depto": "2°C", "zarpe": 3, "mujer": false,
+      "paleta": { "piel": "#f3cfae", "pelo": "#7a5a3a", "ropa": "#f1ede0", "ropa2": "#d8c46a", "pantalon": "#6b5b8a", "zapatos": "#5c7fa8", "acento": "#d8c46a" },
+      "cuerpo": { "ancho": 0.82, "alto": 1.08, "panza": 0.35, "cabeza": [0.96, 1.02] },
+      "pelo": "despeinado", "ropa": "musculosa", "nariz": "gancho", "cejas": 0.9,
+      "accesorios": ["anteojos_botella", "ojeras"], "pose_firma": "parado"
+    },
+    {
+      "id": "rosaMelpito", "nombre": "Rosa Melpito", "tts": "Rosa Mel Pito", "suena": "rozame el pito",
+      "rol": "Presidenta del consorcio. La mayor de las hermanas Rosa.", "depto": "6°A", "zarpe": 3, "mujer": true,
+      "paleta": { "piel": "#f1c6a8", "pelo": "#b9a9c9", "ropa": "#e0567f", "ropa2": "#7d2a4a", "pantalon": "#7d2a4a", "zapatos": "#7d2a4a", "acento": "#e8c43a" },
+      "cuerpo": { "ancho": 1.0, "alto": 1.0, "panza": 0.3, "cabeza": [1.0, 1.0], "falda": true },
+      "pelo": "rodete", "ropa": "saco", "nariz": "puntiaguda", "cejas": 0.85,
+      "accesorios": ["anteojos_cadenita", "collar_perlas", "rosa_pin", "labios_rojos"], "pose_firma": "brazo_arriba_cartel"
+    },
+    {
+      "id": "rosaElorto", "nombre": "Rosa Elorto", "tts": "Rosa El Orto", "suena": "rozá el orto",
+      "rol": "Hermana del medio de las Rosa.", "depto": "6°B", "zarpe": 3, "mujer": true,
+      "paleta": { "piel": "#f1c6a8", "pelo": "#d9482b", "ropa": "#f08aa6", "ropa2": "#fff3a8", "pantalon": "#f08aa6", "zapatos": "#c22d5a", "acento": "#f2c230" },
+      "cuerpo": { "ancho": 1.08, "alto": 0.95, "panza": 0.5, "cabeza": [1.02, 0.98], "falda": true },
+      "pelo": "batido", "ropa": "vestido", "nariz": "puntiaguda", "cejas": 0.85,
+      "accesorios": ["aros_argolla", "rosa_pin", "labios_rojos", "lunar"], "pose_firma": "taza_en_mano"
+    },
+    {
+      "id": "rosaLapija", "nombre": "Rosa Lapija", "tts": "Rosa La Pija", "suena": "rozá la pija",
+      "rol": "La más chica de las hermanas Rosa (tiene 41).", "depto": "6°C", "zarpe": 3, "mujer": true,
+      "paleta": { "piel": "#f1c6a8", "pelo": "#f0c44c", "ropa": "#d62f8c", "ropa2": "#ffffff", "pantalon": "#d62f8c", "zapatos": "#ffffff", "acento": "#2fb8a8" },
+      "cuerpo": { "ancho": 0.9, "alto": 1.0, "panza": 0.1, "cabeza": [0.98, 1.0] },
+      "pelo": "colita", "ropa": "jogging", "nariz": "puntiaguda", "cejas": 0.85,
+      "accesorios": ["rosa_pin", "labios_rojos", "aros_argolla"], "pose_firma": "brazo_arriba_cartel"
+    },
+    {
+      "id": "doloresDelano", "nombre": "Dolores Delano", "tts": "Dolores Del Ano", "suena": "dolores del ano",
+      "rol": "Jubilada del 3°B. Se queja de todo.", "depto": "3°B", "zarpe": 3, "mujer": true,
+      "paleta": { "piel": "#efc7ab", "pelo": "#a8b8c8", "ropa": "#8fc6e0", "ropa2": "#f5f0e0", "pantalon": "#8fc6e0", "zapatos": "#e88aa8", "acento": "#f2a0c0" },
+      "cuerpo": { "ancho": 1.05, "alto": 0.9, "panza": 0.5, "cabeza": [1.0, 0.98], "falda": true },
+      "pelo": "ruleros", "ropa": "baton", "nariz": "papa", "cejas": 0.8,
+      "accesorios": ["anteojos_chicos"], "pose_firma": "taza_en_mano"
+    },
+    {
+      "id": "conchaTumadre", "nombre": "Concha Tumadre", "nombre_completo": "Concepción \"Concha\" Tumadre", "tts": "Concha Tu Madre", "suena": "la concha de tu madre",
+      "rol": "La vecina más brava del edificio.", "depto": "4°A", "zarpe": 3, "mujer": true,
+      "paleta": { "piel": "#c98a5e", "pelo": "#1a1414", "ropa": "#e8b33a", "ropa2": "#3a2412", "pantalon": "#1a1a1a", "zapatos": "#c22d2d", "acento": "#f2c230" },
+      "cuerpo": { "ancho": 1.15, "alto": 1.0, "panza": 0.45, "cabeza": [1.04, 1.0] },
+      "pelo": "crespo_enorme", "ropa": "leopardo", "nariz": "gancho", "cejas": 1.6,
+      "accesorios": ["aros_argolla", "labios_rojos", "cadena_oro"], "pose_firma": "manos_cintura"
+    },
+    {
+      "id": "doloresFuertes", "nombre": "Dolores Fuertes de Barriga", "tts": "Dolores Fuertes de Barriga", "suena": "dolores fuertes de barriga",
+      "rol": "Prima de Dolores Delano. Se queda a dormir.", "depto": "3°B (de prestado)", "zarpe": 1, "mujer": true,
+      "paleta": { "piel": "#efc7ab", "pelo": "#5a4a6a", "ropa": "#9ac87a", "ropa2": "#f5f0e0", "pantalon": "#9ac87a", "zapatos": "#7a5a3a", "acento": "#e8c43a" },
+      "cuerpo": { "ancho": 1.2, "alto": 0.92, "panza": 0.9, "cabeza": [1.0, 0.98], "falda": true },
+      "pelo": "flequillo", "ropa": "baton", "nariz": "papa", "cejas": 0.8,
+      "accesorios": ["anteojos_chicos"], "pose_firma": "taza_en_mano"
+    },
+    {
+      "id": "anaLisaMelano", "nombre": "Ana Lisa Melano", "tts": "Ana Lisa Mel Ano", "suena": "analízame el ano",
+      "rol": "Doctora del 5°A. Atiende en el palier.", "depto": "5°A", "zarpe": 3, "mujer": true,
+      "paleta": { "piel": "#f3d2b8", "pelo": "#4a2a1a", "ropa": "#ffffff", "ropa2": "#7fc0d8", "pantalon": "#3a5a7a", "zapatos": "#f5f5f5", "acento": "#9aa4b0" },
+      "cuerpo": { "ancho": 0.92, "alto": 1.05, "panza": 0.0, "cabeza": [0.96, 1.02] },
+      "pelo": "lacio_largo", "ropa": "guardapolvo", "nariz": "chica", "cejas": 0.85,
+      "accesorios": ["anteojos_chicos", "estetoscopio"], "pose_firma": "señalar"
+    },
+    {
+      "id": "deboraMelo", "nombre": "Débora Melo", "tts": "Débora Melo", "suena": "devorámelo",
+      "rol": "La cocinera del 1°A. Empanadas para todo el edificio.", "depto": "1°A", "zarpe": 2, "mujer": true,
+      "paleta": { "piel": "#d9a07a", "pelo": "#6a2a1a", "ropa": "#e05a3a", "ropa2": "#ffffff", "pantalon": "#3a3a5a", "zapatos": "#3a3a3a", "acento": "#f2c230" },
+      "cuerpo": { "ancho": 1.12, "alto": 0.95, "panza": 0.6, "cabeza": [1.02, 0.98] },
+      "pelo": "rodete", "ropa": "delantal", "nariz": "papa", "cejas": 0.9,
+      "accesorios": ["labios_rojos", "aros_argolla"], "pose_firma": "taza_en_mano"
+    },
+    {
+      "id": "benitoLacomo", "nombre": "Benito Lacomo", "tts": "Benito La Como", "suena": "vení, te la como",
+      "rol": "El novio de Débora.", "depto": "1°A", "zarpe": 2, "mujer": false,
+      "paleta": { "piel": "#e0aa80", "pelo": "#2a1a10", "ropa": "#3aa86a", "ropa2": "#ffffff", "pantalon": "#3a4a6a", "zapatos": "#2a2a2a", "acento": "#f2c230" },
+      "cuerpo": { "ancho": 0.95, "alto": 1.02, "panza": 0.2, "cabeza": [1.0, 1.0] },
+      "pelo": "corto", "ropa": "camisa", "nariz": "chica", "cejas": 1.0,
+      "accesorios": ["barba"], "pose_firma": "parado"
+    },
+    {
+      "id": "tomasLaleche", "nombre": "Tomás Laleche", "tts": "Tomás La Leche", "suena": "tomá la leche",
+      "rol": "El del kiosco de planta baja.", "depto": "Local PB", "zarpe": 2, "mujer": false,
+      "paleta": { "piel": "#f0c39a", "pelo": "#8a8a8a", "ropa": "#f2d24a", "ropa2": "#ffffff", "pantalon": "#5a4a3a", "zapatos": "#3a2a1e", "acento": "#d63a3a" },
+      "cuerpo": { "ancho": 1.0, "alto": 0.95, "panza": 0.5, "cabeza": [1.0, 1.0] },
+      "pelo": "canoso_ralo", "ropa": "remera", "nariz": "papa", "cejas": 1.0,
+      "accesorios": ["anteojos_chicos"], "pose_firma": "parado"
+    },
+    {
+      "id": "cachoRizo", "nombre": "Cacho Rizo", "tts": "Cacho Rizo", "suena": "cacho de chorizo",
+      "rol": "El parrillero oficial de la terraza.", "depto": "7°A", "zarpe": 2, "mujer": false,
+      "paleta": { "piel": "#d6956a", "pelo": "#2a1a10", "ropa": "#c8c8c8", "ropa2": "#ffffff", "pantalon": "#3a3a5a", "zapatos": "#2a2a2a", "acento": "#d63a3a" },
+      "cuerpo": { "ancho": 1.2, "alto": 0.95, "panza": 1.0, "cabeza": [1.04, 0.98] },
+      "pelo": "corto", "ropa": "delantal", "nariz": "papa", "cejas": 1.3,
+      "accesorios": ["bigote_grueso", "cadena_oro"], "pose_firma": "señalar"
+    },
+    {
+      "id": "pacaGarte", "nombre": "Paca Garte", "tts": "Paca Garte", "suena": "para cagarte",
+      "rol": "La que te caga a pedos en el ascensor.", "depto": "5°C", "zarpe": 2, "mujer": true,
+      "paleta": { "piel": "#f1c6a8", "pelo": "#3a2a2a", "ropa": "#3a6a8a", "ropa2": "#ffffff", "pantalon": "#2a2a3a", "zapatos": "#2a2a2a", "acento": "#d63a3a" },
+      "cuerpo": { "ancho": 0.95, "alto": 1.05, "panza": 0.1, "cabeza": [0.94, 1.06] },
+      "pelo": "flequillo", "ropa": "saco", "nariz": "gancho", "cejas": 1.3,
+      "accesorios": ["anteojos_chicos", "labios_rojos"], "pose_firma": "señalar"
+    },
+    {
+      "id": "cindyNero", "nombre": "Cindy Nero", "tts": "Cindy Nero", "suena": "sin dinero",
+      "rol": "Debe 14 meses de expensas.", "depto": "2°A", "zarpe": 1, "mujer": true,
+      "paleta": { "piel": "#e8b896", "pelo": "#8a3ac8", "ropa": "#2a2a2a", "ropa2": "#8a3ac8", "pantalon": "#3a4a7a", "zapatos": "#ffffff", "acento": "#8a3ac8" },
+      "cuerpo": { "ancho": 0.88, "alto": 1.0, "panza": 0.0, "cabeza": [0.98, 1.0] },
+      "pelo": "lacio_largo", "ropa": "remera", "nariz": "chica", "cejas": 0.9,
+      "accesorios": ["labios_rojos", "aros_argolla"], "pose_firma": "manos_cintura"
+    },
+    {
+      "id": "ivoRracho", "nombre": "Ivo Rracho", "tts": "Ivo Rracho", "suena": "y borracho",
+      "rol": "El del 4°D. Vuelve a las 6 de la mañana.", "depto": "4°D", "zarpe": 1, "mujer": false,
+      "paleta": { "piel": "#f0c39a", "pelo": "#6a4a2a", "ropa": "#c83a3a", "ropa2": "#ffffff", "pantalon": "#3a4a6a", "zapatos": "#2a2a2a", "acento": "#f2c230" },
+      "cuerpo": { "ancho": 0.95, "alto": 1.0, "panza": 0.4, "cabeza": [1.0, 1.0] },
+      "pelo": "despeinado", "ropa": "camisa", "nariz": "roja", "cejas": 1.0,
+      "accesorios": ["ojeras", "barba"], "pose_firma": "parado"
+    },
+    {
+      "id": "aquilesDoy", "nombre": "Aquiles Doy", "tts": "Aquiles Doy", "suena": "¿a quién le doy?",
+      "rol": "El patovica del gimnasio de la esquina.", "depto": "Gimnasio Mete Duro", "zarpe": 2, "mujer": false,
+      "paleta": { "piel": "#c98a5e", "pelo": "#1a1a1a", "ropa": "#1a1a1a", "ropa2": "#ffffff", "pantalon": "#2a2a3a", "zapatos": "#ffffff", "acento": "#f2c230" },
+      "cuerpo": { "ancho": 1.35, "alto": 1.1, "panza": 0.0, "cabeza": [0.9, 0.96] },
+      "pelo": "rapado", "ropa": "musculosa", "nariz": "ancha", "cejas": 1.4,
+      "accesorios": ["cadena_oro"], "pose_firma": "manos_cintura"
+    },
+    {
+      "id": "armandoEstebanQuito", "nombre": "Armando Esteban Quito", "tts": "Armando Esteban Quito", "suena": "armando este banquito",
+      "rol": "Carpintero. Siempre arreglando algo.", "depto": "Taller del subsuelo", "zarpe": 1, "mujer": false,
+      "paleta": { "piel": "#e0aa80", "pelo": "#b0b0b0", "ropa": "#a86a3a", "ropa2": "#d8c8a0", "pantalon": "#5a6a3a", "zapatos": "#3a2a1e", "acento": "#f2c230" },
+      "cuerpo": { "ancho": 1.0, "alto": 1.0, "panza": 0.4, "cabeza": [1.0, 1.0] },
+      "pelo": "corto", "ropa": "camisa", "nariz": "papa", "cejas": 1.2,
+      "accesorios": ["bigote_grueso", "gorra"], "pose_firma": "parado"
+    },
+    {
+      "id": "estebanDido", "nombre": "Esteban Dido", "tts": "Esteban Dido", "suena": "este bandido",
+      "rol": "El sospechoso de todos los robos del edificio.", "depto": "3°D", "zarpe": 1, "mujer": false,
+      "paleta": { "piel": "#e8b896", "pelo": "#1a1a1a", "ropa": "#3a3a3a", "ropa2": "#d63a3a", "pantalon": "#2a2a3a", "zapatos": "#ffffff", "acento": "#d63a3a" },
+      "cuerpo": { "ancho": 0.88, "alto": 1.0, "panza": 0.0, "cabeza": [0.96, 1.02] },
+      "pelo": "corto", "ropa": "jogging", "nariz": "gancho", "cejas": 1.2,
+      "accesorios": ["gorra", "bigote_fino"], "pose_firma": "parado"
+    },
+    {
+      "id": "lucasTrado", "nombre": "Lucas Trado", "tts": "Lucas Trado", "suena": "lo castrado",
+      "rol": "Veterinario. Tiene miedo de que lo nombren.", "depto": "5°B", "zarpe": 2, "mujer": false,
+      "paleta": { "piel": "#f3d2b8", "pelo": "#c89a4a", "ropa": "#5ab8a8", "ropa2": "#ffffff", "pantalon": "#5ab8a8", "zapatos": "#f5f5f5", "acento": "#9aa4b0" },
+      "cuerpo": { "ancho": 0.85, "alto": 1.0, "panza": 0.1, "cabeza": [0.98, 1.02] },
+      "pelo": "flequillo", "ropa": "guardapolvo", "nariz": "chica", "cejas": 0.9,
+      "accesorios": ["anteojos_chicos", "estetoscopio"], "pose_firma": "parado"
+    },
+    {
+      "id": "elenaNito", "nombre": "Elena Nito", "tts": "Elena Nito", "suena": "el enanito",
+      "rol": "La más bajita del edificio.", "depto": "1°C", "zarpe": 1, "mujer": true,
+      "paleta": { "piel": "#f1c6a8", "pelo": "#c84a2a", "ropa": "#4a8ad8", "ropa2": "#ffffff", "pantalon": "#4a8ad8", "zapatos": "#c22d2d", "acento": "#f2c230" },
+      "cuerpo": { "ancho": 0.9, "alto": 0.7, "panza": 0.2, "cabeza": [1.0, 1.0], "falda": true },
+      "pelo": "flequillo", "ropa": "vestido", "nariz": "chica", "cejas": 0.9,
+      "accesorios": ["labios_rojos"], "pose_firma": "manos_cintura"
+    },
+    {
+      "id": "helenChufe", "nombre": "Helen Chufe", "tts": "Helen Chufe", "suena": "el enchufe",
+      "rol": "Tiene contactos en la muni.", "depto": "7°B", "zarpe": 1, "mujer": true,
+      "paleta": { "piel": "#f1c6a8", "pelo": "#f0d27a", "ropa": "#2a2a4a", "ropa2": "#ffffff", "pantalon": "#2a2a4a", "zapatos": "#c22d2d", "acento": "#e8c43a" },
+      "cuerpo": { "ancho": 0.92, "alto": 1.05, "panza": 0.0, "cabeza": [0.96, 1.02], "falda": true },
+      "pelo": "batido", "ropa": "saco", "nariz": "puntiaguda", "cejas": 0.85,
+      "accesorios": ["collar_perlas", "labios_rojos", "aros_argolla"], "pose_firma": "señalar"
+    },
+    {
+      "id": "alanBrito", "nombre": "Alan Brito", "tts": "Alan Brito", "suena": "alambrito",
+      "rol": "Electricista trucho.", "depto": "Viene de afuera", "zarpe": 1, "mujer": false,
+      "paleta": { "piel": "#e8b896", "pelo": "#3a2a1a", "ropa": "#e86a2a", "ropa2": "#3a3a3a", "pantalon": "#e86a2a", "zapatos": "#3a2a1e", "acento": "#f2c230" },
+      "cuerpo": { "ancho": 0.8, "alto": 1.1, "panza": 0.0, "cabeza": [0.92, 1.06] },
+      "pelo": "despeinado", "ropa": "mameluco", "nariz": "puntiaguda", "cejas": 1.0,
+      "accesorios": ["gorra"], "pose_firma": "parado"
+    },
+    {
+      "id": "lolaMento", "nombre": "Lola Mento", "tts": "Lola Mento", "suena": "lo lamento",
+      "rol": "La que da las malas noticias.", "depto": "4°C", "zarpe": 1, "mujer": true,
+      "paleta": { "piel": "#e8b896", "pelo": "#2a2a2a", "ropa": "#4a4a5a", "ropa2": "#ffffff", "pantalon": "#2a2a3a", "zapatos": "#2a2a2a", "acento": "#8a8aa0" },
+      "cuerpo": { "ancho": 0.9, "alto": 1.0, "panza": 0.0, "cabeza": [0.96, 1.04], "falda": true },
+      "pelo": "lacio_largo", "ropa": "vestido", "nariz": "chica", "cejas": 1.0,
+      "accesorios": ["ojeras"], "pose_firma": "parado"
+    },
+    {
+      "id": "elsaCapunta", "nombre": "Elsa Capunta", "tts": "Elsa Capunta", "suena": "el sacapunta",
+      "rol": "La calle se llama como ella, y no deja que nadie se olvide.", "depto": "PB B", "zarpe": 2, "mujer": true,
+      "paleta": { "piel": "#efc7ab", "pelo": "#e8e8e8", "ropa": "#8a3a5a", "ropa2": "#ffffff", "pantalon": "#8a3a5a", "zapatos": "#2a2a2a", "acento": "#e8c43a" },
+      "cuerpo": { "ancho": 1.0, "alto": 0.95, "panza": 0.3, "cabeza": [1.0, 1.0], "falda": true },
+      "pelo": "rodete", "ropa": "saco", "nariz": "puntiaguda", "cejas": 0.9,
+      "accesorios": ["anteojos_cadenita", "collar_perlas"], "pose_firma": "señalar"
+    }
+  ],
+  "comercios": [
+    { "id": "chupeTito", "nombre": "Chupe Tito", "rubro": "Kiosco" },
+    { "id": "tuPepino", "nombre": "Tu Pepino", "rubro": "Verdulería" },
+    { "id": "laVacaLame", "nombre": "La Vaca Lame", "rubro": "Carnicería" },
+    { "id": "elPitoInflado", "nombre": "El Pito Inflado", "rubro": "Gomería" },
+    { "id": "meteDuro", "nombre": "Mete Duro", "rubro": "Gimnasio" },
+    { "id": "lasBolasDeFraile", "nombre": "Las Bolas de Fraile", "rubro": "Panadería" },
+    { "id": "laLenguita", "nombre": "La Lengüita", "rubro": "Pizzería" },
+    { "id": "laManchaBlanca", "nombre": "La Mancha Blanca", "rubro": "Lavadero" }
+  ]
+}
