@@ -1,0 +1,58 @@
+FECHA: 2026-12-08
+GUÍA PARA GRABAR LAS VOCES DEL EPISODIO 1 (gratis, con el celular)
+
+POR QUÉ ASÍ
+No tenés créditos en ElevenLabs ni en Higgsfield (0 créditos), y la voz más argentina que existe es la tuya.
+Grabás UNA sola vez, con tu voz normal, y yo la convierto en 3 personajes:
+  - NARRADOR: tu voz tal cual, con más cuerpo.
+  - LUCAS TRADO: un poco más aguda y apurada.
+  - DOLORES DELANO: bastante más aguda, con temblor de jubilada.
+El cambio de tono conserva el timbre, así que no queda voz de ardilla.
+
+CÓMO GRABAR (5 minutos)
+1. Andá a un lugar sin eco: un placard con ropa o abajo de una frazada sirven. Nada de cocina ni baño.
+2. Usá la app de grabadora del celu (o un audio de WhatsApp que te mandes a vos mismo). El celu a un palmo de la boca.
+3. Leé las 13 líneas EN ORDEN. Entre línea y línea quedate callado 2 SEGUNDOS (contá "mil uno, mil dos" mentalmente).
+4. Si te equivocás en una línea: no la cortes. Esperá 2 segundos y empezá de nuevo TODA la grabación. Son menos de 2 minutos.
+5. Hablá RÁPIDO, como charla de pasillo. Los virales de humor van a 2,4-3,6 palabras por segundo.
+6. Mandame el archivo tal cual (m4a, mp3, ogg u opus de WhatsApp: cualquiera sirve).
+
+ACTUACIÓN: no imites a una vieja o a un nene. Decilo con la actitud y yo cambio el tono.
+Los nombres se dicen SERIOS, como nombres normales (regla de tu serie). Nunca te rías.
+
+LAS 13 LÍNEAS (con la actitud entre corchetes)
+L01 DOLORES   [dulce y venenosa, como quien ya sabe la respuesta]
+    ¿Vos sos el del quinto B? ¿El veterinario? ¿Lucas Trado?
+L02 NARRADOR  [serio, de documental]
+    Lucas Trado tiene miedo de que lo nombren. Dolores Delano nombra a todos.
+L03 LUCAS     [nervioso, apurado]
+    Eh... sí. Subo rápido, que me espera un perro.
+L04 DOLORES   [cansada, quejosa]
+    Tranqui, nene, que con mis rodillas tenemos para rato.
+L05 DOLORES   [bajando la voz, chisme]
+    ¿Sabías que Cindy Nero, la del segundo A, debe catorce meses de expensas?
+L06 NARRADOR  [seco]
+    Primer piso.
+L07 DOLORES   [cada vez más entusiasmada]
+    Y Débora Melo vende empanadas sin factura. Y Paco Gerte duerme la siesta en la terraza. Tengo fotos.
+L08 NARRADOR  [seco]
+    Segundo piso.
+L09 LUCAS     [asustado]
+    ¿Y usted cómo sabe todo eso?
+L10 DOLORES   [orgullosa]
+    Tres meses sin ascensor, querido. La escalera es el diario del edificio.
+L11 NARRADOR  [serio, con suspenso]
+    Tercer piso. Lucas casi se salva.
+L12 DOLORES   [sonrisa falsa, lo agarra del brazo]
+    Ah, Lucas Trado... ¿el gato que anda suelto por el palier no es tuyo?
+L13 DOLORES   [sola, a cámara, tranquila]
+    Pobre pibe. Yo no sé nada de nadie, eh. Yo no me meto.
+
+ATENCIÓN DENTRO DE UNA LÍNEA: no hagas pausas de más de 1 segundo (en L02, L07 y L10 hay dos frases: decilas seguidas).
+Si sos mujer, avisame: uso otra configuración (el narrador baja en vez de que Dolores suba).
+
+OTRAS OPCIONES GRATIS (si no querés grabar vos)
+- Grabar con amigos: cada uno hace un personaje y me mandás un archivo por personaje. Queda todavía más real.
+- Piper (programa gratis y libre, voz argentina "Daniela", solo de mujer): sirve para Dolores. Para usarlo desde acá necesito
+  descargar la voz, y este entorno no tiene acceso a ese sitio (huggingface.co). Ver el mensaje del chat.
+- ElevenLabs: el plan gratis se renueva cada mes. Si se te renovaron los créditos, también sirve (por lo que tengo entendido, unos 10.000 caracteres por mes; este episodio usa 683).

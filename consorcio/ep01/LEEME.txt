@@ -1,0 +1,27 @@
+FECHA: 2026-12-08
+EPISODIO 1 - "LA DEL 3°B" (Consorcio Torre Molla) — estado: MAQUETA SIN VOZ
+
+QUÉ HAY ACÁ
+salida/ep01_maqueta_liviano.mp4  El video armado (49 s, 1080x1920, 30 fps). Imagen, subtítulos, carteles y efectos. FALTA LA VOZ.
+GRABAR_VOCES.txt                 Qué grabar con el celular y cómo (gratis). Empezá por acá.
+lineas.json                      Las 13 líneas del guion (quién la dice, el texto y la actitud).
+procesar_voces.py                Corta tu grabación en 13 líneas y crea las 3 voces (lo corro yo).
+armar.py                         Arma tiempos, efectos (bombo en cada nombre, golpe en los carteles de piso, whoosh, grillos) y la mezcla.
+Ep01.tsx / index.ts              La animación (Remotion). public/ = personajes recortados, tiempos y audio.
+
+ELENCO: Dolores Delano (3°B), Lucas Trado (5°B). Nombrados: Cindy Nero, Débora Melo, Paco Gerte.
+MECANISMO (investigacion-vecinos/patterns.txt): arranque con pregunta-acusación (PATRÓN 2), arquetipo chusma (PATRÓN 3),
+escalada por pisos (PATRÓN 5), contradicción en la última línea "Yo no me meto" (PATRÓN 4 y 6). Cierre: cartel mudo con la pregunta.
+VERIFICADOR DE COPIAS: APROBADO (13 líneas + cartel final).
+DURACIÓN: 49 s es una ESTIMACIÓN a 3 palabras/s. Con tu voz real se recalcula sola.
+
+CUANDO LLEGUE TU GRABACIÓN
+python3 consorcio/ep01/procesar_voces.py tu_grabacion.m4a
+python3 consorcio/ep01/armar.py
+npx remotion render consorcio/ep01/index.ts Ep01 consorcio/ep01/salida/ep01.mp4 --public-dir=consorcio/ep01/public
+(el cartel rojo "MAQUETA" desaparece solo cuando hay voces)
+
+PENDIENTE / LIMITACIONES
+- Sin música de fondo (no hay una cumbia libre de derechos a mano). Se agrega cuando tengas una.
+- Los personajes "hablan" con rebote, sin movimiento de boca (los dibujos no traen bocas separadas).
+- El fondo de escalera es nuevo (tu serie todavía no tenía escalera dibujada).

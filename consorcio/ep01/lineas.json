@@ -1,0 +1,15 @@
+[
+ {"id":"L01","quien":"dolores","texto":"¿Vos sos el del quinto B? ¿El veterinario? ¿Lucas Trado?","subs":"¿Vos sos el del 5°B? ¿El veterinario? ¿Lucas Trado?","nombres":["Lucas Trado"],"tono":"dulce y venenosa, como quien ya sabe la respuesta"},
+ {"id":"L02","quien":"narrador","texto":"Lucas Trado tiene miedo de que lo nombren. Dolores Delano nombra a todos.","subs":"Lucas Trado tiene miedo de que lo nombren. Dolores Delano nombra a todos.","nombres":["Lucas Trado","Dolores Delano"],"tono":"serio, de documental, sin reírse"},
+ {"id":"L03","quien":"lucas","texto":"Eh... sí. Subo rápido, que me espera un perro.","subs":"Eh... sí. Subo rápido, que me espera un perro.","nombres":[],"tono":"nervioso, apurado"},
+ {"id":"L04","quien":"dolores","texto":"Tranqui, nene, que con mis rodillas tenemos para rato.","subs":"Tranqui, nene, que con mis rodillas tenemos para rato.","nombres":[],"tono":"cansada, quejosa, se agarra la rodilla"},
+ {"id":"L05","quien":"dolores","texto":"¿Sabías que Cindy Nero, la del segundo A, debe catorce meses de expensas?","subs":"¿Sabías que Cindy Nero, la del 2°A, debe catorce meses de expensas?","nombres":["Cindy Nero"],"tono":"bajando la voz, chisme"},
+ {"id":"L06","quien":"narrador","texto":"Primer piso.","subs":"Primer piso.","nombres":[],"tono":"seco, de cartel"},
+ {"id":"L07","quien":"dolores","texto":"Y Débora Melo vende empanadas sin factura. Y Paco Gerte duerme la siesta en la terraza. Tengo fotos.","subs":"Y Débora Melo vende empanadas sin factura. Y Paco Gerte duerme la siesta en la terraza. Tengo fotos.","nombres":["Débora Melo","Paco Gerte"],"tono":"cada vez más entusiasmada"},
+ {"id":"L08","quien":"narrador","texto":"Segundo piso.","subs":"Segundo piso.","nombres":[],"tono":"seco"},
+ {"id":"L09","quien":"lucas","texto":"¿Y usted cómo sabe todo eso?","subs":"¿Y usted cómo sabe todo eso?","nombres":[],"tono":"asustado"},
+ {"id":"L10","quien":"dolores","texto":"Tres meses sin ascensor, querido. La escalera es el diario del edificio.","subs":"Tres meses sin ascensor, querido. La escalera es el diario del edificio.","nombres":[],"tono":"orgullosa"},
+ {"id":"L11","quien":"narrador","texto":"Tercer piso. Lucas casi se salva.","subs":"Tercer piso. Lucas casi se salva.","nombres":[],"tono":"serio, con suspenso"},
+ {"id":"L12","quien":"dolores","texto":"Ah, Lucas Trado... ¿el gato que anda suelto por el palier no es tuyo?","subs":"Ah, Lucas Trado... ¿el gato que anda suelto por el palier no es tuyo?","nombres":["Lucas Trado"],"tono":"lo agarra del brazo, sonrisa falsa"},
+ {"id":"L13","quien":"dolores","texto":"Pobre pibe. Yo no sé nada de nadie, eh. Yo no me meto.","subs":"Pobre pibe. Yo no sé nada de nadie, eh. Yo no me meto.","nombres":[],"tono":"sola, a cámara, toma un mate"}
+]
