@@ -1,0 +1,111 @@
+{
+  "id": "ep01",
+  "titulo": "Ascensor o parrilla",
+  "idea": "Reunión de consorcio para decidir si se arregla el ascensor o se compra una parrilla nueva.",
+  "nombres": ["jorgeNitales", "rosaMelpito", "rosaElorto", "rosaLapija", "doloresDelano", "pacoGerte", "conchaTumadre"],
+  "remate": "conchaTumadre",
+
+  "guion": "En el Consorcio Torre Molla casi se matan por una parrilla. El ascensor no anda hace tres meses, y el administrador, Jorge Nitales, llamó a reunión. La presidenta, Rosa Melpito, fue clara: primero el ascensor. Pero su hermana, Rosa Elorto, quería la parrilla. Y la más chica, Rosa Lapija, se abstuvo. Como siempre. Dolores Delano se quejó: tres pisos por escalera, y le duele todo. El encargado, Paco Gerte, propuso arreglar las dos cosas con alambre. Justo cuando iban a votar, se abrió la puerta del SUM. Era Concha Tumadre. Concha no venía a votar. Traía su propia parrilla. Resultado: ascensor roto, parrilla de Concha, y expensas cuarenta por ciento más caras. ¿Vos con quién votabas? ¿Con Rosa Melpito o con Concha Tumadre? Comentá. Porque en el Consorcio Torre Molla...",
+
+  "texto_tts": "En el Consorcio Torre Molla... casi se matan por una parrilla.\n\nEl ascensor no anda hace tres meses, y el administrador... Jorge Nitales... llamó a reunión.\n\nLa presidenta... Rosa Mel Pito... fue clara: primero el ascensor.\n\nPero su hermana... Rosa El Orto... quería la parrilla.\n\nY la más chica... Rosa La Pija... se abstuvo. Como siempre.\n\nY... Dolores Del Ano... se quejó: tres pisos por escalera, y le duele todo.\n\nEl encargado... Paco Guerte... propuso arreglar las dos cosas con alambre.\n\nJusto cuando iban a votar... se abrió la puerta del sum.\n\nEra... Concha Tu Madre.\n\nConcha no venía a votar. Traía su propia parrilla.\n\nResultado: ascensor roto, parrilla de Concha, y expensas cuarenta por ciento más caras.\n\n¿Vos con quién votabas? ¿Con Rosa Mel Pito... o con Concha Tu Madre? Comentá.\n\nPorque en el Consorcio Torre Molla...",
+
+  "voz": {
+    "narrador": "Hombre adulto, porteño/conurbano, tono de vecino chusma contando un chisme en la vereda. Serio, nunca se ríe. Ritmo ágil pero con pausa clara antes de cada nombre.",
+    "elevenlabs": "Modelo multilingüe (v2 o v3), voz con acento rioplatense. Stability ~40, Similarity ~75, Style ~30. Velocidad 1.0–1.1."
+  },
+
+  "escenas": [
+    { "frase": "En el Consorcio Torre Molla", "fondo": "fachada", "encuadre": "general", "camara": "pushin", "personajes": [] },
+    { "frase": "casi se matan por una parrilla.", "fondo": "sum", "encuadre": "medio", "camara": "temblor",
+      "personajes": [
+        { "id": "rosaMelpito", "x": 300, "expresion": "enojado", "pose": "brazo_arriba_cartel", "cartel": "PRIMERO EL ASCENSOR", "habla": false },
+        { "id": "rosaElorto", "x": 780, "expresion": "enojado", "pose": "señalar", "habla": false, "espejo": true }
+      ] },
+
+    { "frase": "El ascensor no anda hace tres meses,", "fondo": "fachada", "encuadre": "medio", "camara": "paneo",
+      "personajes": [ { "id": "pacoGerte", "x": 540, "expresion": "sospecha", "pose": "brazo_arriba_cartel", "cartel": "NO ANDA", "habla": false } ] },
+    { "frase": "y el administrador, Jorge Nitales,", "fondo": "sum", "encuadre": "primer_plano", "camara": "temblor", "nombre": "Jorge Nitales",
+      "personajes": [ { "id": "jorgeNitales", "x": 540, "expresion": "canchero", "pose": "parado", "habla": false } ] },
+    { "frase": "llamó a reunión.", "fondo": "sum", "encuadre": "general", "camara": "paneo",
+      "personajes": [
+        { "id": "doloresDelano", "x": 200, "expresion": "sospecha", "pose": "taza_en_mano", "habla": false },
+        { "id": "jorgeNitales", "x": 540, "expresion": "feliz", "pose": "señalar", "habla": true },
+        { "id": "pacoGerte", "x": 870, "expresion": "canchero", "pose": "escoba", "habla": false, "espejo": true }
+      ] },
+
+    { "frase": "La presidenta, Rosa Melpito,", "fondo": "sum", "encuadre": "primer_plano", "camara": "temblor", "nombre": "Rosa Melpito",
+      "personajes": [ { "id": "rosaMelpito", "x": 540, "expresion": "feliz", "pose": "parado", "habla": false } ] },
+    { "frase": "fue clara: primero el ascensor.", "fondo": "sum", "encuadre": "medio", "camara": "pushin",
+      "personajes": [ { "id": "rosaMelpito", "x": 460, "expresion": "enojado", "pose": "brazo_arriba_cartel", "cartel": "PRIMERO EL ASCENSOR", "habla": true } ] },
+
+    { "frase": "Pero su hermana, Rosa Elorto,", "fondo": "sum", "encuadre": "primer_plano", "camara": "temblor", "nombre": "Rosa Elorto",
+      "personajes": [ { "id": "rosaElorto", "x": 540, "expresion": "canchero", "pose": "parado", "habla": false } ] },
+    { "frase": "quería la parrilla.", "fondo": "sum", "encuadre": "medio", "camara": "pushin",
+      "personajes": [
+        { "id": "rosaElorto", "x": 620, "expresion": "feliz", "pose": "brazo_arriba_cartel", "cartel": "SÍ A LA PARRILLA", "habla": true },
+        { "id": "rosaMelpito", "x": 180, "expresion": "sospecha", "pose": "manos_cintura", "habla": false }
+      ] },
+
+    { "frase": "Y la más chica, Rosa Lapija,", "fondo": "sum", "encuadre": "primer_plano", "camara": "temblor", "nombre": "Rosa Lapija",
+      "personajes": [ { "id": "rosaLapija", "x": 540, "expresion": "vergüenza", "pose": "parado", "habla": false } ] },
+    { "frase": "se abstuvo. Como siempre.", "fondo": "sum", "encuadre": "medio", "camara": "pushin", "sfx": "grillos",
+      "personajes": [
+        { "id": "rosaMelpito", "x": 170, "expresion": "sospecha", "pose": "manos_cintura", "habla": false },
+        { "id": "rosaLapija", "x": 540, "expresion": "canchero", "pose": "brazo_arriba_cartel", "cartel": "ME ABSTENGO", "habla": false },
+        { "id": "rosaElorto", "x": 910, "expresion": "sospecha", "pose": "manos_cintura", "habla": false, "espejo": true }
+      ] },
+
+    { "frase": "Dolores Delano se quejó:", "fondo": "sum", "encuadre": "primer_plano", "camara": "temblor", "nombre": "Dolores Delano",
+      "personajes": [ { "id": "doloresDelano", "x": 540, "expresion": "enojado", "pose": "taza_en_mano", "habla": false } ] },
+    { "frase": "tres pisos por escalera, y le duele todo.", "fondo": "sum", "encuadre": "medio", "camara": "pushin",
+      "personajes": [ { "id": "doloresDelano", "x": 540, "expresion": "enojado", "pose": "manos_cintura", "habla": true } ] },
+
+    { "frase": "El encargado, Paco Gerte,", "fondo": "sum", "encuadre": "primer_plano", "camara": "temblor", "nombre": "Paco Gerte",
+      "personajes": [ { "id": "pacoGerte", "x": 540, "expresion": "canchero", "pose": "escoba", "habla": false } ] },
+    { "frase": "propuso arreglar las dos cosas con alambre.", "fondo": "sum", "encuadre": "medio", "camara": "paneo",
+      "personajes": [
+        { "id": "pacoGerte", "x": 330, "expresion": "feliz", "pose": "señalar", "habla": true },
+        { "id": "jorgeNitales", "x": 800, "expresion": "risa", "pose": "parado", "habla": false, "espejo": true }
+      ] },
+
+    { "frase": "Justo cuando iban a votar,", "fondo": "sum", "encuadre": "general", "camara": "pushin",
+      "personajes": [
+        { "id": "rosaMelpito", "x": 190, "expresion": "feliz", "pose": "brazo_arriba_cartel", "cartel": "PRIMERO EL ASCENSOR", "habla": false },
+        { "id": "rosaElorto", "x": 540, "expresion": "feliz", "pose": "brazo_arriba_cartel", "cartel": "SÍ A LA PARRILLA", "habla": false },
+        { "id": "rosaLapija", "x": 890, "expresion": "vergüenza", "pose": "parado", "habla": false, "espejo": true }
+      ] },
+    { "frase": "se abrió la puerta del SUM.", "fondo": "sum", "encuadre": "general", "camara": "paneo_izq", "sfx": "portazo",
+      "personajes": [
+        { "id": "doloresDelano", "x": 520, "expresion": "sorprendido", "pose": "parado", "habla": false, "espejo": true },
+        { "id": "jorgeNitales", "x": 840, "expresion": "sorprendido", "pose": "parado", "habla": false, "espejo": true }
+      ] },
+    { "frase": "Era Concha Tumadre.", "fondo": "sum", "encuadre": "primer_plano", "camara": "temblor_fuerte", "nombre": "Concha Tumadre",
+      "personajes": [ { "id": "conchaTumadre", "x": 540, "expresion": "enojado", "pose": "manos_cintura", "habla": false } ] },
+
+    { "frase": "Concha no venía a votar.", "fondo": "sum", "encuadre": "medio", "camara": "pushin",
+      "personajes": [ { "id": "conchaTumadre", "x": 540, "expresion": "canchero", "pose": "manos_cintura", "habla": false } ] },
+    { "frase": "Traía su propia parrilla.", "fondo": "sum", "encuadre": "medio", "camara": "pushin", "sfx": "grillos",
+      "props": [ { "tipo": "parrilla", "x": 760 } ],
+      "personajes": [ { "id": "conchaTumadre", "x": 400, "expresion": "risa", "pose": "señalar", "habla": false } ] },
+
+    { "frase": "Resultado: ascensor roto,", "fondo": "fachada", "encuadre": "medio", "camara": "paneo",
+      "personajes": [ { "id": "pacoGerte", "x": 540, "expresion": "vergüenza", "pose": "brazo_arriba_cartel", "cartel": "NO ANDA", "habla": false } ] },
+    { "frase": "parrilla de Concha,", "fondo": "sum", "encuadre": "medio", "camara": "pushin",
+      "props": [ { "tipo": "parrilla", "x": 330 } ],
+      "personajes": [ { "id": "conchaTumadre", "x": 700, "expresion": "risa", "pose": "manos_cintura", "habla": false, "espejo": true } ] },
+    { "frase": "y expensas cuarenta por ciento más caras.", "fondo": "sum", "encuadre": "medio", "camara": "pushin",
+      "personajes": [ { "id": "jorgeNitales", "x": 540, "expresion": "risa", "pose": "brazo_arriba_cartel", "cartel": "+40%", "habla": false } ] },
+
+    { "frase": "¿Vos con quién votabas? ¿Con Rosa Melpito", "fondo": "sum", "encuadre": "medio", "camara": "pushin", "nombre": "Rosa Melpito",
+      "personajes": [
+        { "id": "rosaMelpito", "x": 290, "expresion": "sospecha", "pose": "manos_cintura", "habla": false },
+        { "id": "conchaTumadre", "x": 800, "expresion": "sospecha", "pose": "manos_cintura", "habla": false, "espejo": true }
+      ] },
+    { "frase": "o con Concha Tumadre? Comentá.", "fondo": "sum", "encuadre": "medio", "camara": "temblor", "nombre": "Concha Tumadre",
+      "personajes": [
+        { "id": "rosaMelpito", "x": 290, "expresion": "enojado", "pose": "manos_cintura", "habla": false },
+        { "id": "conchaTumadre", "x": 800, "expresion": "enojado", "pose": "señalar", "habla": false, "espejo": true }
+      ] },
+    { "frase": "Porque en el Consorcio Torre Molla...", "fondo": "fachada", "encuadre": "general", "camara": "pushin", "loop": true, "personajes": [] }
+  ]
+}
