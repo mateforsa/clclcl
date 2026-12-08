@@ -1,0 +1,31 @@
+{
+  "_info": "Rediseño v2 'bien argentino'. Pisa solo nariz, objeto y algunos rasgos; peinado, ropa base y colores son los de elenco.json.",
+  "personajes": {
+    "pacoGerte":           { "nariz": "papa",       "escalaNariz": 1.7, "objeto": "llavero" },
+    "jorgeNitales":        { "nariz": "larga",      "escalaNariz": 1.6, "objeto": "carpeta" },
+    "remiroTuculo":        { "nariz": "aguilena",   "escalaNariz": 1.6, "objeto": "prismaticos" },
+    "rosaMelpito":         { "nariz": "ganchuda",   "escalaNariz": 1.5, "objeto": "campanita" },
+    "rosaElorto":          { "nariz": "bulbosa",    "escalaNariz": 1.4, "objeto": "taza" },
+    "rosaLapija":          { "nariz": "respingada", "escalaNariz": 1.6, "objeto": "celular", "accesorios_extra": ["rinonera"] },
+    "doloresDelano":       { "nariz": "redonda",    "escalaNariz": 1.6, "objeto": "mate" },
+    "conchaTumadre":       { "nariz": "triangular", "escalaNariz": 1.5, "objeto": "chancleta" },
+    "doloresFuertes":      { "nariz": "papa",       "escalaNariz": 1.5, "objeto": "taza" },
+    "anaLisaMelano":       { "nariz": "respingada", "escalaNariz": 1.4, "objeto": "sobre" },
+    "deboraMelo":          { "nariz": "papa",       "escalaNariz": 1.5, "objeto": "empanadas" },
+    "benitoLacomo":        { "nariz": "aguilena",   "escalaNariz": 1.5, "objeto": "mate", "ropa": "camiseta_futbol" },
+    "tomasLaleche":        { "nariz": "bulbosa",    "escalaNariz": 1.5, "objeto": "leche", "accesorios_extra": ["anteojos_cuello"] },
+    "cachoRizo":           { "nariz": "chata",      "escalaNariz": 1.5, "objeto": "chori" },
+    "pacaGarte":           { "nariz": "larga",      "escalaNariz": 1.5, "objeto": "bolsa" },
+    "cindyNero":           { "nariz": "respingada", "escalaNariz": 1.4, "objeto": "billetera" },
+    "ivoRracho":           { "nariz": "roja",       "escalaNariz": 1.6, "objeto": "botella", "ropa": "camiseta_futbol" },
+    "aquilesDoy":          { "nariz": "aguilena",   "escalaNariz": 1.4, "objeto": "pesa", "accesorios_extra": ["rinonera"] },
+    "armandoEstebanQuito": { "nariz": "papa",       "escalaNariz": 1.6, "objeto": "martillo" },
+    "estebanDido":         { "nariz": "ganchuda",   "escalaNariz": 1.5, "objeto": "medialuna", "accesorios_extra": ["rinonera"] },
+    "lucasTrado":          { "nariz": "respingada", "escalaNariz": 1.3, "objeto": "tijera" },
+    "elenaNito":           { "nariz": "redonda",    "escalaNariz": 1.3, "objeto": "bolsa" },
+    "helenChufe":          { "nariz": "larga",      "escalaNariz": 1.4, "objeto": "enchufe" },
+    "alanBrito":           { "nariz": "triangular", "escalaNariz": 1.4, "objeto": "cable" },
+    "lolaMento":           { "nariz": "aguilena",   "escalaNariz": 1.4, "objeto": "celular" },
+    "elsaCapunta":         { "nariz": "ganchuda",   "escalaNariz": 1.4, "objeto": "cartel_calle" }
+  }
+}

@@ -1,6 +1,8 @@
 import React from 'react';
 import { random, useCurrentFrame } from 'remotion';
 import elenco from '../../elenco.json';
+import rediseno from '../../rediseno_v2.json';
+import { Objeto } from './Objetos';
 
 // ─────────────────────────────────────────────────────────────
 // Sistema de personajes de EL CONSORCIO.
@@ -20,7 +22,28 @@ export type DatosPersonaje = {
   paleta: Paleta;
   cuerpo: { ancho: number; alto: number; panza: number; cabeza: number[]; falda?: boolean };
   pelo: string; ropa: string; nariz: string; cejas: number; accesorios: string[]; pose_firma?: string;
+  escalaNariz?: number; objeto?: string;
 };
+
+type DatosV2 = { nariz?: string; escalaNariz?: number; ropa?: string; accesorios_extra?: string[]; objeto?: string; paleta?: Partial<Paleta> };
+const V2 = (rediseno as unknown as { personajes: Record<string, DatosV2> }).personajes;
+
+// Versión v2 'bien argentina': nariz grande distinta, rasgos de vecino del AMBA y objeto fijo.
+export function datosPersonaje(id: string, variante: 'v1' | 'v2' = 'v1'): DatosPersonaje {
+  const base = ELENCO[id];
+  if (!base) throw new Error(`Personaje desconocido: ${id}`);
+  const v = V2[id];
+  if (variante === 'v1' || !v) return base;
+  return {
+    ...base,
+    nariz: v.nariz ?? base.nariz,
+    escalaNariz: v.escalaNariz ?? 1.6,
+    ropa: v.ropa ?? base.ropa,
+    objeto: v.objeto,
+    paleta: { ...base.paleta, ...(v.paleta ?? {}) },
+    accesorios: [...base.accesorios.filter((a) => a !== 'maletin'), ...(v.accesorios_extra ?? [])],
+  };
+}
 
 export const ELENCO: Record<string, DatosPersonaje> = Object.fromEntries(
   (elenco.personajes as unknown as DatosPersonaje[]).map((p) => [p.id, p]),
@@ -74,17 +97,19 @@ export type PersonajeProps = {
   espejo?: boolean;
   quieto?: boolean;       // sin parpadeo / respiración (para hojas)
   frameOffset?: number;
+  variante?: 'v1' | 'v2'; // v2 = rediseño 'bien argentino'
+  objeto?: string;        // objeto en la mano (pisa el de la v2)
 };
 
 export const Personaje: React.FC<PersonajeProps> = ({
-  id, expresion = 'feliz', boca = 0, pose, cartel, x = 0, y = 0, escala = 1, espejo = false, quieto = false, frameOffset = 0,
+  id, expresion = 'feliz', boca = 0, pose, cartel, x = 0, y = 0, escala = 1, espejo = false, quieto = false, frameOffset = 0, variante = 'v1', objeto,
 }) => {
   const frameReal = useCurrentFrame();
   const frame = frameReal + frameOffset;
-  const d = ELENCO[id];
-  if (!d) throw new Error(`Personaje desconocido: ${id}`);
+  const d = datosPersonaje(id, variante);
   const pal = d.paleta;
-  const poseF: Pose = pose ?? ((d.pose_firma as Pose) || 'parado');
+  const obj = objeto ?? d.objeto;
+  const poseF: Pose = pose ?? (obj ? 'taza_en_mano' : (d.pose_firma as Pose) || 'parado');
   const e = EXPRESIONES[expresion];
   const acc = new Set(d.accesorios);
 
@@ -163,7 +188,9 @@ export const Personaje: React.FC<PersonajeProps> = ({
         <Brazo b={brazos.l} manga={mangas} piel={pal.piel} />
         {acc.has('maletin') && poseF !== 'manos_cintura' && <Maletin mano={brazos.l.mano} />}
         <Brazo b={brazos.r} manga={mangas} piel={pal.piel} dedo={poseF === 'señalar'} />
-        {poseF === 'taza_en_mano' && <Taza mano={brazos.r.mano} color={pal.acento} />}
+        {poseF === 'taza_en_mano' && !obj && <Taza mano={brazos.r.mano} color={pal.acento} />}
+        {poseF === 'taza_en_mano' && obj && <Objeto tipo={obj} mano={brazos.r.mano} pal={pal} />}
+        {poseF === 'taza_en_mano' && obj && <circle cx={brazos.r.mano[0]} cy={brazos.r.mano[1]} r={15} fill={pal.piel} stroke={NEGRO} strokeWidth={OL} />}
 
         {/* cabeza */}
         <g>
@@ -353,6 +380,7 @@ const Cara: React.FC<{ d: DatosPersonaje; e: ExprDef; rx: number; ry: number; bo
   const browY = eyeY - 38 - (botella ? 6 : 0);
   const grosor = 11 * d.cejas;
   const labios = acc.has('labios_rojos');
+  const bajaBoca = ((d.escalaNariz ?? 1) - 1) * 26;
 
   const ojo = (s: number) => {
     const cx = s * ex;
@@ -409,16 +437,18 @@ const Cara: React.FC<{ d: DatosPersonaje; e: ExprDef; rx: number; ry: number; bo
         </g>
       ))}
       {acc.has('lunar') && <circle cx={ex + 30} cy={eyeY + 52} r={4.5} fill={NEGRO} />}
-      <Nariz tipo={d.nariz} piel={pal.piel} />
-      <g transform={`translate(0 ${56 * (ry / 112)})`}>
+      <g transform={`translate(0 6) scale(${d.escalaNariz ?? 1}) translate(0 -6)`}><Nariz tipo={d.nariz} piel={pal.piel} /></g>
+      <g transform={`translate(0 ${56 * (ry / 112) + bajaBoca})`}>
         <Boca tipo={e.boca} apertura={boca} labios={labios} oro={acc.has('diente_oro')} />
       </g>
+      <g transform={`translate(0 ${bajaBoca})`}>
       {acc.has('bigote_grueso') && (
         <path d="M -46 46 Q -34 18 -6 30 Q 0 26 6 30 Q 34 18 46 46 Q 36 50 24 44 Q 12 52 0 44 Q -12 52 -24 44 Q -36 50 -46 46 Z" fill={pal.pelo} stroke={NEGRO} strokeWidth={OL - 1} strokeLinejoin="round" />
       )}
       {acc.has('bigote_fino') && (
         <path d="M -30 42 Q -14 32 0 38 Q 14 32 30 42" fill="none" stroke={pal.pelo} strokeWidth={6} strokeLinecap="round" />
       )}
+      </g>
     </g>
   );
 };
@@ -431,6 +461,22 @@ const Nariz: React.FC<{ tipo: string; piel: string }> = ({ tipo, piel }) => {
       const f = tipo === 'roja' ? '#e0505a' : s;
       return <g><ellipse cx={4} cy={24} rx={20} ry={17} fill={f} stroke={NEGRO} strokeWidth={OL} /><ellipse cx={-3} cy={18} rx={6} ry={4} fill="#fff" opacity={0.5} /></g>;
     }
+    case 'aguilena':
+      return <path d="M -4 -12 Q 6 -14 14 6 Q 26 22 16 32 Q 6 38 -8 30 Q -2 24 -6 18" fill={s} stroke={NEGRO} strokeWidth={OL} strokeLinejoin="round" strokeLinecap="round" />;
+    case 'larga':
+      return <g><path d="M -6 -10 L 4 -10 L 10 34 Q 2 42 -8 34 Z" fill={s} stroke={NEGRO} strokeWidth={OL} strokeLinejoin="round" /><path d="M 0 -2 L 4 30" stroke="#fff" strokeWidth={3} opacity={0.5} strokeLinecap="round" /></g>;
+    case 'respingada':
+      return <g><path d="M -4 -6 Q -2 16 -10 26 Q -4 34 8 30 Q 18 26 14 14" fill={s} stroke={NEGRO} strokeWidth={OL} strokeLinejoin="round" strokeLinecap="round" /><circle cx={4} cy={24} r={3} fill={sombra(piel, 0.6)} /></g>;
+    case 'ganchuda':
+      return <path d="M -6 -12 Q 30 0 24 34 Q 20 46 8 40 Q 14 30 4 30 Q -6 32 -10 26" fill={s} stroke={NEGRO} strokeWidth={OL} strokeLinejoin="round" strokeLinecap="round" />;
+    case 'bulbosa':
+      return <g><path d="M -4 -8 L 4 -8 L 6 8" fill="none" stroke={NEGRO} strokeWidth={OL} strokeLinecap="round" /><circle cx={2} cy={24} r={18} fill={s} stroke={NEGRO} strokeWidth={OL} /><circle cx={-14} cy={30} r={9} fill={s} stroke={NEGRO} strokeWidth={OL - 1} /><circle cx={18} cy={30} r={9} fill={s} stroke={NEGRO} strokeWidth={OL - 1} /><circle cx={-3} cy={17} r={5} fill="#fff" opacity={0.5} /></g>;
+    case 'triangular':
+      return <path d="M 0 -10 L 22 32 L -18 32 Z" fill={s} stroke={NEGRO} strokeWidth={OL} strokeLinejoin="round" />;
+    case 'redonda':
+      return <g><circle cx={0} cy={22} r={15} fill="#e88a7a" stroke={NEGRO} strokeWidth={OL} /><circle cx={-5} cy={17} r={4} fill="#fff" opacity={0.55} /></g>;
+    case 'chata':
+      return <g><path d="M -22 30 Q -24 14 -8 8 L 8 8 Q 24 14 22 30 Q 0 38 -22 30 Z" fill={s} stroke={NEGRO} strokeWidth={OL} strokeLinejoin="round" /><path d="M -10 30 q 4 -4 8 0 M 2 30 q 4 -4 8 0" fill="none" stroke={sombra(piel, 0.6)} strokeWidth={3} /></g>;
     case 'gancho':
       return <path d="M -2 -6 Q 26 12 14 34 Q 4 40 -8 32" fill={s} stroke={NEGRO} strokeWidth={OL} strokeLinejoin="round" strokeLinecap="round" />;
     case 'puntiaguda':
@@ -805,6 +851,15 @@ function detallesRopa(tipo: string, pal: Paleta, tw: number, bw: number, top: nu
           <rect x={-bw} y={bot - 14} width={bw * 2} height={14} fill={sombra(pal.ropa, 0.92)} />
         </g>
       );
+    case 'camiseta_futbol':
+      return (
+        <g>
+          {Array.from({ length: 9 }).map((_, i) => <rect key={i} x={-bw - 20 + i * 36} y={top - 10} width={18} height={bot - top + 20} fill={pal.ropa2} />)}
+          <path d={`M -28 ${top - 4} L 0 ${top + 30} L 28 ${top - 4} Z`} fill={pal.piel} stroke={NEGRO} strokeWidth={4} />
+          <path d={`M -30 ${top - 2} L 0 ${top + 34} L 30 ${top - 2}`} fill="none" stroke={pal.acento} strokeWidth={8} />
+          <text x={tw * 0.4} y={top + 96} textAnchor="middle" fontFamily="'Alfa Slab One', serif" fontSize={34} fill={pal.acento} stroke={NEGRO} strokeWidth={2}>10</text>
+        </g>
+      );
     case 'remera':
     default:
       return (
@@ -845,6 +900,25 @@ function sobreRopa(d: DatosPersonaje, pal: Paleta, tw: number, top: number, bot:
         <path d={`M -30 ${top - 2} Q -40 ${top + 70} -10 ${top + 96} M 30 ${top - 2} Q 36 ${top + 50} 18 ${top + 70}`} fill="none" stroke={NEGRO} strokeWidth={10} strokeLinecap="round" />
         <path d={`M -30 ${top - 2} Q -40 ${top + 70} -10 ${top + 96} M 30 ${top - 2} Q 36 ${top + 50} 18 ${top + 70}`} fill="none" stroke={pal.acento} strokeWidth={5} strokeLinecap="round" />
         <circle cx={-8} cy={top + 102} r={12} fill="#c8ccd2" stroke={NEGRO} strokeWidth={4} />
+      </g>,
+    );
+  }
+  if (acc.has('rinonera')) {
+    out.push(
+      <g key="ri">
+        <path d={`M ${tw - 4} ${top + 6} L ${-tw * 0.7} ${top + 150}`} stroke={NEGRO} strokeWidth={14} strokeLinecap="round" />
+        <path d={`M ${tw - 4} ${top + 6} L ${-tw * 0.7} ${top + 150}`} stroke="#2a2a2a" strokeWidth={8} strokeLinecap="round" />
+        <rect x={-tw * 0.7 - 34} y={top + 124} width={78} height={46} rx={16} fill="#3a3a44" stroke={NEGRO} strokeWidth={OL} transform={`rotate(-20 ${-tw * 0.7} ${top + 147})`} />
+        <path d={`M ${-tw * 0.7 - 24} ${top + 150} l 52 -18`} stroke="#c8c8d0" strokeWidth={3} />
+      </g>,
+    );
+  }
+  if (acc.has('anteojos_cuello')) {
+    out.push(
+      <g key="ac2">
+        <path d={`M -30 ${top} Q -10 ${top + 70} 0 ${top + 74} Q 10 ${top + 70} 30 ${top}`} fill="none" stroke={pal.acento} strokeWidth={3} strokeDasharray="4 4" />
+        {[-1, 1].map((s2) => <circle key={s2} cx={s2 * 18} cy={top + 80} r={14} fill="#d8f0ff" fillOpacity={0.4} stroke={NEGRO} strokeWidth={4} />)}
+        <path d={`M -4 ${top + 78} Q 0 ${top + 72} 4 ${top + 78}`} stroke={NEGRO} strokeWidth={4} fill="none" />
       </g>,
     );
   }
