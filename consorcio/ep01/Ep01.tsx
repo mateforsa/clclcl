@@ -9,7 +9,7 @@ type Word = { w: string; t: number };
 type Line = { id: string; quien: string; start: number; end: number; words: Word[]; nombres: string[] };
 const LINES = (timing as any).lines as Line[];
 const DUR = (timing as any).duration as number;
-const MAQUETA = (timing as any).maqueta as boolean;
+const ETIQUETA = ((timing as any).etiqueta ?? '') as string;
 const L = (id: string) => LINES.find((l) => l.id === id)!;
 
 // ---------- colores del SUM / edificio (info del consorcio: crema con humedad, zócalo verde gastado)
@@ -221,7 +221,7 @@ const Ep01: React.FC = () => {
       <Escena />
       <Subs t={t} />
       <CartelFinal t={t} />
-      {MAQUETA && <div style={{ position: 'absolute', top: 40, left: 40, fontFamily: 'Poppins', fontWeight: 700, fontSize: 34, color: '#fff', background: '#d62828', padding: '8px 22px', borderRadius: 12 }}>MAQUETA · SIN VOZ</div>}
+      {ETIQUETA && <div style={{ position: 'absolute', top: 40, left: 40, fontFamily: 'Poppins', fontWeight: 700, fontSize: 34, color: '#fff', background: '#d62828', padding: '8px 22px', borderRadius: 12 }}>{ETIQUETA}</div>}
       <Audio src={staticFile('mix.wav')} />
     </AbsoluteFill>
   );

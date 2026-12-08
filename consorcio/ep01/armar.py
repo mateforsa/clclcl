@@ -81,7 +81,7 @@ for l in lineas:
     t += dur + PAUSA
 fin_dialogo = t
 total = fin_dialogo + CARTEL_FINAL
-json.dump({'duration': round(total, 3), 'lines': timing, 'maqueta': len(voces) == 0},
+json.dump({'duration': round(total, 3), 'lines': timing, 'maqueta': len(voces) == 0, 'etiqueta': ('MAQUETA · SIN VOZ' if not voces else ('VOZ ROBOT DE PRUEBA' if os.path.exists(os.path.join(AQUI, 'voces', 'ROBOT')) else ''))},
           open(os.path.join(PUB, 'timing.json'), 'w'), ensure_ascii=False, indent=1)
 
 # ---------------- mezcla

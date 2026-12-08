@@ -1,5 +1,5 @@
 {
- "duration": 49.11,
+ "duration": 48.932,
  "lines": [
   {
    "id": "L01",
@@ -11,7 +11,7 @@
    ],
    "tono": "dulce y venenosa, como quien ya sabe la respuesta",
    "start": 0.25,
-   "end": 3.583,
+   "end": 3.901,
    "words": [
     {
      "w": "¿Vos",
@@ -19,38 +19,38 @@
     },
     {
      "w": "sos",
-     "t": 0.56
+     "t": 0.59
     },
     {
      "w": "el",
-     "t": 0.793
+     "t": 0.844
     },
     {
      "w": "del",
-     "t": 0.948
+     "t": 1.014
     },
     {
      "w": "5°B?",
-     "t": 1.18
+     "t": 1.269
     },
     {
      "w": "¿El",
-     "t": 1.49
+     "t": 1.609
     },
     {
      "w": "veterinario?",
-     "t": 1.723
+     "t": 1.863
     },
     {
      "w": "¿Lucas",
-     "t": 2.653
+     "t": 2.882
     },
     {
      "w": "Trado?",
-     "t": 3.118
+     "t": 3.392
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   },
   {
    "id": "L02",
@@ -62,63 +62,63 @@
     "Dolores Delano"
    ],
    "tono": "serio, de documental, sin reírse",
-   "start": 3.803,
-   "end": 8.137,
+   "start": 4.121,
+   "end": 8.492,
    "words": [
     {
      "w": "Lucas",
-     "t": 3.803
+     "t": 4.121
     },
     {
      "w": "Trado",
-     "t": 4.153
+     "t": 4.474
     },
     {
      "w": "tiene",
-     "t": 4.502
+     "t": 4.826
     },
     {
      "w": "miedo",
-     "t": 4.852
+     "t": 5.179
     },
     {
      "w": "de",
-     "t": 5.201
+     "t": 5.531
     },
     {
      "w": "que",
-     "t": 5.341
+     "t": 5.672
     },
     {
      "w": "lo",
-     "t": 5.551
+     "t": 5.884
     },
     {
      "w": "nombren.",
-     "t": 5.69
+     "t": 6.025
     },
     {
      "w": "Dolores",
-     "t": 6.25
+     "t": 6.589
     },
     {
      "w": "Delano",
-     "t": 6.739
+     "t": 7.082
     },
     {
      "w": "nombra",
-     "t": 7.158
+     "t": 7.505
     },
     {
      "w": "a",
-     "t": 7.578
+     "t": 7.928
     },
     {
      "w": "todos.",
-     "t": 7.717
+     "t": 8.069
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   },
   {
    "id": "L03",
@@ -127,47 +127,47 @@
    "subs": "Eh... sí. Subo rápido, que me espera un perro.",
    "nombres": [],
    "tono": "nervioso, apurado",
-   "start": 8.357,
-   "end": 11.357,
+   "start": 8.713,
+   "end": 11.334,
    "words": [
     {
      "w": "Eh...",
-     "t": 8.357
+     "t": 8.713
     },
     {
      "w": "sí.",
-     "t": 8.751
+     "t": 9.057
     },
     {
      "w": "Subo",
-     "t": 8.988
+     "t": 9.264
     },
     {
      "w": "rápido,",
-     "t": 9.304
+     "t": 9.54
     },
     {
      "w": "que",
-     "t": 9.857
+     "t": 10.023
     },
     {
      "w": "me",
-     "t": 10.094
+     "t": 10.23
     },
     {
      "w": "espera",
-     "t": 10.251
+     "t": 10.368
     },
     {
      "w": "un",
-     "t": 10.725
+     "t": 10.782
     },
     {
      "w": "perro.",
-     "t": 10.883
+     "t": 10.92
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   },
   {
    "id": "L04",
@@ -176,47 +176,47 @@
    "subs": "Tranqui, nene, que con mis rodillas tenemos para rato.",
    "nombres": [],
    "tono": "cansada, quejosa, se agarra la rodilla",
-   "start": 11.577,
-   "end": 14.577,
+   "start": 11.553,
+   "end": 14.84,
    "words": [
     {
      "w": "Tranqui,",
-     "t": 11.577
+     "t": 11.553
     },
     {
      "w": "nene,",
-     "t": 12.098
+     "t": 12.125
     },
     {
      "w": "que",
-     "t": 12.424
+     "t": 12.482
     },
     {
      "w": "con",
-     "t": 12.62
+     "t": 12.696
     },
     {
      "w": "mis",
-     "t": 12.816
+     "t": 12.911
     },
     {
      "w": "rodillas",
-     "t": 13.011
+     "t": 13.125
     },
     {
      "w": "tenemos",
-     "t": 13.533
+     "t": 13.697
     },
     {
      "w": "para",
-     "t": 13.99
+     "t": 14.197
     },
     {
      "w": "rato.",
-     "t": 14.251
+     "t": 14.482
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   },
   {
    "id": "L05",
@@ -227,59 +227,59 @@
     "Cindy Nero"
    ],
    "tono": "bajando la voz, chisme",
-   "start": 14.797,
-   "end": 19.13,
+   "start": 15.06,
+   "end": 19.46,
    "words": [
     {
      "w": "¿Sabías",
-     "t": 14.797
+     "t": 15.06
     },
     {
      "w": "que",
-     "t": 15.338
+     "t": 15.61
     },
     {
      "w": "Cindy",
-     "t": 15.57
+     "t": 15.845
     },
     {
      "w": "Nero,",
-     "t": 15.957
+     "t": 16.238
     },
     {
      "w": "la",
-     "t": 16.344
+     "t": 16.631
     },
     {
      "w": "del",
-     "t": 16.499
+     "t": 16.788
     },
     {
      "w": "2°A,",
-     "t": 16.731
+     "t": 17.024
     },
     {
      "w": "debe",
-     "t": 17.041
+     "t": 17.339
     },
     {
      "w": "catorce",
-     "t": 17.35
+     "t": 17.653
     },
     {
      "w": "meses",
-     "t": 17.892
+     "t": 18.203
     },
     {
      "w": "de",
-     "t": 18.279
+     "t": 18.596
     },
     {
      "w": "expensas?",
-     "t": 18.434
+     "t": 18.753
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   },
   {
    "id": "L06",
@@ -288,19 +288,19 @@
    "subs": "Primer piso.",
    "nombres": [],
    "tono": "seco, de cartel",
-   "start": 19.35,
-   "end": 20.25,
+   "start": 19.68,
+   "end": 20.668,
    "words": [
     {
      "w": "Primer",
-     "t": 19.35
+     "t": 19.68
     },
     {
      "w": "piso.",
-     "t": 19.841
+     "t": 20.219
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   },
   {
    "id": "L07",
@@ -312,83 +312,83 @@
     "Paco Gerte"
    ],
    "tono": "cada vez más entusiasmada",
-   "start": 20.47,
-   "end": 26.47,
+   "start": 20.888,
+   "end": 26.792,
    "words": [
     {
      "w": "Y",
-     "t": 20.47
+     "t": 20.888
     },
     {
      "w": "Débora",
-     "t": 20.611
+     "t": 21.027
     },
     {
      "w": "Melo",
-     "t": 21.035
+     "t": 21.444
     },
     {
      "w": "vende",
-     "t": 21.317
+     "t": 21.721
     },
     {
      "w": "empanadas",
-     "t": 21.67
+     "t": 22.069
     },
     {
      "w": "sin",
-     "t": 22.305
+     "t": 22.694
     },
     {
      "w": "factura.",
-     "t": 22.517
+     "t": 22.902
     },
     {
      "w": "Y",
-     "t": 23.082
+     "t": 23.458
     },
     {
      "w": "Paco",
-     "t": 23.223
+     "t": 23.597
     },
     {
      "w": "Gerte",
-     "t": 23.505
+     "t": 23.875
     },
     {
      "w": "duerme",
-     "t": 23.858
+     "t": 24.222
     },
     {
      "w": "la",
-     "t": 24.282
+     "t": 24.639
     },
     {
      "w": "siesta",
-     "t": 24.423
+     "t": 24.778
     },
     {
      "w": "en",
-     "t": 24.846
+     "t": 25.194
     },
     {
      "w": "la",
-     "t": 24.988
+     "t": 25.333
     },
     {
      "w": "terraza.",
-     "t": 25.129
+     "t": 25.472
     },
     {
      "w": "Tengo",
-     "t": 25.694
+     "t": 26.028
     },
     {
      "w": "fotos.",
-     "t": 26.046
+     "t": 26.375
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   },
   {
    "id": "L08",
@@ -397,19 +397,19 @@
    "subs": "Segundo piso.",
    "nombres": [],
    "tono": "seco",
-   "start": 26.69,
-   "end": 27.59,
+   "start": 27.012,
+   "end": 28.108,
    "words": [
     {
      "w": "Segundo",
-     "t": 26.69
+     "t": 27.012
     },
     {
      "w": "piso.",
-     "t": 27.215
+     "t": 27.651
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   },
   {
    "id": "L09",
@@ -418,35 +418,35 @@
    "subs": "¿Y usted cómo sabe todo eso?",
    "nombres": [],
    "tono": "asustado",
-   "start": 27.81,
-   "end": 29.81,
+   "start": 28.328,
+   "end": 29.935,
    "words": [
     {
      "w": "¿Y",
-     "t": 27.81
+     "t": 28.328
     },
     {
      "w": "usted",
-     "t": 27.984
+     "t": 28.468
     },
     {
      "w": "cómo",
-     "t": 28.419
+     "t": 28.817
     },
     {
      "w": "sabe",
-     "t": 28.767
+     "t": 29.097
     },
     {
      "w": "todo",
-     "t": 29.114
+     "t": 29.376
     },
     {
      "w": "eso?",
-     "t": 29.462
+     "t": 29.656
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   },
   {
    "id": "L10",
@@ -455,59 +455,59 @@
    "subs": "Tres meses sin ascensor, querido. La escalera es el diario del edificio.",
    "nombres": [],
    "tono": "orgullosa",
-   "start": 30.03,
-   "end": 34.03,
+   "start": 30.155,
+   "end": 34.433,
    "words": [
     {
      "w": "Tres",
-     "t": 30.03
+     "t": 30.155
     },
     {
      "w": "meses",
-     "t": 30.292
+     "t": 30.436
     },
     {
      "w": "sin",
-     "t": 30.62
+     "t": 30.786
     },
     {
      "w": "ascensor,",
-     "t": 30.817
+     "t": 30.997
     },
     {
      "w": "querido.",
-     "t": 31.407
+     "t": 31.628
     },
     {
      "w": "La",
-     "t": 31.932
+     "t": 32.189
     },
     {
      "w": "escalera",
-     "t": 32.063
+     "t": 32.329
     },
     {
      "w": "es",
-     "t": 32.587
+     "t": 32.89
     },
     {
      "w": "el",
-     "t": 32.719
+     "t": 33.03
     },
     {
      "w": "diario",
-     "t": 32.85
+     "t": 33.171
     },
     {
      "w": "del",
-     "t": 33.243
+     "t": 33.591
     },
     {
      "w": "edificio.",
-     "t": 33.44
+     "t": 33.802
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   },
   {
    "id": "L11",
@@ -516,35 +516,35 @@
    "subs": "Tercer piso. Lucas casi se salva.",
    "nombres": [],
    "tono": "serio, con suspenso",
-   "start": 34.25,
-   "end": 36.25,
+   "start": 34.653,
+   "end": 37.25,
    "words": [
     {
      "w": "Tercer",
-     "t": 34.25
+     "t": 34.653
     },
     {
      "w": "piso.",
-     "t": 34.679
+     "t": 35.209
     },
     {
      "w": "Lucas",
-     "t": 35.036
+     "t": 35.673
     },
     {
      "w": "casi",
-     "t": 35.393
+     "t": 36.137
     },
     {
      "w": "se",
-     "t": 35.679
+     "t": 36.508
     },
     {
      "w": "salva.",
-     "t": 35.821
+     "t": 36.693
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   },
   {
    "id": "L12",
@@ -555,67 +555,67 @@
     "Lucas Trado"
    ],
    "tono": "lo agarra del brazo, sonrisa falsa",
-   "start": 36.47,
-   "end": 41.137,
+   "start": 37.47,
+   "end": 41.433,
    "words": [
     {
      "w": "Ah,",
-     "t": 36.47
+     "t": 37.47
     },
     {
      "w": "Lucas",
-     "t": 36.72
+     "t": 37.682
     },
     {
      "w": "Trado...",
-     "t": 37.137
+     "t": 38.036
     },
     {
      "w": "¿el",
-     "t": 37.803
+     "t": 38.602
     },
     {
      "w": "gato",
-     "t": 38.053
+     "t": 38.814
     },
     {
      "w": "que",
-     "t": 38.387
+     "t": 39.097
     },
     {
      "w": "anda",
-     "t": 38.637
+     "t": 39.31
     },
     {
      "w": "suelto",
-     "t": 38.97
+     "t": 39.593
     },
     {
      "w": "por",
-     "t": 39.47
+     "t": 40.017
     },
     {
      "w": "el",
-     "t": 39.72
+     "t": 40.23
     },
     {
      "w": "palier",
-     "t": 39.887
+     "t": 40.371
     },
     {
      "w": "no",
-     "t": 40.387
+     "t": 40.796
     },
     {
      "w": "es",
-     "t": 40.553
+     "t": 40.937
     },
     {
      "w": "tuyo?",
-     "t": 40.72
+     "t": 41.079
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   },
   {
    "id": "L13",
@@ -624,64 +624,65 @@
    "subs": "Pobre pibe. Yo no sé nada de nadie, eh. Yo no me meto.",
    "nombres": [],
    "tono": "sola, a cámara, toma un mate",
-   "start": 41.357,
-   "end": 45.69,
+   "start": 41.653,
+   "end": 45.512,
    "words": [
     {
      "w": "Pobre",
-     "t": 41.357
+     "t": 41.653
     },
     {
      "w": "pibe.",
-     "t": 41.873
+     "t": 42.112
     },
     {
      "w": "Yo",
-     "t": 42.388
+     "t": 42.572
     },
     {
      "w": "no",
-     "t": 42.595
+     "t": 42.755
     },
     {
      "w": "sé",
-     "t": 42.801
+     "t": 42.939
     },
     {
      "w": "nada",
-     "t": 43.007
+     "t": 43.123
     },
     {
      "w": "de",
-     "t": 43.42
+     "t": 43.491
     },
     {
      "w": "nadie,",
-     "t": 43.627
+     "t": 43.674
     },
     {
      "w": "eh.",
-     "t": 44.246
+     "t": 44.226
     },
     {
      "w": "Yo",
-     "t": 44.555
+     "t": 44.501
     },
     {
      "w": "no",
-     "t": 44.761
+     "t": 44.685
     },
     {
      "w": "me",
-     "t": 44.968
+     "t": 44.869
     },
     {
      "w": "meto.",
-     "t": 45.174
+     "t": 45.053
     }
    ],
-   "tieneVoz": false
+   "tieneVoz": true
   }
  ],
- "maqueta": true
+ "maqueta": false,
+ "etiqueta": "VOZ ROBOT DE PRUEBA"
 }
