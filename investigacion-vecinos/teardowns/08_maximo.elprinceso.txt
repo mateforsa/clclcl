@@ -1,0 +1,72 @@
+FECHA: 2026-12-08
+FUENTE: Apify instagram-reel-scraper (datos, transcripción, audio), instagram-comment-scraper (comentarios), instagram-profile-scraper (seguidores). Leído el 2026-12-08.
+
+TEARDOWN 08 - @maximo.elprinceso
+Link: https://www.instagram.com/reel/DgBOnMlJzm6/
+Publicado: 2026-11-21 (UTC) | Tipo: humor animado con narrador (serie con personaje fijo: "Máximo, el princeso")
+Reproducciones: 732.488 (DATO; si dos lecturas no coincidían, uso la más baja) | Me gusta: 53.733 | Comentarios: 519
+Compartidos: NO DISPONIBLE | Guardados: NO DISPONIBLE
+Seguidores de la cuenta: 9.050 | Mediana últimos 10 Reels: 7.558 | Puntaje de viral: 96.9 | Vistas/día: 45.780
+
+Leyenda: DATO = salió de la herramienta. ANÁLISIS = mi lectura de ese dato. SUPOSICIÓN = no hay dato que lo respalde.
+
+1) PORTADA / VISUAL
+   Texto en pantalla, colores, caras, composición: NO DISPONIBLE. La herramienta no entrega la imagen analizada, solo un texto alternativo automático de Instagram:
+   alt (DATO): "Video by El Princeso | Máximo on November 21, 2026. May be an image of text."
+
+2) GANCHO (primeros 3 segundos)
+   Primera frase de la transcripción (DATO): "Máximo no quería novia."
+   Segundo exacto en que se dice: NO DISPONIBLE (la transcripción no trae tiempos).
+   Tipo de gancho (ANÁLISIS): Frase-tesis con contradicción: "Máximo no quería novia. Quería exclusividad, pero únicamente para ella."
+
+3) GUION EN BLOQUES
+   Los tiempos son ESTIMADOS (SUPOSICIÓN): calculados por la posición de la frase dentro de la transcripción × duración. Sirven para ubicar, no son exactos.
+   ~0 s  | GANCHO: contradicción del personaje | arranca con: "Máximo no quería novia…"
+   ~4 s  | SETUP | arranca con: "Llevaba un mes saliendo…"
+   ~13 s  | CHISTE 1 | arranca con: "Curiosamente, la etiqueta soltero…"
+   ~24 s  | CHISTE 2: detalle exagerado | arranca con: "Máximo amplió la foto 17 veces…"
+   ~28 s  | ESCALADA | arranca con: "Le envió sus condiciones…"
+   ~51 s  | GIRO: ella se va | arranca con: "Irene sonrió, guardó el celular…"
+   ~69 s  | ESCALADA 2 | arranca con: "Escribió un mensaje larguísimo…"
+   ~85 s  | REMATE: frase final que da vuelta el gancho | arranca con: "Quería que Irene se comprometiera…"
+
+   TRANSCRIPCIÓN COMPLETA (DATO, tal cual la dio la herramienta):
+   "Máximo no quería novia. Quería exclusividad, pero únicamente para ella. Llevaba un mes saliendo con Irene. Ella preguntó si eran pareja. Máximo explicó que no le gustaban las etiquetas. Curiosamente, la etiqueta soltero le quedaba perfecta. Esa noche, Irene publicó una foto cenando con amigos. En una esquina aparecía el brazo de un hombre. Máximo amplió la foto 17 veces. Identificó un codo sospechoso. Le envió sus condiciones. No salir con otros hombres, no contestarles mensajes y avisarle siempre dónde estaba. No la estaba controlando, sólo esperaba respeto. Irene preguntó si eso significaba que eran exclusivos. Máximo casi se atragantó. Comprometerse era muy pronto. Él necesitaba explorar sus opciones. No iba a sacrificar su libertad. Irene sonrió, guardó el celular y siguió con su vida. El sábado salió con alguien que sí quería conocerla. Máximo vio una historia nueva. Una mesa para dos, una sonrisa, ningún intento de conquistarlo a él. Agarró el celular con ambas manos. Escribió un mensaje larguísimo. Le reclamó falta de respeto, de lealtad y, por motivos desconocidos, de valores. Irene le recordó que no eran pareja. Máximo quedó devastado. Él había sido muy claro. No quería compromisos. Quería que Irene se comprometiera por los dos."
+
+4) ESTRUCTURA
+   Duración (DATO): 88.4 s | Palabras (DATO): 200 | Palabras por segundo: 2.26
+   Ritmo (ANÁLISIS): 88 s, 200 palabras, frases muy cortas (promedio ~7 palabras). Un chiste o dato nuevo cada ~8-10 s.
+   Dónde cae el remate (ANÁLISIS): Última frase (~85 s de 88) cierra el círculo con el gancho.
+   Cambios de plano / visuales: NO DISPONIBLE.
+
+5) AUDIO
+   (DATO) Audio original de @maximo.elprinceso. No usa un sonido en tendencia. Música de fondo: NO DISPONIBLE.
+
+6) TEXTO DEL POSTEO (caption)
+   Largo (DATO): 516 caracteres | Hashtags (DATO): #elprinceso, #maximo, #humoranimado, #humorlatino, #machoalfa, #relacionesmodernas, #paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+   Texto completo (DATO):
+   "No quiere novia, no quiere compromiso y no le gustan las etiquetas. 💅 /  / Pero si ella sale con otro, es una traidora sin valores. JAJAJA. /  / Máximo quiere disfrutar de su soltería mientras ella le guarda fidelidad eterna. 👑 /  / Porque el princeso moderno no quiere una relación… quiere exclusividad sin responsabilidades. /  / ¿Conocés a alguno que diga «no somos nada» pero se ponga celoso hasta de un codo? 👀 /  / #elprinceso #maximo #humoranimado #humorlatino #machoalfa #relacionesmodernas #paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+   Pregunta o llamado a la acción (ANÁLISIS): pregunta al público: ¿Conocés a alguno que diga «no somos nada» pero se ponga celoso hasta de un codo? 👀
+
+7) COMENTARIOS (DATO: la herramienta devolvió 15, no 20; en plan gratis el máximo fue 15 por Reel). Agrupados (ANÁLISIS):
+   OBJECIÓN / CORRECCIÓN (1):
+     - "Esto es como los tipos casados cuando se ponen celosos de su amante... RIDÍCULO 😂😂😂😂"  [0 me gusta]
+   ELOGIO / COMENTARIO (9):
+     - "Donde he visto esto 😂"  [0 me gusta]
+     - "Máximo aparece y desaparece como el Guadiana para saber de tí, si tienes pareja o no y además pretende que le felicites por la suya más reciente... Eliminado de contactos y RRSS"  [0 me gusta]
+     - "Irene tiene mucha paciencia y ganas de llamar la atención de Maxi"  [0 me gusta]
+     - "Lpm jaja"  [0 me gusta]
+     - "Hay muchos princesos en el mundo. Lo malo es que no todos están solteros, hay mujeres q son muy masocas 😩"  [0 me gusta]
+     - "Maximo la convence de no usar preservativo porque son exclusivos, Irene contrae candidiasis de repente 😂"  [1 me gusta]
+     - "jajajajaja"  [0 me gusta]
+     - "Era un controlador, solo que no lo quieren reconocer!"  [0 me gusta]
+     - "Chama yo creo que Max es gay"  [13 me gusta]
+   REACCIÓN (SOLO EMOJIS O VACÍO) (5):
+     - "😂😂😂😂"  [0 me gusta]
+     - "😂😂😂😂😂"  [0 me gusta]
+     - "👏👏👏👏"  [0 me gusta]
+     - "😂😂😂😂😂"  [0 me gusta]
+     - "😂😂😂😂"  [0 me gusta]
+
+8) POR QUÉ FUNCIONÓ (2 frases, solo con estos datos)
+   Personaje fijo con un defecto claro y una pregunta en el texto que pide etiquetar ("¿Conocés a alguno...?"). El remate repite la idea del gancho, así el video cierra redondo.

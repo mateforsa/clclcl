@@ -1,0 +1,74 @@
+FECHA: 2026-12-08
+FUENTE: Apify instagram-reel-scraper (datos, transcripción, audio), instagram-comment-scraper (comentarios), instagram-profile-scraper (seguidores). Leído el 2026-12-08.
+
+TEARDOWN 04 - @elporquede.lascosas
+Link: https://www.instagram.com/reel/DfaZx7zpIK9/
+Publicado: 2026-11-06 (UTC) | Tipo: animación 3D hecha con IA (lo dice la bio y el final del video)
+Reproducciones: 975.004 (DATO; si dos lecturas no coincidían, uso la más baja) | Me gusta: 96.906 | Comentarios: 78
+Compartidos: NO DISPONIBLE | Guardados: NO DISPONIBLE
+Seguidores de la cuenta: 5.833 | Mediana últimos 10 Reels: 2.648 | Puntaje de viral: 368.2 | Vistas/día: 31.452
+
+Leyenda: DATO = salió de la herramienta. ANÁLISIS = mi lectura de ese dato. SUPOSICIÓN = no hay dato que lo respalde.
+
+1) PORTADA / VISUAL
+   Texto en pantalla, colores, caras, composición: NO DISPONIBLE. La herramienta no entrega la imagen analizada, solo un texto alternativo automático de Instagram:
+   alt (DATO): "Video by El Por Que De Las Cosas on November 06, 2026. May be a cartoon of text."
+
+2) GANCHO (primeros 3 segundos)
+   Primera frase de la transcripción (DATO): "Agarrás carne, la tirás al fuego y tenés un asado."
+   Segundo exacto en que se dice: NO DISPONIBLE (la transcripción no trae tiempos).
+   Tipo de gancho (ANÁLISIS): Afirmación "equivocada" a propósito que el espectador quiere corregir ("Agarrás carne, la tirás al fuego y tenés un asado").
+
+3) GUION EN BLOQUES
+   Los tiempos son ESTIMADOS (SUPOSICIÓN): calculados por la posición de la frase dentro de la transcripción × duración. Sirven para ubicar, no son exactos.
+   ~0 s  | GANCHO: versión simplificada y "mal" | arranca con: "Agarrás carne, la tirás al fuego…"
+   ~4 s  | BUCLE ABIERTO: "eso creés vos" | arranca con: "Bueno, eso creés vos…"
+   ~15 s  | PASO 1 (fórmula: problema → "Entonces" → "Ese es el X") | arranca con: "Esas son las brasas…"
+   ~26 s  | PASO 2 | arranca con: "Esa es la sal parrillera…"
+   ~37 s  | PASO 3 | arranca con: "Esa es la entrada…"
+   ~47 s  | PASO 4 | arranca con: "Ese es el fuego lento…"
+   ~59 s  | PASO 5 | arranca con: "Esa es la vuelta…"
+   ~67 s  | PASO 6 | arranca con: "Ese es el reposo…"
+   ~74 s  | PASO 7 con chiste: el tío que dice que está seca | arranca con: "Ese es el chimichurri…"
+   ~76 s  | CIERRE | arranca con: "Felicitaciones! Te hiciste un asado…"
+   ~78 s  | CTA: seguir la cuenta | arranca con: "Querés aprender a hacer videos…"
+
+   TRANSCRIPCIÓN COMPLETA (DATO, tal cual la dio la herramienta):
+   "Agarrás carne, la tirás al fuego y tenés un asado. Bueno, eso creés vos, pero la llama te la deja negra por fuera y cruda por dentro. Entonces esperás que la leña se queme y cocinás con lo que queda abajo. Esas son las brasas. Pero la carne así nomás no tiene gusto a nada. Entonces le tirás sal, pero gruesa, que se derrite despacito y no te la deja salada. Esa es la sal parrillera. Pero la carne tarda y tus amigos ya te están mirando feo. Entonces tirás primero chori y morci. Los metés en un pan y los calmás. Esa es la entrada. Pero el vacío tarda horas y la entraña se hace en un ratito. Entonces lo grueso va primero, lejos del fuego. Ese es el fuego lento. Pero cada vez que la das vuelta se te seca un poco. Entonces la das vuelta una sola vez. Y no la pinches con el tenedor, por favor. Esa es la vuelta. Pero si la cortás apenas sale, se te escapa todo el jugo. Entonces la dejas descansar unos minutos. Ese es el reposo. Pero tu tío dice que está seca igual. Entonces mezclás ajo, perejil, ají, orégano, aceite y vinagre. Ese es el chimichurri. ¡Felicitaciones! Te hiciste un asado. ¿Querés aprender a hacer videos como este? Seguía el porqué de las cosas."
+
+4) ESTRUCTURA
+   Duración (DATO): 82.5 s | Palabras (DATO): 225 | Palabras por segundo: 2.73
+   Ritmo (ANÁLISIS): 82 s, 225 palabras. Cambia de idea cada ~10 s (7 pasos). Cada paso repite la misma fórmula: "Pero... Entonces... Ese es el ___".
+   Dónde cae el remate (ANÁLISIS): El chiste del tío llega cerca del final (~70 s de 82); hay mini-remates en cada paso.
+   Cambios de plano / visuales: NO DISPONIBLE.
+
+5) AUDIO
+   (DATO) Audio original de @elporquede.lascosas. No usa un sonido en tendencia. Música de fondo: NO DISPONIBLE.
+
+6) TEXTO DEL POSTEO (caption)
+   Largo (DATO): 468 caracteres | Hashtags (DATO): #asado, #parrilla, #asadoargentino, #argentina, #choripan
+   Texto completo (DATO):
+   "La entrada para calmar a los amigos, fuego lento, UNA sola vuelta (y nada de tenedor 🙅‍♂️), reposo y chimichurri para el tío que siempre dice que está seca. /  / ¿Cuál es el paso que nadie respeta en tu familia? 👇 /  / 🎬 ¿Querés aprender a hacer videos 3D como este con IA? Seguí a @elporquede.lascosas /  / #asado #parrilla #asadoargentino #argentina #choripan chimichurri comosehace animacion3d videosconia inteligenciaartificial reelsargentina humorargentino elporquedelascosas"
+   Pregunta o llamado a la acción (ANÁLISIS): pregunta al público: ¿Cuál es el paso que nadie respeta en tu familia? 👇 | 🎬 ¿Querés aprender a hacer videos 3D como este con IA? Seguí a @elporquede.lascosas
+
+7) COMENTARIOS (DATO: la herramienta devolvió 15, no 20; en plan gratis el máximo fue 15 por Reel). Agrupados (ANÁLISIS):
+   OBJECIÓN / CORRECCIÓN (2):
+     - "No tarda tanto un asado o el vacío en 1hr o 2h nms"  [0 me gusta]
+     - "No amigo así no se hace"  [16 me gusta]
+   ELOGIO / COMENTARIO (13):
+     - "Pero papito quien no sabe hacer un azado"  [0 me gusta]
+     - "Como les puedo decir que esto esta hecho con ia"  [0 me gusta]
+     - "Yo cocino asado y se todas esas cosas"  [0 me gusta]
+     - "Salmuera>>>>>>> chimichurri"  [1 me gusta]
+     - "Calentas la parrilla con el fuego al maximo poner la carne y la sellas apartas el carbon para que el calor se reduzca mientras se cocina lento hidrata la corteza con limoncito o chimi y pum te comes e"  [0 me gusta]
+     - "Yo sé hacer michichurri UwU"  [2 me gusta]
+     - "El vídeo es 99% entonces y 1%tips"  [0 me gusta]
+     - "Me di un hambre"  [0 me gusta]
+     - "que chori, unos chinchus y vamos"  [0 me gusta]
+     - "Finalmente, tutorial para milipilis."  [67 me gusta]
+     - "Si me dice que está seca, le meto un arrebato con la morcilla"  [0 me gusta]
+     - "El pollo lleva más carbón"  [0 me gusta]
+     - "Ya te iba a putear JAJAJ"  [0 me gusta]
+
+8) POR QUÉ FUNCIONÓ (2 frases, solo con estos datos)
+   Toma algo que todo argentino "sabe" (el asado) y lo explica paso a paso con una fórmula repetida, lo que invita a corregir en comentarios ("No amigo así no se hace", "Salmuera>>>>>>> chimichurri"). No es del todo humor de personaje: es explicación con chistes de familia.

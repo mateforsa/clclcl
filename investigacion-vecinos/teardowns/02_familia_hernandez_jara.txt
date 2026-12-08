@@ -1,0 +1,69 @@
+FECHA: 2026-12-08
+FUENTE: Apify instagram-reel-scraper (datos, transcripción, audio), instagram-comment-scraper (comentarios), instagram-profile-scraper (seguidores). Leído el 2026-12-08.
+
+TEARDOWN 02 - @familia_hernandez_jara
+Link: https://www.instagram.com/reel/DdFzSYYNu4U/
+Publicado: 2026-09-10 (UTC) | Tipo: acción real (no animado), México
+Reproducciones: 419.004 (DATO; si dos lecturas no coincidían, uso la más baja) | Me gusta: 29.769 | Comentarios: 652
+Compartidos: NO DISPONIBLE | Guardados: NO DISPONIBLE
+Seguidores de la cuenta: 7.124 | Mediana últimos 10 Reels: 739 | Puntaje de viral: 567.0 | Vistas/día: 4.761
+
+Leyenda: DATO = salió de la herramienta. ANÁLISIS = mi lectura de ese dato. SUPOSICIÓN = no hay dato que lo respalde.
+
+1) PORTADA / VISUAL
+   Texto en pantalla, colores, caras, composición: NO DISPONIBLE. La herramienta no entrega la imagen analizada, solo un texto alternativo automático de Instagram:
+   alt (DATO): "Video by Antonio Hdez Meza on September 09, 2026. May be an image of air conditioner."
+
+2) GANCHO (primeros 3 segundos)
+   Primera frase de la transcripción (DATO): "No hay nadie, se fueron desde temprano, se fueron desde temprano."
+   Segundo exacto en que se dice: NO DISPONIBLE (la transcripción no trae tiempos).
+   Tipo de gancho (ANÁLISIS): Arranca en medio de la escena con el personaje ya hablando ("No hay nadie, se fueron desde temprano").
+
+3) GUION EN BLOQUES
+   Los tiempos son ESTIMADOS (SUPOSICIÓN): calculados por la posición de la frase dentro de la transcripción × duración. Sirven para ubicar, no son exactos.
+   ~0 s  | GANCHO: la vecina contesta por los vecinos | arranca con: "No hay nadie, se fueron…"
+   ~5 s  | ESCALADA 1: cuenta la pelea | arranca con: "La señora se fueron por separado…"
+   ~14 s  | ESCALADA 2: detalla horarios y autos | arranca con: "Pues la señora regresa como…"
+   ~27 s  | GIRO: le piden algo simple | arranca con: "Oiga, ¿y no le puede dejar…"
+   ~29 s  | REMATE: "ni los conozco" después de contar todo | arranca con: "Ay, no, yo a esa gente ni…"
+
+   TRANSCRIPCIÓN COMPLETA (DATO, tal cual la dio la herramienta):
+   "No hay nadie, se fueron desde temprano, se fueron desde temprano. ¿Y no sabe si la señora está? La señora se fueron por separado, como que tuvieron bronca ayer porque se dan gritos, se pelearon, se fueron por separado, cada quien en su carro. Ay, ¿no sabe cómo quiere regresar? Pues la señora regresa como a las ocho, nueve de la noche, pero no llega aquí, ella deja su carro estacionado en Sorena y se baja con la camioneta y ya se viene para acá y el señor quién sabe si regrese, no digo que se andan peleando. Oiga, ¿y no le puede dejar un mensaje? Ay, no, yo a esa gente ni le hablo, ni los conozco. Ah, bueno, muchas gracias. De nada."
+
+4) ESTRUCTURA
+   Duración (DATO): 34.0 s | Palabras (DATO): 124 | Palabras por segundo: 3.64
+   Ritmo (ANÁLISIS): 34 s, 124 palabras = 3,6 palabras por segundo (el más rápido de los 10). Habla sin pausa: el chiste es la catarata de chisme.
+   Dónde cae el remate (ANÁLISIS): Última frase (~29 s de 34): contradicción del personaje.
+   Cambios de plano / visuales: NO DISPONIBLE.
+
+5) AUDIO
+   (DATO) Audio original de @familia_hernandez_jara. No usa un sonido en tendencia. Música de fondo: NO DISPONIBLE.
+
+6) TEXTO DEL POSTEO (caption)
+   Largo (DATO): 36 caracteres | Hashtags (DATO): ninguno
+   Texto completo (DATO):
+   "Cada cuadra tiene su vecino chismoso"
+   Pregunta o llamado a la acción (ANÁLISIS): no tiene pregunta ni CTA explícito
+
+7) COMENTARIOS (DATO: la herramienta devolvió 15, no 20; en plan gratis el máximo fue 15 por Reel). Agrupados (ANÁLISIS):
+   RECONOCIMIENTO / ETIQUETA (3):
+     - "Si soy 😂"  [0 me gusta]
+     - "@jenni_guardado_ruiz177 🤣🤣🤣"  [0 me gusta]
+     - "@xallypoleth quien será"  [1 me gusta]
+   ELOGIO / COMENTARIO (1):
+     - "Parecen historias paranormales 🤣🤣"  [0 me gusta]
+   REACCIÓN (SOLO EMOJIS O VACÍO) (11):
+     - "😂😂"  [0 me gusta]
+     - "😂😂😂😂😂😂😂😂😂"  [0 me gusta]
+     - "😂😂😂😂😂"  [0 me gusta]
+     - "😂😂😂"  [0 me gusta]
+     - "😂😂😂"  [0 me gusta]
+     - "😂😂😂😂😂"  [0 me gusta]
+     - "😂😂😂"  [0 me gusta]
+     - "(vacío / sticker)"  [0 me gusta]
+     - "😂😂😂😂😂😂"  [1 me gusta]
+     - "😂😂"  [0 me gusta]
+     - "😂😂😂😂😂😂😂"  [0 me gusta]
+
+8) POR QUÉ FUNCIONÓ (2 frases, solo con estos datos)
+   El personaje es un arquetipo que todos tienen en la cuadra (lo dice el texto: "Cada cuadra tiene su vecino chismoso") y termina contradiciéndose. 2 de los 15 comentarios leídos etiquetan a alguien, que es justo el comportamiento que buscás.

@@ -1,0 +1,67 @@
+FECHA: 2026-12-08
+FUENTE: Apify instagram-reel-scraper (datos, transcripción, audio), instagram-comment-scraper (comentarios), instagram-profile-scraper (seguidores). Leído el 2026-12-08.
+
+TEARDOWN 01 - @locoflash10
+Link: https://www.instagram.com/reel/DZ3rJrGRsKd/
+Publicado: 2026-06-22 (UTC) | Tipo: animado (serie propia "Los Pilarcitos")
+Reproducciones: 7.208.127 (DATO; si dos lecturas no coincidían, uso la más baja) | Me gusta: 668.035 | Comentarios: 510
+Compartidos: NO DISPONIBLE | Guardados: NO DISPONIBLE
+Seguidores de la cuenta: 26.344 | Mediana últimos 10 Reels: 7.896 | Puntaje de viral: 912.9 | Vistas/día: 42.906
+
+Leyenda: DATO = salió de la herramienta. ANÁLISIS = mi lectura de ese dato. SUPOSICIÓN = no hay dato que lo respalde.
+
+1) PORTADA / VISUAL
+   Texto en pantalla, colores, caras, composición: NO DISPONIBLE. La herramienta no entrega la imagen analizada, solo un texto alternativo automático de Instagram:
+   alt (DATO): "Video by Cristian Rojas on June 21, 2026."
+
+2) GANCHO (primeros 3 segundos)
+   Primera frase de la transcripción (DATO): "Che, qué buen guiso."
+   Segundo exacto en que se dice: NO DISPONIBLE (la transcripción no trae tiempos).
+   Tipo de gancho (ANÁLISIS): Frase inocente de un nene que arma un chiste negro (setup cotidiano → remate oscuro).
+
+3) GUION EN BLOQUES
+   Los tiempos son ESTIMADOS (SUPOSICIÓN): calculados por la posición de la frase dentro de la transcripción × duración. Sirven para ubicar, no son exactos.
+   ~0 s  | GANCHO: elogio cotidiano | arranca con: "Che, qué buen guiso…"
+   ~3 s  | PROMESA/setup: respuesta inocente | arranca con: "Sí, mi mami cocina rico…"
+   ~7 s  | REMATE: chiste negro (el papá "no volvió") | arranca con: "A mi papá parece que no…"
+
+   TRANSCRIPCIÓN COMPLETA (DATO, tal cual la dio la herramienta):
+   "Che, qué buen guiso. Sí, mi mami cocina rico. A mi papá parece que no le gustó porque no volvió."
+
+4) ESTRUCTURA
+   Duración (DATO): 15.8 s | Palabras (DATO): 20 | Palabras por segundo: 1.27
+   Ritmo (ANÁLISIS): 16 s, 20 palabras. 3 frases: setup, setup, remate. No hay "desarrollo": todo es remate.
+   Dónde cae el remate (ANÁLISIS): Última frase, en el último tercio del video (~10 s de 16).
+   Cambios de plano / visuales: NO DISPONIBLE.
+
+5) AUDIO
+   (DATO) Audio original de @locoflash10. No usa un sonido en tendencia. Música de fondo: NO DISPONIBLE.
+
+6) TEXTO DEL POSTEO (caption)
+   Largo (DATO): 87 caracteres | Hashtags (DATO): #lospilarcitos, #lospilarcitoseljuego, #locoflashproducciones
+   Texto completo (DATO):
+   "Idea original de @pupilo593 / #lospilarcitos #lospilarcitoseljuego #locoflashproducciones"
+   Pregunta o llamado a la acción (ANÁLISIS): no tiene pregunta ni CTA explícito
+
+7) COMENTARIOS (DATO: la herramienta devolvió 15, no 20; en plan gratis el máximo fue 15 por Reel). Agrupados (ANÁLISIS):
+   RECONOCIMIENTO / ETIQUETA (2):
+     - "Yo jsjsjs"  [0 me gusta]
+     - "Yo boludo"  [0 me gusta]
+   ELOGIO / COMENTARIO (4):
+     - "Mi papá falleció 🫠"  [0 me gusta]
+     - "Pobre😂"  [0 me gusta]
+     - "Jsjsjaj"  [0 me gusta]
+     - "JAJJAJAJAJJAJA"  [0 me gusta]
+   REACCIÓN (SOLO EMOJIS O VACÍO) (9):
+     - "😂😂😂😂😂😂"  [0 me gusta]
+     - "(vacío / sticker)"  [0 me gusta]
+     - "(vacío / sticker)"  [1 me gusta]
+     - "(vacío / sticker)"  [1 me gusta]
+     - "😂😂 😂 🗣️ 🗣️ 🤣 🗣️ 🗣️ 🗣️ 🤣 😂😂"  [1 me gusta]
+     - "😂😂😂"  [0 me gusta]
+     - "(vacío / sticker)"  [0 me gusta]
+     - "😂😂😂😂"  [0 me gusta]
+     - "😂😂😂😂😂😂"  [0 me gusta]
+
+8) POR QUÉ FUNCIONÓ (2 frases, solo con estos datos)
+   Es un chiste de 3 líneas que se entiende sin contexto y termina en el remate, así que se vuelve a ver y se manda. El puntaje 913 sobre una mediana de 7.896 muestra que el formato ultra corto de su serie le funcionó mucho más que lo habitual.

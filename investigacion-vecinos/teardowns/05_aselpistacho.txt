@@ -1,0 +1,73 @@
+FECHA: 2026-12-08
+FUENTE: Apify instagram-reel-scraper (datos, transcripción, audio), instagram-comment-scraper (comentarios), instagram-profile-scraper (seguidores). Leído el 2026-12-08.
+
+TEARDOWN 05 - @aselpistacho
+Link: https://www.instagram.com/reel/DWW8_BqBLsz/
+Publicado: 2026-03-26 (UTC) | Tipo: animación 2D (primera animación del autor, según el texto)
+Reproducciones: 9.841.844 (DATO; si dos lecturas no coincidían, uso la más baja) | Me gusta: 1.506.344 | Comentarios: 3.658
+Compartidos: NO DISPONIBLE | Guardados: NO DISPONIBLE
+Seguidores de la cuenta: 42.063 | Mediana últimos 10 Reels: 51.867 | Puntaje de viral: 189.8 | Vistas/día: 38.445
+
+Leyenda: DATO = salió de la herramienta. ANÁLISIS = mi lectura de ese dato. SUPOSICIÓN = no hay dato que lo respalde.
+
+1) PORTADA / VISUAL
+   Texto en pantalla, colores, caras, composición: NO DISPONIBLE. La herramienta no entrega la imagen analizada, solo un texto alternativo automático de Instagram:
+   alt (DATO): "Video by asel on March 26, 2026."
+
+2) GANCHO (primeros 3 segundos)
+   Primera frase de la transcripción (DATO): "¿Y qué opinas?"
+   Segundo exacto en que se dice: NO DISPONIBLE (la transcripción no trae tiempos).
+   Tipo de gancho (ANÁLISIS): Pregunta repetida que ya anticipa el conflicto ("¿Está bueno el corte?" x3).
+
+3) GUION EN BLOQUES
+   Los tiempos son ESTIMADOS (SUPOSICIÓN): calculados por la posición de la frase dentro de la transcripción × duración. Sirven para ubicar, no son exactos.
+   ~0 s  | GANCHO: pregunta repetida 3 veces | arranca con: "Y qué opinas…"
+   ~7 s  | CONFLICTO: "no me gustó" | arranca con: "Che, no, no me gustó…"
+   ~32 s  | ESCALADA 1: discusión en loop | arranca con: "Pero lo hice igual…"
+   ~61 s  | GIRO: entra el dueño | arranca con: "Qué pasa, boludo…"
+   ~96 s  | ESCALADA 2: pelea entre peluqueros | arranca con: "Te agarrás de los clientes…"
+   ~151 s  | REMATE: "te ponés una peluquería y sos pelado" | arranca con: "Sí, sí, te ponés una peluquería…"
+   ~157 s  | CIERRE: el cliente baja el tono | arranca con: "Che, boludo, pará…"
+
+   TRANSCRIPCIÓN COMPLETA (DATO, tal cual la dio la herramienta):
+   "¿Y qué opinas? ¿Está bueno el corte? ¿Está bueno el corte? ¿Está bueno el corte? Sí. Che, no, no me gustó. ¿Eh? No, no me gustó. ¿Cómo que no te gustó el corte? No, no me gustó. ¿El corte? ¿No te gustó el corte? No, no me gustó. Bueno, bueno. No. No me gustó. Che, ¿posta no te gustó? No, no me gustó. ¿Posta? ¿Pero qué es lo que no te gustó? No sé, no me gustó. Pero lo hice igual, lo hice igual a la foto. No, no me gustó, está feo. Pero, ¿qué más querés que haga? No me gustó, ¿qué querés que te diga? Pero la foto que mostraste te lo hice igual. No, no, no, igual nada, está feo. ¿Qué querés que te diga? Ya está, está feo. Dejá de limpiarme. Para mí quedó fachero. Dejá de limpiarme, así me voy, dale. ¿Qué pasa, boludo? ¿Qué pasa tanto quilombo? Nada, boludo, el pibe no le gustó el corte, se está quejando, qué sé yo, qué sé yo. Y bueno, ya está, no le gustó el corte, ya está, aceptar que la gaste, boludo. Todos los días me hacen quilombo, no le gusta el corte a nadie lo que hace, cortás como el orto, cortás. Ayer vino el gordo palo, le achuraste la cabeza, no sé qué le hiciste. Andate a cagar, ¿y vos qué mierda hacés? Te agarrás de los clientes más fáciles, no te jodes nada. Sí, sí. ¿De los clientes más fáciles? Sí, la puta que te pagó. Nada, nada, repetíme lo de los clientes. Bueno, no pasa nada, está bien, no quedó tan mal. ¿Sabés? ¿Sabés qué? Ya me tenés cansado, andate bien a la mierda, agarrá tus cosas y andate. ¿Vos me estás diciendo? ¿En serio? Sí, andate a la mierda y no vuelvas más acá. Pero la puta madre, ¿vos me estás jodiendo? Tengo todos los días vengo acá a trabajar para vos, para el local este. ¿Y qué me importa? Agarrá tus cosas y andate. Pero andate a cagar, pelado de mierda. Me hacés perder el tiempo como a lorto, cortás. Pelado de mierda, sos un pelado de mierda. ¿Pelado me decís? ¿Pelado? Sí, sí, te ponés una peluquería y sos pelado. Pero la concha de tu... Che, boludo, pará. No está tan mal el corte, ya está, no me digas que es el pelo y listo. No pasa nada, boludo."
+
+4) ESTRUCTURA
+   Duración (DATO): 167.3 s | Palabras (DATO): 401 | Palabras por segundo: 2.40
+   Ritmo (ANÁLISIS): 167 s (el más largo), 401 palabras, 2,4 por segundo. Se sostiene con repetición ("no me gustó" x9) y escalada constante.
+   Dónde cae el remate (ANÁLISIS): El remate más citado en comentarios ("te ponés una peluquería y sos pelado") cae cerca del final (~150 s de 167).
+   Cambios de plano / visuales: NO DISPONIBLE.
+
+5) AUDIO
+   (DATO) Audio original de @aselpistacho. No usa un sonido en tendencia. Música de fondo: NO DISPONIBLE.
+
+6) TEXTO DEL POSTEO (caption)
+   Largo (DATO): 135 caracteres | Hashtags (DATO): #animacion, #animacionargentina, #peluquero, #animation, #cortoanimado
+   Texto completo (DATO):
+   "peluquero. /  / primera animacion que hago pero ni en pedo la ultima ✂️ /  / #animacion #animacionargentina #peluquero #animation #cortoanimado"
+   Pregunta o llamado a la acción (ANÁLISIS): no tiene pregunta ni CTA explícito
+
+7) COMENTARIOS (DATO: la herramienta devolvió 15, no 20; en plan gratis el máximo fue 15 por Reel). Agrupados (ANÁLISIS):
+   RECONOCIMIENTO / ETIQUETA (1):
+     - "@alinyapura_ vos"  [0 me gusta]
+   CITA UNA FRASE DEL VIDEO (5):
+     - "SOS PELADO Y ASES UNA PELUQUERÍA XD"  [0 me gusta]
+     - "Te pones una peluquería y sos pelado 🗣️🔥"  [0 me gusta]
+     - "Ta bueno el cortee? 😀 😂"  [0 me gusta]
+     - "Ta bueno el corte? Ta bueno el corte? Ta bueno el corte?😡🤬"  [0 me gusta]
+     - "Y Ta Bueno el corte?"  [0 me gusta]
+   PEDIDO DE PRÓXIMO VIDEO (1):
+     - "Ocupo el video original🙌🔥🔥"  [0 me gusta]
+   ELOGIO / COMENTARIO (4):
+     - "Un aldeano me maincra es el de atrás."  [0 me gusta]
+     - "Actualizaron Minecraft o porque hay un aldeano cortando el pelo"  [0 me gusta]
+     - "No, no genial, una obra de Arte maestra, profesora y super pro, me rei hasta que dilio El higado"  [0 me gusta]
+     - "comooo🔥🔥🔥🔥🔥🔥🔥"  [2 me gusta]
+   REACCIÓN (SOLO EMOJIS O VACÍO) (4):
+     - "😢😢😢😢"  [0 me gusta]
+     - "(vacío / sticker)"  [1 me gusta]
+     - "😂😂😂"  [0 me gusta]
+     - "😂😂😂😂😂"  [0 me gusta]
+
+8) POR QUÉ FUNCIONÓ (2 frases, solo con estos datos)
+   Una situación que todos vivieron (el corte que no te gusta) escala hasta el absurdo con lunfardo y puteadas reales. 5 de los 15 comentarios repiten una frase del video ("Ta bueno el corte?", "te ponés una peluquería y sos pelado"): la frase se volvió pegadiza.

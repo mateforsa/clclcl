@@ -1,0 +1,67 @@
+FECHA: 2026-12-08
+FUENTE: Apify instagram-reel-scraper (datos, transcripción, audio), instagram-comment-scraper (comentarios), instagram-profile-scraper (seguidores). Leído el 2026-12-08.
+
+TEARDOWN 07 - @mariano_alvz
+Link: https://www.instagram.com/reel/DcEsIZRofVM/
+Publicado: 2026-08-15 (UTC) | Tipo: animación con IA (bio: "Creador de Contenido con IA"); cruce Simpsons + Argentina
+Reproducciones: 708.689 (DATO; si dos lecturas no coincidían, uso la más baja) | Me gusta: 60.526 | Comentarios: 309
+Compartidos: NO DISPONIBLE | Guardados: NO DISPONIBLE
+Seguidores de la cuenta: 55.604 | Mediana últimos 10 Reels: 6.231 | Puntaje de viral: 113.7 | Vistas/día: 6.217
+
+Leyenda: DATO = salió de la herramienta. ANÁLISIS = mi lectura de ese dato. SUPOSICIÓN = no hay dato que lo respalde.
+
+1) PORTADA / VISUAL
+   Texto en pantalla, colores, caras, composición: NO DISPONIBLE. La herramienta no entrega la imagen analizada, solo un texto alternativo automático de Instagram:
+   alt (DATO): "Video by Mariano Alvarez on August 15, 2026."
+
+2) GANCHO (primeros 3 segundos)
+   Primera frase de la transcripción (DATO): "Bart, ¿podemos comprar un helado?"
+   Segundo exacto en que se dice: NO DISPONIBLE (la transcripción no trae tiempos).
+   Tipo de gancho (ANÁLISIS): Personaje conocido en un lugar argentino (crossover). Única línea: "Bart, ¿podemos comprar un helado?".
+
+3) GUION EN BLOQUES
+   Los tiempos son ESTIMADOS (SUPOSICIÓN): calculados por la posición de la frase dentro de la transcripción × duración. Sirven para ubicar, no son exactos.
+   ~0 s  | Única línea hablada | arranca con: "Bart, podemos comprar un helado…"
+
+   TRANSCRIPCIÓN COMPLETA (DATO, tal cual la dio la herramienta):
+   "Bart, ¿podemos comprar un helado?"
+
+4) ESTRUCTURA
+   Duración (DATO): 23.8 s | Palabras (DATO): 5 | Palabras por segundo: 0.21
+   Ritmo (ANÁLISIS): 24 s, 5 palabras. Todo el peso está en lo visual (NO DISPONIBLE).
+   Dónde cae el remate (ANÁLISIS): NO DISPONIBLE: 5 palabras en 24 s; el resto es visual y no hay datos de pantalla.
+   Cambios de plano / visuales: NO DISPONIBLE.
+
+5) AUDIO
+   (DATO) Audio original de @mariano_alvz. No usa un sonido en tendencia. Música de fondo: NO DISPONIBLE.
+
+6) TEXTO DEL POSTEO (caption)
+   Largo (DATO): 110 caracteres | Hashtags (DATO): #humor, #viral, #bartsimpson, #simpsons, #alejoyvalentina, #comedia
+   Texto completo (DATO):
+   "Bart viaja por el mundo y paso por Argentina 😂 /  / #humor #viral #bartsimpson #simpsons #alejoyvalentina #comedia"
+   Pregunta o llamado a la acción (ANÁLISIS): no tiene pregunta ni CTA explícito
+
+7) COMENTARIOS (DATO: la herramienta devolvió 15, no 20; en plan gratis el máximo fue 15 por Reel). Agrupados (ANÁLISIS):
+   PREGUNTA (2):
+     - "para cuando el dia del garrote?"  [1 me gusta]
+     - "por que le cambiaron la voz al hippie?"  [0 me gusta]
+   RECONOCIMIENTO / ETIQUETA (1):
+     - "@august_acid69"  [1 me gusta]
+   PEDIDO DE PRÓXIMO VIDEO (1):
+     - "Remasterizar todos los Simpsons de esta manera"  [0 me gusta]
+   ELOGIO / COMENTARIO (7):
+     - "El bart"  [1 me gusta]
+     - "Que gran crossover"  [1 me gusta]
+     - "Tengo Chaleco Viteh'"  [0 me gusta]
+     - "Genial 😮😍❤️"  [1 me gusta]
+     - "El mejor Crossover no exis..."  [0 me gusta]
+     - "tsi"  [0 me gusta]
+     - "eje🗣️🔥"  [0 me gusta]
+   REACCIÓN (SOLO EMOJIS O VACÍO) (4):
+     - "👏"  [0 me gusta]
+     - "😂"  [0 me gusta]
+     - "(vacío / sticker)"  [0 me gusta]
+     - "😂😂😂"  [0 me gusta]
+
+8) POR QUÉ FUNCIONÓ (2 frases, solo con estos datos)
+   Usa un personaje famoso que no es suyo en un contexto argentino; los comentarios hablan del "crossover". No te sirve para copiar (personaje ajeno) y tus reglas prohíben recrear personajes existentes; lo dejo como dato de que "lo conocido en un lugar argentino" funciona.

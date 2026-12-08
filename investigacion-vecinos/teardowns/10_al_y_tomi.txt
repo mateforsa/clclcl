@@ -1,0 +1,71 @@
+FECHA: 2026-12-08
+FUENTE: Apify instagram-reel-scraper (datos, transcripción, audio), instagram-comment-scraper (comentarios), instagram-profile-scraper (seguidores). Leído el 2026-12-08.
+
+TEARDOWN 10 - @al_y_tomi
+Link: https://www.instagram.com/reel/DaDYeuYhGEC/
+Publicado: 2026-06-26 (UTC) | Tipo: acción real (dos hermanos argentinos). Tema tuyo: el chusma de enfrente
+Reproducciones: 750.891 (DATO; si dos lecturas no coincidían, uso la más baja) | Me gusta: 11.360 | Comentarios: 216
+Compartidos: NO DISPONIBLE | Guardados: NO DISPONIBLE
+Seguidores de la cuenta: 120.120 | Mediana últimos 10 Reels: 16.025 | Puntaje de viral: 46.9 | Vistas/día: 4.579
+
+Leyenda: DATO = salió de la herramienta. ANÁLISIS = mi lectura de ese dato. SUPOSICIÓN = no hay dato que lo respalde.
+
+1) PORTADA / VISUAL
+   Texto en pantalla, colores, caras, composición: NO DISPONIBLE. La herramienta no entrega la imagen analizada, solo un texto alternativo automático de Instagram:
+   alt (DATO): "Video by Al y Tomi 🌎 on June 26, 2026."
+
+2) GANCHO (primeros 3 segundos)
+   Primera frase de la transcripción (DATO): "Chicos, ¿qué hacen con la cortina levantada?"
+   Segundo exacto en que se dice: NO DISPONIBLE (la transcripción no trae tiempos).
+   Tipo de gancho (ANÁLISIS): Reto de la madre en medio de la escena: "Chicos, ¿qué hacen con la cortina levantada?".
+
+3) GUION EN BLOQUES
+   Los tiempos son ESTIMADOS (SUPOSICIÓN): calculados por la posición de la frase dentro de la transcripción × duración. Sirven para ubicar, no son exactos.
+   ~0 s  | GANCHO: la madre reta | arranca con: "Chicos, qué hacen con la cortina…"
+   ~3 s  | CONFLICTO | arranca con: "Es normal, mami…"
+   ~14 s  | ESCALADA: paranoia | arranca con: "Nos mira la gente…"
+   ~33 s  | FALSO CIERRE | arranca con: "Bueno, hagan lo que quieran…"
+   ~39 s  | RESOLUCIÓN | arranca con: "Bueno, ahí bajamos…"
+   ~44 s  | REMATE: el chusma existía y se queja | arranca con: "Uy, me cerraron la cortina…"
+
+   TRANSCRIPCIÓN COMPLETA (DATO, tal cual la dio la herramienta):
+   "Chicos, ¿qué hacen con la cortina levantada? Es normal, mami. No, no es normal. Pero si tenemos cortinas, para que la bajen para que la gente no nos esté mirando, ¿entienden? ¿Quién nos va a estar mirando? Nos mira la gente, nos mira. Y ustedes no entienden que hay que bajar la cortina. Pero qué va a haber un tipo ahí mirando para acá. Puede pasar, posiblemente. Por las dudas, tenemos cortina y la tienen que bajar, ¿ok? Pero está hermoso la casa abierta, entra la luz. Bueno, hagan lo que quieran. No se los digo más. Por seguridad, tienen que bajar las cortinas. Bueno, ahí bajamos. Qué cosa, che. Bueno, ahora sí, ya está. Uy, me cerraron la cortina. Terrible, justo que quería mirar un poco adentro."
+
+4) ESTRUCTURA
+   Duración (DATO): 48.5 s | Palabras (DATO): 128 | Palabras por segundo: 2.64
+   Ritmo (ANÁLISIS): 48 s, 128 palabras. Discusión en loop y giro en los últimos 3-4 s.
+   Dónde cae el remate (ANÁLISIS): Última frase (~45 s de 48): aparece el vecino que "no existía".
+   Cambios de plano / visuales: NO DISPONIBLE.
+
+5) AUDIO
+   (DATO) Audio original de @al_y_tomi. No usa un sonido en tendencia. Música de fondo: NO DISPONIBLE.
+
+6) TEXTO DEL POSTEO (caption)
+   Largo (DATO): 111 caracteres | Hashtags (DATO): #pov, #humor, #memes
+   Texto completo (DATO):
+   "POV: Tu mamá piensa que el viejo chusma de enfrente siempre nos está mirando 😂 /  / Les pasa? 😅 /  / #pov #humor #memes"
+   Pregunta o llamado a la acción (ANÁLISIS): pregunta al público: Les pasa? 😅
+
+7) COMENTARIOS (DATO: la herramienta devolvió 15, no 20; en plan gratis el máximo fue 15 por Reel). Agrupados (ANÁLISIS):
+   OBJECIÓN / CORRECCIÓN (2):
+     - "Que gronchera"  [0 me gusta]
+     - "Creo que es xq es mujer y está siendo precavida x los pajeros de los vecinos . no está segura ni en su casa ."  [0 me gusta]
+   RECONOCIMIENTO / ETIQUETA (4):
+     - "Mi mamá siempre lo decía y yo renegaba, hoy yo se lo digo a mi hija😢😂"  [0 me gusta]
+     - "😂Mi señora y mis 2 hijos son iguales 😂😂"  [0 me gusta]
+     - "Soy yooo😂😂😂😂"  [0 me gusta]
+     - "Yo sería la señora 😂"  [0 me gusta]
+   ELOGIO / COMENTARIO (7):
+     - "Yo siempre digo no bajes nada, ACA ESTÁ TODO PAGADO, NO SE LE DEBE A NADIE Y NO HAY COSAS ROBADAS....."  [0 me gusta]
+     - "Señora para que hace esa ventana asi"  [0 me gusta]
+     - "Vieron que si estaban mirando 😂"  [0 me gusta]
+     - "Gente fantasma... Si no quieres que te miren no te montes semejante ventanal hacia la calle...."  [0 me gusta]
+     - "Cortinas de gasa urgente: se ve el paisaje,entra luz natural y de día no se ve para adentro....hermoso ventanal para permanecer cerrado 😂"  [0 me gusta]
+     - "Se piensa que está en gran hermano jsjs"  [0 me gusta]
+     - "Lleno de chusmas asi...raro que al espiar no se este tocando.Hay de TODO.esa mujer muy bien hace eso"  [0 me gusta]
+   REACCIÓN (SOLO EMOJIS O VACÍO) (2):
+     - "😂😂"  [0 me gusta]
+     - "😂😂😂😂😂😂😂"  [0 me gusta]
+
+8) POR QUÉ FUNCIONÓ (2 frases, solo con estos datos)
+   El texto del posteo usa "POV: Tu mamá..." y "Les pasa?", así que el espectador se ve reflejado; 4 de los 15 comentarios son de reconocimiento ("Soy yooo", "Yo sería la señora", "Mi mamá siempre lo decía...", "son iguales"). El remate da la razón al personaje que parecía exagerado.

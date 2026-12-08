@@ -1,0 +1,58 @@
+FECHA: 2026-12-08
+FUENTE: corridas reales de Apify del 2026-12-08 (archivos en datos/) y el verificador revisar_copia.py.
+
+QUÉ ES ESTE ARCHIVO
+Antes de escribir guiones probé las 6 fallas típicas. Cada prueba dice qué hice, qué pasó y cómo lo arreglé.
+
+------------------------------------------------------------------
+PRUEBA 1 - NICHO VACÍO
+Qué hice: busqué un hashtag que no existe: #consorciotorremollahumor (datos/test_empty.json).
+Qué pasó: la herramienta NO devolvió "vacío". Devolvió 5 Reels que no tienen nada que ver (el primero en urdu, sobre dinero y religión).
+Riesgo: si no reviso, analizo basura como si fuera mi nicho.
+Arreglo: cada Reel pasó por un filtro de relevancia (idioma español + tema animación/vecinos/edificio) antes de entrar a la lista de 40. Lo mismo pasó con #consorcio (créditos de Brasil) y #expensas (inmobiliarias), por eso agregué 7 búsquedas más precisas (ver search.txt).
+
+------------------------------------------------------------------
+PRUEBA 2 - CUENTA CON MENOS DE 10 PUBLICACIONES
+Qué hice: revisé cuántos Reels había para calcular cada mediana.
+Qué pasó:
+- Tu cuenta @vecinosdelatorre: 319 seguidores y 0 publicaciones (DATO). No hay nada para sacar tu voz.
+- @alejoyvalentinaoficial: mediana con 3 Reels. @bagytv: con 4. @vidda.ia: con 6 (la cuenta tiene 7 publicaciones en total).
+Riesgo: con 3 Reels la mediana no es confiable y el puntaje de viral puede estar inflado o achicado.
+Arreglo: en outliers.txt esas cuentas tienen el símbolo ⚠ y ninguna quedó en el top 10. Para tu voz, como no hay publicaciones, te pido un párrafo escrito como hablás (ver voice_dna.txt).
+
+------------------------------------------------------------------
+PRUEBA 3 - FALTA TRANSCRIPCIÓN O CAPTION
+Qué hice: pedí la transcripción de los 10 virales.
+Qué pasó:
+- @este_supremo: la transcripción es una sola palabra: "Bine." (5 s de video, todo visual).
+- @mariano_alvz: 5 palabras en 24 s. @chiruso00: 11 palabras en 25 s.
+- Ninguna transcripción trae tiempos (segundo exacto).
+- La herramienta no da la imagen de portada ni el texto en pantalla de ningún Reel.
+Riesgo: inventar qué pasa en pantalla o en qué segundo se dice el gancho.
+Arreglo: en esos campos escribí NO DISPONIBLE. Los tiempos de los bloques están marcados ESTIMADO (calculados por posición de la palabra × duración). Los conteos de patrones dicen "de 7 con datos" cuando faltan esos 3.
+
+------------------------------------------------------------------
+PRUEBA 4 - POST DUPLICADO
+Qué hice: conté cuántas veces aparecía cada Reel en las 15 búsquedas.
+Qué pasó: 367 filas, pero 359 Reels distintos. 7 Reels aparecieron 2 o 3 veces. Ejemplos: @aselpistacho (DWW8_BqBLsz) salió en #animacionargentina y en "animación argentina humor"; @merchveliz (DgpqQ22hMNE) salió 3 veces.
+Riesgo: contar el mismo Reel dos veces y creer que un tema es más fuerte de lo que es.
+Arreglo: la lista se armó por código único del Reel (shortCode); cada uno cuenta una vez. En search.txt cada Reel dice en qué búsquedas apareció.
+
+------------------------------------------------------------------
+PRUEBA 5 - FECHA O NÚMERO EQUIVOCADO
+Qué hice: comparé la fecha y las vistas de dos lecturas distintas del mismo Reel.
+Qué pasó:
+- Fecha: @familia_hernandez_jara tiene fecha 2026-09-10 en el dato principal, pero el texto automático de Instagram dice "September 09, 2026". Lo mismo con @locoflash10 (06-22 vs "June 21"). Es la diferencia de zona horaria (UTC vs. hora local).
+- Número: @mariano_alvz dio 878.480 reproducciones en la búsqueda y 708.689 en la lectura directa. Las reproducciones no bajan solas: una de las dos fuentes cuenta distinto.
+Riesgo: fechas corridas un día y un puntaje de viral inflado.
+Arreglo: todas las fechas están en UTC y lo dice cada archivo. Para números en conflicto uso SIEMPRE el más bajo (puntaje de @mariano_alvz corregido de 141,0 a 113,7). Lo dejé escrito en outliers.txt.
+
+------------------------------------------------------------------
+PRUEBA 6 - GUION QUE COPIA UNA FRASE DE OTRO CREADOR
+Qué hice: armé el verificador revisar_copia.py. Compara cada guion contra TODAS las transcripciones y captions guardadas y marca cualquier secuencia de 5 palabras iguales.
+Prueba con una frase copiada: "Les voy a tomar una foto para el grupo del consorcio."
+  Resultado: FALLA. Detectó 7 secuencias copiadas de @joaquin.benard (Dgp0Cv4Nms7).
+Prueba con una frase propia: "Coca, del 7°C, te sacó foto la cámara del ascensor y ya la mandó al grupo."
+  Resultado: APROBADO.
+Arreglo: ningún guion se entrega sin pasar este verificador. El resultado va en la tabla de auditoría de cada guion.
+Límite: solo detecta copias LITERALES de 5+ palabras. Una idea calcada con otras palabras no la detecta; eso lo controlo a mano comparando el mecanismo y la situación.

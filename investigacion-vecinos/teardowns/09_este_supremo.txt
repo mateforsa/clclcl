@@ -1,0 +1,66 @@
+FECHA: 2026-12-08
+FUENTE: Apify instagram-reel-scraper (datos, transcripción, audio), instagram-comment-scraper (comentarios), instagram-profile-scraper (seguidores). Leído el 2026-12-08.
+
+TEARDOWN 09 - @este_supremo
+Link: https://www.instagram.com/reel/Dc9UCg9RmGa/
+Publicado: 2026-09-06 (UTC) | Tipo: animación 2D argentina, escena corta tipo cine
+Reproducciones: 173.395 (DATO; si dos lecturas no coincidían, uso la más baja) | Me gusta: 11.296 | Comentarios: 76
+Compartidos: NO DISPONIBLE | Guardados: NO DISPONIBLE
+Seguidores de la cuenta: 2.828 | Mediana últimos 10 Reels: 2.582 | Puntaje de viral: 67.2 | Vistas/día: 1.885
+
+Leyenda: DATO = salió de la herramienta. ANÁLISIS = mi lectura de ese dato. SUPOSICIÓN = no hay dato que lo respalde.
+
+1) PORTADA / VISUAL
+   Texto en pantalla, colores, caras, composición: NO DISPONIBLE. La herramienta no entrega la imagen analizada, solo un texto alternativo automático de Instagram:
+   alt (DATO): "Video by Esteban on September 06, 2026."
+
+2) GANCHO (primeros 3 segundos)
+   Primera frase de la transcripción (DATO): "Bine."
+   Segundo exacto en que se dice: NO DISPONIBLE (la transcripción no trae tiempos).
+   Tipo de gancho (ANÁLISIS): NO DISPONIBLE: el audio tiene 1 palabra ("Bine."). El gancho es visual y no hay datos visuales.
+
+3) GUION EN BLOQUES
+   Los tiempos son ESTIMADOS (SUPOSICIÓN): calculados por la posición de la frase dentro de la transcripción × duración. Sirven para ubicar, no son exactos.
+   ~0 s  | Única palabra transcrita | arranca con: "Bine…"
+
+   TRANSCRIPCIÓN COMPLETA (DATO, tal cual la dio la herramienta):
+   "Bine."
+
+4) ESTRUCTURA
+   Duración (DATO): 5.0 s | Palabras (DATO): 1 | Palabras por segundo: 0.20
+   Ritmo (ANÁLISIS): 5 s (el más corto). Se vuelve a ver en loop (SUPOSICIÓN: los videos de 5 s se repiten solos).
+   Dónde cae el remate (ANÁLISIS): NO DISPONIBLE.
+   Cambios de plano / visuales: NO DISPONIBLE.
+
+5) AUDIO
+   (DATO) Audio original de @este_supremo. No usa un sonido en tendencia. Música de fondo: NO DISPONIBLE.
+
+6) TEXTO DEL POSTEO (caption)
+   Largo (DATO): 248 caracteres | Hashtags (DATO): #animation, #animacion, #art
+   Texto completo (DATO):
+   ""Asesinato en el Paraiso" -  /  / Puesto que el algoritmo me premia mas la animación que el dibujo deberé subir mas animación, no faltan ideas. Dejo esta escena y me voy a ver al Rojo a ver si levanta de una maldita vez. / - / - /  / #animation #animacion #art"
+   Pregunta o llamado a la acción (ANÁLISIS): no tiene pregunta ni CTA explícito
+
+7) COMENTARIOS (DATO: la herramienta devolvió 15, no 20; en plan gratis el máximo fue 15 por Reel). Agrupados (ANÁLISIS):
+   PREGUNTA (1):
+     - "Holy holy it’s great! So i want to know which program  is used to make this animation?"  [1 me gusta]
+   PEDIDO DE PRÓXIMO VIDEO (1):
+     - "alguien tiene q argentinizar the wire"  [0 me gusta]
+   ELOGIO / COMENTARIO (9):
+     - "Es buenísimo 👏"  [1 me gusta]
+     - "the wire argentina"  [1 me gusta]
+     - "epico"  [1 me gusta]
+     - "It feels like it’s raining 😍"  [1 me gusta]
+     - "Love the mood"  [1 me gusta]
+     - "Jajaja! Buena estrategia. Te ganaste una seguidora. Increíble tu laburo!"  [1 me gusta]
+     - "Es excelente el aire de gba"  [2 me gusta]
+     - "Cine"  [1 me gusta]
+     - "wow"  [1 me gusta]
+   REACCIÓN (SOLO EMOJIS O VACÍO) (4):
+     - "(vacío / sticker)"  [1 me gusta]
+     - "😮😮😮🔥"  [1 me gusta]
+     - "(vacío / sticker)"  [12 me gusta]
+     - "🔥🔥"  [1 me gusta]
+
+8) POR QUÉ FUNCIONÓ (2 frases, solo con estos datos)
+   Los comentarios elogian la animación y el clima ("Es excelente el aire de gba", "the wire argentina"), no un chiste. Funciona por calidad visual; no aporta mecanismo de guion.

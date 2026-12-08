@@ -1,0 +1,162 @@
+FECHA: 2026-12-08
+FUENTE: Apify (actores apify/instagram-hashtag-scraper, instagram-reel-scraper, instagram-profile-scraper, instagram-comment-scraper), leídos el 2026-12-08
+
+QUÉ ES ESTE ARCHIVO
+Las búsquedas que hice en Instagram y la lista de 40 Reels que quedaron después de sacar lo que no era de tu nicho.
+
+PASO 1 - LAS 8 BÚSQUEDAS BASE (lo que escribiría tu seguidor en la lupa de Instagram)
+ 1. #humorargentino            (hashtag)
+ 2. #consorcio                 (hashtag)
+ 3. #expensas                  (hashtag)
+ 4. #animacionargentina        (hashtag)
+ 5. #humoranimado              (hashtag)
+ 6. reunión de consorcio       (palabra clave)
+ 7. vecino chusma              (palabra clave)
+ 8. encargado del edificio     (palabra clave)
+
+Nota: tu nicho es humor, así que la gente no busca "cómo hacer X" sino situaciones y personajes. Por eso usé personajes (vecino chusma, encargado) y situaciones (reunión de consorcio, expensas) en vez de preguntas.
+
+PROBLEMA ENCONTRADO (DATO): #consorcio y #expensas vinieron llenos de contenido que no sirve: "consórcio" en Brasil es un sistema de crédito, y #expensas lo usan inmobiliarias. Ejemplo: el Reel más visto de #consorcio fue de @gabrielviski_ademicon, en portugués, sobre créditos.
+ARREGLO: hice 7 búsquedas extra más precisas:
+ 9. vecinos del edificio       (palabra clave)
+10. expensas humor             (palabra clave)
+11. administrador del consorcio (palabra clave)
+12. animación argentina humor  (palabra clave)
+13. #humorvecinal              (hashtag)
+14. #vecinos                   (hashtag)
+15. #memesargentinos           (hashtag)
+
+PASO 2 - QUÉ DEVOLVIÓ LA HERRAMIENTA (DATO)
+- 367 filas en total, 359 Reels distintos (8 aparecieron en más de una búsqueda; se contaron una sola vez).
+- 13 filas vinieron con error "Restricted access / age-restricted" (contenido restringido por edad). Esas filas no tienen datos y no se usaron.
+- La herramienta trae los "top" y recientes que Instagram muestra para cada búsqueda. No permite pedir "solo últimos 30 días" en hashtags, así que la lista mezcla fechas. Por eso uso VISTAS POR DÍA para comparar.
+- "Guardados" no los da ninguna herramienta pública: NO DISPONIBLE. "Compartidos": la herramienta los da solo en plan pago: NO DISPONIBLE.
+
+PASO 3 - FILTRO DE RELEVANCIA (criterio mío, marcado como tal)
+Me quedé con Reels en español que fueran: (a) humor animado / dibujos / animación 3D, o (b) humor de vecinos, edificio, consorcio o expensas. Saqué: portugués, noticias, inmobiliarias, memes de fútbol sin relación, y contenido sin vistas visibles.
+
+LISTA DE 40 REELS (todas las cifras son DATO de la herramienta, fecha en UTC)
+formato: # | cuenta | tema | fecha | reproducciones | me gusta | comentarios | duración | vistas/día | link
+
+ 1. @chiruso00 | vecinos | 2026-11-09 | 10.154.711 | 534.548 | 1.501 | 25 s | 362.668 | https://www.instagram.com/reel/DficAdlpSw9/
+    texto del posteo: "Eres la misma vecina #viral #bikers #chismes"
+    encontrado en: vecino chusma
+ 2. @aselpistacho | animado | 2026-03-26 | 9.841.844 | 1.506.344 | 3.658 | 167 s | 38.445 | https://www.instagram.com/reel/DWW8_BqBLsz/
+    texto del posteo: "peluquero.  primera animacion que hago pero ni en pedo la ultima ✂️  #animacion #animacionargentina #peluquero #animation #cortoanimado"
+    encontrado en: animacion argentina humor, animacionargentina
+ 3. @astrobort | animado | 2025-07-23 | 9.693.100 | 963.209 | 2.010 | 55 s | 19.309 | https://www.instagram.com/reel/DMd2qhDsGYt/
+    texto del posteo: "POSTAPES 4 | Es distinto Voz: @rociobbarcia  Voz: @lufrandino_  - - - - - - - - - - - - - - - - #astrobort #animacion #art #dreamcore #argen…"
+    encontrado en: animacionargentina
+ 4. @locoflash10 | animado | 2026-06-22 | 7.208.976 | 668.033 | 510 | 16 s | 42.911 | https://www.instagram.com/reel/DZ3rJrGRsKd/
+    texto del posteo: "Idea original de @pupilo593 #lospilarcitos #lospilarcitoseljuego #locoflashproducciones"
+    encontrado en: animacion argentina humor
+ 5. @genar_x_ | animado | 2026-11-07 | 5.038.397 | 414.818 | 1.038 | 53 s | 167.947 | https://www.instagram.com/reel/DfcB7TvR1ha/
+    texto del posteo: "#animation #funny #animacion2d #dibuja #argentina"
+    encontrado en: animacion argentina humor
+ 6. @joaquin.benard | edificio | 2026-12-07 | 4.938.908 | 246.164 | 5.848 | 52 s | 4.938.908 | https://www.instagram.com/reel/Dgp0Cv4Nms7/
+    texto del posteo: "Siempre está la vecina que se cree dueña del edificio e inventa reglas #humor #vecinos #consorcio"
+    encontrado en: vecinos del edificio
+ 7. @niking_01 | animado | 2022-12-23 | 4.601.914 | 383.576 | 1.482 | 56 s | 3.185 | https://www.instagram.com/reel/CmhqkcqtxAN/
+    texto del posteo: "Organizando las Fiestas 🎉 | Audio Original de @nachitosaralegui . . . . . . #animaciones #argentina #argentina🇦🇷 #animacion #animado #navida…"
+    encontrado en: animacion argentina humor
+ 8. @bagytv | animado | 2026-12-05 | 3.922.620 | 458.281 | 1.571 | 70 s | 1.961.310 | https://www.instagram.com/reel/DglQLPmPw_h/
+    texto del posteo: "esto paso enserio el mensaje es q es imposible no comprar con el system y siempre te van a cagar  mi propuesta: pasenme plata a mi  #mcdonal…"
+    encontrado en: animacion argentina humor
+ 9. @tresacordesfans | animado | 2025-10-24 | 3.896.850 | 472.475 | 2.107 | 96 s | 9.528 | https://www.instagram.com/reel/DQLI0zYjPaR/
+    texto del posteo: "La pasaba bien Jaique en su infancia // Temporada 5 - Episodio 4 "Nunca en el blanco"  #argentina #trukini #series #tresacordes #humor"
+    encontrado en: animacion argentina humor
+10. @whats_up_mer | vecinos | 2026-09-05 | 3.712.076 | 280.703 | 1.079 | 122 s | 39.915 | https://www.instagram.com/reel/Dc4ptHvAXjC/
+    texto del posteo: "El vecino chismoso #humor #amigos #sketch #vecinos"
+    encontrado en: vecino chusma
+11. @agustin.brunetti | animado | 2023-08-06 | 3.049.033 | 426.584 | 371 | 13 s | 2.501 | https://www.instagram.com/reel/CvnyZWAp7bE/
+    texto del posteo: "QUE SE METE VIEJA C... Animación 2d dedicada a Juan Carlos Bodoque de @31minutos , espero les guste <3  #animation2d #animation #digitaldraw…"
+    encontrado en: animacionargentina
+12. @brauliorodrg_ | vecinos | 2026-06-25 | 2.967.256 | 57.295 | 603 | 34 s | 17.983 | https://www.instagram.com/reel/DZ_Ym0xOmeL/
+    texto del posteo: "Ya llegué a edad y todos tenemos a ese vecino JAJAJA 🥹😂 #humor #comedia"
+    encontrado en: vecino chusma
+13. @elcrisdo | animado | 2026-07-02 | 2.818.211 | 206.507 | 1.360 | 154 s | 17.837 | https://www.instagram.com/reel/DaTuisvuGPs/
+    texto del posteo: "Episodio 9"
+    encontrado en: memesargentinos
+14. @luquiel__ | animado | 2026-07-11 | 2.313.699 | 208.591 | 548 | 22 s | 15.528 | https://www.instagram.com/reel/DaqNkFquAZs/
+    texto del posteo: "No te sale una bien Un capo @iaiavc1422 temazo  #argentina #humor #viral #animacion #argentina🇦🇷"
+    encontrado en: animacion argentina humor
+15. @goyo.malloy | vecinos | 2026-09-17 | 1.774.724 | 53.716 | 3.423 | 28 s | 21.910 | https://www.instagram.com/reel/DdaEjDGxIx1/
+    texto del posteo: "Todos tenemos el mismo? 😂😅"
+    encontrado en: vecinos del edificio
+16. @lascocaventuras | animado | 2026-12-07 | 1.692.554 | 149.787 | 546 | 48 s | 1.692.554 | https://www.instagram.com/reel/DgqLtmFzVhs/
+    texto del posteo: "¡CONTROL EN EL PUEBLO!… 🍃👮🏾‍♀️🚫 Por suerte el operativo de la policía de Cocápolis quedó en buenas manos.  Voces de policías: @pehuenm  Voz …"
+    encontrado en: animacion argentina humor
+17. @piascarnato | edificio | 2026-03-22 | 1.691.460 | 116.802 | 243 | 49 s | 6.506 | https://www.instagram.com/reel/DWKsGPQjSo_/
+    texto del posteo: "la peor pesadilla las expensas 😂"
+    encontrado en: expensas humor
+18. @palometa_tv | animado | 2026-06-19 | 1.618.053 | 60.159 | 633 | 39 s | 9.462 | https://www.instagram.com/reel/DZyO7Bbx6Ya/
+    texto del posteo: "Ahí ya le vamos avisando"
+    encontrado en: animacion argentina humor
+19. @maurii_mon_ | animado | 2026-11-29 | 1.609.445 | 108.521 | 620 | 79 s | 201.181 | https://www.instagram.com/reel/DgVLVywxcgs/
+    texto del posteo: "De mal a peor"
+    encontrado en: animacion argentina humor
+20. @elporquede.lascosas | animado | 2026-11-06 | 975.004 | 96.906 | 78 | 82 s | 31.452 | https://www.instagram.com/reel/DfaZx7zpIK9/
+    texto del posteo: "La entrada para calmar a los amigos, fuego lento, UNA sola vuelta (y nada de tenedor 🙅‍♂️), reposo y chimichurri para el tío que siempre dic…"
+    encontrado en: animacion argentina humor, animacionargentina
+21. @unasecuen | animado | 2026-12-06 | 917.573 | 53.625 | 59 | 40 s | 917.573 | https://www.instagram.com/reel/DgoBYsUBAE8/
+    texto del posteo: "TRUUCO con ALONSO  comentá contra quien juego al siguiente partido y el comentario con más likes lo invito a jugar MANTECAAAA  #alonso #mant…"
+    encontrado en: animacion argentina humor
+22. @mariano_alvz | animado | 2026-08-15 | 878.480 | 63.115 | 313 | 24 s | 7.706 | https://www.instagram.com/reel/DcEsIZRofVM/
+    texto del posteo: "Bart viaja por el mundo y paso por Argentina 😂  #humor #viral #bartsimpson #simpsons #alejoyvalentina #comedia"
+    encontrado en: animacionargentina
+23. @diegofuegok | vecinos | 2024-06-19 | 788.378 | 6.479 | 138 | 24 s | 875 | https://www.instagram.com/reel/C8aEav0PuBD/
+    texto del posteo: "🤣🤣🤣🤣🤣 #vecina #vecino #chusmas #chusma #argentina2024 #tnvideos #humorargentino #argentina #argentinidad #humor #barrio"
+    encontrado en: vecino chusma
+24. @al_y_tomi | vecinos | 2026-06-26 | 752.132 | 11.360 | 216 | 49 s | 4.586 | https://www.instagram.com/reel/DaDYeuYhGEC/
+    texto del posteo: "POV: Tu mamá piensa que el viejo chusma de enfrente siempre nos está mirando 😂  Les pasa? 😅  #pov #humor #memes"
+    encontrado en: vecino chusma
+25. @historiasargentinass | animado | 2026-12-05 | 749.989 | 61.395 | 281 | 77 s | 374.994 | https://www.instagram.com/reel/DgjFzkUgNWX/
+    texto del posteo: "Etiqueta a tu amigo RATON 🐀👈🏼"
+    encontrado en: animacion argentina humor
+26. @maximo.elprinceso | animado | 2026-11-21 | 732.488 | 53.733 | 519 | 88 s | 45.780 | https://www.instagram.com/reel/DgBOnMlJzm6/
+    texto del posteo: "No quiere novia, no quiere compromiso y no le gustan las etiquetas. 💅  Pero si ella sale con otro, es una traidora sin valores. JAJAJA.  Máx…"
+    encontrado en: humoranimado
+27. @alejoyvalentinaoficial | animado | 2025-06-25 | 547.219 | 24.034 | 162 | 304 s | 1.032 | https://www.instagram.com/reel/DLU-Zt8g2GP/
+    texto del posteo: "Compilado de mitad de semana con mas peleas locas de Matias y Gregory.  Cual es tu personaje favorito de A&V ?  Mira todos los episodios en …"
+    encontrado en: animacionargentina
+28. @familia_hernandez_jara | vecinos | 2026-09-10 | 419.004 | 29.769 | 652 | 34 s | 4.761 | https://www.instagram.com/reel/DdFzSYYNu4U/
+    texto del posteo: "Cada cuadra tiene su vecino chismoso"
+    encontrado en: vecino chusma
+29. @animationayis | animado+edificio | 2026-10-21 | 391.076 | 29.842 | 125 | 82 s | 8.321 | https://www.instagram.com/reel/Dew9MdIAYGk/
+    texto del posteo: "Reunión de condominio: 5 vecinos, 0 cuotas pagadas y un vecino misterioso que lo resuelve todo 🏢✈️😂  Etiqueta al que siempre dice “¡yo no fu…"
+    encontrado en: vecinos del edificio
+30. @30_dias_para__ | animado | 2026-11-14 | 375.340 | no disponible | 293 | 86 s | 16.319 | https://www.instagram.com/reel/DfvbgQxT1ZE/
+    texto del posteo: "Mi ex me invitó a su boda… y dije que SÍ voy. Con acompañante. 💍 Beto tiene 30 días para su glow up. Y USTEDES eligen cada cambio.  👇 Coment…"
+    encontrado en: humoranimado
+31. @republicamatera.ros | animado | 2026-11-20 | 283.871 | 17.729 | 176 | 54 s | 16.698 | https://www.instagram.com/reel/Df-BK4IRv_k/
+    texto del posteo: "•Un poco subida de tono la novela😳😂  #RepublicaMatera"
+    encontrado en: animacion argentina humor
+32. @la.pitu23 | vecinos | 2026-08-17 | 235.217 | 16.018 | 169 | 46 s | 2.100 | https://www.instagram.com/reel/DcJkpN9xLB9/
+    texto del posteo: "La chusmaaa🤦🏻‍♀️🤦🏻‍♀️😂😂😂😂#parati #paratodoelmundo🌎 #humorargentino #humor #viralvideos"
+    encontrado en: vecino chusma
+33. @marinalovece | animado | 2025-08-16 | 232.001 | 7.516 | 347 | 71 s | 485 | https://www.instagram.com/reel/DNa4wXAtoSP/
+    texto del posteo: "Queres agregar algo??😅😂 Gracias totales por poner las voces a @maiabulla @pehuenantieco @melina.milone12 y @lichireinoso 👏🏽👏🏽👏🏽💜💜💜 #chat #ve…"
+    encontrado en: vecinos
+34. @este_supremo | animado | 2026-09-06 | 173.395 | 11.296 | 76 | 5 s | 1.885 | https://www.instagram.com/reel/Dc9UCg9RmGa/
+    texto del posteo: ""Asesinato en el Paraiso" -   Puesto que el algoritmo me premia mas la animación que el dibujo deberé subir mas animación, no faltan ideas. …"
+    encontrado en: animacionargentina
+35. @platonsaliodelgrupo | vecinos | 2026-12-07 | 164.611 | 8.313 | 748 | 68 s | 164.611 | https://www.instagram.com/reel/DgqfpkABaVa/
+    texto del posteo: "Algún día todos seremos esto jeje 😂  #humor #ventana #vecino #comedia #amigos"
+    encontrado en: vecinos del edificio
+36. @gorrionetas | animado | 2023-10-20 | 97.053 | 6.298 | 132 | 13 s | 85 | https://www.instagram.com/reel/Cyn_t_9rlpv/
+    texto del posteo: "💥  Arte y diseño de personajes : @gastonpacheco_art  Animación : @eze.torr3s  Musica : @gastonpacheco_art @melaniewilliams.mw  Asistencia pa…"
+    encontrado en: animacionargentina
+37. @vidda.ia | animado | 2026-11-17 | 70.755 | 2.571 | 27 | 57 s | 3.538 | https://www.instagram.com/reel/Df1zT9FRoxz/
+    texto del posteo: "Mandáselo a ese amigo que tiene que agarrar la pala. ¿Cuánto aguanta el tuyo: 40 minutos o menos? Contalo en los comentarios 👇  #humorargent…"
+    encontrado en: animacion argentina humor
+38. @monolaburante | edificio | 2026-11-05 | 37.137 | 764 | 17 | 22 s | 1.161 | https://www.instagram.com/reel/DfYJyptKcJJ/
+    texto del posteo: "El que más sabe del edificio no es el administrador 🧹 ¿Qué sabe el portero de tu edificio? 👇 #portero #edificio #consorcio #oficios #monolab…"
+    encontrado en: encargado del edificio
+39. @admmerayo | edificio | 2026-09-28 | 24.469 | 490 | 50 | 57 s | 350 | https://www.instagram.com/reel/Dd1qCg1CVeC/
+    texto del posteo: "Decime que vivís en un edificio sin decirme que vivís en un edificio... 🏢🙈  ¿Con qué reclamo te identificás más? 🧦 La media robada del tende…"
+    encontrado en: humorvecinal
+40. @fictrax.studios | animado | 2026-12-02 | 17.287 | 117 | 1 | 21 s | 3.457 | https://www.instagram.com/reel/DgbfDgaObrh/
+    texto del posteo: "Me voy de casa… con un chupetín y un sanguchito sin corteza 😂 Se quiso ir a lo de la abuela con el equipaje completo 🍭 ¿Y vos, de chico/a te…"
+    encontrado en: humoranimado
+
+Guardados y compartidos: NO DISPONIBLE para los 40.

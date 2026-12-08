@@ -1,0 +1,109 @@
+FECHA: 2026-12-08
+FUENTE: los 10 archivos de la carpeta teardowns/ (datos de Apify leídos el 2026-12-08). Cada conteo se puede verificar abriendo esos archivos.
+
+QUÉ ES ESTE ARCHIVO
+Qué se repite entre los 10 Reels virales. Regla de conteo:
+  PATRÓN = aparece en 4 o más de los 10  → copiar el MECANISMO
+  SEÑAL  = aparece en 2 o 3              → probar, no apostar todo
+  RUIDO  = aparece 1 vez                 → ignorar
+Límite importante: en 3 de los 10 (@chiruso00, @mariano_alvz, @este_supremo) casi no hay audio y la herramienta no da la imagen. Por eso algunos conteos dicen "de 7 con datos".
+
+==================================================================
+A. GANCHO (cómo arranca)
+==================================================================
+PATRÓN 1 - Sin saludo ni presentación: la primera frase ya es el conflicto.
+  Conteo: 7 de 7 con datos de audio (locoflash10, familia_hernandez_jara, aselpistacho, joaquin.benard, al_y_tomi, maximo.elprinceso, elporquede.lascosas). Los otros 3: NO DISPONIBLE.
+  De esos 7, en 5 hay un personaje que YA está hablando en medio de la escena (diálogo). En 2 (maximo.elprinceso, elporquede.lascosas) es un narrador que larga la idea central de entrada.
+  Ejemplo exacto (DATO, @joaquin.benard): "Disculpen, ¿ustedes son propietarios?"
+  Regla: la primera palabra del video es una línea del conflicto. Nunca "Hola, hoy les traigo…".
+
+PATRÓN 2 - El gancho es una PREGUNTA o un RETO del personaje a otro.
+  Conteo: 4 de 10 (aselpistacho: "¿Y qué opinas? ¿Está bueno el corte?"; joaquin.benard: "Disculpen, ¿ustedes son propietarios?"; al_y_tomi: "Chicos, ¿qué hacen con la cortina levantada?"; mariano_alvz: "Bart, ¿podemos comprar un helado?").
+  Regla: el personaje que causa el problema pregunta o reta en la primera frase. El espectador ya sabe quién es "el insoportable".
+
+SEÑAL - Gancho con contradicción o "error a propósito".
+  Conteo: 2 de 10 (maximo.elprinceso: "Máximo no quería novia. Quería exclusividad, pero únicamente para ella."; elporquede.lascosas: "Agarrás carne, la tirás al fuego y tenés un asado.").
+
+==================================================================
+B. PERSONAJE Y TEMA
+==================================================================
+PATRÓN 3 - Un ARQUETIPO que todos conocen ("ese vecino/esa vecina que…").
+  Conteo: 6 de 10 (familia_hernandez_jara: vecino chismoso; chiruso00: vecina chismosa; joaquin.benard: vecina que se cree dueña; al_y_tomi: madre paranoica + viejo chusma; maximo.elprinceso: el "princeso"; aselpistacho: cliente que se queja del corte).
+  Ejemplo exacto (DATO, texto del posteo de @familia_hernandez_jara): "Cada cuadra tiene su vecino chismoso"
+  Regla: cada episodio gira alrededor de UN tipo de vecino que el espectador puede señalar con nombre y número de depto.
+
+PATRÓN 4 - El personaje se CONTRADICE (dice una cosa, hace la opuesta) y eso es el chiste.
+  Conteo: 4 de 10 (familia_hernandez_jara: cuenta toda la vida de los vecinos y cierra "yo a esa gente ni le hablo, ni los conozco"; maximo.elprinceso: no quiere compromiso pero exige exclusividad; joaquin.benard: exige reglas y cierra "no estoy para responder, solo para indicar"; aselpistacho: "te ponés una peluquería y sos pelado").
+  Regla: dale a cada vecino una hipocresía y hacé que la confiese en la última línea.
+
+PATRÓN 5 - ESCALADA: cada pocos segundos el problema empeora un escalón.
+  Conteo: 6 de 10 (joaquin.benard: regla → foto → Luis → multa; aselpistacho: queja → discusión → pelea → despido; familia_hernandez_jara; maximo.elprinceso; al_y_tomi; elporquede.lascosas).
+  Medida (ESTIMADO): en @joaquin.benard aparece una regla o amenaza nueva cada ~5-6 s.
+  Regla: escribí el episodio como una escalera de 4-6 escalones, nunca una sola situación estirada.
+
+SEÑAL - Lunfardo / rioplatense en el audio.
+  Conteo: 5 de 10 (aselpistacho: "boludo", "quilombo", "fachero", "posta"; elporquede.lascosas: "chori", "morci"; al_y_tomi: "che"; locoflash10: "Che"; joaquin.benard: "pileta", "podés"). Lo pongo como SEÑAL y no PATRÓN porque los 2 virales mexicanos funcionaron sin lunfardo: el idioma no es la causa, es el condimento.
+
+SEÑAL - Personaje o serie FIJA (el mismo protagonista en varios videos).
+  Conteo: 3 de 10 (locoflash10: serie "Los Pilarcitos"; maximo.elprinceso: el mismo Máximo; elporquede.lascosas: formato fijo). Fuera del top 10, @animationayis (serie "Edificio Esperanza", un edificio animado) hace lo mismo: puntaje 17,5.
+
+SEÑAL - Repetir una frase hasta que se vuelve chiste.
+  Conteo: 3 de 10 (aselpistacho: "no me gustó" 9 veces; elporquede.lascosas: "Ese es el…" 7 veces; al_y_tomi: "bajar la cortina" varias veces). En @aselpistacho, 5 de 15 comentarios repiten la frase.
+
+==================================================================
+C. ESTRUCTURA Y DURACIÓN
+==================================================================
+PATRÓN 6 - El REMATE va en la ÚLTIMA frase (no hay nada después del chiste).
+  Conteo: 4 de 10 en la última frase exacta (locoflash10, familia_hernandez_jara, maximo.elprinceso, al_y_tomi) + 2 más en los últimos segundos (joaquin.benard, aselpistacho). En 3 no hay datos.
+  Ejemplo exacto (DATO, @al_y_tomi): "Uy, me cerraron la cortina. Terrible, justo que quería mirar un poco adentro."
+  Regla: cortá el video 1 segundo después del remate. Sin saludo ni "seguime" hablado al final.
+
+DURACIÓN - no hay una sola duración ganadora (RUIDO como regla general), pero hay una SEÑAL útil:
+  Duraciones (DATO, en segundos): 5, 16, 24, 25, 34, 48, 52, 82, 88, 167. Mediana: 41 s.
+  SEÑAL: los 3 sketches de diálogo sobre vecinos duran 34, 48 y 52 s (familia_hernandez_jara, al_y_tomi, joaquin.benard). Tu objetivo de ~40 s entra justo en ese rango.
+  Velocidad de habla en los de diálogo (DATO): entre 2,4 y 3,6 palabras por segundo → para 40 s, entre ~95 y ~145 palabras de guion.
+
+AUDIO - PATRÓN 7: audio ORIGINAL, no sonido en tendencia.
+  Conteo: 10 de 10 (DATO: campo "uses_original_audio" = verdadero en los 10).
+  Regla: las voces son el contenido. No hace falta perseguir sonidos de moda.
+
+PORTADA / TEXTO EN PANTALLA: NO DISPONIBLE. La herramienta no entrega la imagen. No hay patrón medible de portada; todo lo que diga sobre portadas en los guiones va a estar marcado como SUPOSICIÓN o como mecanismo trasladado desde el texto del posteo.
+
+==================================================================
+D. TEXTO DEL POSTEO (caption)
+==================================================================
+PATRÓN 8 - Caption CORTO (menos de 120 caracteres).
+  Conteo: 6 de 10 (familia_hernandez_jara 36, chiruso00 44, locoflash10 87, joaquin.benard 97, mariano_alvz 110, al_y_tomi 111 caracteres).
+
+PATRÓN 9 - La primera frase del caption NOMBRA AL ARQUETIPO o la situación.
+  Conteo: 5 de 10 ("Cada cuadra tiene su vecino chismoso"; "Eres la misma vecina"; "Siempre está la vecina que se cree dueña del edificio e inventa reglas"; "POV: Tu mamá piensa que el viejo chusma de enfrente siempre nos está mirando"; "No quiere novia, no quiere compromiso y no le gustan las etiquetas.").
+  Fórmulas que se repiten: "Siempre está el/la ___ que ___" / "Cada ___ tiene su ___" / "POV: tu ___ ___".
+
+PATRÓN 10 - 3 hashtags o menos.
+  Conteo: 6 de 10 (familia_hernandez_jara 0; locoflash10, chiruso00, joaquin.benard, este_supremo, al_y_tomi 3 cada uno).
+
+SEÑAL - Pregunta al público en el caption.
+  Conteo: 3 de 10 (al_y_tomi: "Les pasa?"; maximo.elprinceso: "¿Conocés a alguno que diga «no somos nada» pero se ponga celoso hasta de un codo?"; elporquede.lascosas: "¿Cuál es el paso que nadie respeta en tu familia?").
+
+RUIDO / AUSENCIA - Pedir que etiqueten o que lo manden: 0 de 10 en el top. Aparece en 2 de los 40 fuera del top (@animationayis: "Etiqueta al que siempre dice “¡yo no fui!”"; @vidda.ia: "Mandáselo a ese amigo que tiene que agarrar la pala."). No hay datos para decir que pedirlo funciona o no funciona: es un experimento, no una regla.
+
+==================================================================
+E. COMENTARIOS
+==================================================================
+Muestra: 150 comentarios (15 por Reel; la herramienta no dio más en plan gratis).
+PATRÓN 11 - Comentarios de RECONOCIMIENTO o ETIQUETA ("soy yo", "@amigo vos", "mi mamá siempre lo decía").
+  Conteo: aparecen en 6 de 10 Reels; 12 de 150 comentarios (8%).
+  Ejemplo exacto (DATO, @al_y_tomi): "Mi mamá siempre lo decía y yo renegaba, hoy yo se lo digo a mi hija😢😂"
+  Lectura: esto es exactamente tu objetivo (mandar al grupo, etiquetar al vecino). Aparece más en los Reels de ARQUETIPO (familia: 3, al_y_tomi: 4) que en los de animación lucida (este_supremo: 0).
+
+Preguntas en comentarios: solo 4 de 150, todas distintas. NO hay una pregunta repetida. Ver gaps.txt.
+Muchos comentarios son solo emojis. No aportan información.
+
+==================================================================
+RESUMEN EN 5 REGLAS PARA TUS EPISODIOS
+==================================================================
+1. Arrancá en medio de la pelea, con una pregunta o un reto del vecino problemático. (PATRÓN 1 y 2)
+2. Un episodio = un arquetipo de vecino que todos pueden señalar. (PATRÓN 3)
+3. Escalera de 4-6 escalones; el vecino confiesa su hipocresía en la última línea. (PATRÓN 4, 5 y 6)
+4. 35-50 s, 95-145 palabras, audio original. (SEÑAL de duración + PATRÓN 7)
+5. Caption de una línea que nombra al arquetipo, máximo 3 hashtags. (PATRÓN 8, 9 y 10)

@@ -1,0 +1,74 @@
+FECHA: 2026-12-08
+FUENTE: Apify instagram-reel-scraper (datos, transcripción, audio), instagram-comment-scraper (comentarios), instagram-profile-scraper (seguidores). Leído el 2026-12-08.
+
+TEARDOWN 06 - @joaquin.benard
+Link: https://www.instagram.com/reel/Dgp0Cv4Nms7/
+Publicado: 2026-12-07 (UTC) | Tipo: acción real (actor, Buenos Aires). Tema 100% tuyo: consorcio, pileta, propietarios vs inquilinos
+Reproducciones: 4.938.908 (DATO; si dos lecturas no coincidían, uso la más baja) | Me gusta: 246.404 | Comentarios: 5.855
+Compartidos: NO DISPONIBLE | Guardados: NO DISPONIBLE
+Seguidores de la cuenta: 60.730 | Mediana últimos 10 Reels: 33.182 | Puntaje de viral: 148.8 | Vistas/día: 4.938.908
+
+Leyenda: DATO = salió de la herramienta. ANÁLISIS = mi lectura de ese dato. SUPOSICIÓN = no hay dato que lo respalde.
+
+1) PORTADA / VISUAL
+   Texto en pantalla, colores, caras, composición: NO DISPONIBLE. La herramienta no entrega la imagen analizada, solo un texto alternativo automático de Instagram:
+   alt (DATO): "Video by Joaquín Fernández Benard on December 07, 2026. May be an image of one or more people, pool and text."
+
+2) GANCHO (primeros 3 segundos)
+   Primera frase de la transcripción (DATO): "Disculpen, ¿ustedes son propietarios?"
+   Segundo exacto en que se dice: NO DISPONIBLE (la transcripción no trae tiempos).
+   Tipo de gancho (ANÁLISIS): Pregunta-acusación del personaje: "Disculpen, ¿ustedes son propietarios?".
+
+3) GUION EN BLOQUES
+   Los tiempos son ESTIMADOS (SUPOSICIÓN): calculados por la posición de la frase dentro de la transcripción × duración. Sirven para ubicar, no son exactos.
+   ~0 s  | GANCHO: la vecina interroga | arranca con: "Disculpen, ustedes son propietarios…"
+   ~2 s  | REGLA INVENTADA 1 | arranca con: "No puede haber inquilinos…"
+   ~7 s  | REGLA INVENTADA 2 (el mate) | arranca con: "Ah, mate, no se puede…"
+   ~13 s  | REGLA INVENTADA 3 | arranca con: "Se puede un invitado…"
+   ~18 s  | ESCALADA: foto para el grupo del consorcio | arranca con: "Les voy a tomar una foto…"
+   ~33 s  | ESCALADA: amenaza con el dueño | arranca con: "Voy a tener que hablar con Luis…"
+   ~36 s  | ESCALADA: la multa | arranca con: "Les va a estar llegando la multa…"
+   ~40 s  | REMATE: "residente... y soy propietaria, por supuesto" | arranca con: "Mi nombre es María Carmen…"
+   ~48 s  | CIERRE: "no estoy para responder, solo para indicar" | arranca con: "Que no estoy para responder…"
+
+   TRANSCRIPCIÓN COMPLETA (DATO, tal cual la dio la herramienta):
+   "Disculpen, ¿ustedes son propietarios? No puede haber inquilinos en la zona de la pileta. Solarium, solo para nosotros. Ah, mate, no se puede ingerir alimentos ni bebidas. Capaz no leyeron las instrucciones. Se puede un invitado, no más. Nosotros dos vivimos acá. Ah, son dos hombres. Les voy a tomar una foto para el grupo del consorcio de propietarios. Te pediría que no. No, es parte de las reglas, las podés leer ahí cualquier cosa. Claro, son los de Luis, los inquilinos de Luis. Claro. Voy a tener que hablar con Luis también. Les va a estar llegando la multa seguramente. Mi nombre es María Carmen, residente del consorcio y soy propietaria, por supuesto. ¿De qué departamento? ¿Se pueden retirar, por favor? Que no estoy para responder, solo para indicar. Llévense sus cosas."
+
+4) ESTRUCTURA
+   Duración (DATO): 52.1 s | Palabras (DATO): 133 | Palabras por segundo: 2.55
+   Ritmo (ANÁLISIS): 52 s, 133 palabras. Una regla o amenaza nueva cada 5-6 s.
+   Dónde cae el remate (ANÁLISIS): Presentación del personaje al final (~40 s de 52): la vecina se define sola.
+   Cambios de plano / visuales: NO DISPONIBLE.
+
+5) AUDIO
+   (DATO) Audio original de @joaquin.benard. No usa un sonido en tendencia. Música de fondo: NO DISPONIBLE.
+
+6) TEXTO DEL POSTEO (caption)
+   Largo (DATO): 97 caracteres | Hashtags (DATO): #humor, #vecinos, #consorcio
+   Texto completo (DATO):
+   "Siempre está la vecina que se cree dueña del edificio e inventa reglas #humor #vecinos #consorcio"
+   Pregunta o llamado a la acción (ANÁLISIS): no tiene pregunta ni CTA explícito
+
+7) COMENTARIOS (DATO: la herramienta devolvió 15, no 20; en plan gratis el máximo fue 15 por Reel). Agrupados (ANÁLISIS):
+   PREGUNTA (1):
+     - "Esto paso real?"  [0 me gusta]
+   RECONOCIMIENTO / ETIQUETA (1):
+     - "@jerotorresantoro te pasó"  [0 me gusta]
+   ELOGIO / COMENTARIO (10):
+     - "Lo hace taaaan bien que me da bronca jajaja.... sentimientos encontrados. Lo peor es que sí pasa...Vieja metiche"  [0 me gusta]
+     - "Yo le digo ve y tragate un camion de vergaassssss"  [0 me gusta]
+     - "Lo peor que hay es vivir en un edificio"  [0 me gusta]
+     - "Ayy por favor, son plaga!"  [0 me gusta]
+     - "Me perdí... Puteandola no entendí de que fue la multa 😂"  [0 me gusta]
+     - "Quw no falte la evidencia para no dejar de atender el reclamo. Atte la administración"  [0 me gusta]
+     - "Ah usted que le importa viej@ deje de molestar o llamo a la policía"  [0 me gusta]
+     - "Ayyyyyy que odio me dio😂😂😂"  [0 me gusta]
+     - "No tenes que responderle nada a la gente así, te vas y que se meta la multa donde le quepa, jaja"  [0 me gusta]
+     - "Luisssss"  [0 me gusta]
+   REACCIÓN (SOLO EMOJIS O VACÍO) (3):
+     - "😂😂😂😂😂"  [0 me gusta]
+     - "😂😂😂😂😂😂"  [0 me gusta]
+     - "😂"  [0 me gusta]
+
+8) POR QUÉ FUNCIONÓ (2 frases, solo con estos datos)
+   Es el arquetipo exacto de tu nicho (la vecina que se cree dueña del edificio, lo dice el texto del posteo) con detalles reales: grupo del consorcio, multa, inquilinos de Luis. Los comentarios son de reconocimiento y bronca ("Lo peor que hay es vivir en un edificio", "Luisssss", una etiqueta a un amigo con "te pasó").

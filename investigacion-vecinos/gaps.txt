@@ -1,0 +1,47 @@
+FECHA: 2026-12-08
+FUENTE: 150 comentarios de los 10 Reels virales (Apify instagram-comment-scraper, leído el 2026-12-08), agrupados en los archivos de teardowns/.
+
+QUÉ ES ESTE ARCHIVO
+Buscar preguntas o pedidos que la gente repite en comentarios y que ningún creador contestó. Eso sería un tema con demanda y sin oferta.
+
+RESULTADO HONESTO
+Con estos datos NO hay huecos fuertes.
+- La herramienta dio 15 comentarios por Reel (150 en total), no todos.
+- Solo 4 de los 150 son preguntas, y ninguna se repite.
+- No puedo saber si el creador contestó: las respuestas a comentarios son una función paga de la herramienta (NO DISPONIBLE).
+Por eso lo de abajo son SEÑALES DÉBILES (cada una con 1 a 4 comentarios), no temas confirmados. Te las doy porque coinciden con tu nicho, no porque estén probadas.
+
+TOP 5 SEÑALES (ordenadas por cantidad de comentarios)
+
+1. "Quiero más / la otra parte / el original" - 4 comentarios en 4 Reels distintos
+   - "Ocupo el video original🙌🔥🔥" (@aselpistacho)
+   - "Pero te faltó la otra" (@chiruso00)
+   - "Remasterizar todos los Simpsons de esta manera" (@mariano_alvz)
+   - "alguien tiene q argentinizar the wire" (@este_supremo)
+   Para vos: la gente pide CONTINUIDAD. Una serie con los mismos vecinos de la Torre Molla responde a eso.
+
+2. Multas y reglas del consorcio - 3 comentarios en 1 Reel (@joaquin.benard)
+   - "Me perdí... Puteandola no entendí de que fue la multa 😂"
+   - "No tenes que responderle nada a la gente así, te vas y que se meta la multa donde le quepa, jaja"
+   - "Quw no falte la evidencia para no dejar de atender el reclamo. Atte la administración"
+   Para vos: la multa absurda y "la administración" generan reacción. Tema: ¿quién inventa las reglas del edificio y qué pasa cuando le toca a ella?
+
+3. "Esto es mi familia / soy yo" con la madre que cuida que no miren - 3 comentarios en 1 Reel (@al_y_tomi)
+   - "Mi mamá siempre lo decía y yo renegaba, hoy yo se lo digo a mi hija😢😂"
+   - "Soy yooo😂😂😂😂"
+   - "Yo sería la señora 😂"
+   Para vos: el miedo a "que te vean desde el edificio de enfrente" es un tema de edificio puro.
+
+4. Debate sobre ventanas y cortinas (privacidad) - 3 comentarios en 1 Reel (@al_y_tomi)
+   - "Señora para que hace esa ventana asi"
+   - "Cortinas de gasa urgente: se ve el paisaje,entra luz natural y de día no se ve para adentro....hermoso ventanal para permanecer cerrado 😂"
+   - "Gente fantasma... Si no quieres que te miren no te montes semejante ventanal hacia la calle...."
+   Para vos: la gente DISCUTE en comentarios. Un episodio que deje una pregunta abierta ("¿quién tiene razón?") puede repetir eso.
+
+5. "¿Esto pasó de verdad?" - 1 comentario (@joaquin.benard): "Esto paso real?"
+   Para vos: es una sola persona, pero tu bio ya dice "Chismes del Consorcio". Podés jugar con "basado en hechos reales del grupo de WhatsApp". Señal mínima.
+
+LO QUE NO SE PUEDE AFIRMAR
+- Que estos temas "no tienen oferta": no busqué si otros creadores ya los hicieron, más allá de esta muestra.
+- Que la gente "pide mucho" algo: el máximo es 4 comentarios.
+Si querés huecos con datos de verdad, el siguiente paso sería pagar el plan para traer 200+ comentarios por Reel con sus respuestas. Eso cuesta crédito de Apify y no lo hice sin tu permiso.

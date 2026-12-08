@@ -1,0 +1,66 @@
+FECHA: 2026-12-08
+FUENTE: Apify instagram-reel-scraper (datos, transcripción, audio), instagram-comment-scraper (comentarios), instagram-profile-scraper (seguidores). Leído el 2026-12-08.
+
+TEARDOWN 03 - @chiruso00
+Link: https://www.instagram.com/reel/DficAdlpSw9/
+Publicado: 2026-11-09 (UTC) | Tipo: acción real (no animado), México, con texto en pantalla (SUPOSICIÓN: el alt dice "may be an image of skateboard and text")
+Reproducciones: 10.154.711 (DATO; si dos lecturas no coincidían, uso la más baja) | Me gusta: 534.597 | Comentarios: 1.501
+Compartidos: NO DISPONIBLE | Guardados: NO DISPONIBLE
+Seguidores de la cuenta: 8.841 | Mediana últimos 10 Reels: 20.218 | Puntaje de viral: 502.3 | Vistas/día: 362.668
+
+Leyenda: DATO = salió de la herramienta. ANÁLISIS = mi lectura de ese dato. SUPOSICIÓN = no hay dato que lo respalde.
+
+1) PORTADA / VISUAL
+   Texto en pantalla, colores, caras, composición: NO DISPONIBLE. La herramienta no entrega la imagen analizada, solo un texto alternativo automático de Instagram:
+   alt (DATO): "Video by Chiruso on November 09, 2026. May be an image of skateboard and text."
+
+2) GANCHO (primeros 3 segundos)
+   Primera frase de la transcripción (DATO): "No se le quitan los chismosas, donde quiera eres la misma."
+   Segundo exacto en que se dice: NO DISPONIBLE (la transcripción no trae tiempos).
+   Tipo de gancho (ANÁLISIS): Acusación directa al espectador/vecina en el texto: "Eres la misma vecina".
+
+3) GUION EN BLOQUES
+   Los tiempos son ESTIMADOS (SUPOSICIÓN): calculados por la posición de la frase dentro de la transcripción × duración. Sirven para ubicar, no son exactos.
+   ~0 s  | Única línea hablada: la acusación | arranca con: "No se le quitan los chismosas…"
+   ~14 s  | REMATE: "dondequiera eres la misma" | arranca con: "donde quiera eres la misma…"
+
+   TRANSCRIPCIÓN COMPLETA (DATO, tal cual la dio la herramienta):
+   "No se le quitan los chismosas, donde quiera eres la misma."
+
+4) ESTRUCTURA
+   Duración (DATO): 25.3 s | Palabras (DATO): 11 | Palabras por segundo: 0.44
+   Ritmo (ANÁLISIS): 25 s, 11 palabras (0,4 por segundo). Casi todo es visual; no hay datos de lo que pasa en pantalla.
+   Dónde cae el remate (ANÁLISIS): No se puede ubicar: la transcripción tiene 11 palabras en 25 s; el resto es imagen. Tiempos: NO DISPONIBLE.
+   Cambios de plano / visuales: NO DISPONIBLE.
+
+5) AUDIO
+   (DATO) Audio original de @chiruso00. No usa un sonido en tendencia. Música de fondo: NO DISPONIBLE.
+
+6) TEXTO DEL POSTEO (caption)
+   Largo (DATO): 44 caracteres | Hashtags (DATO): #viral, #bikers, #chismes
+   Texto completo (DATO):
+   "Eres la misma vecina #viral #bikers #chismes"
+   Pregunta o llamado a la acción (ANÁLISIS): no tiene pregunta ni CTA explícito
+
+7) COMENTARIOS (DATO: la herramienta devolvió 15, no 20; en plan gratis el máximo fue 15 por Reel). Agrupados (ANÁLISIS):
+   PEDIDO DE PRÓXIMO VIDEO (1):
+     - "Pero te faltó la otra"  [0 me gusta]
+   ELOGIO / COMENTARIO (3):
+     - "Video legendario 🙌🔥"  [0 me gusta]
+     - "😂😂😂😂 ke buena"  [0 me gusta]
+     - "Sí, Ig, me interesa"  [0 me gusta]
+   REACCIÓN (SOLO EMOJIS O VACÍO) (11):
+     - "🤣🤣"  [0 me gusta]
+     - "(vacío / sticker)"  [0 me gusta]
+     - "😂😂😂😂"  [0 me gusta]
+     - "😂😂😂"  [0 me gusta]
+     - "😂"  [0 me gusta]
+     - "😂😂😂😂"  [0 me gusta]
+     - "😂😂😂😂😂😂😂😂😂😂😂😂😂😂"  [0 me gusta]
+     - "😂😂😂"  [0 me gusta]
+     - "🤣🤣🤣🤣🤣"  [0 me gusta]
+     - "😂😂😂"  [0 me gusta]
+     - "😂😂😂😂"  [0 me gusta]
+
+8) POR QUÉ FUNCIONÓ (2 frases, solo con estos datos)
+   El texto del posteo nombra el arquetipo ("la misma vecina") y el espectador piensa en alguien concreto. No hay datos visuales para explicar más; cualquier otra razón sería una suposición.
