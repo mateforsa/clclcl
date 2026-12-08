@@ -1,0 +1,514 @@
+CONSORCIO TORRE MOLLA — TODA LA INFO ARMADA HASTA HOY
+(Solo lo que ya existe. Lo que no se definió dice "sin definir".)
+
+======================================================================
+1. EL EDIFICIO
+======================================================================
+Nombre completo: Consorcio Torre Molla (cartel de la entrada: "TORRE MOLLA").
+Dirección: Av. Elsa Capunta 1469, Lanús Oeste (conurbano bonaerense). La calle se llama como la vecina Elsa Capunta.
+Descripción: edificio de departamentos viejo y medio venido abajo, lleno de vecinos que se llevan mal.
+Nombres alternativos propuestos (no elegidos): "Consorcio Las Lomas del Orto", "Torres Mepicha", "Edificio Pocha Capunta II".
+
+Cantidad de pisos y deptos por piso: sin definir oficialmente.
+- La fachada dibujada muestra planta baja + 4 pisos, con 3 balcones al frente por piso, y terraza con tanque de agua y antena.
+- Pero el elenco ya usa deptos hasta el 7° piso (7°A, 7°B) y letras A, B, C y D (2°C, 3°D, 4°D). Hay que decidir cuál vale.
+
+Espacios comunes:
+- SUM: ya dibujado. Pared crema con manchas de humedad, zócalo verde gastado, piso calcáreo a cuadros, tubo fluorescente que titila, ventilador de techo, reloj (marca 20:47), cartel "REUNIÓN DE CONSORCIO · 20 HS", cartelera de corcho con el "ORDEN DEL DÍA" (1. Ascensor (otra vez) 2. Parrilla nueva? 3. Quién se afanó la medialuna 4. Varios), papelito "EXPENSAS VENCIDAS: 2°A", ventana con reja de noche, carteles "PROHIBIDO FUMAR" y "EL SUM SE RESERVA CON EL ENCARGADO", mesa de la administración con mantel, termo, mate, papeles, campanita y frasco "EXPENSAS", sillas plásticas blancas, rojas y azules.
+- Fachada: ya dibujada. Ladrillo, balcones con ropa colgada, aires acondicionados que gotean, sábana en el 4° piso que dice "NO AL AUMENTO!!", ojos espiando detrás de una cortina en el 2° piso (guiño a Remiro), cables de luz con zapatillas colgadas, poste con cartel "SE VENDE COLCHÓN". Planta baja: puerta de vidrio, número 1469, portero eléctrico, cartel de cartón "NO TIRAR BASURA — LA ADMINISTRACIÓN" con bolsas de basura justo abajo, y el kiosco "Chupe Tito" con toldo a rayas y cartel "NO FÍO". Vereda de baldosas rotas con un charco.
+- Terraza con parrilla y tanque de agua: planeada (sin dibujar; el tanque se ve en la fachada).
+- Hall con buzones y portero eléctrico: planeado (sin dibujar).
+- Ascensor viejo con reja: planeado (sin dibujar).
+- Palier del 3° piso: planeado (sin dibujar). La doctora Ana Lisa Melano "atiende en el palier".
+- Vereda con los comercios de la cuadra: planeada (sin dibujar).
+- Taller del subsuelo (de Armando Esteban Quito): mencionado en el elenco.
+- Local de planta baja: kiosco Chupe Tito (de Tomás Laleche).
+- Pileta, cocheras, sala de medidores: sin definir.
+
+Problemas fijos del edificio:
+- Las reuniones de consorcio (conflicto que se repite en todos los episodios): votaciones, peleas.
+- Expensas: aumentos, gente que debe (Cindy Nero debe 14 meses), el administrador cobra de más.
+- El ascensor no anda (en el episodio 1: hace tres meses).
+- La parrilla de la terraza.
+- Quién se afanó la medialuna del encargado.
+- Corte de agua (idea de episodio, culpa del electricista Alan Brito).
+- Detalles de fondo: humedad, aires que gotean, cables colgando, basura en la vereda.
+
+======================================================================
+2. PERSONAJES (todos los del elenco, 26)
+======================================================================
+Regla general: todos son ADULTOS. El texto de "cómo suena" es solo referencia interna: NUNCA va en pantalla.
+Estilo de dibujo común: caricatura 2D propia, cabeza grande y redonda, ojos de punto, cejas gruesas, contorno negro, colores planos con un tono de sombra.
+Archivos: [original] = diseño actual cuerpo entero; [v2] = rediseño "bien argentino" de la cintura para arriba.
+
+----------------------------------------------------------------------
+PACO GERTE
+Archivos: paco_gerte_PB.png | paco_gerte_PB_v2.png
+Apodo: sin definir
+Doble sentido: suena a "para cogerte". Para ElevenLabs se escribe "Paco Guerte".
+Piso y depto: PB
+Rol: el encargado del edificio.
+Edad: sin definir
+Físico: pelado arriba con pelo oscuro a los costados, bigote grueso negro, nariz de papa, piel bronceada, panzón, mameluco azul con pechera y bolsillo con un trapo rojo, botones amarillos. Pose típica: con la escoba. v2: nariz de papa más grande y llavero de encargado en la mano.
+Personalidad: "sabe todo". Resto sin definir.
+Defecto principal: sin definir
+Muletillas: sin definir
+Se lleva bien con: sin definir
+Se pelea con: idea de episodio 6: le desaparecen las medialunas y sospecha de Esteban Dido.
+En el episodio 1: propone arreglar el ascensor y la parrilla "con alambre".
+
+----------------------------------------------------------------------
+JORGE NITALES
+Archivos: jorge_nitales_administracion.png | jorge_nitales_administracion_v2.png
+Apodo: sin definir
+Doble sentido: suena a "genitales".
+Piso y depto: no vive en el edificio (es la administración).
+Rol: el administrador.
+Edad: sin definir
+Físico: pelo negro engominado con raya al costado, bigote finito, diente de oro, nariz puntiaguda, cara alargada, traje violeta brilloso, camisa blanca, corbata amarilla, maletín marrón. v2: nariz larga y finita, carpeta de expensas en la mano.
+Personalidad: cobra de más. Resto sin definir.
+Defecto principal: cobra de más.
+Muletillas: sin definir
+Se lleva bien con: sin definir
+Se pelea con: idea de episodio 2: quiere echar a Cindy Nero, que debe 14 meses. Cartel de protesta en la serie: "FUERA NITALES".
+En el episodio 1: llama a la reunión; al final las expensas suben un 40%.
+
+----------------------------------------------------------------------
+REMIRO TUCULO
+Archivos: remiro_tuculo_2C.png | remiro_tuculo_2C_v2.png
+Apodo: sin definir
+Doble sentido: suena a "re miro tu culo". Para ElevenLabs: "Remiro Tu Culo".
+Piso y depto: 2°C
+Rol: vecino (propietario o inquilino: sin definir).
+Edad: sin definir
+Físico: flaco y alto, pelo castaño despeinado en puntas, anteojos "culo de botella" que le agrandan los ojos, ojeras, nariz ganchuda, musculosa blanca con una mancha, pantalón violeta, pantuflas celestes. v2: nariz aguileña y prismáticos en la mano.
+Personalidad: vive pegado a la mirilla. Resto sin definir.
+Defecto principal: sin definir (implícito: chusma/espía).
+Muletillas: sin definir
+Se lleva bien con: sin definir
+Se pelea con: idea de episodio 4: instala una cámara en la mirilla y se arma una guerra.
+
+----------------------------------------------------------------------
+ROSA MELPITO
+Archivos: rosa_melpito_6A.png | rosa_melpito_6A_v2.png
+Apodo: sin definir
+Doble sentido: suena a "rozame el pito". Para ElevenLabs: "Rosa Mel Pito".
+Piso y depto: 6°A
+Rol: presidenta del consorcio. La mayor de "las hermanas Rosa".
+Edad: sin definir (la mayor de las tres)
+Físico: pelo gris lila con rodete, anteojos dorados con cadenita, collar de perlas, labios rojos, saco rosa con hombreras y botones dorados, pollera bordó, prendedor de una rosa roja (motivo de las tres hermanas). v2: nariz ganchuda y campanita de la reunión en la mano.
+Personalidad: sin definir
+Defecto principal: sin definir
+Muletillas: sin definir
+Se lleva bien con: sus hermanas (relación sin definir más allá de eso).
+Se pelea con: en el episodio 1, con su hermana Rosa Elorto (ella quiere primero el ascensor). Idea de episodio 7: elección de presidenta, las tres hermanas Rosa se pelean entre ellas. Cierre del episodio 1: "¿Con Rosa Melpito o con Concha Tumadre?".
+Cartel en el episodio 1: "PRIMERO EL ASCENSOR".
+
+----------------------------------------------------------------------
+ROSA ELORTO
+Archivos: rosa_elorto_6B.png | rosa_elorto_6B_v2.png
+Apodo: sin definir
+Doble sentido: suena a "rozá el orto". Para ElevenLabs: "Rosa El Orto".
+Piso y depto: 6°B
+Rol: hermana del medio de las Rosa.
+Edad: sin definir
+Físico: pelo batido y voluminoso, teñido de colorado; vestido rosa floreado; aros de argolla dorados; lunar; labios rojos; prendedor de rosa. Rellenita. v2: nariz bulbosa y taza en la mano.
+Personalidad: sin definir
+Defecto principal: sin definir
+Muletillas: sin definir
+Se lleva bien con: sin definir
+Se pelea con: con Rosa Melpito en el episodio 1 (ella quiere la parrilla).
+Cartel en el episodio 1: "SÍ A LA PARRILLA".
+
+----------------------------------------------------------------------
+ROSA LAPIJA
+Archivos: rosa_lapija_6C.png | rosa_lapija_6C_v2.png
+Apodo: sin definir
+Doble sentido: suena a "rozá la pija". Para ElevenLabs: "Rosa La Pija".
+Piso y depto: 6°C
+Rol: la más chica de las hermanas Rosa. Es un gag recurrente.
+Edad: 41.
+Físico: rubia con colita al costado y vincha turquesa, jogging fucsia con rayas blancas, zapatillas blancas, aros de argolla, labios rojos, prendedor de rosa. v2: nariz respingada, riñonera cruzada y celular con el grupo abierto.
+Personalidad: en el episodio 1 "se abstuvo, como siempre". Resto sin definir.
+Defecto principal: sin definir
+Muletillas: sin definir
+Se lleva bien con: sin definir
+Se pelea con: idea de episodio 7 (pelea de las tres hermanas).
+Carteles usados: "ME ABSTENGO" (episodio 1), "FUERA NITALES" (hoja de personajes).
+
+----------------------------------------------------------------------
+DOLORES DELANO
+Archivos: dolores_delano_3B.png | dolores_delano_3B_v2.png
+Apodo: sin definir
+Doble sentido: suena a "dolores del ano". Para ElevenLabs: "Dolores Del Ano".
+Piso y depto: 3°B
+Rol: jubilada.
+Edad: jubilada (número sin definir).
+Físico: pelo gris azulado con ruleros de colores, anteojos chiquitos redondos, nariz de papa, batón celeste floreado con cinturón, pantuflas rosas, taza en la mano. v2: nariz redonda colorada, mate y termo.
+Personalidad: se queja de todo.
+Defecto principal: se queja de todo.
+Muletillas: sin definir
+Se lleva bien con: su prima Dolores Fuertes de Barriga, que se queda a dormir.
+Se pelea con: sin definir
+En el episodio 1: "tres pisos por escalera, y le duele todo". Gancho propuesto: "Nadie quiere vivir en el 3°B, y esta es la razón."
+
+----------------------------------------------------------------------
+CONCEPCIÓN "CONCHA" TUMADRE
+Archivos: concha_tumadre_4A.png | concha_tumadre_4A_v2.png
+Apodo: Concha (nombre completo: Concepción).
+Doble sentido: suena a "la concha de tu madre". Para ElevenLabs: "Concha Tu Madre".
+Piso y depto: 4°A
+Rol: la vecina más brava del edificio.
+Edad: sin definir
+Físico: pelo negro crespo enorme, cejas muy gruesas, piel morena, aros de argolla dorados, cadena de oro, labios rojos, blusa de leopardo amarilla, calza negra, zapatos rojos. Pose típica: manos en la cintura. v2: nariz triangular y chancleta en la mano.
+Personalidad: la más brava. Resto sin definir.
+Defecto principal: sin definir
+Muletillas: sin definir
+Se lleva bien con: sin definir
+Se pelea con: idea de episodio 9: Team Débora Melo contra Team Concha Tumadre por las empanadas de fin de año. Episodio 1: rival de Rosa Melpito en la pregunta final.
+Regla visual: cuando la nombran, plano con temblor. En el episodio 1 es el remate: entra al SUM y trae su propia parrilla.
+
+----------------------------------------------------------------------
+DOLORES FUERTES DE BARRIGA
+Archivos: dolores_fuertes_de_barriga_3B.png | dolores_fuertes_de_barriga_3B_v2.png
+Apodo: sin definir
+Doble sentido: suena a "dolores fuertes de barriga" (se escucha como el malestar de panza).
+Piso y depto: 3°B, de prestado (se queda a dormir).
+Rol: prima de Dolores Delano.
+Edad: sin definir
+Físico: pelo violeta oscuro con flequillo, anteojos chiquitos, nariz de papa, batón verde, muy panzona, taza. v2: nariz de papa más grande, taza.
+Personalidad, defecto, muletillas: sin definir
+Se lleva bien con: su prima Dolores Delano.
+Se pelea con: sin definir
+
+----------------------------------------------------------------------
+ANA LISA MELANO
+Archivos: ana_lisa_melano_5A.png | ana_lisa_melano_5A_v2.png
+Apodo: sin definir
+Doble sentido: suena a "analízame el ano". Para ElevenLabs: "Ana Lisa Mel Ano".
+Piso y depto: 5°A
+Rol: doctora; atiende en el palier.
+Edad: sin definir
+Físico: pelo castaño largo y lacio, anteojos chiquitos, guardapolvo blanco con lapiceras, estetoscopio, pantalón azul. v2: nariz respingada y un sobre (resultados) en la mano.
+Personalidad, defecto, muletillas: sin definir
+Se pelea con: idea de episodio 5: asado en la terraza, Cacho Rizo contra su dieta.
+
+----------------------------------------------------------------------
+DÉBORA MELO
+Archivos: debora_melo_1A.png | debora_melo_1A_v2.png
+Apodo: sin definir
+Doble sentido: suena a "devorámelo".
+Piso y depto: 1°A
+Rol: la cocinera; hace empanadas para todo el edificio.
+Edad: sin definir
+Físico: pelo castaño rojizo con rodete, piel trigueña, delantal blanco sobre ropa naranja, aros de argolla, labios rojos. v2: nariz de papa, fuente de empanadas en la mano.
+Personalidad, defecto, muletillas: sin definir
+Se lleva bien con: su novio Benito Lacomo.
+Se pelea con: idea de episodio 9 (Team Débora vs. Team Concha).
+
+----------------------------------------------------------------------
+BENITO LACOMO
+Archivos: benito_lacomo_1A.png | benito_lacomo_1A_v2.png
+Apodo: sin definir
+Doble sentido: suena a "vení, te la como". Para ElevenLabs: "Benito La Como".
+Piso y depto: 1°A
+Rol: el novio de Débora.
+Edad: sin definir
+Físico: pelo corto oscuro, barba de pocos días, camisa verde. v2: nariz aguileña, camiseta de fútbol genérica verde y blanca con el 10, mate en la mano.
+Personalidad, defecto, muletillas: sin definir
+Se lleva bien con: Débora Melo (novia).
+Se pelea con: sin definir
+
+----------------------------------------------------------------------
+TOMÁS LALECHE
+Archivos: tomas_laleche_kiosco_pb.png | tomas_laleche_kiosco_pb_v2.png
+Apodo: sin definir
+Doble sentido: suena a "tomá la leche". Para ElevenLabs: "Tomás La Leche".
+Piso y depto: local de planta baja (kiosco).
+Rol: el del kiosco de planta baja (kiosco "Chupe Tito").
+Edad: sin definir
+Físico: canoso y pelado con pocos pelos peinados de costado, anteojos chiquitos, nariz de papa, remera amarilla con una franja roja. v2: nariz bulbosa, anteojos colgando del cuello, sachet de leche en la mano.
+Personalidad, defecto, muletillas, relaciones: sin definir
+
+----------------------------------------------------------------------
+CACHO RIZO
+Archivos: cacho_rizo_7A.png | cacho_rizo_7A_v2.png
+Apodo: Cacho (no hay otro apodo).
+Doble sentido: suena a "cacho de chorizo".
+Piso y depto: 7°A
+Rol: el parrillero oficial de la terraza.
+Edad: sin definir
+Físico: pelo corto oscuro, bigote grueso, piel morena, muy panzón, delantal blanco sobre ropa gris, cadena de oro. v2: nariz chata y choripán en la mano.
+Personalidad, defecto, muletillas: sin definir
+Se pelea con: idea de episodio 5: contra la dieta de la doctora Ana Lisa Melano.
+
+----------------------------------------------------------------------
+PACA GARTE
+Archivos: paca_garte_5C.png | paca_garte_5C_v2.png
+Apodo: sin definir
+Doble sentido: suena a "para cagarte".
+Piso y depto: 5°C
+Rol: la que te caga a pedos en el ascensor.
+Edad: sin definir
+Físico: pelo oscuro con flequillo, cejas gruesas, anteojos chiquitos, nariz ganchuda, labios rojos, saco azul petróleo. v2: nariz larga y bolsa de mandados.
+Personalidad: reta a todos en el ascensor. Resto sin definir.
+Defecto, muletillas, relaciones: sin definir
+
+----------------------------------------------------------------------
+CINDY NERO
+Archivos: cindy_nero_2A.png | cindy_nero_2A_v2.png
+Apodo: sin definir
+Doble sentido: suena a "sin dinero".
+Piso y depto: 2°A
+Rol: debe 14 meses de expensas (en el SUM hay un papel "EXPENSAS VENCIDAS: 2°A").
+Edad: sin definir
+Físico: pelo violeta largo y lacio, remera negra, jean, zapatillas blancas, aros de argolla, labios rojos. v2: nariz respingada, billetera vacía en la mano.
+Personalidad: sin definir. Defecto: no paga las expensas.
+Muletillas: sin definir
+Se pelea con: Jorge Nitales la quiere echar (idea de episodio 2).
+
+----------------------------------------------------------------------
+IVO RRACHO
+Archivos: ivo_rracho_4D.png | ivo_rracho_4D_v2.png
+Apodo: sin definir
+Doble sentido: suena a "y borracho".
+Piso y depto: 4°D
+Rol: vuelve a las 6 de la mañana.
+Edad: sin definir
+Físico: pelo castaño despeinado, nariz colorada, ojeras, barba de días, camisa roja. v2: nariz roja más grande, camiseta de fútbol genérica roja y blanca con el 10, botella en la mano.
+Personalidad, defecto, muletillas: sin definir
+Relaciones: idea de episodio 8: llega a las 6 de la mañana y se equivoca de departamento.
+
+----------------------------------------------------------------------
+AQUILES DOY
+Archivos: aquiles_doy_gimnasio.png | aquiles_doy_gimnasio_v2.png
+Apodo: sin definir
+Doble sentido: suena a "¿a quién le doy?".
+Piso y depto: no vive en el edificio (gimnasio "Mete Duro" de la esquina).
+Rol: el patovica del gimnasio de la esquina.
+Edad: sin definir
+Físico: grandote y ancho, rapado, cejas gruesas, piel morena, musculosa negra, cadena de oro. v2: nariz aguileña, riñonera cruzada, pesa en la mano.
+Personalidad, defecto, muletillas, relaciones: sin definir
+
+----------------------------------------------------------------------
+ARMANDO ESTEBAN QUITO
+Archivos: armando_esteban_quito_subsuelo.png | armando_esteban_quito_subsuelo_v2.png
+Apodo: sin definir
+Doble sentido: suena a "armando este banquito".
+Piso y depto: taller del subsuelo.
+Rol: carpintero, siempre arreglando algo.
+Edad: sin definir
+Físico: pelo canoso corto, bigote grueso, gorra amarilla, camisa marrón, pantalón verde. v2: nariz de papa y martillo en la mano.
+Personalidad, defecto, muletillas, relaciones: sin definir
+
+----------------------------------------------------------------------
+ESTEBAN DIDO
+Archivos: esteban_dido_3D.png | esteban_dido_3D_v2.png
+Apodo: sin definir
+Doble sentido: suena a "este bandido".
+Piso y depto: 3°D
+Rol: el sospechoso de todos los robos del edificio.
+Edad: sin definir
+Físico: pelo negro corto, gorra roja, bigote finito, nariz ganchuda, jogging negro con rayas rojas. v2: riñonera cruzada y una medialuna en la mano (la del encargado).
+Personalidad, defecto, muletillas: sin definir
+Se pelea con: idea de episodio 6: sospechoso de la desaparición de las medialunas de Paco Gerte.
+
+----------------------------------------------------------------------
+LUCAS TRADO
+Archivos: lucas_trado_5B.png | lucas_trado_5B_v2.png
+Apodo: sin definir
+Doble sentido: suena a "lo castrado".
+Piso y depto: 5°B
+Rol: veterinario. Tiene miedo de que lo nombren.
+Edad: sin definir
+Físico: pelo rubio oscuro con flequillo, anteojos chiquitos, ambo turquesa, estetoscopio. v2: nariz respingada y tijera en la mano.
+Personalidad: tiene miedo de que lo nombren. Resto sin definir.
+Relaciones: idea de episodio 10: ven a su gato en el palier y se arma un escándalo.
+
+----------------------------------------------------------------------
+ELENA NITO
+Archivos: elena_nito_1C.png | elena_nito_1C_v2.png
+Apodo: sin definir
+Doble sentido: suena a "el enanito".
+Piso y depto: 1°C
+Rol: la más bajita del edificio.
+Edad: sin definir
+Físico: muy bajita, pelo colorado con flequillo, vestido azul floreado, zapatos rojos, labios rojos. v2: nariz redonda y bolsa de mandados.
+Personalidad, defecto, muletillas, relaciones: sin definir
+
+----------------------------------------------------------------------
+HELEN CHUFE
+Archivos: helen_chufe_7B.png | helen_chufe_7B_v2.png
+Apodo: sin definir
+Doble sentido: suena a "el enchufe" (tener enchufe = tener contactos).
+Piso y depto: 7°B
+Rol: tiene contactos en la muni.
+Edad: sin definir
+Físico: pelo rubio batido, saco azul marino, collar de perlas, aros de argolla, labios rojos. v2: nariz larga y un enchufe en la mano.
+Personalidad, defecto, muletillas, relaciones: sin definir
+
+----------------------------------------------------------------------
+ALAN BRITO
+Archivos: alan_brito_externo.png | alan_brito_externo_v2.png
+Apodo: sin definir
+Doble sentido: suena a "alambrito".
+Piso y depto: no vive en el edificio (viene de afuera).
+Rol: electricista trucho.
+Edad: sin definir
+Físico: flaco y alto, pelo despeinado, gorra amarilla, mameluco naranja. v2: nariz triangular y rollo de cable en la mano.
+Personalidad, defecto, muletillas: sin definir (defecto implícito: trucho)
+Relaciones: idea de episodio 3: se cortó el agua y la culpa la tiene él.
+
+----------------------------------------------------------------------
+LOLA MENTO
+Archivos: lola_mento_4C.png | lola_mento_4C_v2.png
+Apodo: sin definir
+Doble sentido: suena a "lo lamento".
+Piso y depto: 4°C
+Rol: la que da las malas noticias.
+Edad: sin definir
+Físico: pelo negro largo y lacio, ojeras, vestido gris oscuro con flores. v2: nariz aguileña y celular en la mano.
+Personalidad, defecto, muletillas, relaciones: sin definir
+
+----------------------------------------------------------------------
+ELSA CAPUNTA
+Archivos: elsa_capunta_PBB.png | elsa_capunta_PBB_v2.png
+Apodo: sin definir
+Doble sentido: suena a "el sacapunta".
+Piso y depto: PB B
+Rol: la calle del edificio se llama como ella (Av. Elsa Capunta), y no deja que nadie se olvide.
+Edad: sin definir
+Físico: pelo blanco con rodete, anteojos dorados con cadenita, collar de perlas, saco bordó. v2: nariz ganchuda y cartel de calle "AV. ELSA CAPUNTA" en la mano.
+Personalidad: no deja que nadie se olvide de que la calle se llama como ella. Resto sin definir.
+Defecto, muletillas, relaciones: sin definir
+
+----------------------------------------------------------------------
+NARRADOR
+Sin nombre ni dibujo. Vecino chusma que se mete en todo; cuenta cada video. Dice los nombres muy serio, como si fueran normales; nunca se ríe de sus propios chistes. Voz: hombre adulto, acento rioplatense del conurbano.
+
+======================================================================
+3. CHISTES QUE SE REPITEN Y RELACIONES
+======================================================================
+Gags fijos:
+- El chiste central: todos los vecinos, comercios y lugares tienen nombres de doble sentido; el narrador los dice serio y el remate llega cuando el espectador escucha el nombre.
+- Las reuniones de consorcio (votaciones, expensas, ascensor, parrilla, la medialuna del encargado).
+- Rosa Lapija, la más chica de las hermanas Rosa, es un gag recurrente (en el episodio 1 "se abstuvo, como siempre").
+- Cuando nombran a Concha Tumadre: plano con temblor.
+- Carteles y pancartas de votación ("SÍ A LA PARRILLA", "FUERA NITALES", "PRIMERO EL ASCENSOR", "ME ABSTENGO", "NO ANDA", "+40%").
+- Elsa Capunta no deja que nadie se olvide de que la calle se llama como ella.
+- Lucas Trado tiene miedo de que lo nombren.
+- Cierre de cada episodio: pregunta de bandos ("¿Y vos de qué lado estás? ¿Con Rosa Melpito o con Concha Tumadre? Comentá.") y final que conecta con el gancho para que el video se vuelva a ver.
+
+Rivalidades:
+- Rosa Melpito vs. Rosa Elorto (ascensor vs. parrilla, episodio 1); las tres hermanas Rosa por la presidencia (idea 7).
+- Rosa Melpito vs. Concha Tumadre (pregunta final del episodio 1).
+- Jorge Nitales vs. Cindy Nero (idea 2).
+- Edificio vs. Alan Brito por el corte de agua (idea 3).
+- Remiro Tuculo y su cámara en la mirilla vs. el edificio (idea 4).
+- Cacho Rizo vs. Ana Lisa Melano (asado vs. dieta, idea 5).
+- Paco Gerte vs. Esteban Dido (las medialunas, idea 6).
+- Team Débora Melo vs. Team Concha Tumadre (empanadas de fin de año, idea 9).
+
+Romances: Débora Melo y Benito Lacomo son novios.
+Familia: las hermanas Rosa (Melpito la mayor, Elorto la del medio, Lapija la más chica); Dolores Delano y Dolores Fuertes de Barriga son primas.
+Secretos: sin definir.
+
+======================================================================
+4. TONO Y LÍMITES
+======================================================================
+Tono: chusma, de barrio, picaresca argentina. El narrador nunca se ríe de sus propios chistes.
+Hasta dónde llega el doble sentido: el doble sentido está en los NOMBRES, y esos nombres usan vocabulario argentino bien zarpado (coger, pija, orto, concha, garchar, paja, pete, chupar, culo, leche, etc.). El chiste es que se dicen serios, como nombres normales. Las situaciones no son sexuales: el humor sale del doble sentido de los nombres y de las situaciones del consorcio. En pantalla el nombre aparece completo, en amarillo y con temblor; lo que "suena" (el significado) nunca se escribe.
+Reglas para nombres nuevos: que suenen a nombre y apellido creíbles; que el doble sentido se entienda al ESCUCHARLO, no solo al leerlo; vocabulario argentino; nada de nombres de personas reales.
+No se usa / prohibido:
+- Nada de chicos: todos los personajes son adultos.
+- Nada de personas, marcas ni logos reales.
+- Ningún chiste sobre nacionalidades ni etnias (nada de nombres "chinos" o "rusos" falsos).
+- No copiar el formato, el pueblo, los personajes ni los nombres de otras cuentas (por ejemplo, nada de "Elver Galarga" ni "Team Ver Gas").
+Ejemplos de diálogos ya escritos: no hay diálogos entre personajes. Lo único escrito es la narración del episodio 1 (punto 5).
+
+======================================================================
+5. LO QUE YA ESTÁ HECHO
+======================================================================
+EPISODIO 1 — "Ascensor o parrilla" (guion terminado, 130 palabras, 26 planos; audio NO grabado todavía: no había créditos en ElevenLabs).
+Resumen: reunión para decidir si se arregla el ascensor o se compra una parrilla; las hermanas Rosa se dividen y entra Concha Tumadre con su propia parrilla.
+Narración completa:
+"En el Consorcio Torre Molla casi se matan por una parrilla. El ascensor no anda hace tres meses, y el administrador, Jorge Nitales, llamó a reunión. La presidenta, Rosa Melpito, fue clara: primero el ascensor. Pero su hermana, Rosa Elorto, quería la parrilla. Y la más chica, Rosa Lapija, se abstuvo. Como siempre. Dolores Delano se quejó: tres pisos por escalera, y le duele todo. El encargado, Paco Gerte, propuso arreglar las dos cosas con alambre. Justo cuando iban a votar, se abrió la puerta del SUM. Era Concha Tumadre. Concha no venía a votar. Traía su propia parrilla. Resultado: ascensor roto, parrilla de Concha, y expensas cuarenta por ciento más caras. ¿Vos con quién votabas? ¿Con Rosa Melpito o con Concha Tumadre? Comentá. Porque en el Consorcio Torre Molla..."
+
+Ideas de episodios ya escritas (sin guion):
+2. Cindy Nero debe 14 meses de expensas y Jorge Nitales la quiere echar.
+3. Se cortó el agua y la culpa la tiene el electricista Alan Brito.
+4. Remiro Tuculo instala una cámara en la mirilla y se arma una guerra.
+5. Asado en la terraza: Cacho Rizo contra la dieta de la doctora Ana Lisa Melano.
+6. Desaparecieron las medialunas de Paco Gerte. Sospechoso: Esteban Dido.
+7. Elección de presidenta: las tres hermanas Rosa se pelean entre ellas.
+8. Ivo Rracho llega a las 6 de la mañana y se equivoca de departamento.
+9. Debate en el SUM: Team Débora Melo contra Team Concha Tumadre por las empanadas de la fiesta de fin de año.
+10. Ven al gato de Lucas Trado en el palier y se arma un escándalo.
+
+Ganchos modelo ya escritos: "¿Sabías que en el Consorcio Torre Molla casi se matan por…?" / "Lo que pasó en la última reunión de consorcio no tiene nombre…" / "Nadie quiere vivir en el 3°B, y esta es la razón."
+
+Fórmula de guion: 30-50 s (90-130 palabras). Gancho (0-2 s) → conflicto con 2-3 vecinos → escalada con más nombres → remate con el nombre más fuerte o una vuelta absurda → cierre que pida comentarios y haga loop con el gancho. Entre 4 y 7 nombres por episodio, siempre al menos uno nuevo.
+
+Ya dibujado (para no repetir):
+- Hoja de personajes de los 8 principales (Paco, Jorge, Remiro, las 3 Rosas, Dolores Delano, Concha) en 3 expresiones cada uno.
+- Los 26 personajes en versión original (cuerpo entero) y en versión v2 (cintura para arriba).
+- Fondos: fachada del edificio y SUM, animados y con parallax.
+- Clips de prueba de 5 s de cada fondo con vecinos.
+- 3 fotos de perfil: Paco (elegida), Remiro en la mirilla y logo "EL CONSORCIO".
+
+Publicado: nada todavía. Está creado el perfil de Instagram.
+
+======================================================================
+6. FOTOS DE LOS PERSONAJES
+======================================================================
+Los nombres de archivo están al lado de cada personaje en el punto 2.
+Carpeta: investigacion-vecinos/personajes/ (rama claude/instagram-niche-scripts-7kmi18).
+- [nombre].png = diseño original, cuerpo entero, fondo crema liso.
+- [nombre]_v2.png = rediseño "bien argentino", de la cintura para arriba, fondo celeste liso, mismo encuadre para todos.
+
+======================================================================
+7. REDISEÑO "BIEN ARGENTINO" (v2) — hecho
+======================================================================
+Mismo peinado, ropa base y colores que el original. Cambios:
+Nariz grande y distinta, objeto fijo y extras AMBA:
+- Paco Gerte: nariz de papa · llavero de encargado
+- Jorge Nitales: nariz larga y finita · carpeta de expensas (sin maletín)
+- Remiro Tuculo: nariz aguileña · prismáticos
+- Rosa Melpito: nariz ganchuda · campanita de la reunión
+- Rosa Elorto: nariz bulbosa · taza
+- Rosa Lapija: nariz respingada · celular con el grupo abierto · riñonera
+- Dolores Delano: nariz redonda colorada · mate y termo
+- Concha Tumadre: nariz triangular · chancleta
+- Dolores Fuertes de Barriga: nariz de papa · taza
+- Ana Lisa Melano: nariz respingada · sobre (resultados)
+- Débora Melo: nariz de papa · fuente de empanadas
+- Benito Lacomo: nariz aguileña · mate · camiseta de fútbol genérica
+- Tomás Laleche: nariz bulbosa · sachet de leche · anteojos colgando del cuello
+- Cacho Rizo: nariz chata · choripán
+- Paca Garte: nariz larga · bolsa de mandados
+- Cindy Nero: nariz respingada · billetera vacía
+- Ivo Rracho: nariz roja · botella · camiseta de fútbol genérica
+- Aquiles Doy: nariz aguileña · pesa · riñonera
+- Armando Esteban Quito: nariz de papa · martillo
+- Esteban Dido: nariz ganchuda · medialuna · riñonera
+- Lucas Trado: nariz respingada · tijera
+- Elena Nito: nariz redonda · bolsa de mandados
+- Helen Chufe: nariz larga · enchufe
+- Alan Brito: nariz triangular · rollo de cable
+- Lola Mento: nariz aguileña · celular
+- Elsa Capunta: nariz ganchuda · cartel de calle "AV. ELSA CAPUNTA"
+Las camisetas de fútbol son genéricas (rayas y número 10, sin escudo ni club real).
+
+======================================================================
+8. OTROS DATOS YA DEFINIDOS
+======================================================================
+Comercios de la cuadra: kiosco "Chupe Tito", verdulería "Tu Pepino", carnicería "La Vaca Lame", gomería "El Pito Inflado", gimnasio "Mete Duro", panadería "Las Bolas de Fraile" (es una factura real), pizzería "La Lengüita", lavadero "La Mancha Blanca". (Solo el kiosco está dibujado.)
+Formato: videos verticales 1080×1920, 30 fps, 30-50 s, para TikTok, Reels y Shorts. Animación 2D hecha con código (React + SVG + Remotion), sin generadores de imagen ni video con IA. Voz: ElevenLabs.
+Subtítulos: una palabra por vez, centrada, blanca con borde negro grueso; los nombres de doble sentido van completos en un solo subtítulo, en amarillo y con temblor.
+Música y efectos: música de fondo baja tipo cumbia o chamamé instrumental; "boing", whoosh en los cortes, bombo en cada nombre zarpado, grillos después del remate.
+Cuenta: nombre visible "El Consorcio", usuario @vecinodelatorre, foto de perfil Paco Gerte.
+Bio: "Chismes del Consorcio Torre Molla 🏢 Expensas, ascensor roto y vecinos de nombre raro." (versión larga para IG: + "Comentá de qué lado estás 👇")
+Nicho: humor animado argentino para adultos; comedia de barrio con nombres de doble sentido.
+Seguidor ideal: argentinos de 22 a 40 años del AMBA que viven o vivieron en un edificio, usan el lunfardo y el doble sentido, y buscan reírse 40 segundos de algo que les pasa para etiquetar a un amigo o mandarlo al grupo del edificio.
+Objetivo a 30 días: compartidos y guardados. Meta: 12 episodios en 30 días, un video con 50.000 vistas, y de 0 a 1.000 seguidores.
+Hashtags base: #humorargentino #animacion #consorcio #expensas #vecinos #dobleSentido #humor #argentina #conurbano #reels
