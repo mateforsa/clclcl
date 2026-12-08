@@ -516,7 +516,7 @@ function peloAtras(estilo: string, rx: number, ry: number, color: string, acento
     case 'batido':
       return <Forma d={`M ${-rx * 1.42} ${ry * 0.2} C ${-rx * 1.7} ${-ry * 1.9} ${rx * 1.7} ${-ry * 1.9} ${rx * 1.42} ${ry * 0.2} Q ${rx * 1.1} ${ry * 0.55} ${rx * 0.8} ${ry * 0.2} L ${-rx * 0.8} ${ry * 0.2} Q ${-rx * 1.1} ${ry * 0.55} ${-rx * 1.42} ${ry * 0.2} Z`} fill={color} />;
     case 'colita':
-      return <g transform={`rotate(28 ${rx * 0.9} ${-ry * 0.5})`}><Forma d={`M ${rx * 0.7} ${-ry * 0.7} C ${rx * 1.6} ${-ry * 0.6} ${rx * 1.5} ${ry * 0.6} ${rx * 1.15} ${ry * 0.95} C ${rx * 1.0} ${ry * 0.3} ${rx * 0.8} ${-ry * 0.1} ${rx * 0.7} ${-ry * 0.7} Z`} fill={color} /><circle cx={rx * 0.9} cy={-ry * 0.62} r={13} fill={acento} stroke={NEGRO} strokeWidth={OL} /></g>;
+      return <g><Forma d={`M ${rx * 0.55} ${-ry * 0.92} C ${rx * 1.5} ${-ry * 1.25} ${rx * 1.95} ${-ry * 0.2} ${rx * 1.5} ${ry * 0.62} C ${rx * 1.42} ${ry * 0.05} ${rx * 1.15} ${-ry * 0.42} ${rx * 0.8} ${-ry * 0.42} Z`} fill={color} /><path d={`M ${rx * 1.2} ${-ry * 0.6} Q ${rx * 1.6} ${-ry * 0.3} ${rx * 1.52} ${ry * 0.3}`} fill="none" stroke={sombra(color, 0.72)} strokeWidth={4} strokeLinecap="round" /><circle cx={rx * 0.95} cy={-ry * 0.88} r={14} fill={acento} stroke={NEGRO} strokeWidth={OL} /></g>;
     case 'crespo_enorme': {
       const pts: [number, number, number][] = [];
       for (let i = 0; i <= 12; i++) {
