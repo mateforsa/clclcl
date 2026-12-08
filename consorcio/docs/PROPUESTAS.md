@@ -18,3 +18,9 @@
 
 Alternativa:
 > Reunión de consorcio todos los días. Lanús Oeste. Comentá de qué lado estás.
+
+## Perfil de la cuenta (elegido)
+- **Nombre visible:** El Consorcio
+- **Handle:** @elconsorcio.torremolla (si está tomado: @chismesdelconsorcio)
+- **Descripción:** Chismes del Consorcio Torre Molla 🏢 Expensas, ascensor roto y vecinos de nombre raro. Comentá de qué lado estás 👇
+- **Foto de perfil:** out/perfil-paco.png (alternativas: perfil-mirilla.png, perfil-logo.png)
