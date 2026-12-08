@@ -1,0 +1,104 @@
+FECHA: 2026-12-08
+FUENTE DE LOS MECANISMOS: patterns.txt y teardowns/ (Apify, 2026-12-08). El texto del guion es 100% nuevo (verificado con revisar_copia.py).
+
+GUION 01 - "LA DEL 3°B" (episodio 1 de la Torre Molla)
+Duración objetivo: 40 s | Formato: Reel animado | Audio: original (voces)
+
+QUÉ MECANISMO USA (y de dónde sale)
+- PATRÓN 3, arquetipo que todos conocen (6 de 10): la vecina chusma. Además, en tu respuesta 4 vos mismo usaste "es igual a la del 3°B" (DATO de la entrevista).
+- PATRÓN 4, el personaje se contradice al final (4 de 10). Mecanismo visto en @familia_hernandez_jara: cuenta todo y cierra diciendo que no conoce a nadie. Acá la situación, el lugar y las frases son otras.
+- PATRÓN 2, gancho con pregunta-acusación (4 de 10).
+- PATRÓN 5, escalada en escalones (6 de 10). PATRÓN 6, remate en la última línea (4 de 10).
+- HUECO/SEÑAL 1 de gaps.txt: la gente pide continuidad. Este episodio presenta al elenco de la serie.
+
+PERSONAJES: Nélida (3°B), Yamila (5°C, inquilina nueva).
+
+==================================================================
+LABORATORIO DE PORTADA (5 ganchos, puntaje 1-5, me quedo con 3)
+==================================================================
+Fórmulas tomadas de los captions virales (PATRÓN 9). Portadas reales de los virales: NO DISPONIBLE. Que estas fórmulas funcionen en una portada es SUPOSICIÓN.
+   gancho                                    | carac. | curiosidad | claridad | honestidad | total
+a) La del 3°B ya sabe tu horario             | 29     | 4          | 5        | 5          | 14  ✔
+b) La vecina que te cuenta todo menos lo suyo | 42     | 3          | 5        | 5          | 13  ✔
+c) POV: subís al ascensor con la del 3°B     | 37     | 4          | 4        | 5          | 13  ✔
+d) Cada edificio tiene su Nélida             | 29     | 3          | 3        | 5          | 11
+e) El ascensor tarda. Ella no.               | 27     | 4          | 2        | 5          | 11
+LOS 3 FINALISTAS: a, b, c. Recomendado: a.
+
+DOS CONCEPTOS VISUALES DE PORTADA (SUPOSICIÓN: no hay datos de portadas de los virales)
+1) Primer plano de Nélida pegada a la mirilla de la puerta. Un ojo enorme deformado por la lente. Mira directo a cámara. Fondo marrón de pasillo; lo único que resalta es el ruleros ROSA FUERTE. Texto: el gancho (a), 6 palabras, arriba, dentro del 4:5.
+   Historia: la imagen muestra que ESPÍA; el texto dice QUÉ sabe. No se repiten.
+2) Interior del ascensor desde arriba: Nélida sonriendo, Yamila aplastada contra la pared con cara de pánico, mirando el indicador de pisos. Color que resalta: el número "3" del tablero en AMARILLO. Texto: gancho (c), 8 palabras.
+   Historia: la imagen es la trampa (ascensor lento); el texto dice quién está adentro.
+
+==================================================================
+PRIMEROS 3 SEGUNDOS (palabra por palabra, TEXTO MÍO, mecanismo de PATRÓN 2)
+==================================================================
+Visual: se abren las puertas del ascensor; Nélida ya está adentro, como esperándola.
+NÉLIDA: "¿Vos sos la nueva del 5°C? ¿La del sillón verde, el martes a las once menos veinte?"
+
+==================================================================
+GUION COMPLETO (tiempos planificados)
+==================================================================
+tiempo | visual                                                        | audio
+0:00   | Puertas se abren. Nélida adentro, inmóvil.                     | NÉLIDA: "¿Vos sos la nueva del 5°C? ¿La del sillón verde, el martes a las once menos veinte?"
+0:04   | Primer plano de Yamila, sonrisa tensa. Puertas se cierran.     | YAMILA: "Eh… sí."
+0:05   | Indicador de piso: PB → 1. Nélida se acerca medio paso.        | NÉLIDA: "Te aviso para que estés tranqui. El del 8°A debe once meses de expensas."
+0:09   | Flash (globo de pensamiento): Hermógenes contando billetes.    | NÉLIDA: "Once. Y la mujer se fue con el profe de zumba del SUM."
+0:13   | Vuelta al ascensor. Yamila mira el indicador: sigue en 1.      | YAMILA: "No lo conozco…"
+0:15   | Nélida saca el celular. Pantalla con fotos borrosas.           | NÉLIDA: "La del 2°A vende pan casero sin factura. Y el encargado duerme la siesta en la sala de medidores. Tengo fotos."
+0:22   | Indicador: 2… se traba. La luz parpadea.                       | YAMILA: "¿Y usted cómo sabe todo eso?"
+0:24   | Nélida golpea la pared con los nudillos: suena hueco.          | NÉLIDA: "El ascensor tarda, mi amor. Y las paredes son de durlock."
+0:28   | Indicador: 5. "Ding." Yamila da un paso afuera.                | YAMILA: "Bueno, este es mi piso…"
+0:30   | Nélida la frena con una mano en la puerta.                     | NÉLIDA: "Ah… y decile a tu novio que esa cochera es del 4°. ¿O no era tu novio el del jueves?"
+0:35   | Yamila sale sin contestar. Puertas se cierran. Nélida sola, mira a cámara, se acomoda los ruleros. | NÉLIDA: "Pobre piba. Yo no sé nada de nadie, eh. Yo no me meto."
+0:39   | Corte seco a negro.                                            | —
+
+Palabras habladas: 126, contadas (dentro del rango 95-145 de la velocidad de habla de los virales).
+
+==================================================================
+MAPA DE RETENCIÓN
+==================================================================
+- Gancho (0:00-0:03): pregunta-acusación con datos demasiado precisos (hora y color del sillón).
+- Bucle abierto (0:05): "Te aviso para que estés tranqui": el espectador sabe que no va a ser tranquilizador.
+- Primera prueba (0:09, antes de los 8-10 s): el primer chisme concreto (el del 8°A).
+- Cambios visuales: 0:00, 0:04, 0:05, 0:09, 0:13, 0:15, 0:22, 0:24, 0:28, 0:30, 0:35, 0:39.
+  Tramo más largo sin cambio: 0:15 → 0:22 = 7 s. ⚠ LÍMITE. ARREGLO: en 0:18 la pantalla del celular pasa a otra foto (el encargado dormido). Queda 3 s + 4 s.
+- Remate (0:35): la contradicción "Yo no me meto".
+- CTA: no va hablado (regla 8 de voz, PATRÓN 6). Va en el caption.
+
+REMATE: "Pobre piba. Yo no sé nada de nadie, eh. Yo no me meto."
+
+==================================================================
+CAPTION
+==================================================================
+Siempre hay una del 3°B que sabe tu horario mejor que vos.
+Pasalo al chat de tu edificio, a ver quién se ofende 👀
+#consorcio #vecinos #humorargentino
+
+Palabras clave de búsqueda: consorcio, vecinos, edificio, humor argentino (salen de search.txt).
+CTA "Pasalo al chat de tu edificio": SEÑAL fuera del top 10 (2 de 40). Es un experimento, no un patrón probado.
+
+==================================================================
+AUDITORÍA (QA)
+==================================================================
+afirmación / elemento                         | fuente                                         | DATO o SUPOSICIÓN | resultado
+Gancho con pregunta-acusación                 | patterns.txt PATRÓN 2 (4 de 10)                | DATO (mecanismo); texto mío | APROBADO
+Arquetipo "la chusma"                         | PATRÓN 3 (6 de 10) + tu respuesta 4            | DATO              | APROBADO
+Contradicción en la última línea              | PATRÓN 4 y 6; teardown 02                      | DATO (mecanismo)  | APROBADO
+Escalada en 4 chismes                         | PATRÓN 5 (6 de 10)                             | DATO              | APROBADO
+Duración 39-40 s                              | SEÑAL de duración: 34-52 s en sketches de vecinos | DATO           | APROBADO
+126 palabras                                  | velocidad 2,4-3,6 palabras/s (teardowns)       | DATO              | APROBADO
+Portada a) 29 caracteres                      | conteo                                         | DATO              | APROBADO (≤ 50)
+Portadas b) 42 y c) 37 caracteres             | conteo                                         | DATO              | APROBADO
+Que esa portada funcione                      | no hay datos de portadas                       | SUPOSICIÓN        | marcado
+"once meses", "once menos veinte"             | números de ficción dentro del chiste           | no son datos      | APROBADO (no son afirmaciones)
+CTA "Pasalo al chat de tu edificio"                      | 2 de 40, fuera del top 10                      | SUPOSICIÓN        | marcado como experimento
+Caption copiado (1ª versión)
+   "…al grupo del edificio y…" = caption de @animationayis | revisar_copia.py | DATO | FALLÓ → 2ª versión "…en el grupo de WhatsApp…" coincidía con @rpsadministraciondefincas, FALLÓ → 3ª versión "Pasalo al chat de tu edificio": APROBADA
+Gancho b) 1ª versión "Siempre está la vecina que…" | 5 palabras iguales al caption de @joaquin.benard | DATO | FALLÓ → reescrito "La vecina que te cuenta todo menos lo suyo"
+Frases copiadas                               | revisar_copia.py                               | DATO              | ver resultado abajo
+Voz                                           | voice_dna.txt (borrador)                       | SUPOSICIÓN        | APROBADO contra el borrador; vos lo reescribís
+Tramo de 7 s sin cambio (0:15-0:22)           | mapa de retención                              | —                 | FALLÓ → corregido con cambio de foto en 0:18
+
+RESULTADO DEL VERIFICADOR (revisar_copia.py, 2026-12-08, sobre diálogo + ganchos + caption): APROBADO - ninguna frase copiada

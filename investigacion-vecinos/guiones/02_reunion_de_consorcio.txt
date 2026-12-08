@@ -1,0 +1,96 @@
+FECHA: 2026-12-08
+FUENTE DE LOS MECANISMOS: patterns.txt y teardowns/ (Apify, 2026-12-08). El texto del guion es 100% nuevo (verificado con revisar_copia.py).
+
+GUION 02 - "MOCIÓN DE ORDEN" (reunión de consorcio)
+Duración objetivo: 40 s | Formato: Reel animado | Audio: original (voces)
+
+QUÉ MECANISMO USA
+- PATRÓN 1, arranque sin presentación (7 de 7 con audio): la reunión ya empezó.
+- PATRÓN 4, la contradicción (4 de 10): el que más debe propone castigar a los morosos. Mecanismo como en @maximo.elprinceso: "quería exclusividad, pero únicamente para ella" → acá "castigo para los morosos, menos para mí".
+- PATRÓN 5, escalada (6 de 10) y PATRÓN 6, remate en la última línea (4 de 10): la regla que él inventó le cae a él.
+- Búsqueda base "reunión de consorcio" (search.txt).
+
+PERSONAJES: Hermógenes (8°A), Nélida (3°B), Eustaquio (encargado), Dalmacio (administrador por Zoom).
+
+==================================================================
+LABORATORIO DE PORTADA
+==================================================================
+   gancho                                     | carac. | curiosidad | claridad | honestidad | total
+a) El que más debe propone la multa           | 32     | 4          | 5        | 5          | 14  ✔
+b) Siempre está el moroso que opina de todo   | 40     | 3          | 5        | 5          | 13  ✔
+c) Reunión de consorcio: punto 1, el agua     | 38     | 4          | 3        | 5          | 12  ✔
+d) POV: la reunión de consorcio del jueves    | 39     | 2          | 4        | 5          | 11
+e) Votamos cortarle el agua. Error.           | 32     | 4          | 2        | 4          | 10
+LOS 3 FINALISTAS: a, b, c. Recomendado: a.
+
+DOS CONCEPTOS VISUALES DE PORTADA (SUPOSICIÓN)
+1) Hermógenes parado sobre una silla plástica del SUM, dedo en alto, boca abierta. Detrás, una notebook con el administrador congelado en una mueca. Hermógenes mira hacia arriba, no a cámara. Color que resalta: su saco ROJO; todo lo demás gris. Texto: gancho (a), 7 palabras.
+   Historia: la imagen es el discurso; el texto revela que es el moroso.
+2) Primer plano: Hermógenes en la ducha con la cabeza llena de champú y una sola gota cayendo de la flor. Ojos cerrados, cara de furia. Color: espuma BLANCA sobre azulejos azul oscuro. Texto: gancho (e) NO (puntaje bajo) → usar (c), 8 palabras.
+   Historia: la imagen es el final (castigo) y el texto el principio (la reunión). Abre la pregunta "¿cómo llegó ahí?".
+
+==================================================================
+PRIMEROS 3 SEGUNDOS (TEXTO MÍO, mecanismo de PATRÓN 1)
+==================================================================
+Visual: SUM lleno de sillas plásticas. Hermógenes ya está de pie.
+HERMÓGENES: "Moción de orden: a los que no pagan expensas, se les corta el agua."
+
+==================================================================
+GUION COMPLETO (tiempos planificados)
+==================================================================
+tiempo | visual                                                        | audio
+0:00   | Hermógenes de pie, golpea la mesa.                             | HERMÓGENES: "Moción de orden: a los que no pagan expensas, se les corta el agua."
+0:04   | Notebook: Dalmacio congelado por Zoom, voz robótica.           | DALMACIO: "Se… to… ma… no… ta."
+0:06   | Nélida, sentada, ni levanta la vista del tejido.               | NÉLIDA: "Hermógenes, vos debés once meses."
+0:08   | Hermógenes se infla, mano en el pecho.                         | HERMÓGENES: "Justamente. Hablo desde la experiencia."
+0:11   | Corte a pizarra: alguien escribe "PUNTO 2".                    | HERMÓGENES: "Segundo punto: pintamos el hall de dorado. Da categoría."
+0:15   | Eustaquio, al fondo, ceba un mate.                             | EUSTAQUIO: "¿Y con qué plata, don?"
+0:17   | Hermógenes, sonrisa de político.                               | HERMÓGENES: "Con lo que paguen los morosos cuando se queden sin agua. Es circular."
+0:22   | Plano general: todas las manos arriba. Zoom de Dalmacio se corta. | NÉLIDA: "Aprobado por unanimidad. Corte desde mañana."
+0:26   | Hermógenes aplaude solo, emocionado.                           | HERMÓGENES: "Así se gobierna un edificio."
+0:29   | Cartel: "AL OTRO DÍA". Ducha del 8°A. Hermógenes con champú.   | (canta tarareando, sin letra)
+0:32   | Abre la canilla. Sale UNA gota. Silencio.                      | —
+0:34   | Primer plano, ojo con espuma, cara de furia.                   | HERMÓGENES: "¡ADMINISTRACIÓN! ¡Esto es un atropello!"
+0:37   | En el celu de Hermógenes, mensaje de Dalmacio que llega 1 día tarde: "Se toma nota." | —
+0:39   | Corte seco.                                                    | —
+
+Palabras habladas: 80, contadas. Al ritmo de los virales (2,4-3,6 palabras/s) son ~22-33 s de voz; el resto son pausas y gags visuales (ducha, gota, mensaje tardío).
+
+==================================================================
+MAPA DE RETENCIÓN
+==================================================================
+- Gancho (0:00): propuesta extrema en la primera frase.
+- Bucle abierto (0:06): "vos debés once meses": el espectador ya sabe a quién le va a caer.
+- Primera prueba (0:08): "Hablo desde la experiencia" confirma la hipocresía.
+- Cambios visuales: 0:00, 0:04, 0:06, 0:08, 0:11, 0:15, 0:17, 0:22, 0:26, 0:29, 0:32, 0:34, 0:37. Tramo más largo: 5 s (0:17-0:22). APROBADO (< 7 s).
+- Remate (0:34) + remate extra visual (0:37): el administrador contesta tarde lo mismo de siempre.
+- CTA: en el caption.
+
+REMATE: "¡ADMINISTRACIÓN! ¡Esto es un atropello!" + mensaje tardío "Se toma nota."
+
+==================================================================
+CAPTION
+==================================================================
+Siempre está el que debe 11 meses y quiere pintar el hall de dorado.
+¿En tu reunión de consorcio quién es? 👇
+#consorcio #expensas #humorargentino
+
+Palabras clave: consorcio, expensas, reunión de consorcio.
+Pregunta en caption: SEÑAL (3 de 10).
+
+==================================================================
+AUDITORÍA (QA)
+==================================================================
+afirmación / elemento                    | fuente                                   | DATO o SUPOSICIÓN | resultado
+Arranque sin presentación                | PATRÓN 1 (7 de 7 con audio)              | DATO (mecanismo)  | APROBADO
+Contradicción del moroso                 | PATRÓN 4; teardown 08 (mecanismo)        | DATO              | APROBADO
+Regla que le cae al que la inventó       | PATRÓN 6 (remate final)                  | DATO              | APROBADO
+Duración 39 s, 80 palabras               | por debajo del rango 95-145               | DATO              | AVISO: se completa con gags visuales; si queda en 33 s, dejalo así
+Portadas a) 32, b) 40, c) 38 caracteres  | conteo                                   | DATO              | APROBADO
+Concepto de portada 2                    | primera versión usaba el gancho (e), de puntaje bajo | —     | FALLÓ → cambiado a (c)
+Pregunta en caption                      | SEÑAL 3 de 10                            | DATO              | APROBADO
+"11 meses" en el caption                 | número de ficción (personaje)            | no es dato        | APROBADO
+Frases copiadas                          | revisar_copia.py                         | DATO              | ver abajo
+Voz                                      | voice_dna.txt (borrador)                 | SUPOSICIÓN        | APROBADO contra el borrador
+
+RESULTADO DEL VERIFICADOR (revisar_copia.py, 2026-12-08, sobre diálogo + ganchos + caption): APROBADO - ninguna frase copiada

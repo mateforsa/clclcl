@@ -1,0 +1,95 @@
+FECHA: 2026-12-08
+FUENTE DE LOS MECANISMOS: patterns.txt, gaps.txt y teardowns/ (Apify, 2026-12-08). El texto del guion es 100% nuevo (verificado con revisar_copia.py).
+
+GUION 03 - "MULTA" (el grupo de WhatsApp del edificio)
+Duración objetivo: 40 s | Formato: Reel animado (mitad pantalla de chat, mitad escena) | Audio: original
+
+QUÉ MECANISMO USA
+- HUECO/SEÑAL 2 de gaps.txt: multas y reglas del consorcio (3 comentarios en @joaquin.benard, por ejemplo "no entendí de qué fue la multa").
+- PATRÓN 5, escalada (6 de 10): cada audio es una regla más absurda. Mecanismo de escalera de reglas, como @joaquin.benard. Otra situación (grupo de WhatsApp, no pileta), otro personaje y otras reglas.
+- PATRÓN 4 + 6: la que inventa la regla es la primera que la rompe, en la última línea.
+- Doble sentido sugerido (voz, regla 5): la regla de la ropa interior en el balcón.
+
+PERSONAJES: Clotilde (6°A, presidenta del consejo), Yamila (5°C), Hermógenes (8°A), Eustaquio (encargado).
+
+==================================================================
+LABORATORIO DE PORTADA
+==================================================================
+   gancho                                     | carac. | curiosidad | claridad | honestidad | total
+a) Multa por maullar después de las 22        | 35     | 5          | 4        | 5          | 14  ✔
+b) La del 6°A inventó otra multa              | 29     | 4          | 5        | 5          | 14  ✔
+c) Siempre está la que multa hasta al gato    | 39     | 4          | 5        | 5          | 14  ✔
+d) El grupo del edificio a las 23:58          | 33     | 3          | 2        | 5          | 10
+e) POV: sos el gato del 5°C                   | 24     | 3          | 2        | 5          | 10
+LOS 3 FINALISTAS: a, b, c. Recomendado: a (la más específica).
+
+DOS CONCEPTOS VISUALES DE PORTADA (SUPOSICIÓN)
+1) Un gato atigrado sentado, mirando a cámara con cara de culpa, con una "boleta de multa" pegada en la frente. Fondo liso. Color que resalta: la boleta AMARILLO patito. Texto: gancho (a), 6 palabras.
+   Historia: la imagen es la víctima; el texto, el delito absurdo.
+2) Clotilde en primer plano, celular pegado a la boca grabando un audio, ojos entrecerrados, mira al costado (al balcón de al lado). Color: celular con funda VERDE fluo. Texto: gancho (b), 6 palabras.
+   Historia: la imagen es la que dicta; el texto dice que es reincidente.
+
+==================================================================
+PRIMEROS 3 SEGUNDOS (TEXTO MÍO, mecanismo PATRÓN 1)
+==================================================================
+Visual: pantalla del chat "CONSORCIO TORRE MOLLA 🏢". Llega un audio de Clotilde; la onda del audio se anima.
+CLOTILDE (audio): "Buenas noches, vecinos. Desde hoy, perro que ladre después de las 22, paga multa."
+
+==================================================================
+GUION COMPLETO (tiempos planificados)
+==================================================================
+tiempo | visual                                                        | audio
+0:00   | Chat del edificio. Audio de Clotilde se reproduce.             | CLOTILDE: "Buenas noches, vecinos. Desde hoy, perro que ladre después de las 22, paga multa."
+0:05   | Yamila escribe. Se ve el texto en burbuja.                     | YAMILA (texto, voz en off leyendo): "Yo tengo un gato…"
+0:07   | Nuevo audio de Clotilde, más rápido.                           | CLOTILDE: "Maullar es ladrar en gato. Multa."
+0:10   | Corte a escena: balcones, ropa colgada.                        | CLOTILDE (audio): "Segundo: prohibido tender ropa interior a la vista. Esto es un edificio de familia."
+0:15   | Hermógenes en el balcón con un calzón gigante con corazones.   | HERMÓGENES (audio): "¿Y si es de hombre?"
+0:17   | Vuelta al chat. Respuesta inmediata de Clotilde.               | CLOTILDE: "Doble multa. Y foto al grupo."
+0:20   | Escribiendo… escribiendo… (tres puntitos que bailan)           | CLOTILDE: "Tercero: los domingos, nada de cumbia. El domingo es para el silencio."
+0:25   | Cartel: "DOMINGO, 11:00". Pasillo del 6°. Retumba la puerta.   | (cumbia instrumental genérica a todo volumen, sale de lo de Clotilde)
+0:28   | Adentro: Clotilde bailando con el plumero, ruleros al aire.    | —
+0:31   | Eustaquio, en el pasillo, escribe un papelito y lo pasa por debajo de la puerta. | —
+0:33   | Clotilde lo levanta, lee "MULTA - 6°A". Mira a cámara.         | CLOTILDE: "Esto es persecución política."
+0:36   | Saca la billetera, duda, la guarda.                            | CLOTILDE: "La pago con el fondo de reserva."
+0:39   | Corte seco.                                                    | —
+
+Palabras habladas: 77, contadas. Son ~21-32 s de voz; el resto es la escena del domingo sin diálogo (0:25-0:33).
+OJO MÚSICA: usá una cumbia instrumental libre de derechos o hecha por vos. No uses un tema conocido (derechos de autor y tus reglas: nada copiado).
+
+==================================================================
+MAPA DE RETENCIÓN
+==================================================================
+- Gancho (0:00): regla absurda en la primera frase.
+- Bucle abierto (0:05): "Yo tengo un gato…": ¿hasta dónde llega?
+- Primera prueba (0:07): "Maullar es ladrar en gato" confirma que no tiene límite.
+- Cambios visuales: 0:00, 0:05, 0:07, 0:10, 0:15, 0:17, 0:20, 0:25, 0:28, 0:31, 0:33, 0:36, 0:39. Tramo más largo: 5 s (0:20-0:25). APROBADO.
+- Remate doble: "persecución política" (0:33) y "la pago con el fondo de reserva" (0:36), o sea, la pagan todos.
+- CTA: caption.
+
+REMATE: "La pago con el fondo de reserva."
+
+==================================================================
+CAPTION
+==================================================================
+En todo edificio hay una presidenta del consejo que multa hasta al gato.
+Mandáselo al grupo del consorcio (si no te echaron todavía) 📲
+#consorcio #vecinos #humorargentino
+
+Palabras clave: consorcio, grupo del edificio, multa, vecinos.
+
+==================================================================
+AUDITORÍA (QA)
+==================================================================
+afirmación / elemento                    | fuente                                     | DATO o SUPOSICIÓN | resultado
+Tema multas/reglas                       | gaps.txt señal 2 (3 comentarios, 1 Reel)    | DATO (señal débil) | APROBADO, marcado como débil
+Escalada de reglas                       | PATRÓN 5 (6 de 10)                          | DATO              | APROBADO
+Situación distinta a @joaquin.benard     | comparación a mano: chat vs pileta, otras reglas, otro final | — | APROBADO
+La que inventa la regla la rompe         | PATRÓN 4 y 6                                | DATO (mecanismo)  | APROBADO
+Duración 39 s, 77 palabras               | por debajo del rango 95-145                 | DATO              | AVISO: 8 s sin diálogo a propósito (gag visual); revisado en retención
+Portadas a) 35, b) 29, c) 39 caracteres  | conteo                                      | DATO              | APROBADO
+Música de cumbia                         | no hay dato; riesgo de derechos             | SUPOSICIÓN        | marcado: usar música libre
+"después de las 22", "11:00"             | números de ficción                          | no son datos      | APROBADO
+Frases copiadas                          | revisar_copia.py                            | DATO              | ver abajo
+Voz                                      | voice_dna.txt (borrador)                    | SUPOSICIÓN        | APROBADO contra el borrador
+
+RESULTADO DEL VERIFICADOR (revisar_copia.py, 2026-12-08, sobre diálogo + ganchos + caption): APROBADO - ninguna frase copiada

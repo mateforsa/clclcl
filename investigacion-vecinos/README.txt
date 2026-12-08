@@ -10,8 +10,15 @@ teardowns/        Una ficha por cada viral (10 en total): cómo arranca, el guio
 patterns.txt      Lo que se repite entre los 10 (los "patrones"), con cuántos lo hacen y un ejemplo exacto. Al final, 5 reglas para tus episodios.
 gaps.txt          Temas que la gente pide en comentarios. Resultado honesto: con estos datos hay señales débiles, no huecos confirmados.
 stress_test.txt   Las 6 fallas que probé antes de escribir (búsqueda vacía, cuenta sin posts, falta de transcripción, duplicados, fecha/número mal, copia) y cómo las arreglé.
-voice_dna.txt     Las reglas de tu voz. PENDIENTE: tu cuenta no tiene publicaciones, necesito un párrafo tuyo.
-guiones/          Los 5 guiones. PENDIENTE: se escriben después de tener tu voz.
+voice_dna.txt     Las 8 reglas de voz y el elenco propuesto de la Torre Molla. BORRADOR (SUPOSICIÓN): tu cuenta no tiene publicaciones; corregilo cuando reescribas los guiones.
+guiones/          Los 5 guiones listos para que los reescribas con tus palabras. Cada uno tiene: 5 ganchos de portada con puntaje (quedan 3), 2 ideas de portada, los primeros 3 segundos, el guion con tiempos, el mapa de retención, el remate, el caption y la tabla de auditoría.
+                    01_la_del_3B.txt            (va primero)
+                    02_reunion_de_consorcio.txt
+                    03_la_multa.txt
+                    04_guerra_de_balcones.txt
+                    05_ya_viene_el_tecnico.txt
+series_plan.txt   Plan de 4 semanas (12 episodios): orden, adónde lleva cada uno y qué número mirar a los 7 días.
+final_check.txt   Control final y "POR QUÉ ESTO PODRÍA FALLAR", con un arreglo por riesgo.
 datos/            Los datos crudos que devolvió la herramienta (para auditar cualquier número). No hace falta abrirlos.
 revisar_copia.py  Verificador que avisa si un guion tiene 5 o más palabras seguidas copiadas de otro creador. Lo corro yo; no necesitás usarlo.
 
@@ -23,6 +30,8 @@ NO DISPONIBLE = la herramienta no lo da. No lo inventé.
 
 LO QUE NO SE PUDO MEDIR (para ningún Reel)
 Guardados, compartidos, retención, portada y texto en pantalla, y el segundo exacto de cada frase.
+
+RECORTES DE 15 s: no se armaron porque tu formato son Reels cortos (~40 s). Ver el final de series_plan.txt.
 
 GASTO
 Apify plan gratis: unos 3,30 USD de los 5 USD mensuales usados en esta investigación.

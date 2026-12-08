@@ -1,0 +1,78 @@
+FECHA: 2026-12-08
+FUENTE: patterns.txt, gaps.txt, guiones/ y tus respuestas (meta: 12 episodios en 30 días, un video a 50.000 vistas, de 0 a 1.000 seguidores).
+
+QUÉ ES ESTE ARCHIVO
+El orden para publicar durante 4 semanas, adónde lleva cada video y el único número que tenés que mirar a los 7 días.
+
+DÓNDE VER LOS NÚMEROS
+En la app: abrí el Reel → "Ver estadísticas". Ahí están vistas, compartidos, guardados, tiempo de visualización y seguidores ganados. Estos datos SÍ los ves vos (la herramienta pública no los daba).
+
+REGLA PARA DECIDIR (vale para todo el plan)
+Todavía no tenés historial, así que no hay un número "bueno" fijo. Cualquier umbral que te diera sería SUPOSICIÓN.
+Hacé esto: después de los primeros 3 episodios, tomá la mediana de esos 3 en cada métrica. De ahí en adelante:
+  - si un episodio supera 2 veces tu mediana → hacé más de ese tipo (mismo mecanismo, otro vecino).
+  - si queda por debajo de la mitad → no repitas ese mecanismo hasta probar los demás.
+Es el mismo "puntaje de viral" de outliers.txt, aplicado a tu cuenta.
+
+RITMO: 3 episodios por semana (lunes, miércoles, viernes) = 12 en 4 semanas. Los 5 guiones cubren las semanas 1 y 2; los otros 7 salen de repetir el mecanismo que mejor funcione.
+
+------------------------------------------------------------------
+SEMANA 1
+------------------------------------------------------------------
+EP 1 - "La del 3°B" (guiones/01). VA PRIMERO.
+  Por qué: es el arquetipo más fuerte de los datos (PATRÓN 3, 6 de 10). Vos mismo describiste a tu seguidor con "es igual a la del 3°B". Además presenta a la Torre Molla y a varios vecinos.
+  Adónde lleva: FIJALO arriba en tu perfil (es la "puerta de entrada" a la serie). En Stories: sticker de preguntas "¿Cómo se llama la Nélida de tu edificio?".
+  Número a mirar a los 7 días: COMPARTIDOS POR ALCANCE (compartidos ÷ cuentas alcanzadas). Es tu objetivo directo.
+
+EP 2 - "Moción de orden" (guiones/02).
+  Por qué segundo: usa "reunión de consorcio", que es una de tus búsquedas base, y presenta a Hermógenes y al administrador.
+  Adónde lleva: Story con encuesta "¿En tu reunión hay un Hermógenes? Sí / Soy yo".
+  Número: RETENCIÓN A LOS 3 SEGUNDOS. Prueba si arrancar con la propuesta absurda engancha.
+
+EP 3 - "Guerra de balcones" (guiones/04).
+  Por qué: es el único episodio armado para que la gente discuta en comentarios (señal 4 de gaps.txt).
+  Adónde lleva: Story con encuesta "¿Equipo asado o equipo ropa?" que lleva al Reel.
+  Número: COMENTARIOS (con la pregunta "¿quién tiene razón?"). Contá cuántos votan un bando.
+
+→ Fin de la semana 1: calculá tu mediana con estos 3.
+
+------------------------------------------------------------------
+SEMANA 2
+------------------------------------------------------------------
+EP 4 - "Multa" (guiones/03).
+  Por qué: tema con señal en comentarios (multas, señal 2 de gaps.txt) y doble sentido leve.
+  Adónde lleva: Story "Mostrame la regla más absurda de tu edificio" (sticker de preguntas). Las respuestas son ideas para episodios futuros.
+  Número: COMPARTIDOS POR ALCANCE.
+
+EP 5 - "Ya viene el técnico" (guiones/05).
+  Por qué: es el tema de tu bio y prueba la frase repetida (SEÑAL 3 de 10).
+  Adónde lleva: Story "¿Cuántos días lleva tu ascensor?" (sticker deslizable).
+  Número: TIEMPO PROMEDIO DE VISUALIZACIÓN. Prueba si la repetición sostiene la atención con pocas palabras.
+
+EP 6 - Repetir el MECANISMO del mejor de los EP 1 a 5 con otro vecino.
+  Ejemplo si ganó el EP 1: "el del 8°A" contado por Nélida en la fila del súper.
+  Número: el mismo que usaste para el episodio original.
+
+------------------------------------------------------------------
+SEMANA 3
+------------------------------------------------------------------
+EP 7, 8, 9 - 2 episodios del mecanismo ganador + 1 prueba nueva.
+  Fuente de ideas: lo que la gente contestó en los stickers de preguntas de las semanas 1-2 (esto es DATO tuyo, más fuerte que gaps.txt).
+  Adónde lleva: en el caption del episodio nuevo, "Primer episodio fijado en mi perfil" (la gente llega a la serie desde el principio).
+  Número: SEGUIDORES NUEVOS por episodio. Para la meta de 1.000, este número dice qué episodio convierte vistas en seguidores.
+
+------------------------------------------------------------------
+SEMANA 4
+------------------------------------------------------------------
+EP 10, 11, 12 - Cierre de "temporada 1": un episodio donde se juntan todos los vecinos (por ejemplo, el corte de luz o la Navidad en el SUM: es diciembre).
+  Por qué: la señal 1 de gaps.txt (piden continuidad) premia a quien sigue la serie.
+  Adónde lleva: EP 12 termina con un cartel "Temporada 2: ¿qué vecino querés?" → Story con encuesta.
+  Número: COMPARTIDOS POR ALCANCE y SEGUIDORES NUEVOS. Compará con tu mediana de la semana 1: ¿subió?
+
+------------------------------------------------------------------
+SOBRE LA META DE 50.000 VISTAS EN UN VIDEO
+------------------------------------------------------------------
+No hay datos para prometerlo. Lo que sí dicen los datos: el viral más chico del top 10 (@este_supremo, 2.828 seguidores) llegó a 173.395 reproducciones, y 4 de los 10 tenían menos de 10.000 seguidores. Pasa en cuentas chicas, pero ninguna de la muestra tenía 319 seguidores y 0 publicaciones como vos.
+
+REEL CORTOS DE 15 SEGUNDOS (recortes)
+No los armé: tu formato son Reels cortos de ~40 s y la consigna dice que esta parte se saltea en ese caso. Si un episodio pasa los 60 s, pedímelo y marco 2 recortes.

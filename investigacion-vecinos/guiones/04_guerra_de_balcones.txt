@@ -1,0 +1,99 @@
+FECHA: 2026-12-08
+FUENTE DE LOS MECANISMOS: patterns.txt, gaps.txt y teardowns/ (Apify, 2026-12-08). El texto del guion es 100% nuevo (verificado con revisar_copia.py).
+
+GUION 04 - "GUERRA DE BALCONES" (¿quién tiene razón?)
+Duración objetivo: 40 s | Formato: Reel animado | Audio: original
+
+QUÉ MECANISMO USA
+- HUECO/SEÑAL 4 de gaps.txt: los comentarios se pelean entre sí sobre quién tiene razón (3 comentarios sobre ventanas y cortinas en @al_y_tomi). Acá hay dos vecinos con razón a medias, para que el público vote en comentarios.
+- PATRÓN 5, escalada (6 de 10): cada uno sube la apuesta.
+- PATRÓN 6, remate final con giro (4 de 10): aparece un tercero, igual que el vecino que "no existía" en @al_y_tomi. Otra situación y otro giro.
+- SEÑAL: pregunta en el caption (3 de 10).
+- Lunfardo y comida argentina (SEÑAL 5 de 10).
+
+PERSONAJES: Teodoro (4°A, asador de balcón), Pocha (5°A, tiende ropa), Nélida (3°B).
+
+==================================================================
+LABORATORIO DE PORTADA
+==================================================================
+   gancho                                        | carac. | curiosidad | claridad | honestidad | total
+a) ¿Asado en el balcón o ropa que gotea?        | 37     | 4          | 5        | 5          | 14  ✔
+b) Me está lloviendo la bondiola                 | 29     | 5          | 3        | 5          | 13  ✔
+c) 4°A vs 5°A: ¿quién tiene razón?              | 31     | 4          | 4        | 5          | 13  ✔
+d) Cada edificio tiene su guerra de balcones     | 41     | 3          | 4        | 5          | 12
+e) El final no se lo esperaba ninguno            | 34     | 3          | 1        | 3          | 7   (vago y promete de más)
+LOS 3 FINALISTAS: a, b, c. Recomendado: a (deja votar desde la portada).
+
+DOS CONCEPTOS VISUALES DE PORTADA (SUPOSICIÓN)
+1) Pantalla partida en vertical: arriba Pocha retorciendo un jean que chorrea; abajo Teodoro mirando hacia arriba con la pinza y la cara mojada. Se miran entre ellos. Color: el humo y el agua en blanco; lo que resalta es la bondiola ROJA brasa. Texto: gancho (a), 8 palabras, en la línea que divide.
+   Historia: la imagen muestra el conflicto; el texto le pide al espectador que elija bando.
+2) Nélida en la vereda, de espaldas a los balcones, filmando con el celular y sonriendo a cámara. Arriba, fuera de foco, humo y gotas. Color: la pantalla del celular brilla CELESTE. Texto: gancho (c), 7 palabras.
+   Historia: la imagen sugiere un tercero que se beneficia; el texto plantea la pelea. No se repiten.
+
+==================================================================
+PRIMEROS 3 SEGUNDOS (TEXTO MÍO, mecanismo PATRÓN 1 + 2)
+==================================================================
+Visual: balcón del 4°A, parrilla humeando. Una gota cae justo sobre la carne: "tsss".
+TEODORO (mirando para arriba): "¡Pocha! ¡Me está lloviendo la bondiola!"
+
+==================================================================
+GUION COMPLETO (tiempos planificados)
+==================================================================
+tiempo | visual                                                        | audio
+0:00   | Gota cae sobre la parrilla. Teodoro mira para arriba.          | TEODORO: "¡Pocha! ¡Me está lloviendo la bondiola!"
+0:03   | Corte arriba: Pocha asomada, retuerce un jean.                 | POCHA: "¡Y vos me ahumás las sábanas! Tengo olor a chori en la almohada, Teodoro."
+0:08   | Teodoro, mano en el pecho, pinza en alto.                      | TEODORO: "El asado de los domingos está en la Constitución."
+0:11   | Pocha cuelga una sábana enorme, empapada.                      | POCHA: "Y el tendedero está en el reglamento. Artículo cuatro."
+0:14   | Teodoro tira más carbón. Columna de humo sube.                 | TEODORO: "¿Ah, sí? Le agrego leña."
+0:16   | Pocha, tapada de humo, tose. Cuelga más ropa mojada.           | POCHA: "Y yo lavo el acolchado."
+0:19   | Montaje rápido, cada 1 s: humo sube / agua baja / humo / agua. | (sin diálogo, efectos de sonido)
+0:23   | Teodoro prende un ventilador apuntando para arriba.            | TEODORO: "¡Ventilador!"
+0:24   | Pocha agarra la regadera.                                      | POCHA: "¡Regadera!"
+0:26   | Plano general: los dos balcones como una tormenta. Silencio.   | —
+0:28   | Corte a la vereda: Nélida filmando para arriba, feliz.         | NÉLIDA: "Sigan, sigan, que ya van cuarenta mensajes."
+0:32   | Teodoro y Pocha, empapados y ahumados, a la vez:               | TEODORO Y POCHA: "¿Qué grupo?"
+0:34   | Nélida sin dejar de filmar.                                    | NÉLIDA: "El del edificio. A ustedes los sacamos hace dos años."
+0:38   | Se miran entre ellos. Una gota cae sobre la carne: "tsss".     | —
+0:39   | Corte seco.                                                    | —
+
+Palabras habladas: 70, contadas. Son ~19-29 s de voz; el resto es el montaje humo/agua (0:19-0:28).
+
+==================================================================
+MAPA DE RETENCIÓN
+==================================================================
+- Gancho (0:00): queja con imagen absurda ("lloviendo la bondiola").
+- Bucle abierto (0:03): los dos tienen razón a medias. ¿Quién gana?
+- Primera prueba (0:08): la discusión escala a "la Constitución".
+- Cambios visuales: 0:00, 0:03, 0:08, 0:11, 0:14, 0:16, 0:19-0:23 (uno por segundo), 0:23, 0:24, 0:26, 0:28, 0:32, 0:34, 0:38. Tramo más largo: 5 s (0:03-0:08). APROBADO.
+- Remate (0:34): eran ellos los excluidos del grupo. El final con la gota vuelve al principio (como el remate circular de @maximo.elprinceso, PATRÓN 6).
+- CTA: la pregunta del caption para que voten.
+
+REMATE: "El del edificio. A ustedes los sacamos hace dos años."
+
+==================================================================
+CAPTION
+==================================================================
+¿Quién tiene razón: el del asado del 4°A o la de la ropa del 5°A? 👇
+Votá en comentarios y etiquetá a tu vecino de balcón.
+#vecinos #edificio #humorargentino
+
+Palabras clave: vecinos, edificio, balcón, asado.
+
+==================================================================
+AUDITORÍA (QA)
+==================================================================
+afirmación / elemento                    | fuente                                    | DATO o SUPOSICIÓN | resultado
+Episodio debate "¿quién tiene razón?"    | gaps.txt señal 4 (3 comentarios, 1 Reel)   | DATO (señal débil) | APROBADO, marcado como débil
+Escalada ida y vuelta                    | PATRÓN 5                                   | DATO              | APROBADO
+Giro con un tercero al final             | PATRÓN 6; teardown 10 (mecanismo)          | DATO              | APROBADO
+Situación distinta a @al_y_tomi          | a mano: balcones/asado vs cortina/madre    | —                 | APROBADO
+Pregunta en caption                      | SEÑAL 3 de 10                              | DATO              | APROBADO
+Pedido de etiquetar                      | 2 de 40, fuera del top                     | SUPOSICIÓN        | marcado como experimento
+Duración 39 s, 70 palabras               | por debajo del rango 95-145                | DATO              | AVISO: montaje visual de 9 s sin diálogo, a propósito
+Portadas a) 37, b) 29, c) 31 caracteres  | conteo                                     | DATO              | APROBADO
+Gancho (e) "El final no se lo esperaba"  | puntaje honestidad 3                       | —                 | FALLÓ → descartado
+"cuarenta mensajes", "dos años"          | números de ficción                         | no son datos      | APROBADO
+Frases copiadas                          | revisar_copia.py                           | DATO              | ver abajo
+Voz                                      | voice_dna.txt (borrador)                   | SUPOSICIÓN        | APROBADO contra el borrador
+
+RESULTADO DEL VERIFICADOR (revisar_copia.py, 2026-12-08, sobre diálogo + ganchos + caption): APROBADO - ninguna frase copiada

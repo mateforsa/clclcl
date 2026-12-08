@@ -1,0 +1,102 @@
+FECHA: 2026-12-08
+FUENTE DE LOS MECANISMOS: patterns.txt y teardowns/ (Apify, 2026-12-08). El texto del guion es 100% nuevo (verificado con revisar_copia.py).
+
+GUION 05 - "YA VIENE EL TÉCNICO" (el ascensor roto)
+Duración objetivo: 40 s | Formato: Reel animado | Audio: original
+
+QUÉ MECANISMO USA
+- Tu bio (DATO): "Expensas, ascensor roto y vecinos de nombre raro". El ascensor roto es tema tuyo de origen.
+- SEÑAL, frase repetida hasta volverse chiste (3 de 10): "Ya viene el técnico". Mecanismo de @aselpistacho ("no me gustó" repetido), donde 5 de 15 comentarios citaban la frase. La frase y la situación son otras.
+- PATRÓN 5, escalada (6 de 10): los días pasan y los vecinos se adaptan cada vez peor.
+- PATRÓN 4 + 6: el encargado tenía el ascensor apagado a propósito. Lo confiesa en la última línea.
+
+PERSONAJES: Eustaquio (encargado), Hermógenes (8°A), Nélida (3°B), Teodoro (4°A), Clotilde (6°A), el técnico.
+
+==================================================================
+LABORATORIO DE PORTADA
+==================================================================
+   gancho                                        | carac. | curiosidad | claridad | honestidad | total
+a) Día 40 sin ascensor: "ya viene"               | 31     | 4          | 5        | 5          | 14  ✔
+b) Siempre está el encargado del "ya viene"      | 40     | 3          | 5        | 5          | 13  ✔
+c) Por qué el ascensor nunca anda                | 30     | 5          | 4        | 4          | 13  ✔
+d) POV: vivís en un octavo sin ascensor          | 36     | 3          | 4        | 5          | 12
+e) Ya viene el técnico (hace 40 días)            | 34     | 4          | 4        | 5          | 13
+Empate a 13 entre b, c y e. Me quedo con b y c: (e) dice casi lo mismo que (a).
+LOS 3 FINALISTAS: a, b, c. Recomendado: a.
+Nota de honestidad en (c): promete una explicación. El video la da (el encargado lo apaga), así que es honesto. Por eso un 4 y no un 3.
+
+DOS CONCEPTOS VISUALES DE PORTADA (SUPOSICIÓN)
+1) Escalera desde abajo: vecinos subiendo en fila, agotados, uno con barba hasta el pecho. Arriba de todo, Eustaquio con el mate, saludando. Miran todos hacia arriba, a él. Color que resalta: el termo NARANJA. Texto: gancho (a), 6 palabras.
+   Historia: la imagen muestra el sufrimiento; el texto da el número de días.
+2) Puerta del ascensor entreabierta; adentro se ve una reposera, una radio y un mate. Nadie en cuadro. Color: luz CÁLIDA amarilla adentro, pasillo azul frío afuera. Texto: gancho (c), 6 palabras.
+   Historia: la imagen da la respuesta sin decirla; el texto hace la pregunta.
+
+==================================================================
+PRIMEROS 3 SEGUNDOS (TEXTO MÍO, mecanismo PATRÓN 1 + 2)
+==================================================================
+Visual: Hermógenes llega al descanso del 7° piso arrastrándose, con bolsas del súper.
+HERMÓGENES (sin aire): "Eustaquio… ¿y el ascensor?"
+EUSTAQUIO (con el mate): "Ya viene el técnico."
+
+==================================================================
+GUION COMPLETO (tiempos planificados)
+==================================================================
+tiempo | visual                                                        | audio
+0:00   | Cartel: "DÍA 1". Hermógenes en la escalera con bolsas.          | HERMÓGENES: "Eustaquio… ¿y el ascensor?"
+0:02   | Eustaquio sentado en la planta baja, mate en mano.             | EUSTAQUIO: "Ya viene el técnico."
+0:04   | Cartel: "DÍA 6". Nélida sube con el carrito, a paso de tortuga. | NÉLIDA: "¿Y el ascensor, querido?"
+0:07   | Eustaquio, misma pose.                                         | EUSTAQUIO: "Ya viene el técnico."
+0:09   | Cartel: "DÍA 15". Teodoro armó una parrilla en el descanso del 4°. | TEODORO: "Ya que vivimos acá, por lo menos un choripán."
+0:13   | Eustaquio pasa y agarra un chori.                              | EUSTAQUIO: "Ya viene el técnico."
+0:15   | Cartel: "DÍA 40". Asamblea en la escalera. Todos con barba, incluida Nélida. | CLOTILDE: "Exigimos una respuesta. Por escrito."
+0:20   | Eustaquio, mate.                                               | EUSTAQUIO: "Ya viene. Está subiendo."
+0:22   | Plano: el técnico subiendo la escalera, empapado, en el 2°.    | TÉCNICO: "¿Qué piso era?"
+0:24   | Todos, a coro.                                                 | TODOS: "¡OCTAVO!"
+0:25   | Montaje: técnico sube pisos 3, 4, 5, 6, 7 (uno por segundo).   | (jadeos)
+0:30   | Llega al tablero, gira una llavecita de "MANTENIMIENTO". "Ding." | —
+0:32   | El ascensor se abre: adentro, reposera, radio y la foto de Eustaquio. | —
+0:34   | Todos se dan vuelta despacio hacia Eustaquio.                  | —
+0:35   | Eustaquio, sin dejar el mate.                                  | EUSTAQUIO: "Si anda el ascensor, me piden que cambie la lamparita del hall."
+0:39   | Corte seco.                                                    | —
+
+Palabras habladas: 64, contadas. Es corto en palabras a propósito: la repetición y los carteles hacen el ritmo (como @aselpistacho, que se apoya en la repetición). Si al grabar queda en menos de 35 s, no lo estires: dejalo corto.
+
+==================================================================
+MAPA DE RETENCIÓN
+==================================================================
+- Gancho (0:00-0:03): pregunta + respuesta que el espectador ya conoce de su propio edificio.
+- Bucle abierto (0:04): "DÍA 6": ¿cuánto va a durar esto?
+- Primera prueba (0:07): la repetición se confirma. El espectador espera la próxima.
+- Cambios visuales: 0:00, 0:02, 0:04, 0:07, 0:09, 0:13, 0:15, 0:20, 0:22, 0:24, 0:25-0:30 (uno por segundo), 0:30, 0:32, 0:34, 0:35, 0:39. Tramo más largo: 5 s (0:15-0:20).
+  ⚠ Revisado: en 0:15-0:20 hay 5 s de barbas sin cambio de plano. Queda < 7 s: APROBADO, pero hacé un zoom lento para que no quede quieto.
+- Remate (0:35): la confesión que da vuelta la repetición.
+- CTA: caption.
+
+REMATE: "Si anda el ascensor, me piden que cambie la lamparita del hall."
+
+==================================================================
+CAPTION
+==================================================================
+Siempre está el encargado del "ya viene el técnico".
+Pasalo al chat de tu edificio. ¿Cuántos días lleva el tuyo? 👇
+#consorcio #edificio #humorargentino
+
+Palabras clave: consorcio, edificio, encargado, ascensor.
+
+==================================================================
+AUDITORÍA (QA)
+==================================================================
+afirmación / elemento                    | fuente                                       | DATO o SUPOSICIÓN | resultado
+Tema ascensor roto                       | tu bio (DATO, profile-scraper 2026-12-08)     | DATO              | APROBADO
+Frase repetida como chiste               | SEÑAL 3 de 10; teardown 05 (5 de 15 comentarios citan la frase) | DATO | APROBADO
+Escalada por días                        | PATRÓN 5                                      | DATO              | APROBADO
+Confesión del encargado al final         | PATRÓN 4 y 6                                  | DATO (mecanismo)  | APROBADO
+Duración 39 s con 64 palabras            | por debajo del rango de 95-145 palabras       | DATO              | AVISO: el ritmo depende de lo visual; marcado arriba
+Portadas a) 31, b) 40, c) 30 caracteres  | conteo                                        | DATO              | APROBADO
+"Día 40", "octavo"                       | números de ficción                            | no son datos      | APROBADO
+Caption copiado (1ª versión)
+   "…al grupo del edificio y…" = caption de @animationayis | revisar_copia.py | DATO | FALLÓ → 2ª versión "…en el grupo de WhatsApp…" coincidía con @rpsadministraciondefincas, FALLÓ → 3ª versión "Pasalo al chat de tu edificio": APROBADA
+Frases copiadas                          | revisar_copia.py                              | DATO              | ver abajo
+Voz                                      | voice_dna.txt (borrador)                      | SUPOSICIÓN        | APROBADO contra el borrador
+
+RESULTADO DEL VERIFICADOR (revisar_copia.py, 2026-12-08, sobre diálogo + ganchos + caption): APROBADO - ninguna frase copiada

@@ -1,0 +1,43 @@
+FECHA: 2026-12-08
+FUENTE: revisión de todos los archivos de esta carpeta.
+
+QUÉ ES ESTE ARCHIVO
+La última revisión antes de que grabes o diseñes algo, y los riesgos de que no funcione.
+
+PREGUNTAS DEL CONTROL FINAL
+1. ¿Cada número tiene fuente y fecha?
+   SÍ para los números de Instagram: todos salen de Apify, leídos el 2026-12-08, y están en datos/.
+   Excepciones marcadas: los tiempos de los bloques en los teardowns (ESTIMADOS) y los números dentro de los chistes ("once meses", "día 40"), que son ficción y no se presentan como datos.
+2. ¿Cada guion usa un mecanismo y no texto copiado?
+   SÍ. Los 5 pasaron revisar_copia.py. En el camino fallaron 3 frases (un gancho y dos versiones del caption) y se reescribieron. Está en la tabla de auditoría de cada guion.
+3. ¿Cada gancho está tomado palabra por palabra de los datos o marcado como tuyo?
+   Todos los ganchos de los guiones son TEXTO NUEVO (marcado "TEXTO MÍO"). El MECANISMO de cada gancho sale de un patrón con su conteo. Ningún gancho se presenta como probado: las portadas son SUPOSICIÓN porque no hay datos de portadas.
+4. ¿Se entiende cada archivo sin saber programar?
+   Sí, salvo dos que no necesitás abrir: datos/ (crudos, para auditar) y revisar_copia.py (el verificador, lo corro yo).
+
+==================================================================
+POR QUÉ ESTO PODRÍA FALLAR (y qué hacer en cada caso)
+==================================================================
+1. RIESGO: ninguno de los 10 virales es de una cuenta de tu tamaño (el más chico tiene 2.828 seguidores; vos 319 y 0 publicaciones).
+   ARREGLO: no juzgues por un solo video. Publicá los 12 y decidí con tu propia mediana (series_plan.txt).
+
+2. RIESGO: la voz es un borrador mío (voice_dna.txt es SUPOSICIÓN). Si suena a guion y no a vos, se nota.
+   ARREGLO: reescribilos como hablás (es lo que dijiste que ibas a hacer). Después pasámelos: corro de nuevo el verificador de copias y actualizo las 8 reglas con tu texto real.
+
+3. RIESGO: los huecos de gaps.txt son débiles (1 a 4 comentarios cada uno). Los episodios 3 y 4 se apoyan en esas señales.
+   ARREGLO: van en las semanas 1-2 como prueba. Si rinden menos de la mitad de tu mediana, cortalos. Tus propios stickers de preguntas son mejor fuente.
+
+4. RIESGO: la portada no se pudo estudiar (la herramienta no da imágenes). Los conceptos de portada son ideas, no patrones.
+   ARREGLO: en los primeros 6 episodios alterná los 2 conceptos visuales y anotá cuál trae más vistas desde el perfil.
+
+5. RIESGO: pedir "pasalo al chat" o "etiquetá" no está probado (0 de 10 virales lo hacen; 2 de 40 en total).
+   ARREGLO: en los EP 1 a 4 va en el caption. Si los compartidos no cambian frente a los que no lo piden, sacalo.
+
+6. RIESGO: los 3 virales con más peso visual (@chiruso00, @mariano_alvz, @este_supremo) no aportaron datos de imagen. Puede que el atractivo visual importe más de lo que miden los patrones.
+   ARREGLO: priorizá que cada plano cambie cada 3-5 s (mapa de retención). Si un episodio con muy buen dibujo rinde más que uno con mejor guion, eso te lo dice tu propia estadística.
+
+7. RIESGO: el doble sentido para adultos puede hacer que Instagram limite el alcance (no hay datos de esto en la muestra; es SUPOSICIÓN). En la búsqueda, 13 filas vinieron bloqueadas por "contenido restringido por edad".
+   ARREGLO: doble sentido sugerido, nunca explícito (regla 5 de voz). Si un episodio rinde mucho menos sin motivo claro, revisá en la app si tiene alguna advertencia de "no recomendable".
+
+8. RIESGO: 12 episodios animados en 30 días es mucho trabajo de animación.
+   ARREGLO: los guiones 03 y 05 usan carteles, pantallas de chat y montajes rápidos, que son más baratos de animar. Si te atrasás, priorizá el ritmo (3 por semana) sobre la calidad del dibujo.

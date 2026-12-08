@@ -1,10 +1,30 @@
 FECHA: 2026-12-08
-FUENTE: perfil @vecinosdelatorre leído con Apify instagram-profile-scraper el 2026-12-08.
+FUENTE: bio de @vecinosdelatorre (Apify instagram-profile-scraper, 2026-12-08) + tus respuestas de la entrevista del 2026-12-08.
 
 QUÉ ES ESTE ARCHIVO
-Las 8 reglas de tu voz. Todo guion tiene que cumplirlas.
+Las 8 reglas de voz que siguen los guiones.
 
-ESTADO: PENDIENTE
-Tu cuenta tiene 0 publicaciones (DATO), así que no hay Reels tuyos para sacar tu voz.
-Lo único tuyo que hay es la bio (DATO): "Chismes del Consorcio Torre Molla 🏢 Expensas, ascensor roto y vecinos de nombre raro."
-Con una bio no alcanza para 8 reglas. Te pedí un párrafo escrito como hablás; cuando lo mandes, las reglas se escriben acá.
+ESTADO: BORRADOR (todo es SUPOSICIÓN)
+Tu cuenta tiene 0 publicaciones, así que estas reglas no salen de cómo hablás vos. Salen de:
+  - tu bio (DATO): "Chismes del Consorcio Torre Molla 🏢 Expensas, ascensor roto y vecinos de nombre raro."
+  - tu respuesta 4 (DATO): lunfardo y doble sentido "como idioma propio", reírse 40 segundos, "es igual a la del 3°B".
+Vos dijiste que reescribís los guiones como hablás. Cuando lo hagas, corregí estas reglas: ellas mandan sobre los guiones.
+
+LAS 8 REGLAS (editables)
+1. CÓMO ABRE: nunca con saludo ni narrador. La primera línea la dice un vecino, en medio del problema.
+2. LARGO DE FRASE: corto. Promedio de 6 a 10 palabras por línea de diálogo. Si una línea pasa de 15, se parte en dos.
+3. PALABRAS QUE SE REPITEN: depto con número y letra ("la del 3°B"), expensas, consorcio, el grupo (del edificio), encargado, administración. El número de depto funciona como apodo.
+4. LUNFARDO: sí, pero al servicio del chiste (che, posta, chabón, quilombo, mi amor dicho con veneno). No más de una palabra de lunfardo por línea, para que se entienda en todo el AMBA.
+5. CÓMO HACE CHISTES: doble sentido sugerido, nunca explícito. El chiste lo arma el espectador; el personaje dice algo "inocente".
+6. CÓMO EXPLICA: no explica. Muestra al vecino haciendo lo que dice que no hace. La contradicción es el chiste.
+7. NOMBRES: vecinos de nombre raro o viejo (Nélida, Hermógenes, Eustaquio, Clotilde, Pocha, Teodoro). Está en tu bio.
+8. CÓMO CIERRA: con el remate y corte seco. Sin "seguime", sin saludo, sin moraleja. El pedido de compartir va en el texto del posteo, no en el audio.
+
+ELENCO PROPUESTO DE LA TORRE MOLLA (todo inventado por mí: cambialo si ya tenés personajes)
+- Nélida, 3°B: la chusma. Sabe todo de todos y jura que "no se mete".
+- Hermógenes, 8°A: debe 11 meses de expensas y opina de todo en las reuniones.
+- Eustaquio, encargado: mate, siesta y "ya viene el técnico".
+- Clotilde, 6°A: presidenta del consejo de propietarios; inventa multas en el grupo.
+- Pocha, 5°A, y Teodoro, 4°A: enemigos de balcón (ropa que gotea vs. asado).
+- Yamila, 5°C: la inquilina nueva. Es "el espectador": la normal que se entera de todo.
+- Dalmacio: el administrador. Siempre por Zoom, siempre congelado.
