@@ -1,0 +1,14 @@
+Cambio de voz de los videos de estudio (Valoración Aduanera) a una voz argentina.
+Voz: "locutor argentino" de la biblioteca pública de Fish Audio (vía Monid), velocidad 1,1.
+Los tiempos de cada frase se respetan, así que los subtítulos y las placas del video siguen sincronizados.
+La música original venía mezclada con la voz y no se puede separar: se reemplazó por una base suave nueva.
+
+Por video (trabajo/vN):
+  vN.json            transcripción con tiempos (Whisper medium, local)
+  origen.txt         ruta del video original
+  correcciones.json  arreglos de palabras mal transcriptas (opcional)
+  decir.json         frases reescritas a mano; los números de v3 salen de las placas del video (opcional)
+  frases.json        lo que dice la voz nueva, con el tiempo original de cada frase
+
+python3 revoz.py frases vN  →  python3 revoz.py voces vN  →  python3 revoz.py mezcla vN
+Salida: salida/vN_voz_argentina.mp4 (no se sube al repositorio por el tamaño).

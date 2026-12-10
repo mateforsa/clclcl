@@ -1,0 +1,310 @@
+[
+ {
+  "n": 1,
+  "ini": 0.0,
+  "fin": 8.44,
+  "texto": "En el primer parcial, la teoría vale 4 puntos de 10, y son puntos regalados si entendés una sola idea que te explico en este video.",
+  "decir": "En el primer parcial, la teoría vale cuatro puntos de diez, y son puntos regalados si entendés una sola idea que te explico en este video."
+ },
+ {
+  "n": 2,
+  "ini": 8.8,
+  "fin": 13.84,
+  "texto": "La idea es esta, importación y exportación se valoran con reglas distintas.",
+  "decir": "La idea es esta, importación y exportación se valoran con reglas distintas."
+ },
+ {
+  "n": 3,
+  "ini": 13.96,
+  "fin": 18.52,
+  "texto": "Son dos mundos diferentes y casi todas las preguntas de teoría salen de acá.",
+  "decir": "Son dos mundos diferentes y casi todas las preguntas de teoría salen de acá."
+ },
+ {
+  "n": 4,
+  "ini": 18.88,
+  "fin": 23.82,
+  "texto": "Valorar es calcular el valor en aduana, el número sobre el que se cobran los tributos.",
+  "decir": "Valorar es calcular el valor en aduana, el número sobre el que se cobran los tributos."
+ },
+ {
+  "n": 5,
+  "ini": 23.94,
+  "fin": 30.28,
+  "texto": "Ojo, no es clasificar la mercadería, la posición arancelaria es otro tema, sale de la clasificación.",
+  "decir": "Ojo, no es clasificar la mercadería, la posición arancelaria es otro tema, sale de la clasificación."
+ },
+ {
+  "n": 6,
+  "ini": 30.84,
+  "fin": 40.5,
+  "texto": "En importación se usa el acuerdo de la OMC sobre el artículo 7 del GATT, aprobado por las leyes 23.311 y 24.425.",
+  "decir": "En importación se usa el acuerdo de la OMC sobre el artículo siete del gat, aprobado por las leyes veintitrés mil trescientos once y veinticuatro mil cuatrocientos veinticinco."
+ },
+ {
+  "n": 7,
+  "ini": 41.14,
+  "fin": 48.62,
+  "texto": "En exportación se usa el código aduanero, artículo 730 y 5 y siguientes, que sigue la definición de Bruselas.",
+  "decir": "En exportación se usa el código aduanero, artículo setecientos treinta y cinco y siguientes, que sigue la definición de Bruselas."
+ },
+ {
+  "n": 8,
+  "ini": 48.88,
+  "fin": 54.06,
+  "texto": "Por eso, en importación hablamos de noción positiva, vale lo que realmente se pagó.",
+  "decir": "Por eso, en importación hablamos de noción positiva, vale lo que realmente se pagó."
+ },
+ {
+  "n": 9,
+  "ini": 54.06,
+  "fin": 59.84,
+  "texto": "En exportación hablamos de noción teórica, el precio normal que conseguiría cualquier vendedor.",
+  "decir": "En exportación hablamos de noción teórica, el precio normal que conseguiría cualquier vendedor."
+ },
+ {
+  "n": 10,
+  "ini": 60.34,
+  "fin": 69.24,
+  "texto": "En importación, el método principal es el del artículo 1, el valor de transacción, el precio realmente pagado o por pagar ajustado por el artículo 8.",
+  "decir": "En importación, el método principal es el del artículo uno, el valor de transacción, el precio realmente pagado o por pagar ajustado por el artículo ocho."
+ },
+ {
+  "n": 11,
+  "ini": 69.66,
+  "fin": 74.92,
+  "texto": "Si no se puede usar, seguís en orden, idénticas, similares, deductivo y reconstruido.",
+  "decir": "Si no se puede usar, seguís en orden, idénticas, similares, deductivo y reconstruido."
+ },
+ {
+  "n": 12,
+  "ini": 75.2,
+  "fin": 79.28,
+  "texto": "Si nada de eso sirve, queda el artículo 7, el último recurso.",
+  "decir": "Si nada de eso sirve, queda el artículo siete, el último recurso."
+ },
+ {
+  "n": 13,
+  "ini": 79.28,
+  "fin": 84.58,
+  "texto": "El artículo 4 deja que el importador pida invertir el deductivo y el reconstruido.",
+  "decir": "El artículo cuatro deja que el importador pida invertir el deductivo y el reconstruido."
+ },
+ {
+  "n": 14,
+  "ini": 85.02,
+  "fin": 90.12,
+  "texto": "Y el artículo 17 dice que la aduana siempre puede controlar que lo declarado sea cierto.",
+  "decir": "Y el artículo diecisiete dice que la aduana siempre puede controlar que lo declarado sea cierto."
+ },
+ {
+  "n": 15,
+  "ini": 90.5,
+  "fin": 94.76,
+  "texto": "Vamos con los ejercicios del parcial, primero, un verdadero o falso.",
+  "decir": "Vamos con los ejercicios del parcial, primero, un verdadero o falso."
+ },
+ {
+  "n": 16,
+  "ini": 95.06,
+  "fin": 103.24,
+  "texto": "La frase dice, la valoración es un procedimiento financiero que determina la posición arancelaria y habilita al despachante a cobrar honorarios.",
+  "decir": "La frase dice, la valoración es un procedimiento financiero que determina la posición arancelaria y habilita al despachante a cobrar honorarios."
+ },
+ {
+  "n": 17,
+  "ini": 103.72,
+  "fin": 106.86,
+  "texto": "Paso 1, busca las palabras trampa. Acá hay tres.",
+  "decir": "Paso uno, buscá las palabras trampa. Acá hay tres."
+ },
+ {
+  "n": 18,
+  "ini": 106.86,
+  "fin": 110.92,
+  "texto": "Paso 2, si una parte es falsa, la frase entera es falsa.",
+  "decir": "Paso dos, si una parte es falsa, la frase entera es falsa."
+ },
+ {
+  "n": 19,
+  "ini": 111.02,
+  "fin": 115.32,
+  "texto": "Lo dice la consigna del examen. Paso 3, escribí lo correcto.",
+  "decir": "Lo dice la consigna del examen. Paso tres, escribí lo correcto."
+ },
+ {
+  "n": 20,
+  "ini": 115.4,
+  "fin": 121.42,
+  "texto": "Valorar es un procedimiento técnico aduanero para fijar el valor en aduana, que es la base de los tributos.",
+  "decir": "Valorar es un procedimiento técnico aduanero para fijar el valor en aduana, que es la base de los tributos."
+ },
+ {
+  "n": 21,
+  "ini": 121.68,
+  "fin": 125.66,
+  "texto": "La posición arancelaria sale de la clasificación, no de la valoración.",
+  "decir": "La posición arancelaria sale de la clasificación, no de la valoración."
+ },
+ {
+  "n": 22,
+  "ini": 126.06,
+  "fin": 134.34,
+  "texto": "Ejercicio 2, la frase dice, el valor de transacción es sinónimo de valor real e implica el precio normal de la mercadería exportada.",
+  "decir": "Ejercicio dos, la frase dice, el valor de transacción es sinónimo de valor real e implica el precio normal de la mercadería exportada."
+ },
+ {
+  "n": 23,
+  "ini": 134.34,
+  "fin": 138.66,
+  "texto": "Paso 1, valor real y precio normal son conceptos teóricos.",
+  "decir": "Paso uno, valor real y precio normal son conceptos teóricos."
+ },
+ {
+  "n": 24,
+  "ini": 138.86,
+  "fin": 142.54,
+  "texto": "El valor de transacción es positivo, es lo que realmente se pagó.",
+  "decir": "El valor de transacción es positivo, es lo que realmente se pagó."
+ },
+ {
+  "n": 25,
+  "ini": 142.76,
+  "fin": 146.9,
+  "texto": "Paso 2, dice exportada, pero el valor de transacción es de importación.",
+  "decir": "Paso dos, dice exportada, pero el valor de transacción es de importación."
+ },
+ {
+  "n": 26,
+  "ini": 147.2,
+  "fin": 150.92,
+  "texto": "Resultado es falsa. Ejercicio 3, unir conceptos.",
+  "decir": "Resultado: es falsa. Ejercicio tres, unir conceptos."
+ },
+ {
+  "n": 27,
+  "ini": 151.18,
+  "fin": 156.52,
+  "texto": "Ajustes positivos van con descuentos no admisibles porque esos descuentos se vuelven a sumar.",
+  "decir": "Ajustes positivos van con descuentos no admisibles porque esos descuentos se vuelven a sumar."
+ },
+ {
+  "n": 28,
+  "ini": 156.64,
+  "fin": 161.68,
+  "texto": "Definición de Bruselas con precio normal. Base imponible con liquidación de tributos.",
+  "decir": "Definición de Bruselas con precio normal. Base imponible con liquidación de tributos."
+ },
+ {
+  "n": 29,
+  "ini": 161.68,
+  "fin": 166.26,
+  "texto": "Y nuevo acuerdo con el acuerdo de la OMC sobre el artículo 7 del GAD.",
+  "decir": "Y nuevo acuerdo con el acuerdo de la OMC sobre el artículo siete del gat."
+ },
+ {
+  "n": 30,
+  "ini": 166.58,
+  "fin": 169.12,
+  "texto": "Para desarrollar uno, elegí el nuevo acuerdo.",
+  "decir": "Para desarrollar uno, elegí el nuevo acuerdo."
+ },
+ {
+  "n": 31,
+  "ini": 169.8,
+  "fin": 179.4,
+  "texto": "Salió de la ronda Uruguay, es la ley 24425 y tiene el valor de transacción como método principal con los demás métodos en orden.",
+  "decir": "Salió de la ronda Uruguay, es la ley veinticuatro mil cuatrocientos veinticinco y tiene el valor de transacción como método principal con los demás métodos en orden."
+ },
+ {
+  "n": 32,
+  "ini": 179.76,
+  "fin": 182.96,
+  "texto": "Y ahora el error más común, poner falsa y nada más.",
+  "decir": "Y ahora el error más común, poner falsa y nada más."
+ },
+ {
+  "n": 33,
+  "ini": 183.3,
+  "fin": 187.58,
+  "texto": "Sin justificación no vale. Escribí siempre que es lo correcto y en que norma está.",
+  "decir": "Sin justificación no vale. Escribí siempre qué es lo correcto y en qué norma está."
+ },
+ {
+  "n": 34,
+  "ini": 188.02,
+  "fin": 193.62,
+  "texto": "Las verdaderas no se justifican. Repaso, importación, OMC y noción positiva.",
+  "decir": "Las verdaderas no se justifican. Repaso, importación, OMC y noción positiva."
+ },
+ {
+  "n": 35,
+  "ini": 194.1,
+  "fin": 197.22,
+  "texto": "Exportación, código aduanero, Bruselas y noción teórica.",
+  "decir": "Exportación, código aduanero, Bruselas y noción teórica."
+ },
+ {
+  "n": 36,
+  "ini": 197.68,
+  "fin": 200.78,
+  "texto": "El artículo 1 es el principal y los métodos van en orden.",
+  "decir": "El artículo uno es el principal y los métodos van en orden."
+ },
+ {
+  "n": 37,
+  "ini": 201.12,
+  "fin": 203.94,
+  "texto": "Y si una parte es falsa, toda la frase es falsa.",
+  "decir": "Y si una parte es falsa, toda la frase es falsa."
+ },
+ {
+  "n": 38,
+  "ini": 204.14,
+  "fin": 207.14,
+  "texto": "Ahora vos pausa el video, verdadero o falso.",
+  "decir": "Ahora vos pausá el video, verdadero o falso."
+ },
+ {
+  "n": 39,
+  "ini": 207.32,
+  "fin": 210.72,
+  "texto": "1, para exportar Argentina aplica el acuerdo de la OMC.",
+  "decir": "uno, para exportar Argentina aplica el acuerdo de la OMC."
+ },
+ {
+  "n": 40,
+  "ini": 210.88,
+  "fin": 215.34,
+  "texto": "2, el artículo 4 permite al importador invertir los métodos 5 y 6.",
+  "decir": "dos, el artículo cuatro permite al importador invertir los métodos cinco y seis."
+ },
+ {
+  "n": 41,
+  "ini": 215.62,
+  "fin": 219.64,
+  "texto": "3, si el precio es menor que el de mercado, la aduana debe rechazarlo.",
+  "decir": "tres, si el precio es menor que el de mercado, la aduana debe rechazarlo."
+ },
+ {
+  "n": 42,
+  "ini": 219.64,
+  "fin": 223.62,
+  "texto": "Respuestas, 1, falsa en exportación va el código aduanero.",
+  "decir": "Respuestas, uno, falsa, en exportación va el código aduanero."
+ },
+ {
+  "n": 43,
+  "ini": 224.04,
+  "fin": 228.94,
+  "texto": "2, verdadera. 3, falsa. Un precio más bajo no alcanza para rechazarlo.",
+  "decir": "dos, verdadera. tres, falsa. Un precio más bajo no alcanza para rechazarlo."
+ },
+ {
+  "n": 44,
+  "ini": 229.42,
+  "fin": 232.76,
+  "texto": "La aduana puede dudar y pedir pruebas por el artículo 17.",
+  "decir": "La aduana puede dudar y pedir pruebas por el artículo diecisiete."
+ }
+]

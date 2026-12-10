@@ -1,0 +1,338 @@
+[
+ {
+  "n": 1,
+  "ini": 0.0,
+  "fin": 6.18,
+  "texto": "En el ejercicio XW del parcial, hay 4.910 dólares de gastos que se suman.",
+  "decir": "En el ejercicio ex works del parcial, hay cuatro mil novecientos diez dólares de gastos que se suman."
+ },
+ {
+  "n": 2,
+  "ini": 6.26,
+  "fin": 8.78,
+  "texto": "Y la descarga también. Te muestro por qué.",
+  "decir": "Y la descarga también. Te muestro por qué."
+ },
+ {
+  "n": 3,
+  "ini": 9.06,
+  "fin": 14.66,
+  "texto": "Este es el tema que más pesa. Los dos ejercicios del primer parcial valen 3 puntos cada uno.",
+  "decir": "Este es el tema que más pesa. Los dos ejercicios del primer parcial valen tres puntos cada uno."
+ },
+ {
+  "n": 4,
+  "ini": 14.94,
+  "fin": 18.34,
+  "texto": "Son 6 de 10. En Argentina, el valor en aduana es 6.",
+  "decir": "Son seis de diez. En Argentina, el valor en aduana es cif."
+ },
+ {
+  "n": 5,
+  "ini": 18.74,
+  "fin": 22.2,
+  "texto": "Todo lo necesario para poner la mercadería en el puerto argentino.",
+  "decir": "Todo lo necesario para poner la mercadería en el puerto argentino."
+ },
+ {
+  "n": 6,
+  "ini": 22.66,
+  "fin": 31.72,
+  "texto": "El decreto 1026 del 87, artículo 5, incluye flete, seguro, carga, descarga y manipuleo, hasta el puerto de importación.",
+  "decir": "El decreto mil veintiséis del ochenta y siete, artículo cinco, incluye flete, seguro, carga, descarga y manipuleo, hasta el puerto de importación."
+ },
+ {
+  "n": 7,
+  "ini": 32.04,
+  "fin": 35.8,
+  "texto": "Además, el artículo 8 suma lo que el comprador pagó por fuera del precio.",
+  "decir": "Además, el artículo ocho suma lo que el comprador pagó por fuera del precio."
+ },
+ {
+  "n": 8,
+  "ini": 36.38,
+  "fin": 39.02,
+  "texto": "Comisiones de venta, envases y embalajes.",
+  "decir": "Comisiones de venta, envases y embalajes."
+ },
+ {
+  "n": 9,
+  "ini": 39.32,
+  "fin": 48.46,
+  "texto": "Cosas que le dio gratis o baratas al vendedor, como diseños hechos fuera de Argentina, regalías y licencias, y la parte de la reventa que vuelve al vendedor.",
+  "decir": "Cosas que le dio gratis o baratas al vendedor, como diseños hechos fuera de Argentina, regalías y licencias, y la parte de la reventa que vuelve al vendedor."
+ },
+ {
+  "n": 10,
+  "ini": 48.82,
+  "fin": 53.0,
+  "texto": "La regla de oro se suma solo si no está en el precio y lo pagó el comprador.",
+  "decir": "La regla de oro se suma solo si no está en el precio y lo pagó el comprador."
+ },
+ {
+  "n": 11,
+  "ini": 53.42,
+  "fin": 56.22,
+  "texto": "Si lo pagó el vendedor, ya está metido en su precio.",
+  "decir": "Si lo pagó el vendedor, ya está metido en su precio."
+ },
+ {
+  "n": 12,
+  "ini": 56.22,
+  "fin": 59.92,
+  "texto": "Y lo que pasa después de llegar al puerto argentino no entra.",
+  "decir": "Y lo que pasa después de llegar al puerto argentino no entra."
+ },
+ {
+  "n": 13,
+  "ini": 60.48,
+  "fin": 64.92,
+  "texto": "El flete hasta el depósito, los papeles en destino y el despacho en destino.",
+  "decir": "El flete hasta el depósito, los papeles en destino y el despacho en destino."
+ },
+ {
+  "n": 14,
+  "ini": 65.22,
+  "fin": 70.94,
+  "texto": "Ejercicio 1 del parcial. El importador le dio gratis al exportador un diseño hecho en Italia.",
+  "decir": "Ejercicio uno del parcial. El importador le dio gratis al exportador un diseño hecho en Italia."
+ },
+ {
+  "n": 15,
+  "ini": 71.4,
+  "fin": 75.18,
+  "texto": "Le costó 500 y además pagó 250 de envío.",
+  "decir": "Le costó quinientos y además pagó doscientos cincuenta de envío."
+ },
+ {
+  "n": 16,
+  "ini": 75.58,
+  "fin": 80.04,
+  "texto": "Paso 1, ¿se hizo fuera de Argentina? Sí, entonces entra por el artículo 8.",
+  "decir": "Paso uno, ¿se hizo fuera de Argentina? Sí, entonces entra por el artículo ocho."
+ },
+ {
+  "n": 17,
+  "ini": 80.32,
+  "fin": 87.48,
+  "texto": "Paso 2, ¿cuánto? Lo que le costó más el envío que pagó él, 500 más 250, se suman 750.",
+  "decir": "Paso dos, ¿cuánto? Lo que le costó más el envío que pagó él, quinientos más doscientos cincuenta, se suman setecientos cincuenta."
+ },
+ {
+  "n": 18,
+  "ini": 88.22,
+  "fin": 94.68,
+  "texto": "Ahora las cajas. El importador se las dio al exportador cobrándole el 30% de su valor, que era 800.",
+  "decir": "Ahora las cajas. El importador se las dio al exportador cobrándole el treinta por ciento de su valor, que era ochocientos."
+ },
+ {
+  "n": 19,
+  "ini": 95.2,
+  "fin": 100.24,
+  "texto": "O sea, le cobró 240. Lo que falta es la diferencia, 560.",
+  "decir": "O sea, le cobró doscientos cuarenta. Lo que falta es la diferencia, quinientos sesenta."
+ },
+ {
+  "n": 20,
+  "ini": 100.74,
+  "fin": 104.66,
+  "texto": "Y el envío de las cajas lo pagó el exportador, así que no se suma.",
+  "decir": "Y el envío de las cajas lo pagó el exportador, así que no se suma."
+ },
+ {
+  "n": 21,
+  "ini": 104.86,
+  "fin": 106.96,
+  "texto": "Ejercicio 2, una compra XW.",
+  "decir": "Ejercicio dos, una compra ex works."
+ },
+ {
+  "n": 22,
+  "ini": 107.7,
+  "fin": 112.64,
+  "texto": "En XW el vendedor te da la mercadería en su fábrica y todo lo demás lo pagás vos.",
+  "decir": "En ex works el vendedor te da la mercadería en su fábrica y todo lo demás lo pagás vos."
+ },
+ {
+  "n": 23,
+  "ini": 113.04,
+  "fin": 115.96,
+  "texto": "Entonces se suma todo hasta el puerto argentino.",
+  "decir": "Entonces se suma todo hasta el puerto argentino."
+ },
+ {
+  "n": 24,
+  "ini": 116.48,
+  "fin": 122.84,
+  "texto": "Transporte interno 300, documentación 500, despacho en origen 150, carga 180,",
+  "decir": "Transporte interno trescientos, documentación quinientos, despacho en origen ciento cincuenta, carga ciento ochenta,"
+ },
+ {
+  "n": 25,
+  "ini": 123.42,
+  "fin": 125.3,
+  "texto": "embalaje especial 280,",
+  "decir": "embalaje especial doscientos ochenta,"
+ },
+ {
+  "n": 26,
+  "ini": 125.84,
+  "fin": 126.7,
+  "texto": "flete 2500,",
+  "decir": "flete dos mil quinientos,"
+ },
+ {
+  "n": 27,
+  "ini": 127.42,
+  "fin": 132.44,
+  "texto": "seguro 800 y descarga 200. En total se suman 4910.",
+  "decir": "seguro ochocientos y descarga doscientos. En total se suman cuatro mil novecientos diez."
+ },
+ {
+  "n": 28,
+  "ini": 132.84,
+  "fin": 137.12,
+  "texto": "La documentación en destino, 550, no se suma porque es posterior.",
+  "decir": "La documentación en destino, quinientos cincuenta, no se suma porque es posterior."
+ },
+ {
+  "n": 29,
+  "ini": 137.12,
+  "fin": 141.02,
+  "texto": "Y el diseño hecho en México, 3200, se suma.",
+  "decir": "Y el diseño hecho en México, tres mil doscientos, se suma."
+ },
+ {
+  "n": 30,
+  "ini": 141.16,
+  "fin": 143.8,
+  "texto": "Su envío lo pagó el exportador, así que eso no.",
+  "decir": "Su envío lo pagó el exportador, así que eso no."
+ },
+ {
+  "n": 31,
+  "ini": 144.08,
+  "fin": 145.9,
+  "texto": "Ejercicio 3, regalías.",
+  "decir": "Ejercicio tres, regalías."
+ },
+ {
+  "n": 32,
+  "ini": 146.44,
+  "fin": 153.48,
+  "texto": "El importador tiene que pagar un derecho de marca del 3% sobre el precio de venta en Argentina, que es 20 dólares por unidad.",
+  "decir": "El importador tiene que pagar un derecho de marca del tres por ciento sobre el precio de venta en Argentina, que es veinte dólares por unidad."
+ },
+ {
+  "n": 33,
+  "ini": 153.9,
+  "fin": 156.7,
+  "texto": "Son 2000 unidades. ¿Es condición de venta?",
+  "decir": "Son dos mil unidades. ¿Es condición de venta?"
+ },
+ {
+  "n": 34,
+  "ini": 156.7,
+  "fin": 163.64,
+  "texto": "Sí, dice que deberá abonarlo además del precio. La cuenta, 2000 por 20 por 3%, se suman 1200.",
+  "decir": "Sí, dice que deberá abonarlo además del precio. La cuenta, dos mil por veinte por tres por ciento, se suman mil doscientos."
+ },
+ {
+  "n": 35,
+  "ini": 163.64,
+  "fin": 169.64,
+  "texto": "Y la reversión, 15 centavos por cada una de 6500 unidades, vuelven al vendedor.",
+  "decir": "Y la reversión, quince centavos por cada una de seis mil quinientas unidades, vuelven al vendedor."
+ },
+ {
+  "n": 36,
+  "ini": 170.44,
+  "fin": 174.38,
+  "texto": "Son 975 y se suman por el artículo 8.",
+  "decir": "Son novecientos setenta y cinco y se suman por el artículo ocho."
+ },
+ {
+  "n": 37,
+  "ini": 174.7,
+  "fin": 178.06,
+  "texto": "Y el error más común, sumar un envío que pagó el exportador.",
+  "decir": "Y el error más común, sumar un envío que pagó el exportador."
+ },
+ {
+  "n": 38,
+  "ini": 178.32,
+  "fin": 183.42,
+  "texto": "Eso ya está en su precio. El otro error es olvidarse de la descarga, que en Argentina sí va.",
+  "decir": "Eso ya está en su precio. El otro error es olvidarse de la descarga, que en Argentina sí va."
+ },
+ {
+  "n": 39,
+  "ini": 183.88,
+  "fin": 190.34,
+  "texto": "Preguntate siempre quién lo pagó y dónde pasó. Repaso, Argentina valora en CIF, con la descarga incluida.",
+  "decir": "Preguntate siempre quién lo pagó y dónde pasó. Repaso, Argentina valora en cif, con la descarga incluida."
+ },
+ {
+  "n": 40,
+  "ini": 190.34,
+  "fin": 193.48,
+  "texto": "Se suma lo que pagó el comprador y no está en el precio.",
+  "decir": "Se suma lo que pagó el comprador y no está en el precio."
+ },
+ {
+  "n": 41,
+  "ini": 193.84,
+  "fin": 196.46,
+  "texto": "Lo que pasa después del puerto argentino no entra.",
+  "decir": "Lo que pasa después del puerto argentino no entra."
+ },
+ {
+  "n": 42,
+  "ini": 196.84,
+  "fin": 200.12,
+  "texto": "Y los diseños se suman solo si se hicieron fuera del país.",
+  "decir": "Y los diseños se suman solo si se hicieron fuera del país."
+ },
+ {
+  "n": 43,
+  "ini": 200.56,
+  "fin": 207.8,
+  "texto": "Ahora, voz, pausa. Uno, F.O.B. 50,000, flete 2000, seguro 300, descarga 100 y flete del puerto al depósito 80.",
+  "decir": "Ahora, vos, pausá. Uno, fob cincuenta mil, flete dos mil, seguro trescientos, descarga cien y flete del puerto al depósito ochenta."
+ },
+ {
+  "n": 44,
+  "ini": 208.18,
+  "fin": 215.78,
+  "texto": "Valor en aduana. Dos, F.O.B. 40,000. El importador dio gratis un molde hecho en Alemania que le costó 1000 y pagó 150 de envío.",
+  "decir": "Valor en aduana. Dos, fob cuarenta mil. El importador dio gratis un molde hecho en Alemania que le costó mil y pagó ciento cincuenta de envío."
+ },
+ {
+  "n": 45,
+  "ini": 215.94,
+  "fin": 222.18,
+  "texto": "Valor antes del flete. Tres, licencia del 2% sobre un precio de venta de 50 dólares para mil unidades.",
+  "decir": "Valor antes del flete. Tres, licencia del dos por ciento sobre un precio de venta de cincuenta dólares para mil unidades."
+ },
+ {
+  "n": 46,
+  "ini": 222.68,
+  "fin": 226.26,
+  "texto": "¿Cuánto se suma? Respuestas. Uno, 52,400.",
+  "decir": "¿Cuánto se suma? Respuestas. Uno, cincuenta y dos mil cuatrocientos."
+ },
+ {
+  "n": 47,
+  "ini": 226.86,
+  "fin": 228.64,
+  "texto": "Dos, 41,150.",
+  "decir": "Dos, cuarenta y un mil ciento cincuenta."
+ },
+ {
+  "n": 48,
+  "ini": 229.32,
+  "fin": 230.46,
+  "texto": "Tres se suman mil.",
+  "decir": "Tres se suman mil."
+ }
+]

@@ -1,0 +1,226 @@
+[
+ {
+  "n": 1,
+  "ini": 0.0,
+  "fin": 7.58,
+  "texto": "En CIF, el flete lo paga el vendedor, pero el riesgo es tuyo desde que la mercadería sube al barco, esa es la trampa de este tema.",
+  "decir": "En cif, el flete lo paga el vendedor, pero el riesgo es tuyo desde que la mercadería sube al barco, esa es la trampa de este tema."
+ },
+ {
+  "n": 2,
+  "ini": 7.98,
+  "fin": 17.24,
+  "texto": "En los dos parciales hay una consigna corta, indicar las obligaciones en tal incoterm, y además el incoterm te dice que sumar o restar en el ejercicio.",
+  "decir": "En los dos parciales hay una consigna corta, indicar las obligaciones en tal incoterm, y además el incoterm te dice que sumar o restar en el ejercicio."
+ },
+ {
+  "n": 3,
+  "ini": 17.7,
+  "fin": 23.28,
+  "texto": "Ojo, no leí el documento de incoterms de la clase 3, así que esto es lo que piden los parciales.",
+  "decir": "Ojo, no leí el documento de incoterms de la clase tres, así que esto es lo que piden los parciales."
+ },
+ {
+  "n": 4,
+  "ini": 23.44,
+  "fin": 26.64,
+  "texto": "El incoterm marca dónde termina el trabajo del vendedor.",
+  "decir": "El incoterm marca dónde termina el trabajo del vendedor."
+ },
+ {
+  "n": 5,
+  "ini": 27.12,
+  "fin": 32.42,
+  "texto": "NXW termina en su fábrica. En FOB y con la mercadería a bordo en el puerto de origen.",
+  "decir": "ex works termina en su fábrica. En fob y con la mercadería a bordo en el puerto de origen."
+ },
+ {
+  "n": 6,
+  "ini": 32.62,
+  "fin": 40.46,
+  "texto": "En CIF, el riesgo pasa a bordo en origen, pero el vendedor paga flete y seguro hasta destino, y en DAP entrega en destino sin descargar.",
+  "decir": "En cif, el riesgo pasa a bordo en origen, pero el vendedor paga flete y seguro hasta destino, y en dap entrega en destino sin descargar."
+ },
+ {
+  "n": 7,
+  "ini": 40.8,
+  "fin": 42.14,
+  "texto": "Un truco para recordarlo,",
+  "decir": "Un truco para recordarlo,"
+ },
+ {
+  "n": 8,
+  "ini": 42.66,
+  "fin": 47.3,
+  "texto": "imagina el camino de la mercadería de la fábrica al barco y del barco al puerto de destino.",
+  "decir": "imaginá el camino de la mercadería de la fábrica al barco y del barco al puerto de destino."
+ },
+ {
+  "n": 9,
+  "ini": 47.68,
+  "fin": 49.94,
+  "texto": "Cada incoterm es un punto en ese camino,",
+  "decir": "Cada incoterm es un punto en ese camino,"
+ },
+ {
+  "n": 10,
+  "ini": 50.48,
+  "fin": 54.62,
+  "texto": "hasta ese punto se encarga el vendedor. Ejercicio 1 del parcial.",
+  "decir": "hasta ese punto se encarga el vendedor. Ejercicio uno del parcial."
+ },
+ {
+  "n": 11,
+  "ini": 54.82,
+  "fin": 59.72,
+  "texto": "¿Qué obligaciones tiene el comprador en FOB? Contrata y paga el flete principal.",
+  "decir": "¿Qué obligaciones tiene el comprador en fob? Contrata y paga el flete principal."
+ },
+ {
+  "n": 12,
+  "ini": 60.04,
+  "fin": 64.18,
+  "texto": "El seguro es opcional. Asume el riesgo desde que la mercadería está a bordo.",
+  "decir": "El seguro es opcional. Asume el riesgo desde que la mercadería está a bordo."
+ },
+ {
+  "n": 13,
+  "ini": 64.54,
+  "fin": 69.4,
+  "texto": "Se encarga de la descarga, el despacho de importación y los tributos, y paga el precio.",
+  "decir": "Se encarga de la descarga, el despacho de importación y los tributos, y paga el precio."
+ },
+ {
+  "n": 14,
+  "ini": 69.78,
+  "fin": 77.36,
+  "texto": "¿Y para qué te sirve en el ejercicio? Te dice que al FOB hay que sumarle flete, seguro y descarga para llegar al valor en aduana.",
+  "decir": "¿Y para qué te sirve en el ejercicio? Te dice que al fob hay que sumarle flete, seguro y descarga para llegar al valor en aduana."
+ },
+ {
+  "n": 15,
+  "ini": 77.36,
+  "fin": 80.8,
+  "texto": "Ejercicio 2. El comprador en XVW.",
+  "decir": "Ejercicio dos. El comprador en ex works."
+ },
+ {
+  "n": 16,
+  "ini": 81.08,
+  "fin": 88.76,
+  "texto": "En XVW el comprador hace todo. Carga en origen, transporte interno, despacho de exportación, flete, seguro e importación,",
+  "decir": "En ex works el comprador hace todo. Carga en origen, transporte interno, despacho de exportación, flete, seguro e importación,"
+ },
+ {
+  "n": 17,
+  "ini": 89.3,
+  "fin": 95.52,
+  "texto": "y asume todos los riesgos. Por eso, en el ejercicio de XVW sumamos todos los gastos de origen.",
+  "decir": "y asume todos los riesgos. Por eso, en el ejercicio de ex works sumamos todos los gastos de origen."
+ },
+ {
+  "n": 18,
+  "ini": 95.6,
+  "fin": 101.3,
+  "texto": "Ejercicio 3 del segundo parcial. ¿Las obligaciones del exportador en CIF y en DAP?",
+  "decir": "Ejercicio tres del segundo parcial. ¿Las obligaciones del exportador en cif y en dap?"
+ },
+ {
+  "n": 19,
+  "ini": 101.3,
+  "fin": 110.74,
+  "texto": "En CIF el exportador hace el despacho de exportación, pone la mercadería a bordo, paga flete y seguro mínimo hasta destino, y entrega los documentos.",
+  "decir": "En cif el exportador hace el despacho de exportación, pone la mercadería a bordo, paga flete y seguro mínimo hasta destino, y entrega los documentos."
+ },
+ {
+  "n": 20,
+  "ini": 111.08,
+  "fin": 113.96,
+  "texto": "El riesgo pasa al comprador a bordo en origen.",
+  "decir": "El riesgo pasa al comprador a bordo en origen."
+ },
+ {
+  "n": 21,
+  "ini": 114.16,
+  "fin": 118.54,
+  "texto": "En DAP lleva la mercadería al lugar convenido en destino, lista para descargar.",
+  "decir": "En dap lleva la mercadería al lugar convenido en destino, lista para descargar."
+ },
+ {
+  "n": 22,
+  "ini": 118.92,
+  "fin": 123.1,
+  "texto": "Paga el transporte y el despacho de exportación, y tiene el riesgo hasta ahí.",
+  "decir": "Paga el transporte y el despacho de exportación, y tiene el riesgo hasta ahí."
+ },
+ {
+  "n": 23,
+  "ini": 123.46,
+  "fin": 133.42,
+  "texto": "No descarga y no hace la importación. Por eso, en exportación, de un precio CIF o de APR estás flete, seguro y transporte en destino, para llegar al FOB.",
+  "decir": "No descarga y no hace la importación. Por eso, en exportación, de un precio cif o dap restás flete, seguro y transporte en destino, para llegar al fob."
+ },
+ {
+  "n": 24,
+  "ini": 133.66,
+  "fin": 137.48,
+  "texto": "El error más común. Confundir quién paga con quién tiene el riesgo.",
+  "decir": "El error más común. Confundir quién paga con quién tiene el riesgo."
+ },
+ {
+  "n": 25,
+  "ini": 138.0,
+  "fin": 144.5,
+  "texto": "En CIF el vendedor paga el flete, pero el riesgo pasa al comprador apenas la mercadería sube al barco en origen.",
+  "decir": "En cif el vendedor paga el flete, pero el riesgo pasa al comprador apenas la mercadería sube al barco en origen."
+ },
+ {
+  "n": 26,
+  "ini": 144.72,
+  "fin": 148.88,
+  "texto": "Repaso. EXU todo lo hace el comprador. FOB el vendedor hasta el barco.",
+  "decir": "Repaso. ex works todo lo hace el comprador. fob el vendedor hasta el barco."
+ },
+ {
+  "n": 27,
+  "ini": 149.16,
+  "fin": 153.02,
+  "texto": "CIF el vendedor paga flete y seguro, pero el riesgo pasa en origen.",
+  "decir": "cif el vendedor paga flete y seguro, pero el riesgo pasa en origen."
+ },
+ {
+  "n": 28,
+  "ini": 153.02,
+  "fin": 156.12,
+  "texto": "DAP el vendedor entrega en destino, sin descargar.",
+  "decir": "dap el vendedor entrega en destino, sin descargar."
+ },
+ {
+  "n": 29,
+  "ini": 156.3,
+  "fin": 161.92,
+  "texto": "En el examen escribí las obligaciones como lista, una por renglón y nombrá el incoterm arriba.",
+  "decir": "En el examen escribí las obligaciones como lista, una por renglón y nombrá el incoterm arriba."
+ },
+ {
+  "n": 30,
+  "ini": 162.46,
+  "fin": 166.16,
+  "texto": "Así no te olvidás ninguna y se ve rápido que sabes el tema.",
+  "decir": "Así no te olvidás ninguna y se ve rápido que sabés el tema."
+ },
+ {
+  "n": 31,
+  "ini": 166.54,
+  "fin": 178.64,
+  "texto": "Ahora vos pausa. Uno en CIF quién contrata el seguro, dos en DAP quién descarga en destino, tres en una importación de XW el transporte interno en el país de origen se suma al valor en aduana.",
+  "decir": "Ahora vos pausá. Uno en cif quién contrata el seguro, dos en dap quién descarga en destino, tres en una importación de ex works el transporte interno en el país de origen se suma al valor en aduana."
+ },
+ {
+  "n": 32,
+  "ini": 179.18,
+  "fin": 186.12,
+  "texto": "Respuestas. Uno el vendedor, dos el comprador, tres sí porque es un gasto hasta el puerto argentino que paga el comprador.",
+  "decir": "Respuestas. Uno el vendedor, dos el comprador, tres sí porque es un gasto hasta el puerto argentino que paga el comprador."
+ }
+]

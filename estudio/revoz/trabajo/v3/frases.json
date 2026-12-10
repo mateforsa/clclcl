@@ -1,0 +1,359 @@
+[
+ {
+  "n": 1,
+  "ini": 0.0,
+  "fin": 5.8,
+  "texto": "Del ejercicio, uno sale en 80 y 7,250 y 4 dólares de tributos.",
+  "decir": "Del ejercicio uno salen ochenta y siete mil doscientos cincuenta y cuatro dólares de tributos."
+ },
+ {
+  "n": 2,
+  "ini": 6.02,
+  "fin": 8.72,
+  "texto": "Y no te equivocás nunca si respetas el orden.",
+  "decir": "Y no te equivocás nunca si respetás el orden."
+ },
+ {
+  "n": 3,
+  "ini": 9.12,
+  "fin": 11.72,
+  "texto": "Con el valor en aduana en la mano, falta cobrar.",
+  "decir": "Con el valor en aduana en la mano, falta cobrar."
+ },
+ {
+  "n": 4,
+  "ini": 12.14,
+  "fin": 16.72,
+  "texto": "La consigna 3a del parcial pide liquidar UVA, ganancias e ingresos brutos.",
+  "decir": "La consigna tres A del parcial pide liquidar IVA, ganancias e ingresos brutos."
+ },
+ {
+  "n": 5,
+  "ini": 17.02,
+  "fin": 19.84,
+  "texto": "Es pura cuenta. El orden de la clase 4.",
+  "decir": "Es pura cuenta. El orden de la clase cuatro."
+ },
+ {
+  "n": 6,
+  "ini": 20.1,
+  "fin": 23.6,
+  "texto": "Primero el derecho de importación, valor en aduana por la alíquota.",
+  "decir": "Primero el derecho de importación, valor en aduana por la alícuota."
+ },
+ {
+  "n": 7,
+  "ini": 24.0,
+  "fin": 28.08,
+  "texto": "Después la tasa de estadística, valor en aduana por 3%.",
+  "decir": "Después la tasa de estadística, valor en aduana por tres por ciento."
+ },
+ {
+  "n": 8,
+  "ini": 28.08,
+  "fin": 32.76,
+  "texto": "Con eso armás la base imponible, valor en aduana, más derecho, más tasa.",
+  "decir": "Con eso armás la base imponible, valor en aduana, más derecho, más tasa."
+ },
+ {
+  "n": 9,
+  "ini": 32.9,
+  "fin": 40.48,
+  "texto": "Sobre la base calculás UVA 21%, UVA adicional 20, ganancias 6 e ingresos brutos 2,5.",
+  "decir": "Sobre la base calculás IVA veintiuno por ciento, IVA adicional veinte, ganancias seis e ingresos brutos dos y medio."
+ },
+ {
+  "n": 10,
+  "ini": 40.86,
+  "fin": 45.14,
+  "texto": "Sumás la tasa S&M que en la práctica son 10 dólares y tenés el total.",
+  "decir": "Sumás la tasa sim que en la práctica son diez dólares y tenés el total."
+ },
+ {
+  "n": 11,
+  "ini": 45.6,
+  "fin": 48.12,
+  "texto": "Confirmá estas alíquotas con tus apuntes.",
+  "decir": "Confirmá estas alícuotas con tus apuntes."
+ },
+ {
+  "n": 12,
+  "ini": 48.3,
+  "fin": 52.08,
+  "texto": "¿Por qué este orden? Porque cada impuesto usa el resultado del anterior.",
+  "decir": "¿Por qué este orden? Porque cada impuesto usa el resultado del anterior."
+ },
+ {
+  "n": 13,
+  "ini": 52.6,
+  "fin": 59.12,
+  "texto": "Si no tenés la base bien armada, todos los impuestos de abajo te dan mal, aunque las cuentas estén bien hechas.",
+  "decir": "Si no tenés la base bien armada, todos los impuestos de abajo te dan mal, aunque las cuentas estén bien hechas."
+ },
+ {
+  "n": 14,
+  "ini": 59.48,
+  "fin": 63.76,
+  "texto": "Y lee bien la consigna. Te dice la alíquota del derecho de cada ejercicio.",
+  "decir": "Y leé bien la consigna. Te dice la alícuota del derecho de cada ejercicio."
+ },
+ {
+  "n": 15,
+  "ini": 64.22,
+  "fin": 68.6,
+  "texto": "En el parcial fue 10% en el primero y 8% en el segundo.",
+  "decir": "En el parcial fue diez por ciento en el primero y ocho por ciento en el segundo."
+ },
+ {
+  "n": 16,
+  "ini": 68.94,
+  "fin": 75.96,
+  "texto": "Ejercicio 1 del parcial, valor en aduana 126,560, derecho del 10%.",
+  "decir": "Ejercicio uno del parcial, valor en aduana ciento veintiséis mil quinientos sesenta, derecho del diez por ciento."
+ },
+ {
+  "n": 17,
+  "ini": 75.96,
+  "fin": 82.12,
+  "texto": "Derecho 126,560 por 10%, 12,656.",
+  "decir": "Derecho ciento veintiséis mil quinientos sesenta por diez por ciento, doce mil seiscientos cincuenta y seis."
+ },
+ {
+  "n": 18,
+  "ini": 82.3,
+  "fin": 86.3,
+  "texto": "Tasa por 3%, 3,796,80.",
+  "decir": "Tasa por tres por ciento, tres mil setecientos noventa y seis con ochenta."
+ },
+ {
+  "n": 19,
+  "ini": 86.3,
+  "fin": 90.76,
+  "texto": "Base, sumamos los 3, 143,012,80.",
+  "decir": "Base, sumamos los tres, ciento cuarenta y tres mil doce con ochenta."
+ },
+ {
+  "n": 20,
+  "ini": 90.98,
+  "fin": 97.92,
+  "texto": "¿Por qué la base incluye el derecho y la tasa? Porque el UVA se cobra sobre lo que realmente te cuesta traer la mercadería.",
+  "decir": "¿Por qué la base incluye el derecho y la tasa? Porque el IVA se cobra sobre lo que realmente te cuesta traer la mercadería."
+ },
+ {
+  "n": 21,
+  "ini": 98.14,
+  "fin": 108.92,
+  "texto": "Y va a 30,032,69, UVA adicional 28,602,56, ganancias 8,580,77,",
+  "decir": "IVA, treinta mil treinta y dos con sesenta y nueve. IVA adicional, veintiocho mil seiscientos dos con cincuenta y seis. Ganancias, ocho mil quinientos ochenta con setenta y siete."
+ },
+ {
+  "n": 22,
+  "ini": 109.52,
+  "fin": 114.9,
+  "texto": "ingresos brutos 3,575,32 y la S&M 10.",
+  "decir": "Ingresos brutos, tres mil quinientos setenta y cinco con treinta y dos, y la sim, diez."
+ },
+ {
+  "n": 23,
+  "ini": 114.9,
+  "fin": 119.98,
+  "texto": "Total a pagar, 87,250 y 4,14.",
+  "decir": "Total a pagar, ochenta y siete mil doscientos cincuenta y cuatro con catorce."
+ },
+ {
+  "n": 24,
+  "ini": 120.36,
+  "fin": 127.04,
+  "texto": "Ejercicio 2, valor en aduana 230 y 1,585, derecho del 8%.",
+  "decir": "Ejercicio dos, valor en aduana doscientos treinta y un mil quinientos ochenta y cinco, derecho del ocho por ciento."
+ },
+ {
+  "n": 25,
+  "ini": 127.04,
+  "fin": 135.76,
+  "texto": "Mismo orden. Derecho 230 y 1,585 por 8%, 18,526,80.",
+  "decir": "Mismo orden. Derecho, doscientos treinta y un mil quinientos ochenta y cinco por ocho por ciento, dieciocho mil quinientos veintiséis con ochenta."
+ },
+ {
+  "n": 26,
+  "ini": 136.22,
+  "fin": 139.92,
+  "texto": "Tasa, 6,947,55.",
+  "decir": "Tasa, seis mil novecientos cuarenta y siete con cincuenta y cinco."
+ },
+ {
+  "n": 27,
+  "ini": 140.42,
+  "fin": 145.26,
+  "texto": "Base, 257,050 y 9,35.",
+  "decir": "Base, doscientos cincuenta y siete mil cincuenta y nueve con treinta y cinco."
+ },
+ {
+  "n": 28,
+  "ini": 145.62,
+  "fin": 149.36,
+  "texto": "Y va a 53,980 y 2,46.",
+  "decir": "IVA, cincuenta y tres mil novecientos ochenta y dos con cuarenta y seis."
+ },
+ {
+  "n": 29,
+  "ini": 149.9,
+  "fin": 150.8,
+  "texto": "UVA adicional,",
+  "decir": "IVA adicional,"
+ },
+ {
+  "n": 30,
+  "ini": 151.36,
+  "fin": 154.08,
+  "texto": "51,411,87,",
+  "decir": "cincuenta y un mil cuatrocientos once con ochenta y siete."
+ },
+ {
+  "n": 31,
+  "ini": 154.6,
+  "fin": 164.48,
+  "texto": "ganancias 15,423,56, ingresos brutos 6,426,48 y la S&M 10.",
+  "decir": "Ganancias, quince mil cuatrocientos veintitrés con cincuenta y seis. Ingresos brutos, seis mil cuatrocientos veintiséis con cuarenta y ocho, y la sim, diez."
+ },
+ {
+  "n": 32,
+  "ini": 164.48,
+  "fin": 169.84,
+  "texto": "Total a pagar, 150 y 2,728,72.",
+  "decir": "Total a pagar, ciento cincuenta y dos mil setecientos veintiocho con setenta y dos."
+ },
+ {
+  "n": 33,
+  "ini": 170.32,
+  "fin": 175.84,
+  "texto": "Un truco para el examen, armá siempre una tabla con una línea por tributo y al final suma todo.",
+  "decir": "Un truco para el examen, armá siempre una tabla con una línea por tributo y al final sumá todo."
+ },
+ {
+  "n": 34,
+  "ini": 176.4,
+  "fin": 181.8,
+  "texto": "Así se ve cada paso y si te equivocas en una cuenta, igual se ve que el procedimiento está bien.",
+  "decir": "Así se ve cada paso y si te equivocás en una cuenta, igual se ve que el procedimiento está bien."
+ },
+ {
+  "n": 35,
+  "ini": 182.18,
+  "fin": 185.86,
+  "texto": "Ejercicio 3, con números redondos para fijar la mecánica.",
+  "decir": "Ejercicio tres, con números redondos para fijar la mecánica."
+ },
+ {
+  "n": 36,
+  "ini": 186.06,
+  "fin": 189.48,
+  "texto": "Valor en aduana 10,000, derecho del 20%.",
+  "decir": "Valor en aduana diez mil, derecho del veinte por ciento."
+ },
+ {
+  "n": 37,
+  "ini": 189.48,
+  "fin": 200.92,
+  "texto": "Derecho 2,000, tasa 300, base 12,300, IVA 2,583, UVA adicional 2,460, ganancias 738,",
+  "decir": "Derecho dos mil, tasa trescientos, base doce mil trescientos, IVA dos mil quinientos ochenta y tres, IVA adicional dos mil cuatrocientos sesenta, ganancias setecientos treinta y ocho,"
+ },
+ {
+  "n": 38,
+  "ini": 201.7,
+  "fin": 209.5,
+  "texto": "ingresos brutos 307,50, más la S&M 10, total 8,390 y 8,50.",
+  "decir": "Ingresos brutos trescientos siete con cincuenta, más la sim diez. Total, ocho mil trescientos noventa y ocho con cincuenta."
+ },
+ {
+  "n": 39,
+  "ini": 209.86,
+  "fin": 213.78,
+  "texto": "El error más común, calcular el IVA sobre el valor en aduana solo.",
+  "decir": "El error más común, calcular el IVA sobre el valor en aduana solo."
+ },
+ {
+  "n": 40,
+  "ini": 213.78,
+  "fin": 220.2,
+  "texto": "No, el IVA y las percepciones van sobre la base, que ya tiene sumados el derecho y la tasa.",
+  "decir": "No, el IVA y las percepciones van sobre la base, que ya tiene sumados el derecho y la tasa."
+ },
+ {
+  "n": 41,
+  "ini": 220.36,
+  "fin": 223.88,
+  "texto": "El derecho y la tasa en cambio, si van sobre el valor en aduana.",
+  "decir": "El derecho y la tasa, en cambio, sí van sobre el valor en aduana."
+ },
+ {
+  "n": 42,
+  "ini": 224.3,
+  "fin": 226.96,
+  "texto": "Repaso, derecho y tasa sobre el valor en aduana.",
+  "decir": "Repaso, derecho y tasa sobre el valor en aduana."
+ },
+ {
+  "n": 43,
+  "ini": 227.46,
+  "fin": 230.2,
+  "texto": "Base, valor en aduana, más derecho, más tasa.",
+  "decir": "Base, valor en aduana, más derecho, más tasa."
+ },
+ {
+  "n": 44,
+  "ini": 230.36,
+  "fin": 233.9,
+  "texto": "IVA, IVA adicional, ganancias e ingresos brutos sobre la base.",
+  "decir": "IVA, IVA adicional, ganancias e ingresos brutos sobre la base."
+ },
+ {
+  "n": 45,
+  "ini": 234.34,
+  "fin": 237.44,
+  "texto": "Después la S&M y el total. Ahora, voz, pausa.",
+  "decir": "Después la sim y el total. Ahora, vos, pausá."
+ },
+ {
+  "n": 46,
+  "ini": 237.82,
+  "fin": 241.22,
+  "texto": "1, valor en aduana 50,000, derecho del 10%.",
+  "decir": "uno, valor en aduana cincuenta mil, derecho del diez por ciento."
+ },
+ {
+  "n": 47,
+  "ini": 241.22,
+  "fin": 246.34,
+  "texto": "Base imponible IVA, 2, valor en aduana 20,000, derecho del 16%.",
+  "decir": "Base imponible IVA, dos, valor en aduana veinte mil, derecho del dieciséis por ciento."
+ },
+ {
+  "n": 48,
+  "ini": 246.34,
+  "fin": 251.44,
+  "texto": "Total a pagar con la S&M, 3, valor en aduana 100,000, derecho del 10%.",
+  "decir": "Total a pagar con la sim, tres, valor en aduana cien mil, derecho del diez por ciento."
+ },
+ {
+  "n": 49,
+  "ini": 251.44,
+  "fin": 258.38,
+  "texto": "¿Cuánto es el IVA? Respuestas. 1, base 56,500, IVA 11,865.",
+  "decir": "¿Cuánto es el IVA? Respuestas. uno, base cincuenta y seis mil quinientos, IVA once mil ochocientos sesenta y cinco."
+ },
+ {
+  "n": 50,
+  "ini": 259.1,
+  "fin": 261.82,
+  "texto": "2, total 15,591.",
+  "decir": "dos, total quince mil quinientos noventa y uno."
+ },
+ {
+  "n": 51,
+  "ini": 262.28,
+  "fin": 264.98,
+  "texto": "3, IVA 23,730.",
+  "decir": "tres, IVA veintitrés mil setecientos treinta."
+ }
+]

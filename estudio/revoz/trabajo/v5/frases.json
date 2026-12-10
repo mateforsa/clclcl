@@ -1,0 +1,275 @@
+[
+ {
+  "n": 1,
+  "ini": 0.0,
+  "fin": 5.08,
+  "texto": "Una factura del parcial trae 5 trampas y el resultado neto es más 400.",
+  "decir": "Una factura del parcial trae cinco trampas y el resultado neto es más cuatrocientos."
+ },
+ {
+  "n": 2,
+  "ini": 5.56,
+  "fin": 12.82,
+  "texto": "Vamos a desarmarlas una por una. En cada ejercicio, la factura trae descuentos, intereses, comisiones y notas.",
+  "decir": "Vamos a desarmarlas una por una. En cada ejercicio, la factura trae descuentos, intereses, comisiones y notas."
+ },
+ {
+  "n": 3,
+  "ini": 12.92,
+  "fin": 15.56,
+  "texto": "Si las sabes manejar, el ejercicio sale solo.",
+  "decir": "Si las sabés manejar, el ejercicio sale solo."
+ },
+ {
+  "n": 4,
+  "ini": 16.0,
+  "fin": 21.9,
+  "texto": "La cátedra lo dice así. Hay cosas que no forman parte del valor y si están en el precio, se restan.",
+  "decir": "La cátedra lo dice así. Hay cosas que no forman parte del valor y si están en el precio, se restan."
+ },
+ {
+  "n": 5,
+  "ini": 22.06,
+  "fin": 25.28,
+  "texto": "Son los intereses por pago diferido y la comisión de compra.",
+  "decir": "Son los intereses por pago diferido y la comisión de compra."
+ },
+ {
+  "n": 6,
+  "ini": 25.68,
+  "fin": 35.76,
+  "texto": "Y la nota de crédito también resta. Con los descuentos, ojo, los admisibles por pago al contado, por cantidad o por nivel comercial se aceptan y no se toca nada.",
+  "decir": "Y la nota de crédito también resta. Con los descuentos, ojo, los admisibles por pago al contado, por cantidad o por nivel comercial se aceptan y no se toca nada."
+ },
+ {
+  "n": 7,
+  "ini": 36.2,
+  "fin": 42.88,
+  "texto": "Los no admisibles, como el descuento por un error de una factura anterior, se vuelven a sumar porque son de otra operación.",
+  "decir": "Los no admisibles, como el descuento por un error de una factura anterior, se vuelven a sumar porque son de otra operación."
+ },
+ {
+  "n": 8,
+  "ini": 43.16,
+  "fin": 46.78,
+  "texto": "Y las notas, la de débito suma y la de crédito resta, fácil.",
+  "decir": "Y las notas, la de débito suma y la de crédito resta, fácil."
+ },
+ {
+  "n": 9,
+  "ini": 47.16,
+  "fin": 50.64,
+  "texto": "¿Por qué el descuento por una factura anterior se vuelve a sumar?",
+  "decir": "¿Por qué el descuento por una factura anterior se vuelve a sumar?"
+ },
+ {
+  "n": 10,
+  "ini": 50.74,
+  "fin": 56.62,
+  "texto": "Porque corresponde a otra operación. El precio de esta mercadería es el que sería sin ese descuento.",
+  "decir": "Porque corresponde a otra operación. El precio de esta mercadería es el que sería sin ese descuento."
+ },
+ {
+  "n": 11,
+  "ini": 56.62,
+  "fin": 59.92,
+  "texto": "Así que lo devolvemos. Ejercicio 1 del parcial.",
+  "decir": "Así que lo devolvemos. Ejercicio uno del parcial."
+ },
+ {
+  "n": 12,
+  "ini": 60.4,
+  "fin": 64.88,
+  "texto": "En la factura hay, interés 2000, descuento por pago al contado 1500,",
+  "decir": "En la factura hay, interés dos mil, descuento por pago al contado mil quinientos,"
+ },
+ {
+  "n": 13,
+  "ini": 65.54,
+  "fin": 68.04,
+  "texto": "descuento por error de factura anterior 1800,",
+  "decir": "descuento por error de factura anterior mil ochocientos,"
+ },
+ {
+  "n": 14,
+  "ini": 68.62,
+  "fin": 72.42,
+  "texto": "comisión de compra 700 y una nota de débito de 1300.",
+  "decir": "comisión de compra setecientos y una nota de débito de mil trescientos."
+ },
+ {
+  "n": 15,
+  "ini": 72.94,
+  "fin": 76.12,
+  "texto": "Uno por uno, el interés no forma parte, menos 2000.",
+  "decir": "Uno por uno, el interés no forma parte, menos dos mil."
+ },
+ {
+  "n": 16,
+  "ini": 76.52,
+  "fin": 82.38,
+  "texto": "El descuento al contado es admisible, cero. El de la factura anterior no es admisible, más 1800.",
+  "decir": "El descuento al contado es admisible, cero. El de la factura anterior no es admisible, más mil ochocientos."
+ },
+ {
+  "n": 17,
+  "ini": 82.84,
+  "fin": 85.54,
+  "texto": "La comisión de compra se excluye, menos 700.",
+  "decir": "La comisión de compra se excluye, menos setecientos."
+ },
+ {
+  "n": 18,
+  "ini": 85.54,
+  "fin": 88.04,
+  "texto": "Y la nota de débito, más 1300.",
+  "decir": "Y la nota de débito, más mil trescientos."
+ },
+ {
+  "n": 19,
+  "ini": 88.78,
+  "fin": 96.04,
+  "texto": "Neto, más 400. Ejercicio 2, comisión de compra 500, descuento por error de factura anterior 1700,",
+  "decir": "Neto, más cuatrocientos. Ejercicio dos, comisión de compra quinientos, descuento por error de factura anterior mil setecientos,"
+ },
+ {
+  "n": 20,
+  "ini": 97.0,
+  "fin": 103.44,
+  "texto": "interés del 3% sobre lo facturado, que es 230,000, y una nota de crédito de 1800.",
+  "decir": "interés del tres por ciento sobre lo facturado, que es doscientos treinta mil, y una nota de crédito de mil ochocientos."
+ },
+ {
+  "n": 21,
+  "ini": 104.0,
+  "fin": 108.96,
+  "texto": "Comisión de compra, menos 500. Error de factura anterior, más 1700.",
+  "decir": "Comisión de compra, menos quinientos. Error de factura anterior, más mil setecientos."
+ },
+ {
+  "n": 22,
+  "ini": 109.44,
+  "fin": 115.12,
+  "texto": "El interés, el 3% de 230,000 da 6,900, menos 6,900.",
+  "decir": "El interés, el tres por ciento de doscientos treinta mil da seis mil novecientos, menos seis mil novecientos."
+ },
+ {
+  "n": 23,
+  "ini": 115.12,
+  "fin": 117.7,
+  "texto": "Nota de crédito, menos 1800.",
+  "decir": "Nota de crédito, menos mil ochocientos."
+ },
+ {
+  "n": 24,
+  "ini": 118.54,
+  "fin": 125.8,
+  "texto": "Neto, menos 7,500. Ejercicio 3, juntemos todo para el ejercicio 1 y saquemos el valor en aduana.",
+  "decir": "Neto, menos siete mil quinientos. Ejercicio tres, juntemos todo para el ejercicio uno y saquemos el valor en aduana."
+ },
+ {
+  "n": 25,
+  "ini": 126.16,
+  "fin": 137.22,
+  "texto": "FOB 120,000, más flete 3,500 y descarga 150, más el diseño 750 y las cajas 560, más la regalía 1200,",
+  "decir": "fob ciento veinte mil, más flete tres mil quinientos y descarga ciento cincuenta, más el diseño setecientos cincuenta y las cajas quinientos sesenta, más la regalía mil doscientos,"
+ },
+ {
+  "n": 26,
+  "ini": 137.98,
+  "fin": 144.04,
+  "texto": "y más el neto de la factura 400. El valor en aduana es 126,560.",
+  "decir": "y más el neto de la factura cuatrocientos. El valor en aduana es ciento veintiséis mil quinientos sesenta."
+ },
+ {
+  "n": 27,
+  "ini": 144.04,
+  "fin": 149.72,
+  "texto": "El seguro no se suma porque el enunciado no lo da y la cátedra pide datos objetivos.",
+  "decir": "El seguro no se suma porque el enunciado no lo da y la cátedra pide datos objetivos."
+ },
+ {
+  "n": 28,
+  "ini": 149.88,
+  "fin": 152.94,
+  "texto": "El error más común, restar todos los descuentos.",
+  "decir": "El error más común, restar todos los descuentos."
+ },
+ {
+  "n": 29,
+  "ini": 153.08,
+  "fin": 156.0,
+  "texto": "No, el admisible ya está bien aplicado y no se toca.",
+  "decir": "No, el admisible ya está bien aplicado y no se toca."
+ },
+ {
+  "n": 30,
+  "ini": 156.44,
+  "fin": 159.58,
+  "texto": "El que se ajusta es el no admisible y se ajusta sumando.",
+  "decir": "El que se ajusta es el no admisible y se ajusta sumando."
+ },
+ {
+  "n": 31,
+  "ini": 159.96,
+  "fin": 163.02,
+  "texto": "Repaso, intereses y comisión de compra se restan.",
+  "decir": "Repaso, intereses y comisión de compra se restan."
+ },
+ {
+  "n": 32,
+  "ini": 163.2,
+  "fin": 167.48,
+  "texto": "Descuentos al contado, por cantidad o por nivel comercial, no se tocan.",
+  "decir": "Descuentos al contado, por cantidad o por nivel comercial, no se tocan."
+ },
+ {
+  "n": 33,
+  "ini": 167.62,
+  "fin": 170.48,
+  "texto": "El descuento por una factura anterior se suma.",
+  "decir": "El descuento por una factura anterior se suma."
+ },
+ {
+  "n": 34,
+  "ini": 170.64,
+  "fin": 173.2,
+  "texto": "Nota de débito suma, nota de crédito resta.",
+  "decir": "Nota de débito suma, nota de crédito resta."
+ },
+ {
+  "n": 35,
+  "ini": 173.55,
+  "fin": 181.9,
+  "texto": "Ahora, voz pausa. Uno, factura de 80,000 que incluye un interés de 1,000, un descuento por cantidad de 2,000 ya aplicado y una comisión de compra de 500.",
+  "decir": "Ahora, vos, pausá. Uno, factura de ochenta mil que incluye un interés de mil, un descuento por cantidad de dos mil ya aplicado y una comisión de compra de quinientos."
+ },
+ {
+  "n": 36,
+  "ini": 182.38,
+  "fin": 187.84,
+  "texto": "Precio ajustado. Dos, factura de 60,000 con un descuento de 900 por error de una factura anterior.",
+  "decir": "Precio ajustado. Dos, factura de sesenta mil con un descuento de novecientos por error de una factura anterior."
+ },
+ {
+  "n": 37,
+  "ini": 188.34,
+  "fin": 195.9,
+  "texto": "Precio ajustado. Tres, precio de 30,000, nota de crédito de 700 y nota de débito de 400, las dos de esta operación.",
+  "decir": "Precio ajustado. Tres, precio de treinta mil, nota de crédito de setecientos y nota de débito de cuatrocientos, las dos de esta operación."
+ },
+ {
+  "n": 38,
+  "ini": 196.22,
+  "fin": 198.78,
+  "texto": "Respuestas. Uno, 78,500.",
+  "decir": "Respuestas. Uno, setenta y ocho mil quinientos."
+ },
+ {
+  "n": 39,
+  "ini": 199.22,
+  "fin": 202.9,
+  "texto": "Dos, 60,900. Tres, 29,700.",
+  "decir": "Dos, sesenta mil novecientos. Tres, veintinueve mil setecientos."
+ }
+]

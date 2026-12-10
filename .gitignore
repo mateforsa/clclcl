@@ -11,3 +11,7 @@ fabrica/panel/mini/
 fabrica/panel/videos/
 fabrica/estado.json.lock
 consorcio/herramientas/__pycache__/
+estudio/revoz/salida/
+estudio/revoz/trabajo/*/voces/
+estudio/revoz/trabajo/*/mezcla.wav
+__pycache__/
