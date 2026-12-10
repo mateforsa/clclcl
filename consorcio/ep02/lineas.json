@@ -1,0 +1,139 @@
+[
+{
+"id": "N01",
+"quien": "narrador",
+"texto": "En el Consorcio Torre Molla casi se matan por una parrilla.",
+"subs": "En el Consorcio Torre Molla casi se matan por una parrilla.",
+"nombres": [],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N02",
+"quien": "narrador",
+"texto": "El ascensor no anda hace tres meses,",
+"subs": "El ascensor no anda hace tres meses,",
+"nombres": [],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N03",
+"quien": "narrador",
+"texto": "y el administrador, Jorge Nitales, llamó a reunión.",
+"subs": "y el administrador, Jorge Nitales, llamó a reunión.",
+"nombres": [
+"Jorge Nitales"
+],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N04",
+"quien": "narrador",
+"texto": "La presidenta, Rosa Melpito, fue clara: primero el ascensor.",
+"subs": "La presidenta, Rosa Melpito, fue clara: primero el ascensor.",
+"nombres": [
+"Rosa Melpito"
+],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N05",
+"quien": "narrador",
+"texto": "Pero su hermana, Rosa Elorto, quería la parrilla.",
+"subs": "Pero su hermana, Rosa Elorto, quería la parrilla.",
+"nombres": [
+"Rosa Elorto"
+],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N06",
+"quien": "narrador",
+"texto": "Y la más chica, Rosa Lapija, se abstuvo.",
+"subs": "Y la más chica, Rosa Lapija, se abstuvo.",
+"nombres": [
+"Rosa Lapija"
+],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N07",
+"quien": "narrador",
+"texto": "Como siempre.",
+"subs": "Como siempre.",
+"nombres": [],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N08",
+"quien": "narrador",
+"texto": "Dolores Delano se quejó: tres pisos por escalera, y le duele todo.",
+"subs": "Dolores Delano se quejó: tres pisos por escalera, y le duele todo.",
+"nombres": [
+"Dolores Delano"
+],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N09",
+"quien": "narrador",
+"texto": "El encargado, Paco Gerte, propuso arreglar las dos cosas con alambre.",
+"subs": "El encargado, Paco Gerte, propuso arreglar las dos cosas con alambre.",
+"nombres": [
+"Paco Gerte"
+],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N10",
+"quien": "narrador",
+"texto": "Justo cuando iban a votar, se abrió la puerta del SUM.",
+"subs": "Justo cuando iban a votar, se abrió la puerta del SUM.",
+"nombres": [],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N11",
+"quien": "narrador",
+"texto": "Era Concha Tumadre.",
+"subs": "Era Concha Tumadre.",
+"nombres": [
+"Concha Tumadre"
+],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N12",
+"quien": "narrador",
+"texto": "Concha no venía a votar. Traía su propia parrilla.",
+"subs": "Concha no venía a votar. Traía su propia parrilla.",
+"nombres": [],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N13",
+"quien": "narrador",
+"texto": "Resultado: ascensor roto, parrilla de Concha, y expensas cuarenta por ciento más caras.",
+"subs": "Resultado: ascensor roto, parrilla de Concha, y expensas 40% más caras.",
+"nombres": [],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N14",
+"quien": "narrador",
+"texto": "¿Vos con quién votabas? ¿Con Rosa Melpito o con Concha Tumadre? Comentá.",
+"subs": "¿Vos con quién votabas? ¿Con Rosa Melpito o con Concha Tumadre? Comentá.",
+"nombres": [
+"Rosa Melpito",
+"Concha Tumadre"
+],
+"tono": "serio, de vecino chusma, sin reírse"
+},
+{
+"id": "N15",
+"quien": "narrador",
+"texto": "Porque en el Consorcio Torre Molla...",
+"subs": "Porque en el Consorcio Torre Molla...",
+"nombres": [],
+"tono": "serio, de vecino chusma, sin reírse"
+}
+]

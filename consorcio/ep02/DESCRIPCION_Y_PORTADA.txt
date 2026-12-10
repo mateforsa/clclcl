@@ -1,0 +1,26 @@
+Fecha: 2026-12-10 | Fuente: guion del dueño de la cuenta (CONSORCIO_TORRE_MOLLA_INFO.txt, punto 5) y patrones de investigacion-vecinos/patterns.txt (2026-12-08)
+
+EPISODIO 2 · "Ascensor o parrilla" — DESCRIPCIÓN (copiar y pegar)
+==================================================================
+Tres hermanas, una reunión de consorcio y ninguna vota igual 🗳️
+¿Ascensor o parrilla? ¿Con Rosa Melpito o con Concha Tumadre? 👇
+Pasalo al chat de tu edificio.
+
+#humorargentino #animacion #vecinos
+==================================================================
+
+POR QUÉ ASÍ
+- Primera frase nombra la situación (la reunión que se pudre). PATRÓN 9: 5 de 10 virales. DATO.
+- Pregunta de bandos: la misma del cierre del video (tu regla de la serie). Que funcione: SUPOSICIÓN.
+- 3 hashtags (PATRÓN 10: 6 de 10 virales usan 3 o menos). DATO.
+
+PORTADA
+- Archivo: salida/ep02_portada.png. Texto: "¿ASCENSOR / O PARRILLA?" con Rosa Melpito, Concha Tumadre y la parrilla.
+- Que funcione: SUPOSICIÓN (no hay datos de portadas de los virales).
+
+VIDEO
+- 52,9 s: 3 s más que tu fórmula (30-50 s). Si querés, subo la velocidad del narrador y queda en ~49 s.
+- Termina en "Porque en el Consorcio Torre Molla..." y vuelve al plano del principio: loop.
+
+REVISIÓN DE COPIA
+../consorcio/ep02/DESCRIPCION_Y_PORTADA.txt: APROBADO - ninguna frase copiada

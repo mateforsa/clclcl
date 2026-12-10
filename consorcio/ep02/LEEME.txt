@@ -1,0 +1,7 @@
+Episodio 2 · "Ascensor o parrilla" (guion del dueño de la cuenta, solo narrador)
+Pasos para rehacerlo (desde la carpeta del proyecto):
+1. python3 consorcio/ep02/voces_monid.py          (voces con Fish Audio vía Monid, ~0,012 USD; o solo algunas: ... N05 N11)
+2. python3 consorcio/ep02/armar.py                 (tiempos, efectos y cumbia bajita)
+3. npx remotion render consorcio/ep02/index.ts Ep02 consorcio/ep02/salida/ep02.mp4 --public-dir=consorcio/ep02/public
+4. Portada: npx remotion still consorcio/ep02/index.ts Portada consorcio/ep02/salida/ep02_portada.png --public-dir=consorcio/ep02/public
+Recortes de personajes: python3 consorcio/herramientas/recortar.py entrada.png salida.png

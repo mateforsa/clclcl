@@ -1,0 +1,731 @@
+{
+ "duration": 52.842,
+ "lines": [
+  {
+   "id": "N01",
+   "quien": "narrador",
+   "texto": "En el Consorcio Torre Molla casi se matan por una parrilla.",
+   "subs": "En el Consorcio Torre Molla casi se matan por una parrilla.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 0.25,
+   "end": 3.711,
+   "words": [
+    {
+     "w": "En",
+     "t": 0.25
+    },
+    {
+     "w": "el",
+     "t": 0.391
+    },
+    {
+     "w": "Consorcio",
+     "t": 0.533
+    },
+    {
+     "w": "Torre",
+     "t": 1.168
+    },
+    {
+     "w": "Molla",
+     "t": 1.521
+    },
+    {
+     "w": "casi",
+     "t": 1.875
+    },
+    {
+     "w": "se",
+     "t": 2.157
+    },
+    {
+     "w": "matan",
+     "t": 2.298
+    },
+    {
+     "w": "por",
+     "t": 2.652
+    },
+    {
+     "w": "una",
+     "t": 2.864
+    },
+    {
+     "w": "parrilla.",
+     "t": 3.075
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N02",
+   "quien": "narrador",
+   "texto": "El ascensor no anda hace tres meses,",
+   "subs": "El ascensor no anda hace tres meses,",
+   "nombres": [],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 3.831,
+   "end": 6.12,
+   "words": [
+    {
+     "w": "El",
+     "t": 3.831
+    },
+    {
+     "w": "ascensor",
+     "t": 3.984
+    },
+    {
+     "w": "no",
+     "t": 4.594
+    },
+    {
+     "w": "anda",
+     "t": 4.747
+    },
+    {
+     "w": "hace",
+     "t": 5.052
+    },
+    {
+     "w": "tres",
+     "t": 5.357
+    },
+    {
+     "w": "meses,",
+     "t": 5.662
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N03",
+   "quien": "narrador",
+   "texto": "y el administrador, Jorge Nitales, llamó a reunión.",
+   "subs": "y el administrador, Jorge Nitales, llamó a reunión.",
+   "nombres": [
+    "Jorge Nitales"
+   ],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 6.24,
+   "end": 9.476,
+   "words": [
+    {
+     "w": "y",
+     "t": 6.24
+    },
+    {
+     "w": "el",
+     "t": 6.381
+    },
+    {
+     "w": "administrador,",
+     "t": 6.522
+    },
+    {
+     "w": "Jorge",
+     "t": 7.506
+    },
+    {
+     "w": "Nitales,",
+     "t": 7.858
+    },
+    {
+     "w": "llamó",
+     "t": 8.421
+    },
+    {
+     "w": "a",
+     "t": 8.772
+    },
+    {
+     "w": "reunión.",
+     "t": 8.913
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N04",
+   "quien": "narrador",
+   "texto": "La presidenta, Rosa Melpito, fue clara: primero el ascensor.",
+   "subs": "La presidenta, Rosa Melpito, fue clara: primero el ascensor.",
+   "nombres": [
+    "Rosa Melpito"
+   ],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 9.596,
+   "end": 13.663,
+   "words": [
+    {
+     "w": "La",
+     "t": 9.596
+    },
+    {
+     "w": "presidenta,",
+     "t": 9.752
+    },
+    {
+     "w": "Rosa",
+     "t": 10.613
+    },
+    {
+     "w": "Melpito,",
+     "t": 10.926
+    },
+    {
+     "w": "fue",
+     "t": 11.551
+    },
+    {
+     "w": "clara:",
+     "t": 11.786
+    },
+    {
+     "w": "primero",
+     "t": 12.255
+    },
+    {
+     "w": "el",
+     "t": 12.803
+    },
+    {
+     "w": "ascensor.",
+     "t": 12.959
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N05",
+   "quien": "narrador",
+   "texto": "Pero su hermana, Rosa Elorto, quería la parrilla.",
+   "subs": "Pero su hermana, Rosa Elorto, quería la parrilla.",
+   "nombres": [
+    "Rosa Elorto"
+   ],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 13.783,
+   "end": 16.789,
+   "words": [
+    {
+     "w": "Pero",
+     "t": 13.783
+    },
+    {
+     "w": "su",
+     "t": 14.07
+    },
+    {
+     "w": "hermana,",
+     "t": 14.213
+    },
+    {
+     "w": "Rosa",
+     "t": 14.785
+    },
+    {
+     "w": "Elorto,",
+     "t": 15.072
+    },
+    {
+     "w": "quería",
+     "t": 15.573
+    },
+    {
+     "w": "la",
+     "t": 16.002
+    },
+    {
+     "w": "parrilla.",
+     "t": 16.145
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N06",
+   "quien": "narrador",
+   "texto": "Y la más chica, Rosa Lapija, se abstuvo.",
+   "subs": "Y la más chica, Rosa Lapija, se abstuvo.",
+   "nombres": [
+    "Rosa Lapija"
+   ],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 16.909,
+   "end": 19.76,
+   "words": [
+    {
+     "w": "Y",
+     "t": 16.909
+    },
+    {
+     "w": "la",
+     "t": 17.077
+    },
+    {
+     "w": "más",
+     "t": 17.244
+    },
+    {
+     "w": "chica,",
+     "t": 17.496
+    },
+    {
+     "w": "Rosa",
+     "t": 17.999
+    },
+    {
+     "w": "Lapija,",
+     "t": 18.334
+    },
+    {
+     "w": "se",
+     "t": 18.921
+    },
+    {
+     "w": "abstuvo.",
+     "t": 19.089
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N07",
+   "quien": "narrador",
+   "texto": "Como siempre.",
+   "subs": "Como siempre.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 19.88,
+   "end": 20.571,
+   "words": [
+    {
+     "w": "Como",
+     "t": 19.88
+    },
+    {
+     "w": "siempre.",
+     "t": 20.11
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N08",
+   "quien": "narrador",
+   "texto": "Dolores Delano se quejó: tres pisos por escalera, y le duele todo.",
+   "subs": "Dolores Delano se quejó: tres pisos por escalera, y le duele todo.",
+   "nombres": [
+    "Dolores Delano"
+   ],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 21.471,
+   "end": 26.288,
+   "words": [
+    {
+     "w": "Dolores",
+     "t": 21.471
+    },
+    {
+     "w": "Delano",
+     "t": 22.074
+    },
+    {
+     "w": "se",
+     "t": 22.59
+    },
+    {
+     "w": "quejó:",
+     "t": 22.762
+    },
+    {
+     "w": "tres",
+     "t": 23.278
+    },
+    {
+     "w": "pisos",
+     "t": 23.622
+    },
+    {
+     "w": "por",
+     "t": 24.052
+    },
+    {
+     "w": "escalera,",
+     "t": 24.31
+    },
+    {
+     "w": "y",
+     "t": 25.084
+    },
+    {
+     "w": "le",
+     "t": 25.256
+    },
+    {
+     "w": "duele",
+     "t": 25.428
+    },
+    {
+     "w": "todo.",
+     "t": 25.858
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N09",
+   "quien": "narrador",
+   "texto": "El encargado, Paco Gerte, propuso arreglar las dos cosas con alambre.",
+   "subs": "El encargado, Paco Gerte, propuso arreglar las dos cosas con alambre.",
+   "nombres": [
+    "Paco Gerte"
+   ],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 26.408,
+   "end": 30.765,
+   "words": [
+    {
+     "w": "El",
+     "t": 26.408
+    },
+    {
+     "w": "encargado,",
+     "t": 26.556
+    },
+    {
+     "w": "Paco",
+     "t": 27.294
+    },
+    {
+     "w": "Gerte,",
+     "t": 27.59
+    },
+    {
+     "w": "propuso",
+     "t": 28.033
+    },
+    {
+     "w": "arreglar",
+     "t": 28.55
+    },
+    {
+     "w": "las",
+     "t": 29.141
+    },
+    {
+     "w": "dos",
+     "t": 29.362
+    },
+    {
+     "w": "cosas",
+     "t": 29.584
+    },
+    {
+     "w": "con",
+     "t": 29.953
+    },
+    {
+     "w": "alambre.",
+     "t": 30.174
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N10",
+   "quien": "narrador",
+   "texto": "Justo cuando iban a votar, se abrió la puerta del SUM.",
+   "subs": "Justo cuando iban a votar, se abrió la puerta del SUM.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 30.885,
+   "end": 34.085,
+   "words": [
+    {
+     "w": "Justo",
+     "t": 30.885
+    },
+    {
+     "w": "cuando",
+     "t": 31.241
+    },
+    {
+     "w": "iban",
+     "t": 31.667
+    },
+    {
+     "w": "a",
+     "t": 31.952
+    },
+    {
+     "w": "votar,",
+     "t": 32.094
+    },
+    {
+     "w": "se",
+     "t": 32.52
+    },
+    {
+     "w": "abrió",
+     "t": 32.663
+    },
+    {
+     "w": "la",
+     "t": 33.018
+    },
+    {
+     "w": "puerta",
+     "t": 33.16
+    },
+    {
+     "w": "del",
+     "t": 33.587
+    },
+    {
+     "w": "SUM.",
+     "t": 33.8
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N11",
+   "quien": "narrador",
+   "texto": "Era Concha Tumadre.",
+   "subs": "Era Concha Tumadre.",
+   "nombres": [
+    "Concha Tumadre"
+   ],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 34.635,
+   "end": 35.937,
+   "words": [
+    {
+     "w": "Era",
+     "t": 34.635
+    },
+    {
+     "w": "Concha",
+     "t": 34.864
+    },
+    {
+     "w": "Tumadre.",
+     "t": 35.324
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N12",
+   "quien": "narrador",
+   "texto": "Concha no venía a votar. Traía su propia parrilla.",
+   "subs": "Concha no venía a votar. Traía su propia parrilla.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 36.057,
+   "end": 39.312,
+   "words": [
+    {
+     "w": "Concha",
+     "t": 36.057
+    },
+    {
+     "w": "no",
+     "t": 36.511
+    },
+    {
+     "w": "venía",
+     "t": 36.662
+    },
+    {
+     "w": "a",
+     "t": 37.041
+    },
+    {
+     "w": "votar.",
+     "t": 37.192
+    },
+    {
+     "w": "Traía",
+     "t": 37.647
+    },
+    {
+     "w": "su",
+     "t": 38.025
+    },
+    {
+     "w": "propia",
+     "t": 38.177
+    },
+    {
+     "w": "parrilla.",
+     "t": 38.631
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N13",
+   "quien": "narrador",
+   "texto": "Resultado: ascensor roto, parrilla de Concha, y expensas cuarenta por ciento más caras.",
+   "subs": "Resultado: ascensor roto, parrilla de Concha, y expensas 40% más caras.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 39.512,
+   "end": 45.84,
+   "words": [
+    {
+     "w": "Resultado:",
+     "t": 39.512
+    },
+    {
+     "w": "ascensor",
+     "t": 40.533
+    },
+    {
+     "w": "roto,",
+     "t": 41.35
+    },
+    {
+     "w": "parrilla",
+     "t": 41.86
+    },
+    {
+     "w": "de",
+     "t": 42.676
+    },
+    {
+     "w": "Concha,",
+     "t": 42.88
+    },
+    {
+     "w": "y",
+     "t": 43.595
+    },
+    {
+     "w": "expensas",
+     "t": 43.799
+    },
+    {
+     "w": "40%",
+     "t": 44.616
+    },
+    {
+     "w": "más",
+     "t": 44.922
+    },
+    {
+     "w": "caras.",
+     "t": 45.228
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N14",
+   "quien": "narrador",
+   "texto": "¿Vos con quién votabas? ¿Con Rosa Melpito o con Concha Tumadre? Comentá.",
+   "subs": "¿Vos con quién votabas? ¿Con Rosa Melpito o con Concha Tumadre? Comentá.",
+   "nombres": [
+    "Rosa Melpito",
+    "Concha Tumadre"
+   ],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 46.09,
+   "end": 50.385,
+   "words": [
+    {
+     "w": "¿Vos",
+     "t": 46.09
+    },
+    {
+     "w": "con",
+     "t": 46.367
+    },
+    {
+     "w": "quién",
+     "t": 46.575
+    },
+    {
+     "w": "votabas?",
+     "t": 46.921
+    },
+    {
+     "w": "¿Con",
+     "t": 47.476
+    },
+    {
+     "w": "Rosa",
+     "t": 47.753
+    },
+    {
+     "w": "Melpito",
+     "t": 48.03
+    },
+    {
+     "w": "o",
+     "t": 48.515
+    },
+    {
+     "w": "con",
+     "t": 48.653
+    },
+    {
+     "w": "Concha",
+     "t": 48.861
+    },
+    {
+     "w": "Tumadre?",
+     "t": 49.276
+    },
+    {
+     "w": "Comentá.",
+     "t": 49.831
+    }
+   ],
+   "tieneVoz": true
+  },
+  {
+   "id": "N15",
+   "quien": "narrador",
+   "texto": "Porque en el Consorcio Torre Molla...",
+   "subs": "Porque en el Consorcio Torre Molla...",
+   "nombres": [],
+   "tono": "serio, de vecino chusma, sin reírse",
+   "start": 50.505,
+   "end": 52.372,
+   "words": [
+    {
+     "w": "Porque",
+     "t": 50.505
+    },
+    {
+     "w": "en",
+     "t": 50.855
+    },
+    {
+     "w": "el",
+     "t": 50.971
+    },
+    {
+     "w": "Consorcio",
+     "t": 51.088
+    },
+    {
+     "w": "Torre",
+     "t": 51.613
+    },
+    {
+     "w": "Molla...",
+     "t": 51.905
+    }
+   ],
+   "tieneVoz": true
+  }
+ ],
+ "maqueta": false,
+ "etiqueta": ""
+}
