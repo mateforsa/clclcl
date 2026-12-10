@@ -1,0 +1,20 @@
+Fecha: 2026-12-10 | Fuente: Monid → apify/instagram-hashtag-scraper (#humorargentino, #memesargentina, #povargentina, palabra "vecinos edificio"; 25 reels c/u), scrapecreators trending-reels, sft perfil+12 reels de @frutagonista. Costo 0,16 USD. Datos en datos/tendencias_2026-12-10/
+
+QUÉ ESTÁ PEGANDO AHORA (vistas por día, reels de los últimos 14 días)
+1. @joaquin.benard "la vecina que se cree dueña del edificio e inventa reglas": 5.993.874 vistas en 2,3 días; 72.178 compartidos; 52 s; audio original. DATO.
+2. @frutagonista (IA, frutas) "FRUTINOS: cuando los vecinos no se ponen de acuerdo": 2.755.833 en 1,2 días; 59.078 compartidos; 84 s; x5,7 sobre su mediana (479.360). DATO.
+   La cuenta: 38.756 seguidores, 61 posts, "frutinovelas" en PARTES (Hermanas de etiqueta parte 1-5: 4,4 M / 1,9 M / 2,0 M / 1,0 M / 0,7 M). DATO.
+3. @macariaactriz (edificio): 986.947 en 6 días. DATO.
+- Los 7 reels con más vistas por día usan AUDIO ORIGINAL (voz/diálogo), ninguno es solo música de fondo. DATO.
+- No encontré ningún reel de "personaje triste + canción" pegando en estas búsquedas. DATO (en lo buscado). Que funcione igual: SUPOSICIÓN.
+- Trending global de Instagram hoy: todo fútbol (Real Madrid–Arsenal, hijo de Messi). DATO. No sirve para tu nicho.
+
+CONCLUSIÓN
+- El tema "vecinos de edificio peleando" está en su pico AHORA (2 videos con 2,7-6 M en 1-2 días). DATO.
+- Lo que pega: conflicto entre vecinos, con voz/diálogo, 50-85 s, y series por partes. DATO.
+- Ranking de mis 10 ideas de prueba (SUPOSICIÓN basada en lo de arriba):
+  1º "Tipos de vecinos en el grupo del edificio" (n.º 3) — conflicto + todos se reconocen.
+  2º "Ascensor o parrilla: los vecinos no se ponen de acuerdo" (n.º 7) — misma situación que el de 2,7 M.
+  3º "La administración respondiendo tu reclamo" (n.º 10).
+  Último: "Paco triste con canción" (n.º 1) — sin datos a favor ahora.
+- NO copiar el contenido de joaquin.benard (la vecina que inventa reglas): solo la mecánica.
