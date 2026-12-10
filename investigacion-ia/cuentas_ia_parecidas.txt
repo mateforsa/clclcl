@@ -66,3 +66,26 @@ POR QUÉ ESTO PODRÍA FALLAR
 - Las vistas no dicen si fue por el formato o por un empujón del algoritmo o publicidad. SUPOSICIÓN.
 - Ninguna de estas cuentas hace doble sentido: no hay prueba de que la votación funcione con tu tipo de humor. SUPOSICIÓN.
 - Votar y subir todos los días exige 30 videos en 30 días; tu meta era 12. Con las herramientas actuales cada episodio cuesta ~1 centavo de voz, pero lleva tiempo de armado. DATO / SUPOSICIÓN.
+
+================================================================
+AGREGADO 2026-12-10: 2 CUENTAS QUE PASÓ EL USUARIO | Fuente: Monid (sft, gratis), perfil + últimos 12 reels
+================================================================
+No pude ver los videos ni las portadas (bloqueado / no disponible), así que si son IA o no: SUPOSICIÓN.
+
+@petrocanqn "Petroca" — "acá te cuento de manera sencilla de qué se trata Neuquén". DATO.
+   9.681 seguidores con 19 posts. Mediana 17.064 vistas. Sube 1-4 por día (12 reels del 5 al 10/12). DATO.
+   Pegaron: "¿Sabías que en Neuquén hay drones mirando cómo manejás?" 167.762 (x9,8); "¿Pagarías peaje por la ruta 7 así como está?" 67.011 (x3,9); "La Pampa contra Neuquén: la pelea por la ruta 151" 63.920 (x3,7). DATO.
+   No pegaron: historia vieja (Hitler, Perón, isla atómica: 5-6 mil) y trámites (código de familia: 3.674). DATO.
+   Patrón: gana lo que le toca el bolsillo o el auto al vecino HOY (multa, peaje, ruta), con pregunta directa al que mira. DATO en 3 de 3 picos.
+   Para vos: tus episodios ya son "lo que le pasa al vecino" (expensas, ascensor). La pregunta directa en la primera frase ("¿Pagarías 40% más de expensas por una parrilla?") es la mecánica. SUPOSICIÓN.
+
+@kevinnlopez1 "Kevin" — Córdoba, humor de autos y amigos. DATO.
+   14.480 seguidores con solo 10 posts. Mediana 217.446 vistas. Arrancó el 5/12 (antes 1 post de octubre): 7 reels en 6 días. DATO.
+   Pico: "Mi amigo con auto nuevo" 611.695 (x2,8). DATO.
+   Todos los captions son "AJAJAJ" + "Mi amigo" + 4-5 hashtags (#humor #argentina #autos #parati). DATO.
+   Patrón: un tema fijo (autos) + un personaje que todos tienen ("mi amigo", "tu primer auto", "la vieja"), 60-80 segundos. DATO.
+   Para vos: es lo mismo que "la del 3°B": el personaje que todos conocen. Caption corto que invita a etiquetar ("mi amigo") en vez de explicar. SUPOSICIÓN.
+   Ojo: el caption sin texto funciona para él, pero 6 de 10 virales de tu nicho usaban 3 hashtags o menos (PATRÓN 10); él usa 4-5. DATO.
+
+Lo que tienen en común las dos: cuenta nueva, muchos videos seguidos en pocos días, tema bien local (Neuquén / autos de Córdoba). DATO.
+Que eso explique que crecieron: SUPOSICIÓN.
