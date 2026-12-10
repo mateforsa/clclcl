@@ -15,10 +15,10 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 VOCES = {
     'narrador': '9db728ef21cf4784880dbc3c12b51e5c',  # "locutor argentino": grave, de radio
     'lucas':    'eb0d6a8031af48e6b419def7f9ac5662',  # "Argentino": pibe joven, cálido
-    'dolores':  '8430c634564043c4a97e3828f5079baa',  # "argentina": mujer, mediana edad
+    'dolores':  'f7ffe935b3ca41598cc31dd39dcd6bc6',  # "Argentina porteña": rioplatense (elegida por el usuario)
 }
-# Ajuste posterior con ffmpeg (semitonos). Dolores un poco más grave para que suene mayor.
-TONO = {'narrador': 0, 'lucas': 0, 'dolores': -1.5}
+# Ajuste posterior con ffmpeg (semitonos).
+TONO = {'narrador': 0, 'lucas': 0, 'dolores': 0}
 
 env = dict(os.environ, NO_COLOR='1', NODE_USE_ENV_PROXY='1')
 lineas = json.load(open(os.path.join(AQUI, 'lineas.json')))
