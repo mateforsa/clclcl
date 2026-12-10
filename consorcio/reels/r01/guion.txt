@@ -1,0 +1,13 @@
+N01 [narrador] Tipos de vecinos en el grupo del edificio.
+N02 [narrador] Uno: la de los audios de cuatro minutos. Acá, Rosa Melpito.
+N03 [rosa] Buenas tardes, vecinos. Antes de empezar, quiero aclarar tres puntos...
+N04 [narrador] Dos: la que pregunta lo que ya se dijo. Dolores Delano.
+N05 [dolores] Perdón, ¿a qué hora viene el fumigador?
+N06 [narrador] Tres: el que contesta todo con un pulgar. Paco Gerte.
+N07 [narrador] Aunque le avises que hay olor a gas.
+N08 [narrador] Cuatro: el que solo aparece para cobrar. Jorge Nitales.
+N09 [nitales] Les recuerdo que las expensas vencen el día diez.
+N10 [narrador] Y cinco: la que nunca escribe. Hasta que escribe. Concha Tumadre.
+N11 [concha] Ya vi quién estacionó en mi cochera.
+N12 [narrador] Ese día se fueron once del grupo.
+N13 [narrador] ¿Y vos cuál sos? Comentá el número.

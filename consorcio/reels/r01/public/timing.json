@@ -1,0 +1,810 @@
+{
+ "duration": 45.151,
+ "lines": [
+  {
+   "id": "N01",
+   "quien": "narrador",
+   "texto": "Tipos de vecinos en el grupo del edificio.",
+   "subs": "Tipos de vecinos en el grupo del edificio.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 0.25,
+   "end": 2.543,
+   "words": [
+    {
+     "w": "Tipos",
+     "t": 0.25
+    },
+    {
+     "w": "de",
+     "t": 0.578
+    },
+    {
+     "w": "vecinos",
+     "t": 0.709
+    },
+    {
+     "w": "en",
+     "t": 1.167
+    },
+    {
+     "w": "el",
+     "t": 1.298
+    },
+    {
+     "w": "grupo",
+     "t": 1.429
+    },
+    {
+     "w": "del",
+     "t": 1.757
+    },
+    {
+     "w": "edificio.",
+     "t": 1.954
+    }
+   ]
+  },
+  {
+   "id": "N02",
+   "quien": "narrador",
+   "texto": "Uno: la de los audios de cuatro minutos. Acá, Rosa Melpito.",
+   "subs": "Uno: la de los audios de 4 minutos. Acá, Rosa Melpito.",
+   "nombres": [
+    "Rosa Melpito"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 2.843,
+   "end": 7.176,
+   "words": [
+    {
+     "w": "Uno:",
+     "t": 2.843
+    },
+    {
+     "w": "la",
+     "t": 3.228
+    },
+    {
+     "w": "de",
+     "t": 3.421
+    },
+    {
+     "w": "los",
+     "t": 3.614
+    },
+    {
+     "w": "audios",
+     "t": 3.902
+    },
+    {
+     "w": "de",
+     "t": 4.48
+    },
+    {
+     "w": "4",
+     "t": 4.673
+    },
+    {
+     "w": "minutos.",
+     "t": 4.865
+    },
+    {
+     "w": "Acá,",
+     "t": 5.635
+    },
+    {
+     "w": "Rosa",
+     "t": 6.02
+    },
+    {
+     "w": "Melpito.",
+     "t": 6.405
+    }
+   ]
+  },
+  {
+   "id": "N03",
+   "quien": "rosa",
+   "texto": "Buenas tardes, vecinos. Antes de empezar, quiero aclarar tres puntos...",
+   "subs": "Buenas tardes, vecinos. Antes de empezar, quiero aclarar tres puntos...",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 7.316,
+   "end": 10.826,
+   "words": [
+    {
+     "w": "Buenas",
+     "t": 7.316
+    },
+    {
+     "w": "tardes,",
+     "t": 7.655
+    },
+    {
+     "w": "vecinos.",
+     "t": 8.052
+    },
+    {
+     "w": "Antes",
+     "t": 8.505
+    },
+    {
+     "w": "de",
+     "t": 8.788
+    },
+    {
+     "w": "empezar,",
+     "t": 8.901
+    },
+    {
+     "w": "quiero",
+     "t": 9.354
+    },
+    {
+     "w": "aclarar",
+     "t": 9.694
+    },
+    {
+     "w": "tres",
+     "t": 10.09
+    },
+    {
+     "w": "puntos...",
+     "t": 10.316
+    }
+   ]
+  },
+  {
+   "id": "N04",
+   "quien": "narrador",
+   "texto": "Dos: la que pregunta lo que ya se dijo. Dolores Delano.",
+   "subs": "Dos: la que pregunta lo que ya se dijo. Dolores Delano.",
+   "nombres": [
+    "Dolores Delano"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 11.126,
+   "end": 15.118,
+   "words": [
+    {
+     "w": "Dos:",
+     "t": 11.126
+    },
+    {
+     "w": "la",
+     "t": 11.481
+    },
+    {
+     "w": "que",
+     "t": 11.658
+    },
+    {
+     "w": "pregunta",
+     "t": 11.924
+    },
+    {
+     "w": "lo",
+     "t": 12.634
+    },
+    {
+     "w": "que",
+     "t": 12.811
+    },
+    {
+     "w": "ya",
+     "t": 13.078
+    },
+    {
+     "w": "se",
+     "t": 13.255
+    },
+    {
+     "w": "dijo.",
+     "t": 13.432
+    },
+    {
+     "w": "Dolores",
+     "t": 13.876
+    },
+    {
+     "w": "Delano.",
+     "t": 14.497
+    }
+   ]
+  },
+  {
+   "id": "N05",
+   "quien": "dolores",
+   "texto": "Perdón, ¿a qué hora viene el fumigador?",
+   "subs": "Perdón, ¿a qué hora viene el fumigador?",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 15.258,
+   "end": 16.807,
+   "words": [
+    {
+     "w": "Perdón,",
+     "t": 15.258
+    },
+    {
+     "w": "¿a",
+     "t": 15.586
+    },
+    {
+     "w": "qué",
+     "t": 15.68
+    },
+    {
+     "w": "hora",
+     "t": 15.821
+    },
+    {
+     "w": "viene",
+     "t": 16.009
+    },
+    {
+     "w": "el",
+     "t": 16.243
+    },
+    {
+     "w": "fumigador?",
+     "t": 16.337
+    }
+   ]
+  },
+  {
+   "id": "N06",
+   "quien": "narrador",
+   "texto": "Tres: el que contesta todo con un pulgar. Paco Gerte.",
+   "subs": "Tres: el que contesta todo con un pulgar. Paco Gerte.",
+   "nombres": [
+    "Paco Gerte"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 17.107,
+   "end": 21.059,
+   "words": [
+    {
+     "w": "Tres:",
+     "t": 17.107
+    },
+    {
+     "w": "el",
+     "t": 17.556
+    },
+    {
+     "w": "que",
+     "t": 17.735
+    },
+    {
+     "w": "contesta",
+     "t": 18.005
+    },
+    {
+     "w": "todo",
+     "t": 18.724
+    },
+    {
+     "w": "con",
+     "t": 19.083
+    },
+    {
+     "w": "un",
+     "t": 19.352
+    },
+    {
+     "w": "pulgar.",
+     "t": 19.532
+    },
+    {
+     "w": "Paco",
+     "t": 20.161
+    },
+    {
+     "w": "Gerte.",
+     "t": 20.52
+    }
+   ]
+  },
+  {
+   "id": "N07",
+   "quien": "narrador",
+   "texto": "Aunque le avises que hay olor a gas.",
+   "subs": "Aunque le avises que hay olor a gas.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 21.199,
+   "end": 23.162,
+   "words": [
+    {
+     "w": "Aunque",
+     "t": 21.199
+    },
+    {
+     "w": "le",
+     "t": 21.592
+    },
+    {
+     "w": "avises",
+     "t": 21.722
+    },
+    {
+     "w": "que",
+     "t": 22.115
+    },
+    {
+     "w": "hay",
+     "t": 22.311
+    },
+    {
+     "w": "olor",
+     "t": 22.508
+    },
+    {
+     "w": "a",
+     "t": 22.769
+    },
+    {
+     "w": "gas.",
+     "t": 22.9
+    }
+   ]
+  },
+  {
+   "id": "N08",
+   "quien": "narrador",
+   "texto": "Cuatro: el que solo aparece para cobrar. Jorge Nitales.",
+   "subs": "Cuatro: el que solo aparece para cobrar. Jorge Nitales.",
+   "nombres": [
+    "Jorge Nitales"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 23.662,
+   "end": 27.662,
+   "words": [
+    {
+     "w": "Cuatro:",
+     "t": 23.662
+    },
+    {
+     "w": "el",
+     "t": 24.258
+    },
+    {
+     "w": "que",
+     "t": 24.428
+    },
+    {
+     "w": "solo",
+     "t": 24.683
+    },
+    {
+     "w": "aparece",
+     "t": 25.024
+    },
+    {
+     "w": "para",
+     "t": 25.619
+    },
+    {
+     "w": "cobrar.",
+     "t": 25.96
+    },
+    {
+     "w": "Jorge",
+     "t": 26.555
+    },
+    {
+     "w": "Nitales.",
+     "t": 26.981
+    }
+   ]
+  },
+  {
+   "id": "N09",
+   "quien": "nitales",
+   "texto": "Les recuerdo que las expensas vencen el día diez.",
+   "subs": "Les recuerdo que las expensas vencen el día 10.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 27.802,
+   "end": 30.477,
+   "words": [
+    {
+     "w": "Les",
+     "t": 27.802
+    },
+    {
+     "w": "recuerdo",
+     "t": 28.007
+    },
+    {
+     "w": "que",
+     "t": 28.556
+    },
+    {
+     "w": "las",
+     "t": 28.762
+    },
+    {
+     "w": "expensas",
+     "t": 28.968
+    },
+    {
+     "w": "vencen",
+     "t": 29.517
+    },
+    {
+     "w": "el",
+     "t": 29.928
+    },
+    {
+     "w": "día",
+     "t": 30.065
+    },
+    {
+     "w": "10.",
+     "t": 30.271
+    }
+   ]
+  },
+  {
+   "id": "N10",
+   "quien": "narrador",
+   "texto": "Y cinco: la que nunca escribe. Hasta que escribe. Concha Tumadre.",
+   "subs": "Y cinco: la que nunca escribe. Hasta que escribe. Concha Tumadre.",
+   "nombres": [
+    "Concha Tumadre"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 30.777,
+   "end": 35.638,
+   "words": [
+    {
+     "w": "Y",
+     "t": 30.777
+    },
+    {
+     "w": "cinco:",
+     "t": 30.951
+    },
+    {
+     "w": "la",
+     "t": 31.471
+    },
+    {
+     "w": "que",
+     "t": 31.645
+    },
+    {
+     "w": "nunca",
+     "t": 31.905
+    },
+    {
+     "w": "escribe.",
+     "t": 32.339
+    },
+    {
+     "w": "Hasta",
+     "t": 33.034
+    },
+    {
+     "w": "que",
+     "t": 33.468
+    },
+    {
+     "w": "escribe.",
+     "t": 33.728
+    },
+    {
+     "w": "Concha",
+     "t": 34.423
+    },
+    {
+     "w": "Tumadre.",
+     "t": 34.944
+    }
+   ]
+  },
+  {
+   "id": "N11",
+   "quien": "concha",
+   "texto": "Ya vi quién estacionó en mi cochera.",
+   "subs": "Ya vi quién estacionó en mi cochera.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 36.238,
+   "end": 37.839,
+   "words": [
+    {
+     "w": "Ya",
+     "t": 36.238
+    },
+    {
+     "w": "vi",
+     "t": 36.345
+    },
+    {
+     "w": "quién",
+     "t": 36.452
+    },
+    {
+     "w": "estacionó",
+     "t": 36.718
+    },
+    {
+     "w": "en",
+     "t": 37.199
+    },
+    {
+     "w": "mi",
+     "t": 37.306
+    },
+    {
+     "w": "cochera.",
+     "t": 37.412
+    }
+   ]
+  },
+  {
+   "id": "N12",
+   "quien": "narrador",
+   "texto": "Ese día se fueron once del grupo.",
+   "subs": "Ese día se fueron 11 del grupo.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 38.339,
+   "end": 40.379,
+   "words": [
+    {
+     "w": "Ese",
+     "t": 38.339
+    },
+    {
+     "w": "día",
+     "t": 38.584
+    },
+    {
+     "w": "se",
+     "t": 38.829
+    },
+    {
+     "w": "fueron",
+     "t": 38.992
+    },
+    {
+     "w": "11",
+     "t": 39.482
+    },
+    {
+     "w": "del",
+     "t": 39.645
+    },
+    {
+     "w": "grupo.",
+     "t": 39.89
+    }
+   ]
+  },
+  {
+   "id": "N13",
+   "quien": "narrador",
+   "texto": "¿Y vos cuál sos? Comentá el número.",
+   "subs": "¿Y vos cuál sos? Comentá el número.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 40.679,
+   "end": 42.611,
+   "words": [
+    {
+     "w": "¿Y",
+     "t": 40.679
+    },
+    {
+     "w": "vos",
+     "t": 40.813
+    },
+    {
+     "w": "cuál",
+     "t": 41.012
+    },
+    {
+     "w": "sos?",
+     "t": 41.279
+    },
+    {
+     "w": "Comentá",
+     "t": 41.545
+    },
+    {
+     "w": "el",
+     "t": 42.011
+    },
+    {
+     "w": "número.",
+     "t": 42.144
+    }
+   ]
+  }
+ ],
+ "mensajes": [
+  {
+   "t": 0.0,
+   "de": "Jorge Nitales",
+   "tipo": "texto",
+   "texto": "📌 FUMIGACIÓN: jueves 10 hs.\nDejen las llaves en portería.",
+   "hora": "09:00"
+  },
+  {
+   "t": 0.0,
+   "de": "Paco Gerte",
+   "tipo": "sticker",
+   "texto": "👍",
+   "hora": "09:12"
+  },
+  {
+   "t": 3.902,
+   "de": "Rosa Melpito",
+   "tipo": "audio",
+   "texto": "4:12",
+   "hora": "10:31",
+   "play": [
+    7.316,
+    10.826
+   ]
+  },
+  {
+   "t": 15.258,
+   "de": "Dolores Delano",
+   "tipo": "texto",
+   "texto": "Perdón, ¿a qué hora viene el fumigador?",
+   "hora": "10:44"
+  },
+  {
+   "t": 22.508,
+   "de": "Rosa Melpito",
+   "tipo": "texto",
+   "texto": "HAY OLOR A GAS EN EL 3° 🚨",
+   "hora": "13:02"
+  },
+  {
+   "t": 23.35,
+   "de": "Paco Gerte",
+   "tipo": "sticker",
+   "texto": "👍",
+   "hora": "13:02"
+  },
+  {
+   "t": 27.802,
+   "de": "Jorge Nitales",
+   "tipo": "texto",
+   "texto": "Les recuerdo que las expensas vencen el día 10 💸",
+   "hora": "18:00"
+  },
+  {
+   "t": 33.034,
+   "de": "Concha Tumadre",
+   "tipo": "escribiendo",
+   "texto": "",
+   "hora": ""
+  },
+  {
+   "t": 36.238,
+   "de": "Concha Tumadre",
+   "tipo": "texto",
+   "texto": "Ya vi quién estacionó en mi cochera.",
+   "hora": "03:12"
+  },
+  {
+   "t": 38.439,
+   "de": "",
+   "tipo": "sistema",
+   "texto": "1°A salió del grupo",
+   "hora": ""
+  },
+  {
+   "t": 38.609,
+   "de": "",
+   "tipo": "sistema",
+   "texto": "2°C salió del grupo",
+   "hora": ""
+  },
+  {
+   "t": 38.779,
+   "de": "",
+   "tipo": "sistema",
+   "texto": "3°B salió del grupo",
+   "hora": ""
+  },
+  {
+   "t": 38.949,
+   "de": "",
+   "tipo": "sistema",
+   "texto": "4°D salió del grupo",
+   "hora": ""
+  },
+  {
+   "t": 39.119,
+   "de": "",
+   "tipo": "sistema",
+   "texto": "5°A salió del grupo",
+   "hora": ""
+  },
+  {
+   "t": 39.289,
+   "de": "",
+   "tipo": "sistema",
+   "texto": "6°B salió del grupo",
+   "hora": ""
+  },
+  {
+   "t": 39.459,
+   "de": "",
+   "tipo": "sistema",
+   "texto": "7°C salió del grupo",
+   "hora": ""
+  },
+  {
+   "t": 39.629,
+   "de": "",
+   "tipo": "sistema",
+   "texto": "PB salió del grupo",
+   "hora": ""
+  },
+  {
+   "t": 39.799,
+   "de": "",
+   "tipo": "sistema",
+   "texto": "2°A salió del grupo",
+   "hora": ""
+  },
+  {
+   "t": 39.969,
+   "de": "",
+   "tipo": "sistema",
+   "texto": "5°D salió del grupo",
+   "hora": ""
+  },
+  {
+   "t": 40.139,
+   "de": "",
+   "tipo": "sistema",
+   "texto": "1°B salió del grupo",
+   "hora": ""
+  }
+ ],
+ "tipos": [
+  [
+   1,
+   "LA DE LOS AUDIOS DE 4 MIN",
+   2.843
+  ],
+  [
+   2,
+   "LA QUE PREGUNTA LO QUE YA SE DIJO",
+   11.126
+  ],
+  [
+   3,
+   "EL DEL PULGAR 👍",
+   17.107
+  ],
+  [
+   4,
+   "EL QUE SOLO APARECE PARA COBRAR",
+   23.662
+  ],
+  [
+   5,
+   "LA QUE NUNCA ESCRIBE",
+   30.777
+  ]
+ ],
+ "final": 40.679,
+ "concha": [
+  30.777,
+  38.339
+ ],
+ "etiqueta": ""
+}

@@ -1,0 +1,116 @@
+[
+ {
+  "id": "N01",
+  "quien": "narrador",
+  "texto": "Tipos de vecinos en el grupo del edificio.",
+  "subs": "Tipos de vecinos en el grupo del edificio.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N02",
+  "quien": "narrador",
+  "texto": "Uno: la de los audios de cuatro minutos. Acá, Rosa Melpito.",
+  "subs": "Uno: la de los audios de 4 minutos. Acá, Rosa Melpito.",
+  "nombres": [
+   "Rosa Melpito"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N03",
+  "quien": "rosa",
+  "texto": "Buenas tardes, vecinos. Antes de empezar, quiero aclarar tres puntos...",
+  "subs": "Buenas tardes, vecinos. Antes de empezar, quiero aclarar tres puntos...",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N04",
+  "quien": "narrador",
+  "texto": "Dos: la que pregunta lo que ya se dijo. Dolores Delano.",
+  "subs": "Dos: la que pregunta lo que ya se dijo. Dolores Delano.",
+  "nombres": [
+   "Dolores Delano"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N05",
+  "quien": "dolores",
+  "texto": "Perdón, ¿a qué hora viene el fumigador?",
+  "subs": "Perdón, ¿a qué hora viene el fumigador?",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N06",
+  "quien": "narrador",
+  "texto": "Tres: el que contesta todo con un pulgar. Paco Gerte.",
+  "subs": "Tres: el que contesta todo con un pulgar. Paco Gerte.",
+  "nombres": [
+   "Paco Gerte"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N07",
+  "quien": "narrador",
+  "texto": "Aunque le avises que hay olor a gas.",
+  "subs": "Aunque le avises que hay olor a gas.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N08",
+  "quien": "narrador",
+  "texto": "Cuatro: el que solo aparece para cobrar. Jorge Nitales.",
+  "subs": "Cuatro: el que solo aparece para cobrar. Jorge Nitales.",
+  "nombres": [
+   "Jorge Nitales"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N09",
+  "quien": "nitales",
+  "texto": "Les recuerdo que las expensas vencen el día diez.",
+  "subs": "Les recuerdo que las expensas vencen el día 10.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N10",
+  "quien": "narrador",
+  "texto": "Y cinco: la que nunca escribe. Hasta que escribe. Concha Tumadre.",
+  "subs": "Y cinco: la que nunca escribe. Hasta que escribe. Concha Tumadre.",
+  "nombres": [
+   "Concha Tumadre"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N11",
+  "quien": "concha",
+  "texto": "Ya vi quién estacionó en mi cochera.",
+  "subs": "Ya vi quién estacionó en mi cochera.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N12",
+  "quien": "narrador",
+  "texto": "Ese día se fueron once del grupo.",
+  "subs": "Ese día se fueron 11 del grupo.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N13",
+  "quien": "narrador",
+  "texto": "¿Y vos cuál sos? Comentá el número.",
+  "subs": "¿Y vos cuál sos? Comentá el número.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ }
+]

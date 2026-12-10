@@ -1,0 +1,642 @@
+{
+ "duration": 39.587,
+ "lines": [
+  {
+   "id": "N01",
+   "quien": "narrador",
+   "texto": "Hay que pintar el hall del Consorcio Torre Molla. Jorge Nitales llamó a votar.",
+   "subs": "Hay que pintar el hall del Consorcio Torre Molla. Jorge Nitales llamó a votar.",
+   "nombres": [
+    "Jorge Nitales"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 0.25,
+   "end": 4.958,
+   "words": [
+    {
+     "w": "Hay",
+     "t": 0.25
+    },
+    {
+     "w": "que",
+     "t": 0.464
+    },
+    {
+     "w": "pintar",
+     "t": 0.678
+    },
+    {
+     "w": "el",
+     "t": 1.106
+    },
+    {
+     "w": "hall",
+     "t": 1.249
+    },
+    {
+     "w": "del",
+     "t": 1.534
+    },
+    {
+     "w": "Consorcio",
+     "t": 1.748
+    },
+    {
+     "w": "Torre",
+     "t": 2.39
+    },
+    {
+     "w": "Molla.",
+     "t": 2.747
+    },
+    {
+     "w": "Jorge",
+     "t": 3.175
+    },
+    {
+     "w": "Nitales",
+     "t": 3.532
+    },
+    {
+     "w": "llamó",
+     "t": 4.031
+    },
+    {
+     "w": "a",
+     "t": 4.388
+    },
+    {
+     "w": "votar.",
+     "t": 4.53
+    }
+   ]
+  },
+  {
+   "id": "N02",
+   "quien": "nitales",
+   "texto": "Señores, votemos el color.",
+   "subs": "Señores, votemos el color.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 5.098,
+   "end": 6.794,
+   "words": [
+    {
+     "w": "Señores,",
+     "t": 5.098
+    },
+    {
+     "w": "votemos",
+     "t": 5.688
+    },
+    {
+     "w": "el",
+     "t": 6.205
+    },
+    {
+     "w": "color.",
+     "t": 6.352
+    }
+   ]
+  },
+  {
+   "id": "N03",
+   "quien": "narrador",
+   "texto": "Rosa Melpito quiere blanco.",
+   "subs": "Rosa Melpito quiere blanco.",
+   "nombres": [
+    "Rosa Melpito"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 7.044,
+   "end": 8.746,
+   "words": [
+    {
+     "w": "Rosa",
+     "t": 7.044
+    },
+    {
+     "w": "Melpito",
+     "t": 7.328
+    },
+    {
+     "w": "quiere",
+     "t": 7.824
+    },
+    {
+     "w": "blanco.",
+     "t": 8.249
+    }
+   ]
+  },
+  {
+   "id": "N04",
+   "quien": "rosa",
+   "texto": "Blanco. Es elegante.",
+   "subs": "Blanco. Es elegante.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 8.886,
+   "end": 10.276,
+   "words": [
+    {
+     "w": "Blanco.",
+     "t": 8.886
+    },
+    {
+     "w": "Es",
+     "t": 9.426
+    },
+    {
+     "w": "elegante.",
+     "t": 9.581
+    }
+   ]
+  },
+  {
+   "id": "N05",
+   "quien": "narrador",
+   "texto": "Su hermana, Rosa Elorto, gris.",
+   "subs": "Su hermana, Rosa Elorto, gris.",
+   "nombres": [
+    "Rosa Elorto"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 10.526,
+   "end": 13.073,
+   "words": [
+    {
+     "w": "Su",
+     "t": 10.526
+    },
+    {
+     "w": "hermana,",
+     "t": 10.722
+    },
+    {
+     "w": "Rosa",
+     "t": 11.506
+    },
+    {
+     "w": "Elorto,",
+     "t": 11.898
+    },
+    {
+     "w": "gris.",
+     "t": 12.583
+    }
+   ]
+  },
+  {
+   "id": "N06",
+   "quien": "elorto",
+   "texto": "Blanco no, que se ensucia. Gris.",
+   "subs": "Blanco no, que se ensucia. Gris.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 13.213,
+   "end": 14.87,
+   "words": [
+    {
+     "w": "Blanco",
+     "t": 13.213
+    },
+    {
+     "w": "no,",
+     "t": 13.581
+    },
+    {
+     "w": "que",
+     "t": 13.765
+    },
+    {
+     "w": "se",
+     "t": 13.949
+    },
+    {
+     "w": "ensucia.",
+     "t": 14.072
+    },
+    {
+     "w": "Gris.",
+     "t": 14.563
+    }
+   ]
+  },
+  {
+   "id": "N07",
+   "quien": "narrador",
+   "texto": "Dolores Delano vota lo que sea más barato.",
+   "subs": "Dolores Delano vota lo que sea más barato.",
+   "nombres": [
+    "Dolores Delano"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 15.12,
+   "end": 17.828,
+   "words": [
+    {
+     "w": "Dolores",
+     "t": 15.12
+    },
+    {
+     "w": "Delano",
+     "t": 15.661
+    },
+    {
+     "w": "vota",
+     "t": 16.126
+    },
+    {
+     "w": "lo",
+     "t": 16.435
+    },
+    {
+     "w": "que",
+     "t": 16.59
+    },
+    {
+     "w": "sea",
+     "t": 16.822
+    },
+    {
+     "w": "más",
+     "t": 17.054
+    },
+    {
+     "w": "barato.",
+     "t": 17.286
+    }
+   ]
+  },
+  {
+   "id": "N08",
+   "quien": "narrador",
+   "texto": "Paco Gerte ofrece media lata de verde que le sobró.",
+   "subs": "Paco Gerte ofrece media lata de verde que le sobró.",
+   "nombres": [
+    "Paco Gerte"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 17.968,
+   "end": 20.943,
+   "words": [
+    {
+     "w": "Paco",
+     "t": 17.968
+    },
+    {
+     "w": "Gerte",
+     "t": 18.251
+    },
+    {
+     "w": "ofrece",
+     "t": 18.606
+    },
+    {
+     "w": "media",
+     "t": 19.03
+    },
+    {
+     "w": "lata",
+     "t": 19.385
+    },
+    {
+     "w": "de",
+     "t": 19.668
+    },
+    {
+     "w": "verde",
+     "t": 19.81
+    },
+    {
+     "w": "que",
+     "t": 20.164
+    },
+    {
+     "w": "le",
+     "t": 20.376
+    },
+    {
+     "w": "sobró.",
+     "t": 20.518
+    }
+   ]
+  },
+  {
+   "id": "N09",
+   "quien": "paco",
+   "texto": "Es verde agua. Queda lindo.",
+   "subs": "Es verde agua. Queda lindo.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 21.083,
+   "end": 22.647,
+   "words": [
+    {
+     "w": "Es",
+     "t": 21.083
+    },
+    {
+     "w": "verde",
+     "t": 21.219
+    },
+    {
+     "w": "agua.",
+     "t": 21.559
+    },
+    {
+     "w": "Queda",
+     "t": 21.899
+    },
+    {
+     "w": "lindo.",
+     "t": 22.239
+    }
+   ]
+  },
+  {
+   "id": "N10",
+   "quien": "narrador",
+   "texto": "Rosa Lapija levantó la mano para los tres colores.",
+   "subs": "Rosa Lapija levantó la mano para los tres colores.",
+   "nombres": [
+    "Rosa Lapija"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 22.897,
+   "end": 25.749,
+   "words": [
+    {
+     "w": "Rosa",
+     "t": 22.897
+    },
+    {
+     "w": "Lapija",
+     "t": 23.168
+    },
+    {
+     "w": "levantó",
+     "t": 23.576
+    },
+    {
+     "w": "la",
+     "t": 24.051
+    },
+    {
+     "w": "mano",
+     "t": 24.187
+    },
+    {
+     "w": "para",
+     "t": 24.459
+    },
+    {
+     "w": "los",
+     "t": 24.73
+    },
+    {
+     "w": "tres",
+     "t": 24.934
+    },
+    {
+     "w": "colores.",
+     "t": 25.206
+    }
+   ]
+  },
+  {
+   "id": "N11",
+   "quien": "narrador",
+   "texto": "Y cuando iban a contar los votos, habló Concha Tumadre.",
+   "subs": "Y cuando iban a contar los votos, habló Concha Tumadre.",
+   "nombres": [
+    "Concha Tumadre"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 26.099,
+   "end": 29.281,
+   "words": [
+    {
+     "w": "Y",
+     "t": 26.099
+    },
+    {
+     "w": "cuando",
+     "t": 26.232
+    },
+    {
+     "w": "iban",
+     "t": 26.629
+    },
+    {
+     "w": "a",
+     "t": 26.894
+    },
+    {
+     "w": "contar",
+     "t": 27.027
+    },
+    {
+     "w": "los",
+     "t": 27.425
+    },
+    {
+     "w": "votos,",
+     "t": 27.623
+    },
+    {
+     "w": "habló",
+     "t": 28.021
+    },
+    {
+     "w": "Concha",
+     "t": 28.353
+    },
+    {
+     "w": "Tumadre.",
+     "t": 28.75
+    }
+   ]
+  },
+  {
+   "id": "N12",
+   "quien": "concha",
+   "texto": "Lo pinto yo. Naranja.",
+   "subs": "Lo pinto yo. Naranja.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 29.581,
+   "end": 31.126,
+   "words": [
+    {
+     "w": "Lo",
+     "t": 29.581
+    },
+    {
+     "w": "pinto",
+     "t": 29.752
+    },
+    {
+     "w": "yo.",
+     "t": 30.182
+    },
+    {
+     "w": "Naranja.",
+     "t": 30.439
+    }
+   ]
+  },
+  {
+   "id": "N13",
+   "quien": "narrador",
+   "texto": "Nadie dijo nada. Hoy el hall es naranja.",
+   "subs": "Nadie dijo nada. Hoy el hall es naranja.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 31.726,
+   "end": 34.848,
+   "words": [
+    {
+     "w": "Nadie",
+     "t": 31.726
+    },
+    {
+     "w": "dijo",
+     "t": 32.199
+    },
+    {
+     "w": "nada.",
+     "t": 32.577
+    },
+    {
+     "w": "Hoy",
+     "t": 33.051
+    },
+    {
+     "w": "el",
+     "t": 33.334
+    },
+    {
+     "w": "hall",
+     "t": 33.524
+    },
+    {
+     "w": "es",
+     "t": 33.902
+    },
+    {
+     "w": "naranja.",
+     "t": 34.091
+    }
+   ]
+  },
+  {
+   "id": "N14",
+   "quien": "narrador",
+   "texto": "¿Vos qué color votabas? Comentá.",
+   "subs": "¿Vos qué color votabas? Comentá.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 35.248,
+   "end": 37.047,
+   "words": [
+    {
+     "w": "¿Vos",
+     "t": 35.248
+    },
+    {
+     "w": "qué",
+     "t": 35.505
+    },
+    {
+     "w": "color",
+     "t": 35.698
+    },
+    {
+     "w": "votabas?",
+     "t": 36.019
+    },
+    {
+     "w": "Comentá.",
+     "t": 36.533
+    }
+   ]
+  }
+ ],
+ "escena": [
+  [
+   0.0,
+   "nitales"
+  ],
+  [
+   7.044,
+   "rosa"
+  ],
+  [
+   10.526,
+   "elorto"
+  ],
+  [
+   15.12,
+   "dolores"
+  ],
+  [
+   17.968,
+   "paco"
+  ],
+  [
+   22.897,
+   "lapija"
+  ],
+  [
+   28.021,
+   "concha"
+  ],
+  [
+   31.726,
+   "todos"
+  ]
+ ],
+ "votos": [
+  [
+   8.249,
+   0
+  ],
+  [
+   12.583,
+   1
+  ],
+  [
+   17.286,
+   3
+  ],
+  [
+   19.81,
+   2
+  ],
+  [
+   24.934,
+   0
+  ],
+  [
+   25.084,
+   1
+  ],
+  [
+   25.234,
+   2
+  ]
+ ],
+ "naranja": 30.439,
+ "pared": [
+  30.439,
+  32.025999999999996
+ ],
+ "concha": [
+  26.099,
+  35.248
+ ],
+ "final": 35.248,
+ "etiqueta": ""
+}

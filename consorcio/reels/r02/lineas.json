@@ -1,0 +1,128 @@
+[
+ {
+  "id": "N01",
+  "quien": "narrador",
+  "texto": "Hay que pintar el hall del Consorcio Torre Molla. Jorge Nitales llamó a votar.",
+  "subs": "Hay que pintar el hall del Consorcio Torre Molla. Jorge Nitales llamó a votar.",
+  "nombres": [
+   "Jorge Nitales"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N02",
+  "quien": "nitales",
+  "texto": "Señores, votemos el color.",
+  "subs": "Señores, votemos el color.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N03",
+  "quien": "narrador",
+  "texto": "Rosa Melpito quiere blanco.",
+  "subs": "Rosa Melpito quiere blanco.",
+  "nombres": [
+   "Rosa Melpito"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N04",
+  "quien": "rosa",
+  "texto": "Blanco. Es elegante.",
+  "subs": "Blanco. Es elegante.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N05",
+  "quien": "narrador",
+  "texto": "Su hermana, Rosa Elorto, gris.",
+  "subs": "Su hermana, Rosa Elorto, gris.",
+  "nombres": [
+   "Rosa Elorto"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N06",
+  "quien": "elorto",
+  "texto": "Blanco no, que se ensucia. Gris.",
+  "subs": "Blanco no, que se ensucia. Gris.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N07",
+  "quien": "narrador",
+  "texto": "Dolores Delano vota lo que sea más barato.",
+  "subs": "Dolores Delano vota lo que sea más barato.",
+  "nombres": [
+   "Dolores Delano"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N08",
+  "quien": "narrador",
+  "texto": "Paco Gerte ofrece media lata de verde que le sobró.",
+  "subs": "Paco Gerte ofrece media lata de verde que le sobró.",
+  "nombres": [
+   "Paco Gerte"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N09",
+  "quien": "paco",
+  "texto": "Es verde agua. Queda lindo.",
+  "subs": "Es verde agua. Queda lindo.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N10",
+  "quien": "narrador",
+  "texto": "Rosa Lapija levantó la mano para los tres colores.",
+  "subs": "Rosa Lapija levantó la mano para los tres colores.",
+  "nombres": [
+   "Rosa Lapija"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N11",
+  "quien": "narrador",
+  "texto": "Y cuando iban a contar los votos, habló Concha Tumadre.",
+  "subs": "Y cuando iban a contar los votos, habló Concha Tumadre.",
+  "nombres": [
+   "Concha Tumadre"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N12",
+  "quien": "concha",
+  "texto": "Lo pinto yo. Naranja.",
+  "subs": "Lo pinto yo. Naranja.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N13",
+  "quien": "narrador",
+  "texto": "Nadie dijo nada. Hoy el hall es naranja.",
+  "subs": "Nadie dijo nada. Hoy el hall es naranja.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N14",
+  "quien": "narrador",
+  "texto": "¿Vos qué color votabas? Comentá.",
+  "subs": "¿Vos qué color votabas? Comentá.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "N01",
+  "quien": "narrador",
+  "texto": "Lucas Trado le escribió al administrador, Jorge Nitales.",
+  "subs": "Lucas Trado le escribió al administrador, Jorge Nitales.",
+  "nombres": [
+   "Lucas Trado",
+   "Jorge Nitales"
+  ],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N02",
+  "quien": "lucas",
+  "texto": "Hola, se rompió el ascensor.",
+  "subs": "Hola, se rompió el ascensor.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N03",
+  "quien": "nitales",
+  "texto": "Estimado vecino, su reclamo es muy importante para nosotros.",
+  "subs": "Estimado vecino, su reclamo es muy importante para nosotros.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N04",
+  "quien": "narrador",
+  "texto": "Tres semanas después.",
+  "subs": "3 semanas después.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N05",
+  "quien": "lucas",
+  "texto": "¿Y el ascensor?",
+  "subs": "¿Y el ascensor?",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N06",
+  "quien": "nitales",
+  "texto": "Estamos evaluando presupuestos.",
+  "subs": "Estamos evaluando presupuestos.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N07",
+  "quien": "narrador",
+  "texto": "Dos meses después.",
+  "subs": "2 meses después.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N08",
+  "quien": "lucas",
+  "texto": "¿Hola?",
+  "subs": "¿Hola?",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N09",
+  "quien": "nitales",
+  "texto": "Le informo que las expensas aumentan un quince por ciento. Por mantenimiento del ascensor.",
+  "subs": "Le informo que las expensas aumentan un 15%. Por mantenimiento del ascensor.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N10",
+  "quien": "lucas",
+  "texto": "¡Pero si no anda!",
+  "subs": "¡Pero si no anda!",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N11",
+  "quien": "nitales",
+  "texto": "Por eso.",
+  "subs": "Por eso.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ },
+ {
+  "id": "N12",
+  "quien": "narrador",
+  "texto": "¿Tu administración también contesta así? Pasalo al grupo de tu edificio.",
+  "subs": "¿Tu administración también contesta así? Pasalo al grupo de tu edificio.",
+  "nombres": [],
+  "tono": "serio, de vecino chusma"
+ }
+]

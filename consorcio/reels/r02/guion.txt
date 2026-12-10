@@ -1,0 +1,14 @@
+N01 [narrador] Hay que pintar el hall del Consorcio Torre Molla. Jorge Nitales llamó a votar.
+N02 [nitales] Señores, votemos el color.
+N03 [narrador] Rosa Melpito quiere blanco.
+N04 [rosa] Blanco. Es elegante.
+N05 [narrador] Su hermana, Rosa Elorto, gris.
+N06 [elorto] Blanco no, que se ensucia. Gris.
+N07 [narrador] Dolores Delano vota lo que sea más barato.
+N08 [narrador] Paco Gerte ofrece media lata de verde que le sobró.
+N09 [paco] Es verde agua. Queda lindo.
+N10 [narrador] Rosa Lapija levantó la mano para los tres colores.
+N11 [narrador] Y cuando iban a contar los votos, habló Concha Tumadre.
+N12 [concha] Lo pinto yo. Naranja.
+N13 [narrador] Nadie dijo nada. Hoy el hall es naranja.
+N14 [narrador] ¿Vos qué color votabas? Comentá.

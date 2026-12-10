@@ -1,0 +1,12 @@
+N01 [narrador] Lucas Trado le escribió al administrador, Jorge Nitales.
+N02 [lucas] Hola, se rompió el ascensor.
+N03 [nitales] Estimado vecino, su reclamo es muy importante para nosotros.
+N04 [narrador] Tres semanas después.
+N05 [lucas] ¿Y el ascensor?
+N06 [nitales] Estamos evaluando presupuestos.
+N07 [narrador] Dos meses después.
+N08 [lucas] ¿Hola?
+N09 [nitales] Le informo que las expensas aumentan un quince por ciento. Por mantenimiento del ascensor.
+N10 [lucas] ¡Pero si no anda!
+N11 [nitales] Por eso.
+N12 [narrador] ¿Tu administración también contesta así? Pasalo al grupo de tu edificio.

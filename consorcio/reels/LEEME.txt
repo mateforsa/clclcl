@@ -1,0 +1,12 @@
+Reels de prueba (pedido "haceme los 3", 10/12/2026). Tienen el reparto del Consorcio Torre Molla, pero no son episodios.
+r01  Tipos de vecinos en el grupo del edificio   chat de grupo  45 s   5 nombres
+r02  ¿De qué color pintamos el hall?             hall + votos   40 s   7 nombres
+r03  La administración respondiendo tu reclamo   chat privado   33 s   2 nombres (menos que los 4-7 de la fórmula)
+Ninguno presenta un personaje nuevo: la fórmula pide uno por episodio y estos son pruebas.
+
+Cómo rehacer uno (ejemplo con r01):
+1. python3 consorcio/herramientas/voces.py consorcio/reels/r01        (voces Fish Audio vía Monid, ~1 centavo de dólar)
+2. python3 consorcio/reels/r01/armar.py                                (tiempos + sonido)
+3. npx remotion render consorcio/reels/r01/index.ts R01 consorcio/reels/r01/salida/r01.mp4 --public-dir=consorcio/reels/r01/public
+4. npx remotion still consorcio/reels/r01/index.ts Portada consorcio/reels/r01/salida/r01_portada.png --public-dir=consorcio/reels/r01/public
+Guion: rXX/lineas.json (y guion.txt para leerlo). Revisión de copia: APROBADO en los 3 guiones y descripciones.
