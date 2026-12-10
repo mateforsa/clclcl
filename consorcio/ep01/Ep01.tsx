@@ -16,7 +16,7 @@ const L = (id: string) => LINES.find((l) => l.id === id)!;
 const C = { pared: '#efe3c4', humedad: '#d6c79f', zocalo: '#5f8f6a', escalon: '#b9a58a', borde: '#8c7a62', baranda: '#3b2f2a', tinta: '#141414', amarillo: '#ffd60a' };
 
 // ---------- escalera (fondo dibujado en SVG, se desplaza al subir)
-const Escalera: React.FC<{ subida: number; piso: string }> = ({ subida, piso }) => {
+const Escalera: React.FC<{ subida: number; piso: string; sinCartel?: boolean }> = ({ subida, piso, sinCartel }) => {
   const f = useCurrentFrame();
   const tubo = Math.sin(f * 1.7) > 0.93 ? 0.55 : 1; // tubo fluorescente que titila
   const off = (subida * 260) % 260;
@@ -31,7 +31,7 @@ const Escalera: React.FC<{ subida: number; piso: string }> = ({ subida, piso }) 
         <rect x={340} y={90} width={400} height={34} rx={17} fill="#fffdf0" opacity={tubo} stroke={C.tinta} strokeWidth={8} />
         <rect x={0} y={0} width={1080} height={1920} fill="#000" opacity={(1 - tubo) * 0.18} />
         {/* cartel del piso */}
-        <g transform="translate(760 520)">
+        <g transform="translate(760 520)" opacity={sinCartel ? 0 : 1}>
           <rect x={0} y={0} width={220} height={170} rx={14} fill="#fff" stroke={C.tinta} strokeWidth={8} />
           <text x={110} y={128} textAnchor="middle" fontFamily="Poppins" fontWeight={900} fontSize={120} fill={C.tinta}>{piso}</text>
         </g>
@@ -227,6 +227,29 @@ const Ep01: React.FC = () => {
   );
 };
 
+// ---------- portada (1 cuadro). El texto queda dentro del recorte 3:4 de la grilla de Instagram (y 240-1680).
+const Portada: React.FC = () => {
+  const [ok, setOk] = React.useState(false); const [h] = React.useState(() => delayRender('fuentes'));
+  React.useEffect(() => { Promise.all([700, 900].map((w) => document.fonts.load(`${w} 40px Poppins`, 'Añ0¿°'))).then(() => { setOk(true); continueRender(h); }); }, [h]);
+  if (!ok) return null;
+  const txt = { fontFamily: 'Poppins', fontWeight: 900, lineHeight: 1.02, WebkitTextStroke: '14px #000', paintOrder: 'stroke fill' } as React.CSSProperties;
+  return (
+    <AbsoluteFill style={{ background: C.pared }}>
+      <Escalera subida={0} piso="3°" sinCartel />
+      <Img src={staticFile('lucas_trado_5B_v2.png')} style={{ position: 'absolute', left: 560, top: 820, height: 860, transform: 'rotate(4deg)' }} />
+      {[0, 1, 2].map((k) => <div key={k} style={{ position: 'absolute', left: 640 + k * 150, top: 780 + k * 40, width: 40, height: 58, borderRadius: '50% 50% 50% 50% / 60% 60% 40% 40%', background: '#7cc6ff', border: '7px solid #141414' }} />)}
+      <Img src={staticFile('dolores_delano_3B_v2.png')} style={{ position: 'absolute', left: -40, top: 700, height: 1180 }} />
+      <div style={{ position: 'absolute', top: 290, width: '100%', textAlign: 'center' }}>
+        <div style={{ ...txt, fontSize: 150, color: '#fff' }}>3 PISOS</div>
+        <div style={{ ...txt, fontSize: 100, color: C.amarillo }}>CON LA DEL 3°B</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 export const Root: React.FC = () => (
-  <Composition id="Ep01" component={Ep01} durationInFrames={Math.ceil(DUR * FPS)} fps={FPS} width={1080} height={1920} />
+  <>
+    <Composition id="Ep01" component={Ep01} durationInFrames={Math.ceil(DUR * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Portada" component={Portada} durationInFrames={1} fps={FPS} width={1080} height={1920} />
+  </>
 );

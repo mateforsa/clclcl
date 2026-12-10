@@ -1,0 +1,28 @@
+Fecha: 2026-12-10 | Fuente: patrones de investigacion-vecinos/patterns.txt (Reels de Instagram vía Apify, 2026-12-08) y CONSORCIO_TORRE_MOLLA_INFO.txt
+
+EPISODIO 1 · "La del 3°B" — DESCRIPCIÓN (copiar y pegar)
+==================================================================
+Tres meses sin ascensor y la del 3°B ya sabe la vida de todo el edificio 🏢
+¿Quién es la Dolores de tu edificio? 👇
+Pasalo al chat de tu edificio.
+
+#humorargentino #animacion #vecinos
+==================================================================
+
+POR QUÉ ASÍ
+- Primera frase nombra al personaje tipo (la chusma) y la situación (sin ascensor). PATRÓN 9: 5 de 10 virales lo hacen. DATO.
+- Pregunta al público: 3 de 10 virales la usan. DATO (señal débil). Repite la pregunta del cartel final.
+- "Pasalo al chat de tu edificio": 0 de 10 virales piden compartir. Es un experimento. SUPOSICIÓN.
+- 3 hashtags: 6 de 10 virales usan 3 o menos (PATRÓN 10). DATO.
+- Saqué #consorcio y #expensas de la lista base: en la búsqueda devolvían contenido de Brasil ("consórcio") y de inmobiliarias (search.txt). DATO.
+- Que esta descripción funcione mejor que otra: SUPOSICIÓN. No hay datos de eso.
+
+PORTADA
+- Archivo: salida/ep01_portada.png (1080×1920). Texto: "3 PISOS / CON LA DEL 3°B".
+- El texto y las caras quedan dentro del recorte 3:4 que muestra la grilla del perfil. DATO (medido en la imagen).
+- Dolores adelante, Lucas atrás transpirando: la imagen muestra el miedo, el texto dice la situación.
+- Portadas reales de los virales: no disponible (la herramienta no las devolvió). Que esta portada funcione: SUPOSICIÓN.
+- Cómo se pone: al subir el Reel, "Editar portada" → "Agregar desde la galería" → elegir ep01_portada.png.
+
+REVISIÓN DE COPIA
+../consorcio/ep01/DESCRIPCION_Y_PORTADA.txt: APROBADO - ninguna frase copiada
