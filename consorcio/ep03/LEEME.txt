@@ -1,0 +1,7 @@
+Episodio 3 · "El grupo del edificio"
+1. python3 consorcio/ep03/voces_monid.py      (voces, ~0,011 USD)
+2. python3 consorcio/ep03/armar.py             (tiempos, mensajes del chat y sonido)
+3. npx remotion render consorcio/ep03/index.ts Ep03 consorcio/ep03/salida/ep03.mp4 --public-dir=consorcio/ep03/public
+4. npx remotion still consorcio/ep03/index.ts Portada consorcio/ep03/salida/ep03_portada.png --public-dir=consorcio/ep03/public
+Los mensajes del chat (texto, hora, quién) se cambian en armar.py, lista M.
+Efectos de sonido compartidos: consorcio/herramientas/sonidos.py

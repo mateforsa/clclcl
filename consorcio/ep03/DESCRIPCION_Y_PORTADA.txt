@@ -1,0 +1,24 @@
+Fecha: 2026-12-10 | Fuente: idea elegida por el dueño (lista "otras ideas", n.º 1) y patrones de investigacion-vecinos/patterns.txt e investigacion-ia/cuentas_ia_parecidas.txt
+
+EPISODIO 3 · "El grupo del edificio" — DESCRIPCIÓN (copiar y pegar)
+==================================================================
+Ese grupo del edificio que no se puede silenciar 🔕
+¿Quién dejó la basura? Comentá A, B o C 👇
+Pasalo al chat de tu edificio.
+
+#humorargentino #animacion #vecinos
+==================================================================
+
+POR QUÉ ASÍ
+- Primera frase nombra la situación que todos tienen (el grupo del edificio). PATRÓN 9: 5 de 10 virales. DATO.
+- Voto A/B/C en comentarios: la mecánica de @nico.conquista (15 comentarios cada 1.000 vistas). DATO de esa cuenta. Que funcione en la tuya: SUPOSICIÓN.
+- Si ganan muchos votos, la respuesta puede ser el próximo episodio ("¿Quién fue?"). SUPOSICIÓN.
+
+PORTADA: salida/ep03_portada.png. "EL GRUPO DEL EDIFICIO" + el mensaje de Concha "Ya sé quién fue." Que funcione: SUPOSICIÓN.
+
+VIDEO: 51,4 s. Todo pasa en la pantalla de un chat inventado (sin logo ni colores de ninguna app real, por tu regla de no usar marcas).
+Voces: narrador ("locutor argentino") + audio de Rosa Melpito (voz "argentina", un poco más grave). Costo ~0,011 USD.
+Nombres: Rosa Melpito, Dolores Delano, Paco Gerte, Jorge Nitales, Elsa Capunta (primera aparición) y Concha Tumadre (6).
+
+REVISIÓN DE COPIA
+../consorcio/ep03/DESCRIPCION_Y_PORTADA.txt: APROBADO - ninguna frase copiada

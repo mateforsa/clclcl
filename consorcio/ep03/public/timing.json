@@ -1,0 +1,863 @@
+{
+ "duration": 51.422,
+ "lines": [
+  {
+   "id": "N01",
+   "quien": "narrador",
+   "texto": "¿Silenciaste el grupo de tu edificio? En el Consorcio Torre Molla no se puede.",
+   "subs": "¿Silenciaste el grupo de tu edificio? En el Consorcio Torre Molla no se puede.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 0.25,
+   "end": 4.709,
+   "words": [
+    {
+     "w": "¿Silenciaste",
+     "t": 0.25
+    },
+    {
+     "w": "el",
+     "t": 1.073
+    },
+    {
+     "w": "grupo",
+     "t": 1.21
+    },
+    {
+     "w": "de",
+     "t": 1.553
+    },
+    {
+     "w": "tu",
+     "t": 1.691
+    },
+    {
+     "w": "edificio?",
+     "t": 1.828
+    },
+    {
+     "w": "En",
+     "t": 2.445
+    },
+    {
+     "w": "el",
+     "t": 2.583
+    },
+    {
+     "w": "Consorcio",
+     "t": 2.72
+    },
+    {
+     "w": "Torre",
+     "t": 3.337
+    },
+    {
+     "w": "Molla",
+     "t": 3.68
+    },
+    {
+     "w": "no",
+     "t": 4.023
+    },
+    {
+     "w": "se",
+     "t": 4.16
+    },
+    {
+     "w": "puede.",
+     "t": 4.298
+    }
+   ]
+  },
+  {
+   "id": "N02",
+   "quien": "narrador",
+   "texto": "Ayer a la noche, alguien dejó una bolsa de basura en el palier del sexto.",
+   "subs": "Ayer a la noche, alguien dejó una bolsa de basura en el palier del 6°.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 4.849,
+   "end": 8.758,
+   "words": [
+    {
+     "w": "Ayer",
+     "t": 4.849
+    },
+    {
+     "w": "a",
+     "t": 5.124
+    },
+    {
+     "w": "la",
+     "t": 5.261
+    },
+    {
+     "w": "noche,",
+     "t": 5.398
+    },
+    {
+     "w": "alguien",
+     "t": 5.809
+    },
+    {
+     "w": "dejó",
+     "t": 6.289
+    },
+    {
+     "w": "una",
+     "t": 6.564
+    },
+    {
+     "w": "bolsa",
+     "t": 6.769
+    },
+    {
+     "w": "de",
+     "t": 7.112
+    },
+    {
+     "w": "basura",
+     "t": 7.25
+    },
+    {
+     "w": "en",
+     "t": 7.661
+    },
+    {
+     "w": "el",
+     "t": 7.798
+    },
+    {
+     "w": "palier",
+     "t": 7.935
+    },
+    {
+     "w": "del",
+     "t": 8.347
+    },
+    {
+     "w": "6°.",
+     "t": 8.553
+    }
+   ]
+  },
+  {
+   "id": "N03",
+   "quien": "narrador",
+   "texto": "La presidenta, Rosa Melpito, mandó un audio.",
+   "subs": "La presidenta, Rosa Melpito, mandó un audio.",
+   "nombres": [
+    "Rosa Melpito"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 8.898,
+   "end": 11.858,
+   "words": [
+    {
+     "w": "La",
+     "t": 8.898
+    },
+    {
+     "w": "presidenta,",
+     "t": 9.054
+    },
+    {
+     "w": "Rosa",
+     "t": 9.911
+    },
+    {
+     "w": "Melpito,",
+     "t": 10.222
+    },
+    {
+     "w": "mandó",
+     "t": 10.845
+    },
+    {
+     "w": "un",
+     "t": 11.235
+    },
+    {
+     "w": "audio.",
+     "t": 11.391
+    }
+   ]
+  },
+  {
+   "id": "N04",
+   "quien": "rosa",
+   "texto": "Buenas noches, vecinos. Perdón la hora. Les quiero comentar algo gravísimo, porque yo...",
+   "subs": "Buenas noches, vecinos. Perdón la hora. Les quiero comentar algo gravísimo, porque yo...",
+   "nombres": [],
+   "tono": "presidenta indignada, formal, de audio largo",
+   "start": 11.998,
+   "end": 16.77,
+   "words": [
+    {
+     "w": "Buenas",
+     "t": 11.998
+    },
+    {
+     "w": "noches,",
+     "t": 12.375
+    },
+    {
+     "w": "vecinos.",
+     "t": 12.814
+    },
+    {
+     "w": "Perdón",
+     "t": 13.316
+    },
+    {
+     "w": "la",
+     "t": 13.693
+    },
+    {
+     "w": "hora.",
+     "t": 13.819
+    },
+    {
+     "w": "Les",
+     "t": 14.133
+    },
+    {
+     "w": "quiero",
+     "t": 14.321
+    },
+    {
+     "w": "comentar",
+     "t": 14.698
+    },
+    {
+     "w": "algo",
+     "t": 15.2
+    },
+    {
+     "w": "gravísimo,",
+     "t": 15.451
+    },
+    {
+     "w": "porque",
+     "t": 16.079
+    },
+    {
+     "w": "yo...",
+     "t": 16.456
+    }
+   ]
+  },
+  {
+   "id": "N05",
+   "quien": "narrador",
+   "texto": "Duraba cuatro minutos.",
+   "subs": "Duraba cuatro minutos.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 17.12,
+   "end": 18.57,
+   "words": [
+    {
+     "w": "Duraba",
+     "t": 17.12
+    },
+    {
+     "w": "cuatro",
+     "t": 17.555
+    },
+    {
+     "w": "minutos.",
+     "t": 17.99
+    }
+   ]
+  },
+  {
+   "id": "N06",
+   "quien": "narrador",
+   "texto": "Dolores Delano no lo escuchó. Contestó: ¿quién fue?",
+   "subs": "Dolores Delano no lo escuchó. Contestó: ¿quién fue?",
+   "nombres": [
+    "Dolores Delano"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 18.71,
+   "end": 22.243,
+   "words": [
+    {
+     "w": "Dolores",
+     "t": 18.71
+    },
+    {
+     "w": "Delano",
+     "t": 19.272
+    },
+    {
+     "w": "no",
+     "t": 19.754
+    },
+    {
+     "w": "lo",
+     "t": 19.914
+    },
+    {
+     "w": "escuchó.",
+     "t": 20.075
+    },
+    {
+     "w": "Contestó:",
+     "t": 20.717
+    },
+    {
+     "w": "¿quién",
+     "t": 21.44
+    },
+    {
+     "w": "fue?",
+     "t": 21.921
+    }
+   ]
+  },
+  {
+   "id": "N07",
+   "quien": "narrador",
+   "texto": "Paco Gerte, el encargado, mandó un pulgar.",
+   "subs": "Paco Gerte, el encargado, mandó un pulgar.",
+   "nombres": [
+    "Paco Gerte"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 22.383,
+   "end": 25.159,
+   "words": [
+    {
+     "w": "Paco",
+     "t": 22.383
+    },
+    {
+     "w": "Gerte,",
+     "t": 22.691
+    },
+    {
+     "w": "el",
+     "t": 23.154
+    },
+    {
+     "w": "encargado,",
+     "t": 23.308
+    },
+    {
+     "w": "mandó",
+     "t": 24.079
+    },
+    {
+     "w": "un",
+     "t": 24.465
+    },
+    {
+     "w": "pulgar.",
+     "t": 24.619
+    }
+   ]
+  },
+  {
+   "id": "N08",
+   "quien": "narrador",
+   "texto": "Jorge Nitales avisó que la multa va en las expensas. De todos.",
+   "subs": "Jorge Nitales avisó que la multa va en las expensas. De todos.",
+   "nombres": [
+    "Jorge Nitales"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 25.299,
+   "end": 29.342,
+   "words": [
+    {
+     "w": "Jorge",
+     "t": 25.299
+    },
+    {
+     "w": "Nitales",
+     "t": 25.695
+    },
+    {
+     "w": "avisó",
+     "t": 26.25
+    },
+    {
+     "w": "que",
+     "t": 26.647
+    },
+    {
+     "w": "la",
+     "t": 26.884
+    },
+    {
+     "w": "multa",
+     "t": 27.043
+    },
+    {
+     "w": "va",
+     "t": 27.439
+    },
+    {
+     "w": "en",
+     "t": 27.598
+    },
+    {
+     "w": "las",
+     "t": 27.756
+    },
+    {
+     "w": "expensas.",
+     "t": 27.994
+    },
+    {
+     "w": "De",
+     "t": 28.707
+    },
+    {
+     "w": "todos.",
+     "t": 28.866
+    }
+   ]
+  },
+  {
+   "id": "N09",
+   "quien": "narrador",
+   "texto": "Elsa Capunta recordó que la calle se llama como ella.",
+   "subs": "Elsa Capunta recordó que la calle se llama como ella.",
+   "nombres": [
+    "Elsa Capunta"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 29.482,
+   "end": 32.386,
+   "words": [
+    {
+     "w": "Elsa",
+     "t": 29.482
+    },
+    {
+     "w": "Capunta",
+     "t": 29.746
+    },
+    {
+     "w": "recordó",
+     "t": 30.208
+    },
+    {
+     "w": "que",
+     "t": 30.67
+    },
+    {
+     "w": "la",
+     "t": 30.868
+    },
+    {
+     "w": "calle",
+     "t": 31.0
+    },
+    {
+     "w": "se",
+     "t": 31.33
+    },
+    {
+     "w": "llama",
+     "t": 31.462
+    },
+    {
+     "w": "como",
+     "t": 31.792
+    },
+    {
+     "w": "ella.",
+     "t": 32.056
+    }
+   ]
+  },
+  {
+   "id": "N10",
+   "quien": "narrador",
+   "texto": "Y a la una y media de la mañana, escribió Concha Tumadre.",
+   "subs": "Y a la una y media de la mañana, escribió Concha Tumadre.",
+   "nombres": [
+    "Concha Tumadre"
+   ],
+   "tono": "serio, de vecino chusma",
+   "start": 32.526,
+   "end": 35.943,
+   "words": [
+    {
+     "w": "Y",
+     "t": 32.526
+    },
+    {
+     "w": "a",
+     "t": 32.666
+    },
+    {
+     "w": "la",
+     "t": 32.805
+    },
+    {
+     "w": "una",
+     "t": 32.945
+    },
+    {
+     "w": "y",
+     "t": 33.154
+    },
+    {
+     "w": "media",
+     "t": 33.293
+    },
+    {
+     "w": "de",
+     "t": 33.642
+    },
+    {
+     "w": "la",
+     "t": 33.781
+    },
+    {
+     "w": "mañana,",
+     "t": 33.921
+    },
+    {
+     "w": "escribió",
+     "t": 34.409
+    },
+    {
+     "w": "Concha",
+     "t": 34.967
+    },
+    {
+     "w": "Tumadre.",
+     "t": 35.385
+    }
+   ]
+  },
+  {
+   "id": "N11",
+   "quien": "narrador",
+   "texto": "Ya sé quién fue.",
+   "subs": "Ya sé quién fue.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 36.843,
+   "end": 37.815,
+   "words": [
+    {
+     "w": "Ya",
+     "t": 36.843
+    },
+    {
+     "w": "sé",
+     "t": 36.993
+    },
+    {
+     "w": "quién",
+     "t": 37.142
+    },
+    {
+     "w": "fue.",
+     "t": 37.516
+    }
+   ]
+  },
+  {
+   "id": "N12",
+   "quien": "narrador",
+   "texto": "Y se fue del grupo.",
+   "subs": "Y se fue del grupo.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 38.115,
+   "end": 39.209,
+   "words": [
+    {
+     "w": "Y",
+     "t": 38.115
+    },
+    {
+     "w": "se",
+     "t": 38.251
+    },
+    {
+     "w": "fue",
+     "t": 38.388
+    },
+    {
+     "w": "del",
+     "t": 38.593
+    },
+    {
+     "w": "grupo.",
+     "t": 38.798
+    }
+   ]
+  },
+  {
+   "id": "N13",
+   "quien": "narrador",
+   "texto": "La bolsa sigue ahí. El grupo tiene ciento ochenta mensajes sin leer.",
+   "subs": "La bolsa sigue ahí. El grupo tiene 180 mensajes sin leer.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 39.349,
+   "end": 43.691,
+   "words": [
+    {
+     "w": "La",
+     "t": 39.349
+    },
+    {
+     "w": "bolsa",
+     "t": 39.533
+    },
+    {
+     "w": "sigue",
+     "t": 39.995
+    },
+    {
+     "w": "ahí.",
+     "t": 40.457
+    },
+    {
+     "w": "El",
+     "t": 40.827
+    },
+    {
+     "w": "grupo",
+     "t": 41.011
+    },
+    {
+     "w": "tiene",
+     "t": 41.473
+    },
+    {
+     "w": "180",
+     "t": 41.935
+    },
+    {
+     "w": "mensajes",
+     "t": 42.212
+    },
+    {
+     "w": "sin",
+     "t": 42.952
+    },
+    {
+     "w": "leer.",
+     "t": 43.229
+    }
+   ]
+  },
+  {
+   "id": "N14",
+   "quien": "narrador",
+   "texto": "¿Quién fue? ¿Dolores, Paco o Concha? Comentá A, B o C.",
+   "subs": "¿Quién fue? ¿Dolores, Paco o Concha? Comentá A, B o C.",
+   "nombres": [],
+   "tono": "serio, de vecino chusma",
+   "start": 43.831,
+   "end": 49.082,
+   "words": [
+    {
+     "w": "¿Quién",
+     "t": 43.831
+    },
+    {
+     "w": "fue?",
+     "t": 44.501
+    },
+    {
+     "w": "¿Dolores,",
+     "t": 44.948
+    },
+    {
+     "w": "Paco",
+     "t": 45.954
+    },
+    {
+     "w": "o",
+     "t": 46.401
+    },
+    {
+     "w": "Concha?",
+     "t": 46.624
+    },
+    {
+     "w": "Comentá",
+     "t": 47.406
+    },
+    {
+     "w": "A,",
+     "t": 48.188
+    },
+    {
+     "w": "B",
+     "t": 48.412
+    },
+    {
+     "w": "o",
+     "t": 48.635
+    },
+    {
+     "w": "C.",
+     "t": 48.859
+    }
+   ]
+  }
+ ],
+ "mensajes": [
+  {
+   "t": 0.0,
+   "de": "Paco Gerte",
+   "tipo": "texto",
+   "texto": "Mañana pasa el fumigador 🪳 Dejen las llaves",
+   "hora": "18:02"
+  },
+  {
+   "t": 0.0,
+   "de": "Dolores Delano",
+   "tipo": "texto",
+   "texto": "¿a qué hora?",
+   "hora": "18:05"
+  },
+  {
+   "t": 7.25,
+   "de": "Rosa Melpito",
+   "tipo": "foto",
+   "texto": "¿¿Y ESTO QUÉ ES??",
+   "hora": "23:04"
+  },
+  {
+   "t": 11.391,
+   "de": "Rosa Melpito",
+   "tipo": "audio",
+   "texto": "4:12",
+   "hora": "23:06",
+   "play": [
+    11.998,
+    16.77
+   ]
+  },
+  {
+   "t": 21.067,
+   "de": "Dolores Delano",
+   "tipo": "texto",
+   "texto": "¿quién fue?",
+   "hora": "23:11"
+  },
+  {
+   "t": 24.619,
+   "de": "Paco Gerte",
+   "tipo": "sticker",
+   "texto": "👍",
+   "hora": "23:15"
+  },
+  {
+   "t": 27.043,
+   "de": "Jorge Nitales",
+   "tipo": "texto",
+   "hora": "23:40",
+   "texto": "Se aplicará MULTA en las expensas de TODOS los propietarios.\nSaludos. La Administración"
+  },
+  {
+   "t": 30.208,
+   "de": "Elsa Capunta",
+   "tipo": "texto",
+   "texto": "Les recuerdo que vivimos en AV. ELSA CAPUNTA. Como yo 🏛️",
+   "hora": "00:12"
+  },
+  {
+   "t": 34.409,
+   "de": "Concha Tumadre",
+   "tipo": "escribiendo",
+   "texto": "",
+   "hora": "01:30"
+  },
+  {
+   "t": 36.843,
+   "de": "Concha Tumadre",
+   "tipo": "texto",
+   "texto": "Ya sé quién fue.",
+   "hora": "01:31"
+  },
+  {
+   "t": 38.798,
+   "de": "Concha Tumadre",
+   "tipo": "sistema",
+   "texto": "Concha Tumadre salió del grupo",
+   "hora": ""
+  },
+  {
+   "t": 41.011,
+   "de": "Rosa Melpito",
+   "tipo": "texto",
+   "texto": "??",
+   "hora": "01:32",
+   "rafaga": true
+  },
+  {
+   "t": 41.231,
+   "de": "Dolores Delano",
+   "tipo": "texto",
+   "texto": "QUIÉN",
+   "hora": "01:33",
+   "rafaga": true
+  },
+  {
+   "t": 41.451,
+   "de": "Jorge Nitales",
+   "tipo": "texto",
+   "texto": "Concha volvé",
+   "hora": "01:34",
+   "rafaga": true
+  },
+  {
+   "t": 41.671,
+   "de": "Paco Gerte",
+   "tipo": "texto",
+   "texto": "yo no fui",
+   "hora": "01:35",
+   "rafaga": true
+  },
+  {
+   "t": 41.891,
+   "de": "Elsa Capunta",
+   "tipo": "texto",
+   "texto": "🙄",
+   "hora": "01:36",
+   "rafaga": true
+  },
+  {
+   "t": 42.111,
+   "de": "Rosa Melpito",
+   "tipo": "texto",
+   "texto": "🎤 2:40",
+   "hora": "01:37",
+   "rafaga": true
+  },
+  {
+   "t": 42.331,
+   "de": "Dolores Delano",
+   "tipo": "texto",
+   "texto": "¿fue el del 7°?",
+   "hora": "01:38",
+   "rafaga": true
+  },
+  {
+   "t": 42.551,
+   "de": "Jorge Nitales",
+   "tipo": "texto",
+   "texto": "@Concha Tumadre",
+   "hora": "01:32",
+   "rafaga": true
+  }
+ ],
+ "voto": 43.831,
+ "sinLeer": 41.935,
+ "etiqueta": ""
+}

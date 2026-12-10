@@ -1,0 +1,126 @@
+[
+{
+"id": "N01",
+"quien": "narrador",
+"texto": "¿Silenciaste el grupo de tu edificio? En el Consorcio Torre Molla no se puede.",
+"subs": "¿Silenciaste el grupo de tu edificio? En el Consorcio Torre Molla no se puede.",
+"nombres": [],
+"tono": "serio, de vecino chusma"
+},
+{
+"id": "N02",
+"quien": "narrador",
+"texto": "Ayer a la noche, alguien dejó una bolsa de basura en el palier del sexto.",
+"subs": "Ayer a la noche, alguien dejó una bolsa de basura en el palier del 6°.",
+"nombres": [],
+"tono": "serio, de vecino chusma"
+},
+{
+"id": "N03",
+"quien": "narrador",
+"texto": "La presidenta, Rosa Melpito, mandó un audio.",
+"subs": "La presidenta, Rosa Melpito, mandó un audio.",
+"nombres": [
+"Rosa Melpito"
+],
+"tono": "serio, de vecino chusma"
+},
+{
+"id": "N04",
+"quien": "rosa",
+"texto": "Buenas noches, vecinos. Perdón la hora. Les quiero comentar algo gravísimo, porque yo...",
+"subs": "Buenas noches, vecinos. Perdón la hora. Les quiero comentar algo gravísimo, porque yo...",
+"nombres": [],
+"tono": "presidenta indignada, formal, de audio largo"
+},
+{
+"id": "N05",
+"quien": "narrador",
+"texto": "Duraba cuatro minutos.",
+"subs": "Duraba cuatro minutos.",
+"nombres": [],
+"tono": "serio, de vecino chusma"
+},
+{
+"id": "N06",
+"quien": "narrador",
+"texto": "Dolores Delano no lo escuchó. Contestó: ¿quién fue?",
+"subs": "Dolores Delano no lo escuchó. Contestó: ¿quién fue?",
+"nombres": [
+"Dolores Delano"
+],
+"tono": "serio, de vecino chusma"
+},
+{
+"id": "N07",
+"quien": "narrador",
+"texto": "Paco Gerte, el encargado, mandó un pulgar.",
+"subs": "Paco Gerte, el encargado, mandó un pulgar.",
+"nombres": [
+"Paco Gerte"
+],
+"tono": "serio, de vecino chusma"
+},
+{
+"id": "N08",
+"quien": "narrador",
+"texto": "Jorge Nitales avisó que la multa va en las expensas. De todos.",
+"subs": "Jorge Nitales avisó que la multa va en las expensas. De todos.",
+"nombres": [
+"Jorge Nitales"
+],
+"tono": "serio, de vecino chusma"
+},
+{
+"id": "N09",
+"quien": "narrador",
+"texto": "Elsa Capunta recordó que la calle se llama como ella.",
+"subs": "Elsa Capunta recordó que la calle se llama como ella.",
+"nombres": [
+"Elsa Capunta"
+],
+"tono": "serio, de vecino chusma"
+},
+{
+"id": "N10",
+"quien": "narrador",
+"texto": "Y a la una y media de la mañana, escribió Concha Tumadre.",
+"subs": "Y a la una y media de la mañana, escribió Concha Tumadre.",
+"nombres": [
+"Concha Tumadre"
+],
+"tono": "serio, de vecino chusma"
+},
+{
+"id": "N11",
+"quien": "narrador",
+"texto": "Ya sé quién fue.",
+"subs": "Ya sé quién fue.",
+"nombres": [],
+"tono": "serio, de vecino chusma"
+},
+{
+"id": "N12",
+"quien": "narrador",
+"texto": "Y se fue del grupo.",
+"subs": "Y se fue del grupo.",
+"nombres": [],
+"tono": "serio, de vecino chusma"
+},
+{
+"id": "N13",
+"quien": "narrador",
+"texto": "La bolsa sigue ahí. El grupo tiene ciento ochenta mensajes sin leer.",
+"subs": "La bolsa sigue ahí. El grupo tiene 180 mensajes sin leer.",
+"nombres": [],
+"tono": "serio, de vecino chusma"
+},
+{
+"id": "N14",
+"quien": "narrador",
+"texto": "¿Quién fue? ¿Dolores, Paco o Concha? Comentá A, B o C.",
+"subs": "¿Quién fue? ¿Dolores, Paco o Concha? Comentá A, B o C.",
+"nombres": [],
+"tono": "serio, de vecino chusma"
+}
+]
