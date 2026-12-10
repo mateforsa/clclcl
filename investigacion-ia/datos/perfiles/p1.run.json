@@ -1,0 +1,43 @@
+{
+  "runId": "01M9GBDDP6JMHV2NQN4S8ZMPXY",
+  "provider": "scrapecreators",
+  "endpoint": "/instagram/search-profiles",
+  "tenantId": "main",
+  "status": "COMPLETED",
+  "output": null,
+  "providerResponse": {
+    "httpStatus": 404,
+    "error": {
+      "success": false,
+      "error": "not_found",
+      "errorStatus": 404,
+      "message": "No profiles found"
+    }
+  },
+  "price": {
+    "type": "PER_CALL",
+    "amount": {
+      "value": 0.00188,
+      "currency": "USD"
+    },
+    "notes": [
+      "Billed per call. Requests that return an error status are free, and so is a successful response the upstream does not charge for (an empty page, a missing transcript, a cursor past the last page). A cache hit (cache_max_age) is billed like a live call. A failure reported inside a successful response is billed only when the upstream charged for it."
+    ]
+  },
+  "billing": {
+    "reportedCost": {
+      "currency": "USD",
+      "value": 0,
+      "unit": "MICRO_DOLLAR"
+    }
+  },
+  "resultCount": 0,
+  "billedUnits": 0,
+  "createdAt": "2026-12-10T16:08:37.472Z",
+  "completedAt": "2026-12-10T16:08:46.615Z",
+  "hints": {
+    "inspect the endpoint": "monid inspect -p scrapecreators -e /instagram/search-profiles",
+    "find other endpoints": "monid discover -q '<QUERY>'",
+    "run again": "monid run -p scrapecreators -e /instagram/search-profiles -i '<BODY>' --query '<QUERY_PARAMS>' --path '<PATH_PARAMS>'"
+  }
+}

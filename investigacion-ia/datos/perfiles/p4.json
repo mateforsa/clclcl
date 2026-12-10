@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "error": "internal_server_error",
+  "errorStatus": 500,
+  "message": "Google Search Element failed: Google Search Element error 429: Our systems have detected unusual traffic from your network."
+}

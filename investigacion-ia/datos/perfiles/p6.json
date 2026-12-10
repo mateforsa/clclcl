@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "error": "internal_server_error",
+  "errorStatus": 500,
+  "message": "Google Search Element failed: impit: Request was aborted through AbortSignal"
+}

@@ -1,0 +1,1270 @@
+{
+  "runId": "01M9GBE8WNS0N2QP5E7FG4C1ZP",
+  "provider": "scrapecreators",
+  "endpoint": "/instagram/search-reels",
+  "tenantId": "main",
+  "status": "COMPLETED",
+  "output": {
+    "success": true,
+    "reels": [
+      {
+        "id": "4046121314621027331",
+        "__typename": "XDTGraphVideo",
+        "shortcode": "DgmteX8H3QD",
+        "url": "https://www.instagram.com/reel/DgmteX8H3QD/",
+        "caption": "FUROR EN REDES POR EL TRÁILER DE \"BAÑEROS 8: CAMINO A MAR DEL PLATA\" 🎬🏖️🤣\n\nUn video paródico generado con inteligencia artificial imaginó una nueva entrega de la recordada saga humorística en las playas de \"La Feliz\" y rápidamente se volvió viral.\n\nBajo la frase \"Bañeros 8 'Camino a Mar del Plata', pronto en los cines 🤣\", el avance ficticio recrea la estética de un estreno de verano con escenas playeras y el espíritu de la clásica comedia argentina, cosechando miles de reproducciones y comentarios.\n\n🎥 Fuente del video: AI Videos Arg (@AiVideosArg)\n\n¿Te gustaría ver una nueva película de Bañeros filmada en Mar del Plata o preferís las clásicas? ¡Te leemos en los comentarios! 👇💬\n\n#MarDelPlata #Bañeros8 #Viral #InteligenciaArtificial #IA #MDQ",
+        "thumbnail_src": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/946193761_18186094942428571_8853702821265638561_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjEyMTMxNDYyMTAyNzMzMTE4MTg2MDk0OTM5NDI4NTcx.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=DACpPEeOfGgQ7kNvwEp1K1A&_nc_oc=AdoyNrefXO9Rpv5p9hx1zTuA9rKVoAA5U5Zhb07GJpt2cu3ul7WZSsgB9mAOwM9KCY4&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=RaVO3VeVvX0vJh4sshgrKw&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQVKmT9biS6pHQLxZi54CLTt0t3iMGMBmXn-7OjiRCAoPw&oe=6B20B780",
+        "display_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/946193761_18186094942428571_8853702821265638561_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjEyMTMxNDYyMTAyNzMzMTE4MTg2MDk0OTM5NDI4NTcx.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=DACpPEeOfGgQ7kNvwEp1K1A&_nc_oc=AdoyNrefXO9Rpv5p9hx1zTuA9rKVoAA5U5Zhb07GJpt2cu3ul7WZSsgB9mAOwM9KCY4&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=RaVO3VeVvX0vJh4sshgrKw&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQVKmT9biS6pHQLxZi54CLTt0t3iMGMBmXn-7OjiRCAoPw&oe=6B20B780",
+        "video_url": "https://scontent-lga3-3.cdninstagram.com/o1/v/t2/f2/m86/AQPiorzs7z6XgkjCOFDGgXTAaMRMos2eCo7TCFPUmr6pudr5fvBTJSrkCaGVK293TFb1NqM8D1Qe-6tB06UPjPEsHx9_dMv7K2Hsakg.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ohc=16vlEGj88LUQ7kNvwENIJGJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgxODYwOTQ3NzE0Mjg1NzEsImFzc2V0X2FnZV9kYXlzIjo0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2b24d2d28c630be2&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81N0ZBNkNDNTlFRkU0Qjk2OEQ0MkI5NDMzOTMxRjRERV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UzQjFBQTkwQUIwRTRGNDZCQzY4REE1ODAzOUNGOUFFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2857rhIrOQBUCKAJDMywXQDIAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=RaVO3VeVvX0vJh4sshgrKw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6JDEBAu8SYxbeMejAyzQsI15DWou5gSyCiz-briqtg4ZwvmFV0XZ3AifRLEPEIsTU8KbMRKEUleP7ZSIKK8xm6JsJ8DKZyrTMP1fK343o_Lzku5K5hE1JWaUwc&oh=00_AQUIr1YWGTfLKbk8w-zH_sGLMo3lfA5T9per6crnAcBKHQ&oe=6B1CACD6",
+        "has_audio": true,
+        "video_view_count": 36435,
+        "product_type": "clips",
+        "video_duration": 18.018,
+        "clips_music_attribution_info": {
+          "artist_name": "noticiasmdq",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29989398450746906"
+        },
+        "is_video": true,
+        "owner": {
+          "id": "12736484570",
+          "username": "noticiasmdq",
+          "is_verified": false,
+          "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/716590915_18166684951428571_6572440212443067181_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GENPtirbvUbzgIpAAC1zKQqN-zVbbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=EewYCxwHZ0wQ7kNvwEGU1HK&_nc_oc=AdrDIUhiGhVHSqvGSLgoxMN6lh-RzmyMpT-OSd-t-7TVzgB1_E0kaf1EyY5hFjIpLOE&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=RaVO3VeVvX0vJh4sshgrKw&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUC4b5AhVnOWezXbnDOvo2MM4f2dMcLYynIjd7QAm_ptQ&oe=6B208555",
+          "full_name": "NoticiasMDQ"
+        },
+        "taken_at": "2026-12-06T11:08:13.000Z",
+        "is_ad": false,
+        "like_count": 1732,
+        "is_paid_partnership": false,
+        "location": null,
+        "comment_count": 69,
+        "comments": [
+          {
+            "id": "18104473916534877",
+            "text": "Pobrecitos Gino y Emilio",
+            "owner": {
+              "id": "42721196490",
+              "username": "vivi_isss",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.2885-19/119885766_764523734345170_3612668226795997085_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GMZPJQfSpZuNVLcCAJ0HhI2cxiIybkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45ODMuQzMifQ%3D%3D&_nc_ohc=BB6btXTh1kcQ7kNvwHuTz8o&_nc_oc=AdrhsSHkfFXXn1xBUSe58q0vUofcB-sykH9ZQtywQzbjAQ8M6KX0woYsUgo6wBVVLn0&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUffMGxjZ9SExHDfsFLDFy9G9MZUzYi2FbqC9CE6m9svQ&oe=6B20BA4B",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-09T15:48:59.000Z"
+          },
+          {
+            "id": "18139587583792238",
+            "text": "Hace una con el negro olmedo👏",
+            "owner": {
+              "id": "73330417267",
+              "username": "julioc.ok08",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/886128742_17926004553441268_8317832927988038080_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GGZA0TT0X6Ytm68-AMA5xm364G5zbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NjMuQzMifQ%3D%3D&_nc_ohc=kmLZFEM-i1IQ7kNvwFranb0&_nc_oc=AdqtuGMgIGHfhWm5x1Rey_UOFi0Pee7OAyI0a737QrAkTzXsOgz34Vzu8OGqeWdPa0o&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=RaVO3VeVvX0vJh4sshgrKw&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW7kQbpvPbWYLIHeTOAN45klya1ZBEnS9wkMcmXsBbNSw&oe=6B209136",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T21:20:04.000Z"
+          },
+          {
+            "id": "18103555259378741",
+            "text": "Son mejores esos 10 segundos que las últimas 4 películas",
+            "owner": {
+              "id": "182850103",
+              "username": "maximarg",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.2885-19/274085358_1377318819371293_7529687044764156793_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GO41VhAdmfgGquQEAHlDByV50n5obkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=X0IPqFSSGRsQ7kNvwE7vOp1&_nc_oc=Adqn0aq6YqQaBkixzsLUVbIiznf2ZAhyAR1OCmAQeLQ0PvaxNO1ZasGiDhktyfy-S08&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX2D9Ll14JdvRKrjnyp87kPpiZp3l9uIlGqP59Zu_Hyzg&oe=6B20A270",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T20:36:12.000Z"
+          },
+          {
+            "id": "18086078303355814",
+            "text": "Falta Berugo!!!",
+            "owner": {
+              "id": "256909693",
+              "username": "ahtcb",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.2885-19/23161417_1951385298443717_3893928207954477056_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GElqYQHFnYhLxu4GAAAAAAATAwo2bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=fEbKp2y43ZsQ7kNvwFdPpcN&_nc_oc=AdpRprZMx52k_PVaHCObw2en7AEvspLy8ZiwlDJu6FQqIpHe00hBFQ24PJ_kUeCYMhA&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX2ZlhlBe_iqLER3C0ZtJqPwDx_7okOvH4HCVrOVRURoA&oe=6B209AA6",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T19:13:48.000Z"
+          },
+          {
+            "id": "18004429343820870",
+            "text": "Pero no habían muerto?",
+            "owner": {
+              "id": "39692988608",
+              "username": "dany_martin517",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.2885-19/491443273_1930730317334210_6239944380369511872_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GEnUSh3Cxrgu-dsGAMClHnJavJhWbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Amrc4dyBC2kQ7kNvwEbSjV7&_nc_oc=Adpe-dj1wvjxdE8ZX-_uCraW4zXhDdd193OIeltK1bD7qTO_lSeSBjmm3OO0Mm9YPLM&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWjTOnfXjyJLthuWOqpUWfz6psXYmYYrEXbvwrER5Z9RA&oe=6B20A03A",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T17:10:14.000Z"
+          },
+          {
+            "id": "18017982314763966",
+            "text": "Jajajajajajaja que carajos",
+            "owner": {
+              "id": "457973077",
+              "username": "martinvidela1980",
+              "is_verified": true,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.2885-19/352406195_795133185542379_218713082444021329_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GLNKARXryBJfK9MCAFF_zsJjBgkDbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy42NDAuQzMifQ%3D%3D&_nc_ohc=BSTI7_8_adYQ7kNvwF__x9q&_nc_oc=AdqAtMmTxLTbTzZdc-u29lCxZ4GLQoOTCWFaVCsPUQ_z-Ff53vj33dNeknHyuuTqQRA&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUmBFNOiBME-7Z7ITPIyZqtIUdQncqbvZRdeC4cKX_HtQ&oe=6B20AA66",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T15:29:44.000Z"
+          },
+          {
+            "id": "18118548098599526",
+            "text": "Berugooo...",
+            "owner": {
+              "id": "1500184712",
+              "username": "sermau69",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/515158914_18514745026024713_2016102520493454278_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GIKztB4JFWIAEMdBAMYzyISPovobbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDE0LkMzIn0%3D&_nc_ohc=SWU3-YCJscQQ7kNvwF2PkRh&_nc_oc=AdpOGjaoiijUbVCtlbyMHCaDS5kV2CClKr66Q5D5F-xU_j4T-t2PHJ2W_Otm4k23X1A&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=RaVO3VeVvX0vJh4sshgrKw&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXtR_TGcrocvhjPWRgnSpxkP9w2AV0pvm04e8XhafoxOw&oe=6B20A9DF",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T12:53:11.000Z"
+          },
+          {
+            "id": "18118280039134558",
+            "text": "Matrícula española 😂",
+            "owner": {
+              "id": "217311442",
+              "username": "floripon_pon_pon",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-19/589644084_18547052404031443_6016607620787446943_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GDRBJSPTPywmcuRBAJ_k8fXASH9TbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MTAuQzMifQ%3D%3D&_nc_ohc=-QAFG0KZ7CUQ7kNvwGhdXJu&_nc_oc=AdpzUnyu-7V4IAiXMBZfB777ErC6isEUZvcMJ4Mixq0N9gI9-VdAL9wZIBbyi9vGeYQ&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=RaVO3VeVvX0vJh4sshgrKw&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVXxiRyrNhwFaRVEvMqnqmAvE789FclGWG-kMQAYiQyUw&oe=6B20868E",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T07:18:17.000Z"
+          },
+          {
+            "id": "17892077622622311",
+            "text": "😂😂😂😂",
+            "owner": {
+              "id": "2007097361",
+              "username": "arielflavioformoso",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.2885-19/482679269_2037664836709889_1919420594371920879_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GOUZxRwBbsPQPj0HAO_DG27cJqMabkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=r_tH67B8QOoQ7kNvwEES96z&_nc_oc=Ado-fsNvBu_-NFBtcck2Z4ZBbSdloN85oKNy-6BQsp4sU3p2VxwZOXZ7062hEucJewI&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX0PqMdrNICzbBTVW0sACO9pK4cqKZE2DLjcqRDNi5wuQ&oe=6B2097DE",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T03:44:53.000Z"
+          },
+          {
+            "id": "18132942850649640",
+            "text": "Que es esta mier...?",
+            "owner": {
+              "id": "2142101681",
+              "username": "pablocastagnino",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/759521646_18569799439069682_7314949999950262812_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GG5hRS3ysR1bIvlBABxyx8hE7INlbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=b74SO41NpTsQ7kNvwF3JdRX&_nc_oc=AdqppkO1XTrAXKfgV2ZDJAfQUckCm7bWz8gk8_LkuChqbEIVg2XekGKwxpiQXlpJfz8&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=RaVO3VeVvX0vJh4sshgrKw&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWF0F-fy52v-4LSKtmFjfMm5XQuq1HjVFRts8dXBuA6ZQ&oe=6B208EFD",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T01:49:19.000Z"
+          },
+          {
+            "id": "18105545852060653",
+            "text": "Jajajajaj",
+            "owner": {
+              "id": "528990033",
+              "username": "sam_set",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.2885-19/275634291_453669196555009_4678701022506661627_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GHPYbRABY04XnJwBAPs2xIjKFe5AbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NjAuQzMifQ%3D%3D&_nc_ohc=FrRCqOtxfCkQ7kNvwEr_prW&_nc_oc=AdpN9yz4Lkl3LCwkJ7inRTCiyEGtQtldxqFWR5cQf3XxtOojE-z7mELG8fvq7TtyrDk&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU_SKQvM5cnXvdHACBYkgC7fihbUhIanH1GOy4u6WUPvw&oe=6B208E24",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T01:15:58.000Z"
+          },
+          {
+            "id": "18019388276995833",
+            "text": "Emilioooooooooo",
+            "owner": {
+              "id": "6321185168",
+              "username": "rodrigosarmiento1985",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-19/643086368_18340313632209169_1255540352435753973_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GCC4VCYR_R0HayhBAPUTGmRMk2wRbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=bJtYSSuC-nIQ7kNvwGlnWyx&_nc_oc=Adr5tVv84UAKY4_4lQdOWcNj_Hp_qk9l1l3YujRB_UVJARmf7l7jj8RDSFATh_UF8X0&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=RaVO3VeVvX0vJh4sshgrKw&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWcPHk32m_D3IJEoJLBh-6isMPj7lcxbJ54z4Gk15SSiQ&oe=6B20973A",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T01:03:52.000Z"
+          }
+        ]
+      },
+      {
+        "id": "4044082125428925934",
+        "__typename": "XDTGraphVideo",
+        "shortcode": "Dgfd0RAsqXu",
+        "url": "https://www.instagram.com/reel/Dgfd0RAsqXu/",
+        "caption": "Milei difundió un video hecho con IA en el que aparece golpeando a periodistas  En un contexto marcado por las dificultades económicas y sociales que atraviesa gran parte de la población, el mandatario eligió amplificar una producción que representa agresiones físicas contra trabajadores de prensa.  La publicación vuelve a poner en debate la violencia desde el poder, los ataques al periodismo y la responsabilidad institucional de quien ocupa la Presidencia.",
+        "thumbnail_src": "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/939694625_1673250550818036_2932241482501004812_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDA4MjEyNTQyODkyNTkzNDE1NTM5MDkzNzk5MDc1Mzc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=bfWw9rf_oEYQ7kNvwFSMF5K&_nc_oc=AdpUKYeFQYuDOh4exJOdroOZkMhBUAhXmkuroXvr-7olar_NYO4dSw7gSd49HXZdkIo&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=OHaoyHqUOQi6y9dgFd1pdQ&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQWju2_IC2_rnMc-FcVLMPAzgl-ZjLZoRBabpsug6KRBag&oe=6B209FB0",
+        "display_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/939694625_1673250550818036_2932241482501004812_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDA4MjEyNTQyODkyNTkzNDE1NTM5MDkzNzk5MDc1Mzc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=bfWw9rf_oEYQ7kNvwFSMF5K&_nc_oc=AdpUKYeFQYuDOh4exJOdroOZkMhBUAhXmkuroXvr-7olar_NYO4dSw7gSd49HXZdkIo&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=OHaoyHqUOQi6y9dgFd1pdQ&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQWju2_IC2_rnMc-FcVLMPAzgl-ZjLZoRBabpsug6KRBag&oe=6B209FB0",
+        "video_url": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQMTm6MVG7pHxrjD34I8cNsuGrPi9gytmXibwQrBL36ayb5Kbzbo5dWMxU2rOz7_Gv0tKNQmrlkEwMcGax0XgXNPqAenRlJ_xQE_lHo.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=maaTdGuPBboQ7kNvwGpGzTD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU1MzkwODY3NjU3NDI3NCwiYXNzZXRfYWdlX2RheXMiOjcsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo3NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=cc224b406f412887&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DNzA0QzQ5RDMyRjM0MDA5QUIwNkVFOUYyMzY4QkQ5QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU2MDUxNjdBMDY5OTRGMDJCRDk1MEIzQzc0ODA4N0RBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaE8fHqsdHCBRUCKAJDMywXQFNRBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=OHaoyHqUOQi6y9dgFd1pdQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1aCNuPVZY4iJHbWthsL8I3Hohe2duKBlfWUyluvofqUasgzSiuIPnNCHCz9ff-t750BdSHKBs9a6CMTMxKvEu2cu3dSm2k5ecsXRW3CzEO4paTcv73StNIYrK0&oh=00_AQV6r5HjkxLhGYZ0UtbeIe0ZcIaMwl6tShtwcI6onQqPyQ&oe=6B1CB832",
+        "has_audio": true,
+        "video_view_count": 1938,
+        "product_type": "clips",
+        "video_duration": 77.291,
+        "clips_music_attribution_info": {
+          "artist_name": "eldepartamentaldigital",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29487536004199009"
+        },
+        "is_video": true,
+        "owner": {
+          "id": "10567407612",
+          "username": "eldepartamentaldigital",
+          "is_verified": false,
+          "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/94976297_516735092356915_256163123822592000_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GCk5qQUzd5-D99UBAAAAAAABE44DbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjAuQzMifQ%3D%3D&_nc_ohc=xnIz18kz7A4Q7kNvwF6zT__&_nc_oc=AdoOH2UzqHjJGbqta4SPHXtjAam0d4jRXnDfqniB77s2ICjLiPPGx_dybYLSWbcIfKo&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUQEPqxxxqIyWyqk-mpjG5VgGdBXsCR1ly36HiZJgWljA&oe=6B209B10",
+          "full_name": "El Departamental"
+        },
+        "taken_at": "2026-12-03T15:37:45.000Z",
+        "is_ad": false,
+        "like_count": 38,
+        "is_paid_partnership": false,
+        "location": null,
+        "comment_count": 38,
+        "comments": [
+          {
+            "id": "18121490477111034",
+            "text": "Nunca más Kirchneristas💩, nunca más el decadente pasado, fuerza 🦁.",
+            "owner": {
+              "id": "8626769019",
+              "username": "eduardo.pereyra.7",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/41274647_322912285150266_3461849919541739520_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GBfNdQI6zAzgryUBAAAAAAAp9gowbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zOTcuQzMifQ%3D%3D&_nc_ohc=56uXg6jrY9gQ7kNvwF5Gg_N&_nc_oc=Adr-g3cwoxzHiBWnz90wFTgMfX0-nCl1dIz97kvLgv55aRS0m9E5-GRZSzkeV4nW1Lo&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU_yHKsr0zOmcUoMl3pJ9uwJLNqoh4LkewxHY0e5IXfUw&oe=6B20A4AD",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-06T14:58:06.000Z"
+          },
+          {
+            "id": "18154686748557872",
+            "text": "Que espanto!!! Malisimo spot",
+            "owner": {
+              "id": "32505009673",
+              "username": "butti.alejandra",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/361331728_959545202020100_681935217646033509_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GBB8iRUEj_mGs2gDAGXanqd3uHYJbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy42OTYuQzMifQ%3D%3D&_nc_ohc=ASns5nu9eokQ7kNvwEQna3K&_nc_oc=AdpARbZm-RF6fOQ11rCyk2cqISI0-qn0ND3oXGUVROZhvJC7umQaFtA0-pf9iqyV2Do&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXFAhsZMqkgGvSju3IigVguM0y-MDMlyTSxpA9YqyxtCA&oe=6B20AF6C",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-04T13:28:57.000Z"
+          },
+          {
+            "id": "17983457928134806",
+            "text": "Que haga un video ,arreglando los problemas del país, rutas en estados deplorables ,como para empezar, uno ve esto y no lo podes creer !!!!!",
+            "owner": {
+              "id": "29595957987",
+              "username": "nininachiaraviglio",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/830938580_18116231179989988_5363493804488377420_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GNQdhzHk8ybEnVxAAEzEibsy9W5KbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=4tQibpK-1KcQ7kNvwGhPi3h&_nc_oc=AdpjJJB8jbugVKho0MPf2DPWURI_B6_nqR2IPM1qe_lcX_cUopCOfEKQfXikV2oPi_U&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=OHaoyHqUOQi6y9dgFd1pdQ&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXlGIshFX3owuPzGl13R7FAcvKz58wNTeFI5oG0IOXmDg&oe=6B209F41",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-04T10:59:33.000Z"
+          },
+          {
+            "id": "18603331903070099",
+            "text": "Y el trabaja para el premio Nobel de la intelligences 😂",
+            "owner": {
+              "id": "1492524100",
+              "username": "pabloharispe",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/278365214_720632332428733_6866584010415211240_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GB6ElxC9JTBKaY8CAOgCLdnGAUtfbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=d760BO3lFxMQ7kNvwHuFGvW&_nc_oc=AdoYlhfbOAY1xuFAS-q93TpsPP6Xl6cOqK4sh2d0aVLTn70RYiSxhSj8Y9ERCuV8wxc&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUCwB-lShOmIPGlndIU3RfEalGmjf_NDKy7bvtv_Xy-7Q&oe=6B209D6E",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-04T03:14:36.000Z"
+          }
+        ]
+      },
+      {
+        "id": "4045513666725533460",
+        "__typename": "XDTGraphVideo",
+        "shortcode": "DgkjT7vKdcU",
+        "url": "https://www.instagram.com/reel/DgkjT7vKdcU/",
+        "caption": "Une vidéo IA, publiée ce mercredi, et montrant le président de l’Argentine Javier Milei en train de frapper des journalistes, a suscité l’indignation de la profession. Dans un communiqué, le Forum de journalisme argentin (Fopea) a dénoncé « une représentation de violence physique contre des journalistes réels ».\n#ebrainfo",
+        "thumbnail_src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/944887857_18653297656053777_440785248493470513_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTUxMzY2NjcyNTUzMzQ2MDE4NjUzMjk3NjUzMDUzNzc3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=U9laBNWaw0wQ7kNvwHQz0Ye&_nc_oc=AdrvVpUpMxbwzO3k_CXHn_hRqOBGXQzYSt1etgzbeuzSVpwrOaL3TFXgzDuQJQ6fJnM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=_HeawoMglXsB3T6end1zIw&_nc_ss=78b8c&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQXlgPCxpGLE7THO9uRu7UuXMrWirXrgRrQh597YkP3S4w&oe=6B20867D",
+        "display_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/944887857_18653297656053777_440785248493470513_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTUxMzY2NjcyNTUzMzQ2MDE4NjUzMjk3NjUzMDUzNzc3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=U9laBNWaw0wQ7kNvwHQz0Ye&_nc_oc=AdrvVpUpMxbwzO3k_CXHn_hRqOBGXQzYSt1etgzbeuzSVpwrOaL3TFXgzDuQJQ6fJnM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=_HeawoMglXsB3T6end1zIw&_nc_ss=78b8c&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQXlgPCxpGLE7THO9uRu7UuXMrWirXrgRrQh597YkP3S4w&oe=6B20867D",
+        "video_url": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m86/AQO4eztFomx6gycfFk-dALmkEu67CHy7zzOUXwAAFTPCc-9eQKf2VJvpC8TIW2X3NZWhPt-yJitoh0mxlzsWqp6txh3nm0qPwOJ5M8c.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=Cuh6TfqEu1MQ7kNvwHaZY1X&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg0ODA3MjA3Njg3MTAxMiwiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b54bea268f8c2e44&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82OTA2QjI3ODYwREY0NjgxQjU2NEEyNkZCRjM5MkQyQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0M2Q0E4QTg5N0IxQTQyMzJCQzFGRjE5MTkzNzFBN0U0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIlcr6-bPIBhUCKAJDMywXQD7XCj1wo9cYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=_HeawoMglXsB3T6end1zIw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_myh2tg8S9dKF1v07PTwaXlyyx_uR3NYjcYpbL-NJiVv3IusDpEAXksKvxLuzGM-wHvvOYJyhJ55C77sb8XVKuEZCytBQOtYHrJQV7xZ2scTsT0FfQETwUGHSw&oh=00_AQWscIUATAIR3HWkEUEQWOAR3wS8ThsryKgSeRQzs2X0PA&oe=6B1CC170",
+        "has_audio": true,
+        "video_view_count": 7556,
+        "product_type": "clips",
+        "video_duration": 30.848,
+        "clips_music_attribution_info": {
+          "artist_name": "lestrepublicain",
+          "song_name": "Une vidéo IA montre Milei frapper des journalistes",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "41599925686273556"
+        },
+        "is_video": true,
+        "owner": {
+          "id": "1492533776",
+          "username": "lestrepublicain",
+          "is_verified": true,
+          "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/472663616_2029965070760546_5232886601040691095_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GEBGLBxi_vISPjYHAJd-7nyj8p5IbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=iuUJpXWKLtEQ7kNvwHQP2WS&_nc_oc=Adp3yw0yRmY06w0cHaZIq1_I_1NhBqcbarq0x8hxAjxaJbOfTKOwGXadgkoNN6csWMo&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVVG6CQI0Vh7wHdXtr0xAGTtfE54e_meVC_E1Kl9pKUPQ&oe=6B209CA7",
+          "full_name": "L'Est Républicain"
+        },
+        "taken_at": "2026-12-05T15:01:13.000Z",
+        "is_ad": false,
+        "like_count": 55,
+        "is_paid_partnership": false,
+        "location": null,
+        "comment_count": 6,
+        "comments": [
+          {
+            "id": "18098859644173265",
+            "text": "",
+            "owner": {
+              "id": "44313605414",
+              "username": "arnaud_cardin",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.75761-19/491452675_18063414731477415_864864316914315746_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GAP5Sh2nEYB6lCxAAOKxlpSDnQAMbvEnAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Ngd8P12p9fIQ7kNvwGpOtRI&_nc_oc=Adqw_-G25P-60qi9J-H2fTwzrQeACXM_m0JK17Ea2-8AxcDXyaHr5AjXiUPr-8vp5Fw&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=_HeawoMglXsB3T6end1zIw&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUQpKS-hhXDfK4Wq4klH_tKtIVlCHeb1CWPCEJHM7VUVg&oe=6B20A360",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-07T11:37:21.000Z"
+          },
+          {
+            "id": "18345120355276284",
+            "text": "Comme tous les pervers narcissiques d'extrême droite, il a besoin de l'IA pour se sentir puissant alors que rien ne va dans son pays.",
+            "owner": {
+              "id": "5051893",
+              "username": "tibauh",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/729128122_18598158895059894_2331890895563285226_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GLqcdSu2k2pO7RJCAOpiBCVqilwgbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=5_K7lJLRqHUQ7kNvwEPi9VG&_nc_oc=AdrOZNDQRW6hDSm-qckk7Leee0NdWJ4EQkj5xZV0NRyGgEWqOyuGak8FscahwAVhGtc&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=_HeawoMglXsB3T6end1zIw&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUw1dfGR2dwAtgKgLw78HhhIWgUOJ18Bk93rTtbaUjiVg&oe=6B209D1C",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-06T11:05:28.000Z"
+          },
+          {
+            "id": "18043252718748629",
+            "text": "Qui a publié ?",
+            "owner": {
+              "id": "28634717830",
+              "username": "zeknef",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.2885-19/136983168_416042466380852_3118610180884093346_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GIAyKgg0jGtvY3oBAKJZg7hvh0crbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zNjMuQzMifQ%3D%3D&_nc_ohc=w7KhticsfAoQ7kNvwELfeqN&_nc_oc=Adq-C-GOuEBg_0EsPl7meg0GmCVhVw7YM4d2w-P_VwiJJ4QOcIy3i51IW3JMBvIUlQU&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVO2esL76UyEeBY38CCyyf0YN_N3lx5CE_01uSX5qTQvA&oe=6B20BC6E",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-06T06:05:14.000Z"
+          },
+          {
+            "id": "18134454376835533",
+            "text": "ah oui et le \"vous imaginez meme pas ce qu on va vous faire \" c est pas de l ia d un gugusse que vous etes incapable de citer le nom",
+            "owner": {
+              "id": "80032086762",
+              "username": "blondin2026",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.89012-19/573323465_1219825463302212_7278921664109726296_n.png?stp=dst-jpg_tt6&_nc_cat=1&ig_cache_key=YW5vbnltb3VzX3Byb2ZpbGVfcGlj.3-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=8nLvrw-UkZEQ7kNvwHQI_wf&_nc_oc=AdqkbOH4ULZ_wBL6Nk1fypQtXwEadLPIM-IWxY_2hKvJ4lj2zcSYxpY9dN2WnaHXxiE&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=_HeawoMglXsB3T6end1zIw&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWn6M5PNLhrVgunxgS9sT2lncAm9v87kdQpQYaFRJvhew&oe=6B209CD9",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-05T16:57:18.000Z"
+          },
+          {
+            "id": "18119270795039328",
+            "text": "Idiocracy everywere.",
+            "owner": {
+              "id": "41360467130",
+              "username": "_thekaiserdragon_",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/424916759_720453033610867_1819562958820413160_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GBe3UxlzTiWLP48CAOgO897eYkAZbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44OTkuQzMifQ%3D%3D&_nc_ohc=F6sSpP1TUOUQ7kNvwEETABB&_nc_oc=Ado6XpntVbJ2_rErY8X3HiMxv-jNGvrYD-thwwzlBWoEAKKEeb5FBaT7JWm_hVhDlCw&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV3ivcKd1gUUoMzXYdHvgaWWmZe8J3kvZkFx-OSPwEgKA&oe=6B2097F8",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-05T15:20:57.000Z"
+          }
+        ]
+      },
+      {
+        "id": "4047988714352480826",
+        "__typename": "XDTGraphVideo",
+        "shortcode": "DgtWEndxRI6",
+        "url": "https://www.instagram.com/reel/DgtWEndxRI6/",
+        "caption": "🎸 ¡Mirtha y Susana a puro hard rock!\n\nUn video creado con inteligencia artificial se volvió viral en TikTok, Instagram y X al mostrar a las dos divas de la televisión argentina como estrellas de la banda australiana AC/DC.\n\nEn las imágenes, recreadas con estética de recital multitudinario, Susana aparece con guitarra eléctrica en la piel de Angus Young, mientras que Mirtha toma el micrófono para cantar himnos como \"Thunderstruck\" y \"Highway to Hell\" con la voz de Brian Johnson.\n\nUn cruce inesperado entre su habitual elegancia y el humor digital que ya acumula miles de reproducciones.\n\n #MirthaLegrand #SusanaGimenez #InteligenciaArtificial #CiudadanoNews",
+        "thumbnail_src": "https://scontent-bos5-1.cdninstagram.com/v/t51.71878-15/946618109_1167296369346140_3050386787548989387_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Nzk4ODcxNDM1MjQ4MDgyNjE1NjY3NDk0NTg1NDc5ODI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=AIgBIq70_GIQ7kNvwEqtQjc&_nc_oc=AdqZexl734w7mLUrY-aLHA05HAfOlXTFtOfT89KZZnfxfmmdUEwVhD2cQXlv1B53k18&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=pwtHk-4jn6CT8JAWaN9K6w&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQW71PMUxVDxKV2AnljiAO3Ft7fbHmsUN2hdWG4R-rBV0g&oe=6B20B78F",
+        "display_url": "https://scontent-bos5-1.cdninstagram.com/v/t51.71878-15/946618109_1167296369346140_3050386787548989387_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Nzk4ODcxNDM1MjQ4MDgyNjE1NjY3NDk0NTg1NDc5ODI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=AIgBIq70_GIQ7kNvwEqtQjc&_nc_oc=AdqZexl734w7mLUrY-aLHA05HAfOlXTFtOfT89KZZnfxfmmdUEwVhD2cQXlv1B53k18&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=pwtHk-4jn6CT8JAWaN9K6w&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQW71PMUxVDxKV2AnljiAO3Ft7fbHmsUN2hdWG4R-rBV0g&oe=6B20B78F",
+        "video_url": "https://scontent-bos5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPwIvNX_mptv9w--reCnbavoEQ5mi9dqV_ClM6lGgsl-LiBii3cIRRrvhYCCZq9zHKWOXPI9pFOJJKwtTTtzuByjvBoDbSEllMZh-0.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_ohc=Tpc7-hWUS2sQ7kNvwEdTqP_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU2Njc0OTM0ODU0Nzk5MywiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=96f112191be85589&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83QkZBQzIzMzY3QjA0OUFBOEU1ODE4RDE3NEU4MTVERF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzZFMDhDQzExN0FCRTQxN0U5Nzk0NjREQ0U5OUE4M0U3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaytvql6LzIBRUCKAJDMywXQF5ogxJul40YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pwtHk-4jn6CT8JAWaN9K6w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8H5aMJTJguhSxeSwe6ziu6H4JxQwbWRHb2ESnQv-fYzFUjbABULuSjadW6eEdyKv10NxEyiRsdHqXPFmqdhoUkz5cFbj2VdF9_TD8ay4UogdWZeMS60WJoyZVU&oh=00_AQWfg6BMDe2kGZzRMfz5q8m8Twj_XG-S8bhglBQ76MZa7A&oe=6B1CBD23",
+        "has_audio": true,
+        "video_view_count": 743,
+        "product_type": "clips",
+        "video_duration": 121.649,
+        "clips_music_attribution_info": {
+          "artist_name": "ciudadano_news",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "30600393662884298"
+        },
+        "is_video": true,
+        "owner": {
+          "id": "3005152386",
+          "username": "ciudadano_news",
+          "is_verified": true,
+          "profile_pic_url": "https://scontent-bos5-1.cdninstagram.com/v/t51.2885-19/275424137_346227610894850_3815871629533710166_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GImjahACQsJl5DoBAFYH2ZoHs-Q0bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MjAuQzMifQ%3D%3D&_nc_ohc=uWFt3mdHZc0Q7kNvwE9tSRf&_nc_oc=Adr5D27GoXDdvk4-C7FxmFv_SlHaFltetIRLjfaKou0WI4BoosBETSXCbLMvb_LTW9M&_nc_zt=24&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVc8E1Jdy-HQIROYlS8y1Wg60sKXlPxN0Iv8VaKzYKBOw&oe=6B20B3F9",
+          "full_name": "Ciudadano News"
+        },
+        "taken_at": "2026-12-09T00:59:08.000Z",
+        "is_ad": false,
+        "like_count": 40,
+        "is_paid_partnership": false,
+        "location": null,
+        "comment_count": 4,
+        "comments": [
+          {
+            "id": "18149930881579588",
+            "text": "Higheay to hell no es Escalera al cielo..es Autopista al infierno...menos rock que Mirtha Legrand",
+            "owner": {
+              "id": "7072897881",
+              "username": "josefinapinciroli",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-bos5-1.cdninstagram.com/v/t51.2885-19/245418843_2628713860769826_2759632861060142429_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GFvLoA4iKOMjzVYJAF0V-El3L0wmbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MjAuQzMifQ%3D%3D&_nc_ohc=52KZYxDI98UQ7kNvwGDfTHO&_nc_oc=AdruI66QsIIWtQ--_OdnrcN3fSg_-wfLvwEnWOpvTXsgDKIwyk1l5swfC7Y0wxrcRqg&_nc_zt=24&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVcwPhT_DyraSUx07SYrwf-QjcQ6K2zZ7uojovbeWxw1g&oe=6B20BB88",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-09T23:54:43.000Z"
+          },
+          {
+            "id": "18104173385649826",
+            "text": "Escalera al cielo de AC/DC? Mirá vos lo que uno se viene a enterar jajaja",
+            "owner": {
+              "id": "1815106587",
+              "username": "kamikze22",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-bos5-1.cdninstagram.com/v/t51.2885-19/232719874_370565541094457_7629445979758712353_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GAIG3w05ZHEDB1EBACHWjDCyPOFpbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=7ct9CR5-pLEQ7kNvwFuXPAM&_nc_oc=Adrh9s-_Nja1Z7OLPt4X1v2CQsxDV4_xOpuRESt76LeaFhs564GSHjQCl8E-ATPEfCs&_nc_zt=24&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXMflDMKWhbo-mWfAQ5SDgumD-JcA8BGtZnhoZLQ7VEPA&oe=6B208D96",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-09T13:26:23.000Z"
+          },
+          {
+            "id": "18024687801212174",
+            "text": "Crack ale !!!",
+            "owner": {
+              "id": "66053363069",
+              "username": "nistalhernan",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-bos5-1.cdninstagram.com/v/t51.2885-19/455877432_1929857384194740_552078095375455317_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GDgjLBu0ItrvMdsGAFXUIEsaYKkHbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=wKLyNNtKDGwQ7kNvwESj2tQ&_nc_oc=Adr7lhB_IG2KIK1LSqc5FEbGBzZEGt64HSQ1MEXLDepfspBSDPGqoRwgbqIKrtRfJew&_nc_zt=24&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUKnm2xgI7rciSPmJ4Dma0ZlK2jItBdfCq9b6fCCg0E-Q&oe=6B209C9B",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-09T01:50:33.000Z"
+          }
+        ]
+      },
+      {
+        "id": "4044211417593340267",
+        "__typename": "XDTGraphVideo",
+        "shortcode": "Dgf7NtuOuFr",
+        "url": "https://www.instagram.com/reel/Dgf7NtuOuFr/",
+        "caption": "🇦🇷 Milei difundió un video creado con IA en el que se muestra vestido de superheroe, golpeando periodistas.\n\n🎥 @javiermilei \n\n#Argentina #Politica #Polianalitica",
+        "thumbnail_src": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/942370097_1048205361636390_2468466094581784793_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDIxMTQxNzU5MzM0MDI2NzM0NDAxMTM1NDk1MjQzOTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=ifPcDfKlLvIQ7kNvwEbQPls&_nc_oc=AdokyMPm-oInRzgkfSVFs-FmhpFUXVnpnC0FSrkgRvnYgGl-kKyIR3o02bO03WrtVjQ&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=nrwqG1AaFuKufPzvntb28w&_nc_ss=78b8c&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQVlQSD1grutO1KkSmQgTpM-qm7finZ1lT3oit52LcAPhg&oe=6B20B93E",
+        "display_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/942370097_1048205361636390_2468466094581784793_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDIxMTQxNzU5MzM0MDI2NzM0NDAxMTM1NDk1MjQzOTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=ifPcDfKlLvIQ7kNvwEbQPls&_nc_oc=AdokyMPm-oInRzgkfSVFs-FmhpFUXVnpnC0FSrkgRvnYgGl-kKyIR3o02bO03WrtVjQ&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=nrwqG1AaFuKufPzvntb28w&_nc_ss=78b8c&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQVlQSD1grutO1KkSmQgTpM-qm7finZ1lT3oit52LcAPhg&oe=6B20B93E",
+        "video_url": "https://scontent-lga3-3.cdninstagram.com/o1/v/t2/f2/m86/AQMSr7q4gSoRLdIePbfgcGZ_2l6CTEmwV-CaLK1cYV_xOzbqFDS1_Zy2z0MlIsoBIoCgVrEoE153xMvdjwi6k7yLLjiTPWSN2eoY41Y.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ohc=aNThjLOer7gQ7kNvwHfM2GN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzQ0MDExMzI4NjE5MTA4OCwiYXNzZXRfYWdlX2RheXMiOjYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=9dc3110924709d8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81REUzQUY2QzA1OEU0ODk2QjExNjI2QzZBQzJBNDlEOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0RDRTFERTM1OTVFOTRFMTM4RURGOTI5N0ZDMjBGMzNCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbg38im-bCcDBUCKAJDMywXQFAu6XjU_fQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=nrwqG1AaFuKufPzvntb28w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9FyUwx-JOmpy-UygCFB51zHXKKkdq6LVrT547EMrJpPRxFmExu2BthW3Rl0NExJVNAlgzW3a5C7Q9XJtWlR3DUvmIqlbfdwk5tfOqAuNEAJagTss6rjFR6_Bro&oh=00_AQU74n4L8xR5wol0MPEYU98OvsIewEyPOFzsNJzD6G3peg&oe=6B1CA93A",
+        "has_audio": true,
+        "video_view_count": 756,
+        "product_type": "clips",
+        "video_duration": 64.768,
+        "clips_music_attribution_info": {
+          "artist_name": "polianalitica",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29078595288478111"
+        },
+        "is_video": true,
+        "owner": {
+          "id": "543512919",
+          "username": "polianalitica",
+          "is_verified": false,
+          "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/763926030_18619333456024920_6160259470512967764_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GA6WiC1Y1ZlkLyZCAFRQKZhZo31VbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDAwLkMzIn0%3D&_nc_ohc=x51VAlq2VZYQ7kNvwGkGwwV&_nc_oc=Ado7b1XYpqV2RcVuNyCalbnVeTrlkHP5CSC8KOM7oz65LEDE_OOTckx4EXMZT2koNrE&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=nrwqG1AaFuKufPzvntb28w&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVo4euoH7LjL5NlGGpuWSYxmxEp941LJnsR3mWUSpSxCA&oe=6B2086FF",
+          "full_name": "𝙋𝙤𝙡𝙞𝙖𝙣𝙖𝙡𝙞𝙩𝙞𝙘𝙖"
+        },
+        "taken_at": "2026-12-03T19:54:06.000Z",
+        "is_ad": false,
+        "like_count": 15,
+        "is_paid_partnership": false,
+        "location": {
+          "__typename": "XDTLocationDict",
+          "pk": 2435402613411136,
+          "lat": -34.61105,
+          "lng": -58.378638333333,
+          "name": "Buenos Aires, Argentina",
+          "profile_pic_url": null
+        },
+        "comment_count": 18,
+        "comments": [
+          {
+            "id": "18655827544027121",
+            "text": "😂😂😂😂",
+            "owner": {
+              "id": "410871609",
+              "username": "anhelovictoria",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.2885-19/22639178_2059037080991053_4559699420743991296_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GEpyWQFNtcrtrlAHAAAAAAB3Tkc-bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MTAuQzMifQ%3D%3D&_nc_ohc=LhBUpzEIuAoQ7kNvwEtZVQ-&_nc_oc=AdoGoN05ZErIpO3q5uBvQpEGWMJWfwYl3F61HZ3rW3Z0bNo5k-x-SL8ZSKqQakLB4RE&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVMPNTFbyeqsvMK17tFhY3BeS95qyUqff6OTuTUcifxCw&oe=6B20AA92",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-05T00:13:09.000Z"
+          },
+          {
+            "id": "18133257463880766",
+            "text": "",
+            "owner": {
+              "id": "37286696936",
+              "username": "davidfedericooscar",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-19/730506933_18098492024240937_2473248914598718671_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GLWmiispOxOMe0xAAM-sxrPIvlIibmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy42NzIuQzMifQ%3D%3D&_nc_ohc=lWLJzPiY4yMQ7kNvwHNybIF&_nc_oc=AdqTLmEuuiezNI8bQS7pwwQovvRgHBQExTq73PtRBZha0ly69knru5oFH_AyPqLakjQ&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=nrwqG1AaFuKufPzvntb28w&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWnbtdl5nfTWwtpUhzXjC3Xwki0uRMjZhgA26zkb3zW3A&oe=6B209FB5",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-04T20:00:25.000Z"
+          },
+          {
+            "id": "18113220155362940",
+            "text": "LAMENTABLE",
+            "owner": {
+              "id": "4969308258",
+              "username": "lidiabonomini",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-19/581745533_18351667669164259_650496085959160527_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GH27rCLj4HSYvjJBAM_yYGO_BgcJbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=qdDM0kkqcdAQ7kNvwEiOlFe&_nc_oc=AdqMX5Q-LkycoaHXhkU5pMKTOfnR5uKV50eYCe39OdEcv37I9ejeHDk3m4a8k3MzGzc&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=nrwqG1AaFuKufPzvntb28w&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW8EUIbW29j2qj4IjLpLRI_tZJ3kD2TrO0QfVq2qbJz-A&oe=6B209B2F",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-04T16:04:19.000Z"
+          },
+          {
+            "id": "18131905184511343",
+            "text": "Cuanta seriedad, cuanto respeto por la presidencia de un país.",
+            "owner": {
+              "id": "72417755905",
+              "username": "juanrguzmanq",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/544111683_17875031103411906_8259731167317588318_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GEN8biDClkT-PoE-AF75Lxi8daBybmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=iqfdaHyIZv4Q7kNvwHvLnMa&_nc_oc=AdoDZTP3wXd2KltmH-ToPlZfljiImo8dULJZtwzeseNjVFv9vFfY6TmJ1cQu5N_chiE&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=nrwqG1AaFuKufPzvntb28w&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXc_cGNXjzGonNKoP687Q-gf-vUDZ3NvUPNdfmkOhfnBw&oe=6B20934F",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-04T14:29:35.000Z"
+          },
+          {
+            "id": "18084178085457808",
+            "text": "De seguro en esa IA le cosieron el culo para que nose cagara el traje.😂😂😂",
+            "owner": {
+              "id": "1504021100",
+              "username": "monchofuentes28",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.2885-19/221394042_160943762800006_8682742043575789497_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GHo0Mg2Gfc_jYJIAALknr6-iS394bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41NjUuQzMifQ%3D%3D&_nc_ohc=-F0vPw5iuakQ7kNvwGMTj9F&_nc_oc=Adp_pqmNEYiCgAOl28HWvUPzZ2xfE7w7zmecwOdlIRUw-jzhnpsg0RCP2v5L9F05S0A&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUo9OKSUEyeq89ARVGAJVn2r5OJqR_kTcSt_gis_U-lbg&oe=6B20882B",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-03T21:28:12.000Z"
+          },
+          {
+            "id": "17974534851196584",
+            "text": "Increíble que un personaje de ese nivel haya sido elegido presidente de un país tan grande como Argentina...A qué nivel han llegado los votantes...🤦🤦🤦🤦...La majestad del cargo de Presidente se fué por el desagüe...",
+            "owner": {
+              "id": "1633088650",
+              "username": "josesocas69",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.2885-19/261548761_4699165473469089_6831660841655134326_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GNnqlg_hcsm43bEQAHbozPxW785ebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMzQuQzMifQ%3D%3D&_nc_ohc=bNduQMZAy7sQ7kNvwG0KUk9&_nc_oc=AdoALlGJ2ZA7K4qmqtFI9JgBZ0BT0pZrvJeqe_KuYgAo7OnV2zZ7_n3GY4EryjBLyag&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW_7-DC0i2uArfkMHt7m8D9sGyDimwZ_PtWz7IEkxirSQ&oe=6B208BCB",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-03T21:27:59.000Z"
+          },
+          {
+            "id": "18013994939779122",
+            "text": "",
+            "owner": {
+              "id": "3013082166",
+              "username": "juanflo1701",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.2885-19/20482339_289138284887858_8547878877827956736_a.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GCOJOAEy-8JA_AYBAAAAAACNKqB2YUULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy40ODAuQzMifQ%3D%3D&_nc_ohc=mQO1m7wp9mQQ7kNvwE8iwqO&_nc_oc=AdoDBk_6ffZ5fL-B4BIle4rqh7OP_52FtFqAI6tKALnLDD11-MnxTGNgbTRuTrUaMMI&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWNZcvPfPhApFMA58b44zWg8jiMjns5avyNqe_2JOXzMA&oe=6B20BB63",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-03T20:25:53.000Z"
+          },
+          {
+            "id": "18133533034887934",
+            "text": "Dudo q en ese traje le entre el pañal 😂😂😂😂😂😂😂",
+            "owner": {
+              "id": "50785040381",
+              "username": "hermesm7",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.2885-19/279953459_752067102637648_6742787778621382172_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GDPArxBQ-n9EAKwCAByekoTCMZNdbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy42NDMuQzMifQ%3D%3D&_nc_ohc=ZLqBFO9v8WoQ7kNvwEJHVtP&_nc_oc=AdpZTq3JYaFMvjYEpCvaIDhzLbBfAiTKZ15CozVgm7FWmg63e6K1b2Q8xXK-FNegTgQ&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXmuSmb86nC5WDKJ4z9GU3cYqUsqyUbOvUd0bzD0Y8msQ&oe=6B20B541",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-03T20:07:29.000Z"
+          },
+          {
+            "id": "18157928992553120",
+            "text": "Digno representante de sus votantes",
+            "owner": {
+              "id": "199675091",
+              "username": "victor_sanchezgarcia",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/952287939_18661417375059092_4643944079584578088_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GMPCwjiUTKXRdUxCACjKaiSJmnJAbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=p3FGCq95Ih8Q7kNvwHSXG0k&_nc_oc=Adqt-yZrUOyuFueZk1Tlc25ek_esxAsujP-DzADezHDNiLviejAXOopM-8_PhJox1R0&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=nrwqG1AaFuKufPzvntb28w&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUCWZ-7fiFheplvBYBHORJJn-VjuX61wsjh1a2nQhmDnA&oe=6B20BCCD",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-03T20:07:19.000Z"
+          },
+          {
+            "id": "18112574327218783",
+            "text": "VIVA LA LIBERTAD CARAJO 🔥🔥🔥🔥",
+            "owner": {
+              "id": "3773947782",
+              "username": "marciofdcosta_",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.2885-19/31686868_228444517710469_3177348352392036352_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GNSA4wGFOlTixM8AAAAAAAB_NRgsbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MjAuQzMifQ%3D%3D&_nc_ohc=phpAU1lnuyoQ7kNvwGiCyTY&_nc_oc=Adqu25NUmvC552f5FV6Olo6j6SKxX4p38fNwhXD9ip5kB7Uzm02y5FV4X9g95O37Z_I&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUe0YdQy7lyCXRGMNkBlOGVWvoTwnbviUo8V2X9VCIBOQ&oe=6B20B6A2",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-03T20:01:19.000Z"
+          },
+          {
+            "id": "17951666055070401",
+            "text": "La distorsión mental de ese personaje es grave",
+            "owner": {
+              "id": "6011389989",
+              "username": "diego_marambio_s",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/690862021_18372898732205990_1231732836680165774_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GMW3LSmmZ23WDUZBAI5pgSx9-hcRbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=VxVLRVT_XaMQ7kNvwHwA_Ns&_nc_oc=Adrt5FnI5R9AzfNpQWe7b36rL_2oppUAIkfTx-nUNn_C6rPUA3V8WJcT3AxBtAzA7g8&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=nrwqG1AaFuKufPzvntb28w&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQULxO0tgUSCSK-SSgvO-UazTLctwNt363NtaB8YjzHhdg&oe=6B209772",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-03T20:00:47.000Z"
+          }
+        ]
+      },
+      {
+        "id": "4044747836297091497",
+        "__typename": "XDTGraphVideo",
+        "shortcode": "Dgh1LokhJmp",
+        "url": "https://www.instagram.com/reel/Dgh1LokhJmp/",
+        "caption": "Milei difundió un video hecho con IA en el que aparece golpeando a periodistas\n\nEn un contexto marcado por las dificultades económicas y sociales que atraviesa gran parte de la población, el mandatario eligió amplificar una producción que representa agresiones físicas contra trabajadores de prensa.\n\n#JavierMilei #InteligenciaArtificial #Periodismo #LibertadDePrensa #LaLibertadAvanza #JuventudLLA #PoliticaArgentina #Rosario #CongresoNacionalDeLaJuventud #Periodistas #RedesSociales #ActualidadArgentina #VorlyStreaming",
+        "thumbnail_src": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/940977318_18043633427909713_8732778001169676498_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDc0NzgzNjI5NzA5MTQ5NzE4MDQzNjMzNDI0OTA5NzEz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy5fSyJ9&_nc_ohc=_LijYFcHcccQ7kNvwHTs13J&_nc_oc=AdptQYfshfgTLlg2hv0o2aHTZBAev98e5vb2YJfyXcQ-dIj3_FKMyhgm-rO3yg0wHkU&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=TJRFWegAP65nVpQ89IdOHw&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQXOI78aly2gAcUh_VG82cqs0_PYzlq0PtwGFf3QyQsgiQ&oe=6B20A17E",
+        "display_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/940977318_18043633427909713_8732778001169676498_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDc0NzgzNjI5NzA5MTQ5NzE4MDQzNjMzNDI0OTA5NzEz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy5fSyJ9&_nc_ohc=_LijYFcHcccQ7kNvwHTs13J&_nc_oc=AdptQYfshfgTLlg2hv0o2aHTZBAev98e5vb2YJfyXcQ-dIj3_FKMyhgm-rO3yg0wHkU&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=TJRFWegAP65nVpQ89IdOHw&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQXOI78aly2gAcUh_VG82cqs0_PYzlq0PtwGFf3QyQsgiQ&oe=6B20A17E",
+        "video_url": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNKQRpWUrXF8cet3blb1BrXZQfHHeKUvIdYysMiWhrWeyX7J6pehwEkqaJeSJ66G86G1XOub31710YGxqnIyIrN7ar-L1OoEBXneqI.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=mZrYUcOyqy0Q7kNvwG-798R&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcyNDA0NzMzNTczMjMyNywiYXNzZXRfYWdlX2RheXMiOjYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=1f0340bdcc05d4a1&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wMzlDMTM2NTJEMUE0RTAyQURCMzgyMjYxOTc3MjMxNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0U3OTYwOTNGMjI1QzRCRDNBMzBGNzVERDE5MTUyMDA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbO0a3Q4YCQBhUCKAJDMywXQGULtkWhysEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=TJRFWegAP65nVpQ89IdOHw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyggsEYXSLi1fc_N66AZ7XbkcG1FbZAFnZIcn9JKsHs335En64BpAY0x_myFGn1pAna31wkXs1dI6Ap9mt1NbSYj_S0wb8ag5QInUoRTmQTo1YkEyXCcCcIaT-I&oh=00_AQXQ1MNTeqf5hdYSHZdfNit24Urgt8qmWVnwkPTScmd4Pw&oe=6B1CB6C1",
+        "has_audio": true,
+        "video_view_count": 105,
+        "product_type": "clips",
+        "video_duration": 168.367,
+        "clips_music_attribution_info": {
+          "artist_name": "vorlystreaming",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "28755713170773687"
+        },
+        "is_video": true,
+        "owner": {
+          "id": "57333061712",
+          "username": "vorlystreaming",
+          "is_verified": true,
+          "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/437485584_435647025623893_977434032883467346_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GBCAExpVszX6N4wBAFKEZQETi5ANbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=1Edip456dI4Q7kNvwE3bFsp&_nc_oc=Adrsm-yu37jmJ-myj2FXrVNp5nQaJ72koXZ4DsjhJ4QP9upSmXItFjuojvnHFuAGXpI&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVO5RXqT-vaT3EThD2WWROqR6MvjC_fLgYqeUJad_xGkQ&oe=6B2098CC",
+          "full_name": "Vorly Streaming"
+        },
+        "taken_at": "2026-12-04T13:40:40.000Z",
+        "is_ad": false,
+        "like_count": 11,
+        "is_paid_partnership": false,
+        "location": null,
+        "comment_count": 0,
+        "comments": []
+      },
+      {
+        "id": "4045755116262690165",
+        "__typename": "XDTGraphVideo",
+        "shortcode": "DglaNfJDo11",
+        "url": "https://www.instagram.com/reel/DglaNfJDo11/",
+        "caption": "🥊 La saga de videos hechos con inteligencia artificial sumó un nuevo capítulo. Esta vez, Axel Kicillof aparece en una versión alternativa del polémico clip que difundió Javier Milei y cambia por completo el desenlace de la pelea.\n\n🤖 En el video original, el Presidente aparecía caracterizado como una especie de Capitán América criollo que golpeaba a periodistas como Jorge Rial, Nelson Castro, Julia Mengolini y Ernesto Tenembaum. En la nueva versión, el gobernador bonaerense irrumpe en escena y derrota al personaje de Milei.\n\n🎬 La parodia circula en redes sociales después de que organizaciones periodísticas como FOPEA y ADEPA repudiaran el video difundido por el mandatario por representar agresiones contra trabajadores de prensa.\n\n🍿 La respuesta llegó en clave de humor, con un giro de guion que cambió al protagonista y el desenlace. Al Capitán América libertario le apareció un final que no estaba en sus planes.\n\n👉 Leé la nota completa en www.somoscitrica.com\n\n#Milei #Kicillof #InteligenciaArtificial #Periodistas #LibertadDePrensa",
+        "thumbnail_src": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/945581562_18428920762154027_8121386475280036578_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTc1NTExNjI2MjY5MDE2NTE4NDI4OTIwNzU5MTU0MDI3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=1mitH1yAQg4Q7kNvwELcp1k&_nc_oc=Adpdd6zipvYDQnhuCRP2A6PQnnh1-HNeVMzN942BqtzHv5sUUtCPIuyEw80fyJgk5lk&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=Gg8ZVjp6QV5EPVkBE8tCuw&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQW7wsnBc6oB4DED8NAW2TgB_cDhLg0mBip_MYdnenDeTA&oe=6B20AB6A",
+        "display_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/945581562_18428920762154027_8121386475280036578_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTc1NTExNjI2MjY5MDE2NTE4NDI4OTIwNzU5MTU0MDI3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=1mitH1yAQg4Q7kNvwELcp1k&_nc_oc=Adpdd6zipvYDQnhuCRP2A6PQnnh1-HNeVMzN942BqtzHv5sUUtCPIuyEw80fyJgk5lk&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=Gg8ZVjp6QV5EPVkBE8tCuw&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQW7wsnBc6oB4DED8NAW2TgB_cDhLg0mBip_MYdnenDeTA&oe=6B20AB6A",
+        "video_url": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQMc__v6mNI6DKGqxOYhIaXgb62SZoTb7AX2tPeI1SLaatIejG_SeLkGUBnr16yJzk518MZCh3AZsdZ2taJXdn6xoQ34PBO0ZztZSvE.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=DrJe5terQokQ7kNvwHsoDQN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg0Mjg5MjA1OTcxNTQwMjcsImFzc2V0X2FnZV9kYXlzIjo0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=603bd9aa40f960fa&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CMUM4NzlBNDhGRDU0NkUyOERDRjhDMTg0QUM4MDI2RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzMwRUQ3RTFGQkNENTQ2OTM5QUM1RDUwNDEzODFBMjFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbWo8ycrsC8QRUCKAJDMywXQC4Q5WBBiTcYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=Gg8ZVjp6QV5EPVkBE8tCuw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4weOPtuSKpQVa8juCPQ3ISO8VUDKt4EFLodYTxRmp29Bz-q5O0AMqlqCNInsRm-FcCpT67JukI0QgbBCT8-NRUreB7NPaW4kg5hwiJlPiZ6gX_MaEQ-V89xOv4&oh=00_AQWoaiR0eh6rVDHtvcguplskdkSW-5prlpsgh5z5020Z_g&oe=6B1CC191",
+        "has_audio": true,
+        "video_view_count": 77205,
+        "product_type": "clips",
+        "video_duration": 15.04,
+        "clips_music_attribution_info": {
+          "artist_name": "somoscitrica",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29240144698987634"
+        },
+        "is_video": true,
+        "owner": {
+          "id": "4771898026",
+          "username": "somoscitrica",
+          "is_verified": true,
+          "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/587019382_18374330344154027_4622998783622460559_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GHY0-SKrIyYpW0dBAI804WbmMChAbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44ODEuQzMifQ%3D%3D&_nc_ohc=mb7vTCr1PvIQ7kNvwGh_EwN&_nc_oc=Adrd7Pn41KMIUQiKrgPszf_DFDBE_ilXAZ7Qe9_fioJ1BqgKAB8sdB4Ylsis9xQid78&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=Gg8ZVjp6QV5EPVkBE8tCuw&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVF7tIfc0iVOg7w0jRMk8Skj26OhiC9uhJTiiua5bX_zw&oe=6B20BBE3",
+          "full_name": "Cítrica"
+        },
+        "taken_at": "2026-12-05T23:00:39.000Z",
+        "is_ad": false,
+        "like_count": 7902,
+        "is_paid_partnership": false,
+        "location": null,
+        "comment_count": 830,
+        "comments": [
+          {
+            "id": "17914488723597313",
+            "text": "LS virgotrolls peteras pagas llorando x el vídeo 😂",
+            "owner": {
+              "id": "49660605541",
+              "username": "maxi_x430",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/468751178_1479801046028134_6918851359915334487_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GEqT8Btmz68H30EFAFdbe3mnsgRgbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NjAuQzMifQ%3D%3D&_nc_ohc=-8rGV7JyRbYQ7kNvwE_y5Qw&_nc_oc=Ado-U6lZ4F5qoHOD6fIMHAur1epqeTU6Gi9YBfV-ehoLCYips9GAyOo_wXs0abiaeYE&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWxFhkdlKMVLvaM6kALzHpgdIYnfOLxwBqTikAuu_YwEA&oe=6B208847",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-10T14:30:00.000Z"
+          },
+          {
+            "id": "18203543632381436",
+            "text": "kkkkkkkkkkkk",
+            "owner": {
+              "id": "48969691144",
+              "username": "ricardospinazz89",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/846593287_18100076069635145_2929611563813598628_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GAf9dTJJxIlc7E1AAKR1-A4yEqgobmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41NDcuQzMifQ%3D%3D&_nc_ohc=QBM0CASvTnsQ7kNvwGlhOt6&_nc_oc=AdrsWCImKt3rPZ1u5bj-FDzLRkZFE6OJEO3AawMfmloppHJDos9JuAiG9J7igbhjKkA&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=Gg8ZVjp6QV5EPVkBE8tCuw&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUsG_GTWR19HWbRaCsxsxR-w-ETjKKKheGLA-irBElimQ&oe=6B2099BC",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-10T08:54:15.000Z"
+          },
+          {
+            "id": "18133682372311092",
+            "text": "Me gusta...si yo pudiera lo tiraría y q.se vayan...me canse de ver gente buscando en la basura comidas buscando en la",
+            "owner": {
+              "id": "31608278502",
+              "username": "sara.chavez.3597",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/90020388_1454984124686024_3238453470587518976_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GCSaXQXI3ufjTCsFAAAAAABGTPEsbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MjAuQzMifQ%3D%3D&_nc_ohc=1EKrjS3mMJcQ7kNvwGkI4P5&_nc_oc=AdoP8BQef3E9RC_w-PAxyo-ntcHkPgEqeqPo20Mkr2X3Kbgvt6xNHxN3Sj6U7uBlUpc&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWRcQWe5tNstPwk-Efdhy_lyoIwab6RWhvH7r-xMdfpzw&oe=6B208FC6",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-09T20:17:31.000Z"
+          },
+          {
+            "id": "17948991228088647",
+            "text": "Podrían dejar de gastar agua en estas boludeces? Que Milei gobierne aunque sea el tiempo que le queda y que el otro haga la oposición que corresponde. Fin",
+            "owner": {
+              "id": "6337400284",
+              "username": "jan.net.ttt",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/905131262_18377438101208285_1023928252084850643_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GP408zXdfOe9LkpBANMPAf1RuTUObmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Apy52tXOM9oQ7kNvwGf2LmW&_nc_oc=AdrlNJimtOgp1WwikhzySnZ76yAoVPBToULN6JaZ4s-rRlaPA37-SqrvqTvEyehQm4M&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=Gg8ZVjp6QV5EPVkBE8tCuw&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUZLzufU_pKVcj0jZHZg9J8z8TZ9RGI-wdf4Iqf3PCYew&oe=6B208948",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-09T15:40:24.000Z"
+          },
+          {
+            "id": "18113434462922445",
+            "text": "No es Milei,  está desabrigado...",
+            "owner": {
+              "id": "6902455107",
+              "username": "floppydelagente",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/483990381_2096087130868935_5200493064876490914_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GG0b2RzHjNpQYXIHAKKA2Jzj3CtIbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=i8Kok5BVK_4Q7kNvwFwwayM&_nc_oc=AdrZtsubObP1Vd7SmakADl941DkQNiyIgNYGiO5U2LEkSuCz_BiXp_2US7GFqFk2LqY&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWH8BsAEsgLd-ODdTDQ0h_uTHOVsRkhwgCrb675VquMyQ&oe=6B20854A",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-09T12:42:13.000Z"
+          },
+          {
+            "id": "18121520269789704",
+            "text": "",
+            "owner": {
+              "id": "56838911256",
+              "username": "soloevito.losconflictos",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/653570719_18003379052895257_1176344892001818629_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GJ_y9CYZXDRV_vU-AAUYHV1yN1MQbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=myWwojhQAFEQ7kNvwGX7Vxe&_nc_oc=Adp2EF7Z6RckctwR_0bhR1XfTUvGX-si6a8bq-PYDxJu9cB5n1TRDsjKfU7GR9APKy4&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=Gg8ZVjp6QV5EPVkBE8tCuw&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWzta2AdNBJTiOqEKje4HR13vdHCwsLJF-V7HHJlPDBWQ&oe=6B20927F",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T15:52:24.000Z"
+          },
+          {
+            "id": "17959436199335647",
+            "text": "👏👏👏👏👏👏👏",
+            "owner": {
+              "id": "5646178847",
+              "username": "emiliapapagno",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/731495688_18445067557186848_73831737037541959_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GAi9mSsgrZrzsIdBAEfSRduSTQYBbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=BZyMMzcg_EMQ7kNvwHH5HOM&_nc_oc=AdpLBQVuA-yd-rf3c2ZKIXYexs1dmEhw0Z0HGjOX8yCukgDtC8KY1D17kaSQBnf3WU8&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=Gg8ZVjp6QV5EPVkBE8tCuw&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXg1uPWbDXYANJ6YkV8anlLP4Lj-lia_AQ7RhUGMxamGg&oe=6B209A62",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T14:49:16.000Z"
+          },
+          {
+            "id": "18105752858184339",
+            "text": "Ni una propuesta. .. de aquel se vayan todos...siguen los mismos de siempre...",
+            "owner": {
+              "id": "3557001793",
+              "username": "diedanromer",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/937288945_18491918818113794_7771347241416783283_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GPHk3TcCeV5cTbJBALP120YkX9lrbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMTguQzMifQ%3D%3D&_nc_ohc=udAGQDjpS00Q7kNvwFhBxd4&_nc_oc=AdpvQzUP4bxie9DFXGixltyt4R_rmfIpkTKIcTjeAWlc4FbRTbAqH4RJzTJJVQ-VcLs&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=Gg8ZVjp6QV5EPVkBE8tCuw&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXEGrZ46ocYRncVcziZ0_Dy2GYkXsKWb-u13_NkbQOkvA&oe=6B20A5AE",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T14:05:03.000Z"
+          },
+          {
+            "id": "17870803545675166",
+            "text": "😂😂😂😂😂😂",
+            "owner": {
+              "id": "41089698301",
+              "username": "jorgemarcelowalter",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/464235619_522275777323341_9066319263095425122_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GGOsqxtNoS7OAdsBAGKIFZlVCdJ9bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy42NTkuQzMifQ%3D%3D&_nc_ohc=luA17NsGjawQ7kNvwF1nIMP&_nc_oc=AdqFxwGcCAhs7qmd8C87GDrr6d1ewQOBxIAFiozOpaQZZA27xKj_aT4ZKYEgqsickgI&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVbDIsirre_UnrffWcHTBubPM5Ji82vjH2pz8GIhtURhg&oe=6B20AFC1",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-08T12:26:42.000Z"
+          }
+        ]
+      },
+      {
+        "id": "4048662009867599190",
+        "__typename": "XDTGraphVideo",
+        "shortcode": "DgvvKWxxv1W",
+        "url": "https://www.instagram.com/reel/DgvvKWxxv1W/",
+        "caption": "💥 EL VIDEO DE MILEI PEGÁNDOLE A PERIODISTAS HECHO CON IA\n\n🥊 El presidente Javier Milei difundió un video hecho con Inteligencia Artificial, donde se lo ve golpeando a periodistas. Lo grave de este video es el mensaje violento que se difunde a quienes opinan distinto al presidente Milei.\n\n‼️ La IA facilita la producción y circulación de imágenes cada vez más elaboradas. En la comunicación política, estos recursos pueden hacer más difícil distinguir ficción de realidad y amplificar mensajes que ridiculizan o deshumanizan a los adversarios.\n\n#Milei #Argentina #Política #pesse",
+        "thumbnail_src": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/954154226_18005565051037687_2845325547574903768_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODY2MjAwOTg2NzU5OTE5MDE4MDA1NTY1MDQ4MDM3Njg3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=-XS6QOGSnfkQ7kNvwGystaH&_nc_oc=AdqThXkCrDB79vm6UlRvP_PlaVSfdV_JBPV7ZFyjnF6YRtWdy1R-h5kZ9eBPSzF6ZSw&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=VTlrQprV9v3M9Dja9VUjBA&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQW-d3mrXkJ3wBtX33uwskyjLJdmzZ4WuaU49OSPwBoyGg&oe=6B2091B2",
+        "display_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/954154226_18005565051037687_2845325547574903768_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODY2MjAwOTg2NzU5OTE5MDE4MDA1NTY1MDQ4MDM3Njg3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=-XS6QOGSnfkQ7kNvwGystaH&_nc_oc=AdqThXkCrDB79vm6UlRvP_PlaVSfdV_JBPV7ZFyjnF6YRtWdy1R-h5kZ9eBPSzF6ZSw&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=VTlrQprV9v3M9Dja9VUjBA&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQW-d3mrXkJ3wBtX33uwskyjLJdmzZ4WuaU49OSPwBoyGg&oe=6B2091B2",
+        "video_url": "https://scontent-lga3-3.cdninstagram.com/o1/v/t2/f2/m86/AQNdsWVaKS6nGXNlrEy9n0vlygaS4QTdvZswmWG0-hZRR52JIsEsd8AIeYT2iFrC6nfdPEpC5FlnkY3FpXSDhuD5D7fXDKJfIU3CVfM.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ohc=M564j9XyOi4Q7kNvwEvn32C&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzgwNzM2OTQ5OTQxNTUzMCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=528371b1f5026c6c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80NjY0QUE1MzUwQUE0REZDQTZGODg3NEU0N0E1RkI1M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NGRTEyQkUzQjUyOTQ0RjNCRDQxOEFEMjA1M0EyNTI3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbUz9SoibLDDRUCKAJDMywXQEU7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=VTlrQprV9v3M9Dja9VUjBA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxRGtvTHcIVO2TXJMNbLptP9ME5ggYcSiDoD3y-pdNNKoYGgzkVeLKUVG2rG1TC3AMjhfZlXmpq-En0AaNXdvFRdMXsruDuwOMSSYJTlN-ONRc2S_Fm2uE_E6_o&oh=00_AQU_4kwnj14N-KIcwCdZCYb3v6uCr0kT-PPhDurhxASi0g&oe=6B1CA12A",
+        "has_audio": true,
+        "video_view_count": 443,
+        "product_type": "clips",
+        "video_duration": 42.474,
+        "clips_music_attribution_info": {
+          "artist_name": "pesse.info",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29746598434960384"
+        },
+        "is_video": true,
+        "owner": {
+          "id": "61124485686",
+          "username": "pesse.info",
+          "is_verified": true,
+          "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/608852836_17958721923037687_8324416937832544396_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GGRbSiT3udfIXM0-AIz4wK0ZRYZzbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=RWgPbA1NRMMQ7kNvwHIyuEt&_nc_oc=AdolCfPDDfe-VFKT_Wj1C2S2tQq70I7NT8aQvhLa2bHjhbYT7ls3Z469rPsZFkTbaQY&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=VTlrQprV9v3M9Dja9VUjBA&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWi0IOfsDr4fkWP8EQWm1LFB7iEJDOb_fg041FnejEBoQ&oe=6B20B6AC",
+          "full_name": "Pesse"
+        },
+        "taken_at": "2026-12-09T23:16:09.000Z",
+        "is_ad": false,
+        "like_count": 32,
+        "is_paid_partnership": false,
+        "location": null,
+        "comment_count": 10,
+        "comments": [
+          {
+            "id": "18237095305325206",
+            "text": "Es grave ? Mataron a un fiscal y no hay detenidos eso es grave,  hablen que paso con Nissman",
+            "owner": {
+              "id": "68281359255",
+              "username": "benjaminsalaues1",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-19/862660185_17955129717279256_4154821117320067769_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GFkmazMYyrFoGMo-ALl6JwPL46g5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=2II7qGLWEC4Q7kNvwG5zl_F&_nc_oc=AdrXmN56mnEOyueZSn89YY_4GvgFIYF1hCQqiyT572GeYf6u1X_WHGoCe9JWZWNjkH0&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=VTlrQprV9v3M9Dja9VUjBA&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUzOaVldMZh893nHnYCMC-Ho_0mzHvNFF6nnBO6q_RGvA&oe=6B209F25",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-10T14:18:37.000Z"
+          },
+          {
+            "id": "17948574372368059",
+            "text": "Que boludes de noticia, como si no conocieran esa escena de la película",
+            "owner": {
+              "id": "3511433819",
+              "username": "crizzt_",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/672374748_18445791706113820_4707629500292473020_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GNyfEygcZz6OWYhBALwgFaMW3FRBbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=zfkv6hlkONQQ7kNvwE495Oq&_nc_oc=AdpL347HKytKbU-drAfdiBQOVRolzRPebVNIByXYVHc_-uB7bk_tVVSczWVgkv3tlJY&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=VTlrQprV9v3M9Dja9VUjBA&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXh3j78u9NxtqZcQ7wcAyMPmJ0-IhY8uJaGrQU1O8fTwg&oe=6B20BC07",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-10T08:45:22.000Z"
+          },
+          {
+            "id": "17999025183105565",
+            "text": "hay que votar bien!",
+            "owner": {
+              "id": "48453626296",
+              "username": "fm10_ok",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.2885-19/467523000_943133861054841_1851140403491848851_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GLjV3Rt5icN2xlkDAJNCgaNjkrAZbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=McJJfvjoqwwQ7kNvwE54KTi&_nc_oc=Ado2FV3Y5v4O7D31Xhhvp2h8X_ZalOqX6Z2fOtPka8xz1QCskFZanTiVHUZ0JA4vu00&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVM13t6N1PPIbkZNSPCYlfT6bNKdL75AuNyd8qrMmozXw&oe=6B20A694",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-10T00:19:03.000Z"
+          },
+          {
+            "id": "17889344313512069",
+            "text": "Gravísimo y lo peor es que ya se nos hizo costumbre ver este tipo de delirios",
+            "owner": {
+              "id": "1273477106",
+              "username": "macaorozco_",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-19/770774869_18620233522005107_1039122480333603779_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GFUX8S1zxLb0ACdCAMNDaO5jtGsObmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=jTR41xzppAgQ7kNvwHVElnd&_nc_oc=AdpezeNvmo0ZmdPsWfBmeZpQqZZSsOr9twgtwl5lZqrZbsOpmr7BgFb9UrKsxEBSrlY&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=VTlrQprV9v3M9Dja9VUjBA&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWlBgTOCxrAhA-1lRXF6vCdC_PvPkxxtRs4IT4SUThZZw&oe=6B20A2A2",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-09T23:30:23.000Z"
+          }
+        ]
+      },
+      {
+        "id": "4045638622656589121",
+        "__typename": "XDTGraphVideo",
+        "shortcode": "Dgk_uSBC-1B",
+        "url": "https://www.instagram.com/reel/Dgk_uSBC-1B/",
+        "caption": "Esto es IA,pero fue real... Quien lo vivió y lo disfruto sabe de que estoy hablando...sigan con lo suyo",
+        "thumbnail_src": "https://scontent-phl2-1.cdninstagram.com/v/t51.71878-15/946735397_29343490088635770_5244995572438470290_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTYzODYyMjY1NjU4OTEyMTE1MjUxMDkxODYxODY5Nzc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=jrXLyQnWEpcQ7kNvwGMuNGm&_nc_oc=AdrSWUtvaCvwAzxK6ajEqeh-61l8R6Le8l5Tl8Np6KcKJ0ypqJo18ldOjMIFnyMUlEo&_nc_zt=23&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=2qic8V2Ggj0M26900rLd5w&_nc_ss=78b8c&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQVHLEOgxRmw9WoDjRgmgfxzamJewz7NoVRr3suyQU9B6g&oe=6B20A385",
+        "display_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.71878-15/946735397_29343490088635770_5244995572438470290_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTYzODYyMjY1NjU4OTEyMTE1MjUxMDkxODYxODY5Nzc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=jrXLyQnWEpcQ7kNvwGMuNGm&_nc_oc=AdrSWUtvaCvwAzxK6ajEqeh-61l8R6Le8l5Tl8Np6KcKJ0ypqJo18ldOjMIFnyMUlEo&_nc_zt=23&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=2qic8V2Ggj0M26900rLd5w&_nc_ss=78b8c&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQVHLEOgxRmw9WoDjRgmgfxzamJewz7NoVRr3suyQU9B6g&oe=6B20A385",
+        "video_url": "https://scontent-phl2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMFOQsXE6h0927ks3IXyQvXZqs4wLpMwxt9k_nwSJ3VlVi1Lu4ZG2GVlU86ZbDdLzOU4FncV3dl4kHI95lmqFjrZ4c-j9k7kCdp4L8.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_ohc=O6xcDOIsss4Q7kNvwE0U6U7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUyNTEwNjE1NjE4NzI4MCwiYXNzZXRfYWdlX2RheXMiOjQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=400c7e4e1903d94e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yREYzOTc2QzcwRjc0MDJBOUE0NDM2NzZGNzg2MzA0MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRGQjkzOTU5ODlBRTQ4NjI4Qzg4MzlDMjM4RUVDODQ0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaguvmq7sS1BRUCKAJDMywXQFAu6XjU_fQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=2qic8V2Ggj0M26900rLd5w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwwPIzxRMcThwyJfpXDcl-kFx97y70gos1PZtt9VzrQk8h7WVtyEw523p4iDBRk9is-h5jaP2ypE1hGZQ2e0D0thNeMZd50MepKQ9VVh5Xi_UZloDt2L8r3Kue0&oh=00_AQWENx7PQdOWnEHRp-0z1iKbQ07RyXZdu1gMPVIXxsKAwQ&oe=6B1C9FF4",
+        "has_audio": true,
+        "video_view_count": 380,
+        "product_type": "clips",
+        "video_duration": 64.76,
+        "clips_music_attribution_info": {
+          "artist_name": "marcelotatamartino",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "40359073743737657"
+        },
+        "is_video": true,
+        "owner": {
+          "id": "1424820753",
+          "username": "marcelotatamartino",
+          "is_verified": false,
+          "profile_pic_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.2885-19/140931606_952124498652880_8460622470781357358_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GBZyZgjQLobC82EDAC5NnJVPK2p1bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MjguQzMifQ%3D%3D&_nc_ohc=CWwZDyMLr_0Q7kNvwHpSSu-&_nc_oc=AdrWfz6e8E4ETffzLxbOrPnJFzn9-FGH4_-cWJMLZ0NURYzhU6EUjXinuAR8gs58DGI&_nc_zt=24&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVpFry5Ead7q25BuB9uav5QOBRICwpNkdX-oR4KnAA-Lg&oe=6B20A2E4",
+          "full_name": "Marcelo Martino l MFM13"
+        },
+        "taken_at": "2026-12-05T19:13:13.000Z",
+        "is_ad": false,
+        "like_count": 35,
+        "is_paid_partnership": false,
+        "location": null,
+        "comment_count": 7,
+        "comments": [
+          {
+            "id": "17927144937219796",
+            "text": "Una epoca que no volverá lamentablemente!!Que lindos recuerdos🙌🙌🙌",
+            "owner": {
+              "id": "73548722384",
+              "username": "1231emilio",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.89012-19/573323465_1219825463302212_7278921664109726296_n.png?stp=dst-jpg_tt6&_nc_cat=1&ig_cache_key=YW5vbnltb3VzX3Byb2ZpbGVfcGlj.3-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=8nLvrw-UkZEQ7kNvwFhSZ88&_nc_oc=Adr7aFTiBFuHN8ihUo-HVvSRlKw8Md4joJq4n6GfQvnpWZZqZrTte6fHgc1_Y9C4KQE&_nc_zt=24&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=2qic8V2Ggj0M26900rLd5w&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU4QoLhVAJUOklpKHYEs4YOpJaeLl-WDV6rx_dLai-cyA&oe=6B209CD9",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-07T22:24:31.000Z"
+          },
+          {
+            "id": "18147472909719449",
+            "text": "Uuufff recuerdos inolvidables 😢😢",
+            "owner": {
+              "id": "13075278191",
+              "username": "hebe_1967_jps",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-19/952617435_18185804650438192_1754539064892823069_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GNvJxzgw3iSa5JtAAB2We8v7X1kYbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=B7tiyE0ChrkQ7kNvwGodh2Y&_nc_oc=AdqUQD15RTJ31qSnTbvEbUxtP6GI8urHbQjQ4SnI-v1STjfQlFYWndEY5O-TUN-jS8E&_nc_zt=24&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=2qic8V2Ggj0M26900rLd5w&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWK-A9rrbAdqzGlIBCoNx1BIsgmz0ss6sYO_ebDu2AJLQ&oe=6B20B6C5",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-07T14:12:28.000Z"
+          },
+          {
+            "id": "18042333617900224",
+            "text": "Pasamos a una realidad paralela",
+            "owner": {
+              "id": "6325039251",
+              "username": "danielarduino_",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.2885-19/343213461_985714472364076_1813131209322831249_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GJUFdRQsqPmIgIADAJGd3H46iSkZbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MjAuQzMifQ%3D%3D&_nc_ohc=tUAud0J-GqEQ7kNvwHSrp8t&_nc_oc=AdqZdOSPIoCzfGE-tik9WbOHv98T0E74IHMBpCLfZo1PjMVo1022ZPeuXS2mN4AHKKc&_nc_zt=24&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX_rHzpGG1W7uiO3c_lCwikJbI9pM3m4QatBFuPAevcAA&oe=6B20A319",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-06T23:39:56.000Z"
+          },
+          {
+            "id": "18149249875614720",
+            "text": "Hacer mas de eso en el dia a dia creo q va a ser la clave ❤️🙌",
+            "owner": {
+              "id": "71146856156",
+              "username": "manumartino_",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-19/649229567_17907439053368157_8395459436193016747_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GP90siZd65yPuJ4-AKtrfEzgqYJ0bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=c3Zyu_HUfNcQ7kNvwG2htSI&_nc_oc=Adqkqr3npybtP5cauuuSDMGYGodGT22bJUqLeQ06SfZ8XCOn8NylYYiQLtwTsDb3liU&_nc_zt=24&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=2qic8V2Ggj0M26900rLd5w&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWJgMj27FsGoXmGA693cndkx1SbcEyoM8DZafzIUtz2sA&oe=6B20B52D",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-06T15:45:03.000Z"
+          },
+          {
+            "id": "18131012710656370",
+            "text": "La mejor época lejoooooos q la ni que IA esto es real bien real ❤️❤️❤️",
+            "owner": {
+              "id": "1099627886",
+              "username": "soldanzarte",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-19/704661126_18588120592043887_873768236427265806_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GIZGACpvT_4UzAlCAA5HROSUPyAMbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MTAuQzMifQ%3D%3D&_nc_ohc=a2MDwqASGCUQ7kNvwHR2k3C&_nc_oc=AdrSuHpQzimpHWVnEfTy5u7dUN8lyHuvYrEM26sOB6kChouwUWmSiO7SKLXw0V71i5c&_nc_zt=24&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=2qic8V2Ggj0M26900rLd5w&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXvrcZ5Ilo1GUnngDuPwmQGSP7MChAx_Vgb0BHAdFGBDQ&oe=6B209329",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-06T05:39:09.000Z"
+          },
+          {
+            "id": "17924208054240806",
+            "text": "Era todo tan lindo ..",
+            "owner": {
+              "id": "8993175728",
+              "username": "vascocaricatoons",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-19/953286191_18319499632303729_3626919268508089594_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GC-_0Thx3gvkfBVBAPq8ccTbZ1UybmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=kMTJ2tQVrWcQ7kNvwGVp4XZ&_nc_oc=Ado8uAuT9aASkKtmf6YgwkRiJ2N01CvoPDgf9b5ZN-mlZ_3hkf8Hrw_kiSqSeYPhDjw&_nc_zt=24&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=2qic8V2Ggj0M26900rLd5w&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUN-B5KfuMGetEVu0CZZUG46rR-WhaUTXbHgKeCs_fjmA&oe=6B20896E",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-05T23:25:30.000Z"
+          },
+          {
+            "id": "18119236850112094",
+            "text": "Hermoso",
+            "owner": {
+              "id": "3621891689",
+              "username": "sandraharford_teatro",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-19/945638598_18456953581123690_5364334893924480767_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GMZMXThquNZhgJJBAP-2mSAq8nFKbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDQ0LkMzIn0%3D&_nc_ohc=0x74rTmIIvAQ7kNvwEt_26r&_nc_oc=AdrAXyYszFXYgMmWkee11_R0KQ4f11TWGltJMn_c6NADMT6xrv1GSrmE_w9EOIA0NKg&_nc_zt=24&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=2qic8V2Ggj0M26900rLd5w&_nc_ss=78b8c&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXFahD5ftmRdk5NXVziJfBaufvmWVLNSWUSM5mK3LHjMg&oe=6B2093F5",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-12-05T21:06:40.000Z"
+          }
+        ]
+      },
+      {
+        "id": "4028236017224996731",
+        "__typename": "XDTGraphVideo",
+        "shortcode": "DfnK1CuIVd7",
+        "url": "https://www.instagram.com/reel/DfnK1CuIVd7/",
+        "caption": "El Papa, el fútbol y una frase que cualquier hincha reconoce: “Ustedes nunca ganan, aguante Talleres”. 😂\n\nSe trata de un video creado con inteligencia artificial en el que aparece el Papa con ese audio de fondo. Es importante aclararlo: no es una imagen real ni algo que haya dicho. Es una parodia hecha con IA que mezcla un personaje mundialmente conocido con una cargada típica del fútbol argentino.\n\nLo que explica el éxito de este tipo de contenido es la mezcla: humor de tribuna, un audio que se pega y una herramienta que hoy permite crear escenas imposibles en minutos. Cada vez más videos de este tipo circulan en redes, y por eso es clave poder distinguir lo real de lo generado.\n\nLa IA ya es parte de la cultura del fútbol, aunque algunas cosas solo pasan en el mundo de los memes.\n\n¿Qué otra figura te gustaría ver en un video así, o te parece que estos videos se pasan de la raya?",
+        "thumbnail_src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/899057295_18019383995976935_5999183480107039422_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAyODIzNjAxNzIyNDk5NjczMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=5J6hVfxeVMIQ7kNvwGo6aXe&_nc_oc=Adpu7I0c_BbL1xKVHcVljvnNaz0xgSH__m80nNWMgIgoKt-yJi1WekPcCqxNaD58GK0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=bYz_DNPMerby2qaJVrhYSg&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQXag8WTYhaNibJ27xqJCPC6JhFHQGCjBf6UXxcRo6AEdg&oe=6B208C54",
+        "display_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/899057295_18019383995976935_5999183480107039422_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAyODIzNjAxNzIyNDk5NjczMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=5J6hVfxeVMIQ7kNvwGo6aXe&_nc_oc=Adpu7I0c_BbL1xKVHcVljvnNaz0xgSH__m80nNWMgIgoKt-yJi1WekPcCqxNaD58GK0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=bYz_DNPMerby2qaJVrhYSg&_nc_ss=78789&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQXag8WTYhaNibJ27xqJCPC6JhFHQGCjBf6UXxcRo6AEdg&oe=6B208C54",
+        "video_url": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNFQyL-EvVOMqsYnUjyNjL7Y0u6SEFAaNhMmbz4F2pIDZCh-Dug9sMsWaIZUZrPLbzQAJ4SfmvduJ_19-mpTv2SeRUL3kKU10hriHk.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=hhJPQarYGHQQ7kNvwG0pljb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTAwMDk0MTQyOTA3OTM2NSwiYXNzZXRfYWdlX2RheXMiOjI4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c1b0be41f5f1d3de&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81RDIzRTcxNkVEOEQ0MDRGOTgzRjVGODlEQkYwMkU5OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI4REJERkIyMjA5NTQzQTQ4REI5MDIyOTQ1RENCNjM1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaK9ZHlupbHAxUCKAJDMywXQDdVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=bYz_DNPMerby2qaJVrhYSg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwWbEqhoQgwHVuhC6BrATVwfQ1kg5DizT4DyXBBEaAawENQBWBGH9KJmVNh6E0UKl8-DSW3DlkDw9lLfuUVUB9WgfOYa27ipvY1yPsek7AUVgUHRzKaUVEoa9zw&oh=00_AQX5saUvoM8llpjeJMwmts9J8akhhb3_4PKkuevuoQIkmg&oe=6B1CAD16",
+        "has_audio": true,
+        "product_type": "clips",
+        "video_duration": 23.338,
+        "clips_music_attribution_info": {
+          "artist_name": "economia.naranja",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "40122425960706400"
+        },
+        "is_video": true,
+        "owner": {
+          "id": "59286832934",
+          "username": "economia.naranja",
+          "is_verified": false,
+          "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/363311582_966696471269335_5087583232056781148_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GN6xpxXXj8aPNG8DAFxp_o-_uZpGbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NTIuQzMifQ%3D%3D&_nc_ohc=Oprah58mVAIQ7kNvwENIiCT&_nc_oc=AdpzhuSq7lzYlpPrCD-7sYUoKrnt8eCfT0ga718yNB52-CTBOvxyUauHH-N72HMiACA&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWpJWpHxdl5-yXXKQ1idEHW_AC-4jNco_GIfvfa5VzQbQ&oe=6B209A65",
+          "full_name": "Economía Naranja 🧡💡"
+        },
+        "taken_at": "2026-11-11T18:53:35.000Z",
+        "is_ad": false,
+        "like_count": 0,
+        "is_paid_partnership": false,
+        "location": null,
+        "comment_count": 17,
+        "comments": [
+          {
+            "id": "17999001357060522",
+            "text": "Basta por favor 🤣🤣🤣🤣🤣🤣🤣",
+            "owner": {
+              "id": "1448845100",
+              "username": "vanelp_85",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.2885-19/405529707_205232319222569_4179563600710046549_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GGvkKxgp03tfqLoAAFWTeVjzygA6bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDAyLkMzIn0%3D&_nc_ohc=0pKc-oOQYSMQ7kNvwEeKyVd&_nc_oc=AdrkB9UiP0acxf_FWhHlTJGqKzvX450pj2AqPYcdCQoC8wUF2l3_tsrSSKPXirFehfw&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXLFswVMCXTlhIpEH1o1RcIreDzTqLG_sGMKE-SmlR63g&oe=6B209CB0",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-11-29T15:00:05.000Z"
+          },
+          {
+            "id": "18116043305170090",
+            "text": "😂😂😂😂😂basta😂😂😂😂😂",
+            "owner": {
+              "id": "37451733618",
+              "username": "duartepablo16",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/912148997_18112204244253619_1225788353453463100_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GAVKXjaz_xMs9FhAADyWZ1ED4AIRbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=CFQ4E38ygxcQ7kNvwHrQbA7&_nc_oc=AdrmNHp_61TwQwT6t7ERDXX5tmNVXJFcNX25rsGF9dTXHsGLbvw03CnUSPLofGmR67Q&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=bYz_DNPMerby2qaJVrhYSg&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW9kDVMorh_y8M4Bx4KNzree4SvgfukNIlEvaKarXwo-w&oe=6B20B304",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-11-13T05:30:17.000Z"
+          },
+          {
+            "id": "18002727273001202",
+            "text": "Lo hubieran hecho con el papa q si era argentino",
+            "owner": {
+              "id": "11389102366",
+              "username": "perez.leandro_z",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/893410667_18203206699382367_2348580550858043675_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GGtdQDVf9hZVuKtAABvxSFSR1ZcgbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MjguQzMifQ%3D%3D&_nc_ohc=099YZx3UIX4Q7kNvwEQkziw&_nc_oc=Adq2Z3ihcBmtbW9QeNMZ5avnodd-HFoSsnIbX_INBRatV01V6SunDevYriZL6mgWMvw&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=bYz_DNPMerby2qaJVrhYSg&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU4M6gpX8rdEmKKg657ESDDhwE44SJa6wlBTXAz2Niqww&oe=6B208DA6",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-11-12T16:36:35.000Z"
+          },
+          {
+            "id": "18028669583867911",
+            "text": "😂😂😂😂",
+            "owner": {
+              "id": "11389102366",
+              "username": "perez.leandro_z",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/893410667_18203206699382367_2348580550858043675_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GGtdQDVf9hZVuKtAABvxSFSR1ZcgbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MjguQzMifQ%3D%3D&_nc_ohc=099YZx3UIX4Q7kNvwEQkziw&_nc_oc=Adq2Z3ihcBmtbW9QeNMZ5avnodd-HFoSsnIbX_INBRatV01V6SunDevYriZL6mgWMvw&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=bYz_DNPMerby2qaJVrhYSg&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU4M6gpX8rdEmKKg657ESDDhwE44SJa6wlBTXAz2Niqww&oe=6B208DA6",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-11-12T16:36:08.000Z"
+          },
+          {
+            "id": "18037705733667676",
+            "text": "😂😂😂",
+            "owner": {
+              "id": "65598383522",
+              "username": "eduardodiaz6933",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/771209997_17957075559191523_2466436094375834519_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GA279y3jE_l13cs-AJczeWKPijoibmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=LbmgVDaEG54Q7kNvwG16JtA&_nc_oc=AdqF8uAqOi5sI-83BdTr91gCFDvAJNMNle5PeNSfhLCifayyKCkRsa_8qF9q5ExVtuM&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=bYz_DNPMerby2qaJVrhYSg&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUAm5iiT3j750xe6w0_ytGlQz7khDRp3pEGhho00pRAOg&oe=6B20877B",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-11-12T15:51:02.000Z"
+          },
+          {
+            "id": "18027474137923233",
+            "text": "Falta de respeto",
+            "owner": {
+              "id": "1600709608",
+              "username": "marcoboezio1985",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/452559196_466666222805432_6848422792248750279_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GFyB_Rq4YXAybqgBAMfwrLs_fApfbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=AR6cVFT8voMQ7kNvwEXp0jT&_nc_oc=AdqB63sP86jzB7sCH7o2KSjjVYDTMVoQ5zRI8iwH3FMRMMlI0FS5fwjsU6rMryIS8Oo&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXvOCiPqT7mewbfjKyffxjmV1GQZus1wyTI0APKALTeKA&oe=6B20B5BA",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-11-12T14:56:57.000Z"
+          },
+          {
+            "id": "18481766629138261",
+            "text": "😂😂😂",
+            "owner": {
+              "id": "20334445123",
+              "username": "ivan.m.rivero101",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/937399483_18146273296677124_6754872604660602182_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GLuU3zcEedh98HdAAEYV0FfYIL5dbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=xflcZmhVjwEQ7kNvwFuKz4X&_nc_oc=AdrnfJHjpT6CaxVthJYGGqETlGWqaonqNBH_lGNRKSqkfvkfWlmmFAOriaN5LdZQWNI&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=bYz_DNPMerby2qaJVrhYSg&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWxxWDf80c_1-o_2ll0dM3-TpKzmOq6vXGtmtGvQU5V6g&oe=6B20AAAD",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-11-12T13:59:53.000Z"
+          },
+          {
+            "id": "18130403134913928",
+            "text": "😂😂😂😂😂",
+            "owner": {
+              "id": "48560675234",
+              "username": "fausto35042",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/629774013_18025301231619235_772468309126700841_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GL2WiSWjTOF86glAAClfvp3VW7gKbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=P3-r9okfAS8Q7kNvwHvnf8w&_nc_oc=Adpx2KAC9rMWk-xueUsf3a6kuOaXGlFqYgZzTeLhSI0AFMipwOtwsZ7Z2MwS4d530MM&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=bYz_DNPMerby2qaJVrhYSg&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU03hu6GRLQXjUYL9qnx1GH8TPzd2eJj_mMtxwgmYSG-g&oe=6B2098C2",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-11-12T10:34:52.000Z"
+          },
+          {
+            "id": "18143498872622500",
+            "text": "",
+            "owner": {
+              "id": "48560675234",
+              "username": "fausto35042",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/629774013_18025301231619235_772468309126700841_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GL2WiSWjTOF86glAAClfvp3VW7gKbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=P3-r9okfAS8Q7kNvwHvnf8w&_nc_oc=Adpx2KAC9rMWk-xueUsf3a6kuOaXGlFqYgZzTeLhSI0AFMipwOtwsZ7Z2MwS4d530MM&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=bYz_DNPMerby2qaJVrhYSg&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU03hu6GRLQXjUYL9qnx1GH8TPzd2eJj_mMtxwgmYSG-g&oe=6B2098C2",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-11-12T10:34:42.000Z"
+          },
+          {
+            "id": "18149696605564221",
+            "text": "Que mala educacion",
+            "owner": {
+              "id": "77459432411",
+              "username": "desire_vazquez33",
+              "is_verified": false,
+              "profile_pic_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/806515929_17903004561576412_3830613913413529930_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GNl0EjDcEU4TsJo-AEqxrgwPEyk1bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=xmbRollstWQQ7kNvwGSr7vi&_nc_oc=AdrC9ZAXrLJy85crMZ_ZCKwzup-Dr9GNYFAkI4yluS-Z-6va5OgNHZbTJcMnxdVuMWs&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=bYz_DNPMerby2qaJVrhYSg&_nc_ss=78789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU2ly2W2KtDaVczZbz22QNDActu95zb85XcmsL3cDE2XQ&oe=6B2095E2",
+              "full_name": ""
+            },
+            "like_count": 0,
+            "created_at": "2026-11-12T00:07:12.000Z"
+          }
+        ]
+      }
+    ],
+    "next_page": 2
+  },
+  "providerResponse": {
+    "httpStatus": 200
+  },
+  "price": {
+    "type": "PER_CALL",
+    "amount": {
+      "value": 0.00188,
+      "currency": "USD"
+    },
+    "notes": [
+      "Billed per call. Requests that return an error status are free, and so is a successful response the upstream does not charge for (an empty page, a missing transcript, a cursor past the last page). A cache hit (cache_max_age) is billed like a live call. A failure reported inside a successful response is billed only when the upstream charged for it."
+    ]
+  },
+  "billing": {
+    "reportedCost": {
+      "currency": "USD",
+      "value": 1880,
+      "unit": "MICRO_DOLLAR"
+    }
+  },
+  "resultCount": 1,
+  "billedUnits": 1,
+  "createdAt": "2026-12-10T16:09:05.192Z",
+  "completedAt": "2026-12-10T16:09:20.679Z",
+  "hints": {
+    "retrieve the response later": "monid runs get -r 01M9GBE8WNS0N2QP5E7FG4C1ZP"
+  }
+}

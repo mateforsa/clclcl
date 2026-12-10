@@ -1,0 +1,118 @@
+{
+  "runId": "01M9GBDPKJ704AW873JFDH9165",
+  "provider": "scrapecreators",
+  "endpoint": "/instagram/search-profiles",
+  "tenantId": "main",
+  "status": "COMPLETED",
+  "output": {
+    "success": true,
+    "query": "humor animado argentino",
+    "source": "google",
+    "profiles": [
+      {
+        "id": "1607787981",
+        "username": "gabrielhlucero",
+        "full_name": "Gabriel Lucero",
+        "biography": "Ustedes ponen la voz y yo los dibujos.\nEnvia tus audios a  genterota@gmail.com",
+        "bio_links": [
+          {
+            "image_url": "",
+            "is_pinned": false,
+            "link_id": "17894189018688095",
+            "link_type": "external",
+            "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fbiolink.website%2Fgabrielhlucero%23biolink_block_id_2318484&e=AUBPu1oaCJ_SNb03IoFXeJmBVCVD9xKRYUYzOgQGqKNvhzeP716dEyOUug7LdGfzKtYS5wXTjOEZT-05TD1ELlCQEX7Lyq-9m5n30fe5kH0pSaZI96vWLE7pHsKn6HJW9nKuS3idiRDAHz5Vjt2sfNM1rik",
+            "media_accent_color_hex": "",
+            "media_type": "none",
+            "title": "ENCONTRAME!",
+            "url": "https://biolink.website/gabrielhlucero#biolink_block_id_2318484",
+            "creation_source": "NONE"
+          }
+        ],
+        "external_url": "https://biolink.website/gabrielhlucero#biolink_block_id_2318484",
+        "is_private": false,
+        "is_verified": true,
+        "is_business_account": false,
+        "is_professional_account": true,
+        "category_name": "Artist",
+        "profile_pic_url": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-19/658667944_18573176020043982_7296672369723768708_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GKh5QifOiAaHNPxBAIT-yl-c-EJlbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=JGyCwcT-AfkQ7kNvwGglRrR&_nc_oc=AdoqYT0bNxJc7uB9xWOwWWtXrGLuxz-Fa07slMlsXKrcMeWlI9i6qoWXfgzLMLTNT_c&_nc_zt=24&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=YbKgWLy_uHl8l2-9E9ULDQ&_nc_ss=70389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVib3FwRpFzwEEhXxO1r-4xheud9anDRURHeYLxjGeDNg&oe=6B20967A",
+        "follower_count": 2095569,
+        "following_count": 77,
+        "media_count": 980,
+        "url": "https://www.instagram.com/gabrielhlucero/",
+        "matched_from": "profile",
+        "google_title": null,
+        "google_description": null
+      },
+      {
+        "id": null,
+        "username": "danielduche",
+        "full_name": "Daniel Duche",
+        "biography": null,
+        "bio_links": [],
+        "external_url": null,
+        "is_private": null,
+        "is_verified": null,
+        "is_business_account": null,
+        "is_professional_account": null,
+        "category_name": null,
+        "profile_pic_url": null,
+        "follower_count": null,
+        "following_count": null,
+        "media_count": null,
+        "url": "https://www.instagram.com/danielduche/",
+        "matched_from": "profile",
+        "google_title": null,
+        "google_description": null
+      },
+      {
+        "id": "29683263586",
+        "username": "memes.random.arg",
+        "full_name": "Memes Random Argentina",
+        "biography": "",
+        "bio_links": [],
+        "external_url": "",
+        "is_private": false,
+        "is_verified": false,
+        "is_business_account": false,
+        "is_professional_account": true,
+        "category_name": "Digital creator",
+        "profile_pic_url": "https://scontent-hou1-1.cdninstagram.com/v/t51.2885-19/84880420_233791917636231_711138883617685504_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GCQsDwWHujPsodQAAAAAAAAMed4JbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy40NzIuQzMifQ%3D%3D&_nc_ohc=vsxUSJDqYjMQ7kNvwFhv7Hm&_nc_oc=AdqtRNLnhvEXMH7ccKdrCRuDn5-NzvVAtbK7RT61UWXEWyhHqhtRYEZONg-BqZbXChs&_nc_zt=24&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_ss=70389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUWVsYqlHhdV2j6-cGwrickbD1uDie_RH3YKSrq7niz2Q&oe=6B20BB45",
+        "follower_count": 47280,
+        "following_count": 6,
+        "media_count": 1256,
+        "url": "https://www.instagram.com/memes.random.arg/",
+        "matched_from": "profile",
+        "google_title": null,
+        "google_description": null
+      }
+    ],
+    "cursor": null
+  },
+  "providerResponse": {
+    "httpStatus": 200
+  },
+  "price": {
+    "type": "PER_CALL",
+    "amount": {
+      "value": 0.00188,
+      "currency": "USD"
+    },
+    "notes": [
+      "Billed per call. Requests that return an error status are free, and so is a successful response the upstream does not charge for (an empty page, a missing transcript, a cursor past the last page). A cache hit (cache_max_age) is billed like a live call. A failure reported inside a successful response is billed only when the upstream charged for it."
+    ]
+  },
+  "billing": {
+    "reportedCost": {
+      "currency": "USD",
+      "value": 1880,
+      "unit": "MICRO_DOLLAR"
+    }
+  },
+  "resultCount": 1,
+  "billedUnits": 1,
+  "createdAt": "2026-12-10T16:08:46.496Z",
+  "completedAt": "2026-12-10T16:09:00.298Z",
+  "hints": {
+    "retrieve the response later": "monid runs get -r 01M9GBDPKJ704AW873JFDH9165"
+  }
+}

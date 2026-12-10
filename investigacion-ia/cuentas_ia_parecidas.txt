@@ -1,0 +1,68 @@
+Fecha: 2026-12-10 | Fuente: Monid (Instagram): búsqueda de perfiles y reels por palabra (scrapecreators), 7 hashtags × 20 reels (apify/instagram-hashtag-scraper), últimos 12 reels + perfil de 18 cuentas (sft, gratis). Datos crudos en datos/. Costo: 0,23 USD.
+
+CUENTAS DE INSTAGRAM HECHAS CON IA, PARECIDAS A "EL CONSORCIO"
+================================================================
+Qué busqué: cuentas que hacen videos con IA o animados, argentinas o en voseo, de humor o de historias.
+Cómo medí "pegó": vistas del reel ÷ mediana de vistas de los últimos 12 reels de la misma cuenta (x3 = hizo el triple de lo normal).
+Lo que NO pude medir: guardados, compartidos, transcripción y portada: no disponible (la herramienta no los devuelve).
+
+AVISO HONESTO
+- La búsqueda por palabras ("humor argentino ia", etc.) trajo casi todo NOTICIAS sobre IA, no cuentas de humor. DATO.
+- No encontré NINGUNA cuenta con IA que haga humor argentino de doble sentido con nombres. DATO (en lo que busqué: 10 búsquedas de perfiles, 8 de reels, 7 hashtags).
+  Eso puede ser un hueco libre para vos, o que no lo encontré con estas búsquedas. SUPOSICIÓN.
+
+1) LAS QUE MÁS SE PARECEN A LO QUE QUERÉS (series con IA, voseo, Argentina)
+----------------------------------------------------------------
+@nico.conquista — serie con IA: "Nico tiene hasta fin de año para conquistar a Juli. Vos elegís qué hace". DATO.
+   34.582 seguidores con solo 24 posts. Mediana 146.129 vistas por reel. Sube 1 por día (12 reels del 28/11 al 9/12). DATO.
+   15 comentarios cada 1.000 vistas: 5 a 50 veces más que cualquier otra cuenta medida. DATO.
+   Por qué: cada capítulo termina con una votación en comentarios ("Ganó la A", "Ganó..."), y el siguiente capítulo sigue lo que votó la gente. DATO (lo dicen sus captions).
+   Videos largos: mediana 105 segundos. DATO.
+
+@mati.glowup — serie con IA, argentina (asado de la promo, truco, "Día 30"). DATO.
+   80.772 seguidores con 44 posts. Mediana 419.434 vistas. Pico: 1.019.218 vistas ("29 días. De gamer con granos a esto"). DATO.
+   Formato "Día X de 30" con cuenta regresiva y "hoy a las 20 hs" para que vuelvan. DATO. Mediana 87 segundos. DATO.
+
+@toni.glowup — igual mecánica, de España ("Tú decides el futuro de Toni", "1 seguidor nuevo = 1 €"). DATO.
+   72.619 seguidores con 26 posts. Mediana 360.512 vistas. Pico: 3.851.414 vistas en el "Día 1 de 30" (x10,7). DATO.
+   Ojo: ahora casi todos sus captions venden un curso de IA. DATO.
+
+2) IA + ARGENTINA, DE NOSTALGIA (no son de humor, pero pegan muy fuerte con el público argentino)
+----------------------------------------------------------------
+@javigandolfo — videos con IA de la Argentina de los 90/2000. 142.437 seguidores. Mediana 702.816 vistas. DATO.
+   Pico reciente: 1.940.404 vistas ("En ese momento era un día más..."). "En una casa argentina, nada se tira..." 605.284. DATO.
+@clippazoo — "Argentina, nostalgia y curiosidades" con IA. 134.249 seguidores. Mediana 59.301. DATO.
+   Picos: "Navidad de 1998" 522.361 (x8,8) y "escuela en los 90" 453.414 (x7,6). DATO.
+   Lo que se repite: la primera frase te nombra a VOS y a tu recuerdo ("Si fuiste a la escuela en los 90 en Argentina..."). DATO.
+
+3) ANIMACIÓN ARGENTINA DE HUMOR (no es IA, pero es tu competencia directa por el mismo público)
+----------------------------------------------------------------
+@gabrielhlucero — "Ustedes ponen la voz y yo los dibujos". 2.095.570 seguidores. Mediana 506.318 vistas. DATO.
+@estafacomics — animaciones argentinas. 114.850 seguidores. Mediana 566.844. Picos 1,8 y 2,1 millones. DATO.
+@artshark98 — animación de humor con streamers/raperos argentinos. 72.601 seguidores. Mediana 28.440. Picos x4,4 y x4,7. DATO.
+@memes.random.arg — memes argentinos. Pico 1.759.328 (x30). No es animación ni IA. DATO.
+
+4) IA DE HUMOR QUE EXPLOTÓ (de afuera)
+----------------------------------------------------------------
+@risaartificial.ia — parodias con IA de políticos españoles. Solo 1.631 seguidores, mediana 12.234, pero 2 videos con 1,6 y 1,9 millones (x134 y x155). DATO.
+   Usa personas reales: VOS NO PODÉS copiar eso (tu regla: nada de personas reales). DATO (tu archivo).
+
+OUTLIERS REALES (x3 o más sobre la mediana de su cuenta), en las 10 cuentas de arriba, sin contar reels de 2022-2023: 17. DATO.
+(clippazoo 3, toni.glowup 1, estafacomics 2, artshark98 3, memes.random.arg 4, risaartificial.ia 4. Las series nico.conquista y mati.glowup no tienen outliers: rinden parejo todos los días.)
+
+================================================================
+QUÉ COPIAR (LA MECÁNICA, NUNCA EL CONTENIDO)
+================================================================
+A. Serie con cuenta regresiva: "Día 1 de 30". Las 3 cuentas de series lo usan y crecieron 34-80 mil seguidores con 24-44 posts. DATO.
+   Para vos: "Faltan 30 días para la elección de presidenta del Consorcio" (tu idea de episodio 7: las tres hermanas Rosa). SUPOSICIÓN.
+B. El público vota el próximo capítulo en comentarios. Es lo único que mueve los comentarios de verdad (15 cada 1.000 vistas en nico.conquista). DATO.
+   Para vos: al final de cada episodio "A: Rosa Melpito / B: Concha Tumadre. Lo que gane pasa mañana". Ya tenés la pregunta de bandos; falta que el voto CAMBIE el próximo video. SUPOSICIÓN.
+C. Subir todos los días a una hora fija y decirlo ("hoy a las 20 hs"). DATO (mati.glowup, nico.conquista). Que te funcione a vos: SUPOSICIÓN.
+D. Primera frase que nombra al espectador y algo argentino que vivió ("Si viviste en un edificio con encargado..."). DATO (clippazoo, javigandolfo). Igual que el PATRÓN 9 de la primera investigación.
+E. Videos más largos en series: 70-120 segundos. DATO. Tu fórmula dice 30-50 s. No lo cambiaría todavía: en tu nicho de humor los virales duraban 35-50 s (investigacion-vecinos). SUPOSICIÓN.
+
+POR QUÉ ESTO PODRÍA FALLAR
+- Medí solo los últimos 12 reels de 18 cuentas: es poco. DATO.
+- Las vistas no dicen si fue por el formato o por un empujón del algoritmo o publicidad. SUPOSICIÓN.
+- Ninguna de estas cuentas hace doble sentido: no hay prueba de que la votación funcione con tu tipo de humor. SUPOSICIÓN.
+- Votar y subir todos los días exige 30 videos en 30 días; tu meta era 12. Con las herramientas actuales cada episodio cuesta ~1 centavo de voz, pero lleva tiempo de armado. DATO / SUPOSICIÓN.

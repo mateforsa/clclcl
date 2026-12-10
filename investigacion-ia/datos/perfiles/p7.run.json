@@ -1,0 +1,76 @@
+{
+  "runId": "01M9GBDKWX2790455S4Z0R55Y2",
+  "provider": "scrapecreators",
+  "endpoint": "/instagram/search-profiles",
+  "tenantId": "main",
+  "status": "COMPLETED",
+  "output": {
+    "success": true,
+    "query": "humor ia argentino",
+    "source": "google",
+    "profiles": [
+      {
+        "id": "1739333566",
+        "username": "motalarry",
+        "full_name": "Larrysito",
+        "biography": "Creador de contenido.\n#ranchadaarmy",
+        "bio_links": [
+          {
+            "image_url": "",
+            "is_pinned": false,
+            "link_id": "17989326616566271",
+            "link_type": "external",
+            "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fyoutu.be%2FmnTdWc3JnXY%3Fsi%3DEAA3pP06YPxgpAXp&e=AUAm08anV9iLa0O4xby3F2zggIkuizY-7tM_CVodmSGErl0nbvPa9vEqhTuY5cVYRSb1Oc5MuVsQNwmvEKXRP4Gn-mEJvHQJJ2HpIXDI-_zqqdUruWG47k-6HgFMyCV6aeBc4WOZ8QDwBK4hnGfaKpnKa-E",
+            "media_accent_color_hex": "",
+            "media_type": "none",
+            "title": "Haciendo hablar a 2 IAs",
+            "url": "https://youtu.be/mnTdWc3JnXY?si=EAA3pP06YPxgpAXp",
+            "creation_source": "NONE"
+          }
+        ],
+        "external_url": "https://youtu.be/mnTdWc3JnXY?si=EAA3pP06YPxgpAXp",
+        "is_private": false,
+        "is_verified": false,
+        "is_business_account": false,
+        "is_professional_account": true,
+        "category_name": "Artist",
+        "profile_pic_url": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-19/752243111_18600189388005567_1418769156954389800_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GKdR1iy-IDoRxhRCACj9iwIIe7ATbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NDEuQzMifQ%3D%3D&_nc_ohc=R3zKZFy_nQYQ7kNvwH23o8B&_nc_oc=AdqHzRLOEW8KEi6m2uU38eyL2a10bdSuw7iGPPGHTJOJ1xLUWwStI1zvKOLcarkyH2g&_nc_zt=24&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=83GWT5COvsPCLLYy_DqAUw&_nc_ss=70389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWiDE380DpQnUYNcoCbxMHVDvHGW8yk5nncKMlb0nwTvw&oe=6B20B78D",
+        "follower_count": 41300,
+        "following_count": 780,
+        "media_count": 527,
+        "url": "https://www.instagram.com/motalarry/",
+        "matched_from": "profile",
+        "google_title": null,
+        "google_description": null
+      }
+    ],
+    "cursor": null
+  },
+  "providerResponse": {
+    "httpStatus": 200
+  },
+  "price": {
+    "type": "PER_CALL",
+    "amount": {
+      "value": 0.00188,
+      "currency": "USD"
+    },
+    "notes": [
+      "Billed per call. Requests that return an error status are free, and so is a successful response the upstream does not charge for (an empty page, a missing transcript, a cursor past the last page). A cache hit (cache_max_age) is billed like a live call. A failure reported inside a successful response is billed only when the upstream charged for it."
+    ]
+  },
+  "billing": {
+    "reportedCost": {
+      "currency": "USD",
+      "value": 1880,
+      "unit": "MICRO_DOLLAR"
+    }
+  },
+  "resultCount": 1,
+  "billedUnits": 1,
+  "createdAt": "2026-12-10T16:08:43.561Z",
+  "completedAt": "2026-12-10T16:08:56.798Z",
+  "hints": {
+    "retrieve the response later": "monid runs get -r 01M9GBDKWX2790455S4Z0R55Y2"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "runId": "01M9GBDF5VS996K2JTPJ7K5J8J",
+  "provider": "scrapecreators",
+  "endpoint": "/instagram/search-profiles",
+  "tenantId": "main",
+  "status": "COMPLETED",
+  "output": {
+    "success": true,
+    "query": "animacion argentina humor",
+    "source": "google",
+    "profiles": [
+      {
+        "id": "3662221416",
+        "username": "danielduche",
+        "full_name": "Daniel Duche",
+        "biography": "Director de animación en Puño Robot\nCreador y director de la serie La Huella del Oro.\nCNLA, HBO MAX y Adult Swim",
+        "bio_links": [
+          {
+            "image_url": "",
+            "is_pinned": false,
+            "link_id": "17966178796903255",
+            "link_type": "external",
+            "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fyoutube.com%2Fc%2Fpunorobot&e=AUC6ms2JIXD3yxIsLJmpL3qaxTN8YjXsRfK2J0jNWnFWZxM6dZ3pfHxnmSIxSSd0gYpdWficNw9fB_uxjsD-j_CvEHH6cU9Huvnb2FPe25Iskg9Sa_aAXQmcpkPHVJ1xReHxmivDRxDI8uRBG7h9lt_XG10",
+            "media_accent_color_hex": "",
+            "media_type": "none",
+            "title": "",
+            "url": "https://youtube.com/c/punorobot",
+            "creation_source": "NONE"
+          }
+        ],
+        "external_url": "https://youtube.com/c/punorobot",
+        "is_private": false,
+        "is_verified": true,
+        "is_business_account": false,
+        "is_professional_account": true,
+        "category_name": null,
+        "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-19/670767654_18417505249125417_6069284197964301857_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GCYa_ycp5AWan25BACHGjVTSbTpUbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy40MTMuQzMifQ%3D%3D&_nc_ohc=ehSIBlHj0hAQ7kNvwFeKTRm&_nc_oc=AdqG4uOfAX-IHMdHX00_mjR3fwMtf7VjdX47SWuk5JAz9TnUOI32W0CfF0_Nn5StC2w&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=sy-U4SFF5_XU2rKM3dbABA&_nc_ss=70389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWrwSapVDNa-PLV3nd4gDjAHF2JC9EYRrSdvkKoDuraVA&oe=6B20B707",
+        "follower_count": 12412,
+        "following_count": 1608,
+        "media_count": 94,
+        "url": "https://www.instagram.com/danielduche/",
+        "matched_from": "profile",
+        "google_title": null,
+        "google_description": null
+      },
+      {
+        "id": "22896129969",
+        "username": "produccionescorbata",
+        "full_name": "Juan Corbata",
+        "biography": "Aprendé inglés con PINU 👇🏻",
+        "bio_links": [
+          {
+            "image_url": "",
+            "is_pinned": false,
+            "link_id": "1819503609307491",
+            "link_type": "external",
+            "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fpinu.onelink.me%2FX7UA%2Fmosb6q39&e=AUAyJ8z-W3FV-fHaSEyWEaXROzwA8ng0W3hmc3Pq8oDbity6cdHMyNfutTJSGv8r7aInH2nrpyAiMTzi0f-YowwkHBM0wvjLB3zp7ieLSRrXLnhei7c485gIGNV-KXaewIIEyIuijV1mPIB8r-16bk79Od4",
+            "media_accent_color_hex": "",
+            "media_type": "none",
+            "title": "",
+            "url": "https://pinu.onelink.me/X7UA/mosb6q39",
+            "creation_source": "NONE"
+          }
+        ],
+        "external_url": "https://pinu.onelink.me/X7UA/mosb6q39",
+        "is_private": false,
+        "is_verified": false,
+        "is_business_account": false,
+        "is_professional_account": true,
+        "category_name": "Reel creator",
+        "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/590406156_18101393869761970_1060919007423941206_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GAziMCOy7YsvH09AAFbK9lw3JLkObmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Mx_qKiq2zvAQ7kNvwEgCZI-&_nc_oc=AdorGcJ-1VOGWH0JR7Fsc7aufYIBEs7hEPE5ojnxcxMQvcsstvjmY4J8WhVV2uFGP2E&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=_rSBwnZtwXZJcsjdQH-Sdw&_nc_ss=70389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXPoYFFtPTilsoNs6t0Leu82Dj9JK234japQ6P6V28xLg&oe=6B20B616",
+        "follower_count": 430943,
+        "following_count": 988,
+        "media_count": 622,
+        "url": "https://www.instagram.com/produccionescorbata/",
+        "matched_from": "profile",
+        "google_title": null,
+        "google_description": null
+      },
+      {
+        "id": "1607787981",
+        "username": "gabrielhlucero",
+        "full_name": "Gabriel Lucero",
+        "biography": "Ustedes ponen la voz y yo los dibujos.\nEnvia tus audios a  genterota@gmail.com",
+        "bio_links": [
+          {
+            "image_url": "",
+            "is_pinned": false,
+            "link_id": "17894189018688095",
+            "link_type": "external",
+            "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fbiolink.website%2Fgabrielhlucero%23biolink_block_id_2318484&e=AUA9YF8p_fBal89EpEI6g4l6LO8XQJtRWhLQqjxlaol_XnoDWm7K7d_nuuldKgikFSpnlJ1Ays8N9kw7EikLsZWpsuSn542c7za7zvCWg6HwKNg8P_zIqyVBFe1mBcdTLpBbSdIVYQy6gRvo-NsVjnIzJAo",
+            "media_accent_color_hex": "",
+            "media_type": "none",
+            "title": "ENCONTRAME!",
+            "url": "https://biolink.website/gabrielhlucero#biolink_block_id_2318484",
+            "creation_source": "NONE"
+          }
+        ],
+        "external_url": "https://biolink.website/gabrielhlucero#biolink_block_id_2318484",
+        "is_private": false,
+        "is_verified": true,
+        "is_business_account": false,
+        "is_professional_account": true,
+        "category_name": "Artist",
+        "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-19/658667944_18573176020043982_7296672369723768708_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GKh5QifOiAaHNPxBAIT-yl-c-EJlbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=JGyCwcT-AfkQ7kNvwFlIYMq&_nc_oc=AdpvTI7DpkYnR89_f6F-VhXw3TsDY0bdGjyfA_wqMlZY0Lo77SlwKFmHQCon7zlJyLA&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=tg81Utf4s530ZuPTMRzVZg&_nc_ss=70389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW7Gt14ylpZdoGMPvKfKoyGCCqHNDEpcZzcOdcwra9O9w&oe=6B20967A",
+        "follower_count": 2095569,
+        "following_count": 77,
+        "media_count": 980,
+        "url": "https://www.instagram.com/gabrielhlucero/",
+        "matched_from": "profile",
+        "google_title": null,
+        "google_description": null
+      },
+      {
+        "id": "12358673126",
+        "username": "estafacomics",
+        "full_name": "EstafaComics",
+        "biography": "Animaciones y webcomics | COMISIONES ABIERTAS\n 📨estafacomics@gmail.com\n👇Mirá los videos completos en mi canal de YouTube",
+        "bio_links": [
+          {
+            "image_url": "",
+            "is_pinned": false,
+            "link_id": "18077309383919447",
+            "link_type": "external",
+            "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fwww.youtube.com%2F%40estafavideos&e=AUBhQd_TkVkGfngYnTHP6M7bm7RlyXAFD9gCwZZff5ytozufuWQvPKHoMx0cOO_eCozqOv9A2M_l6O2cxX0doef0R8XWmiIhM1vO9eMzYum01vwhwBN4wYB-R_sqf7QseSOCIZxwwB-Vac-jIgt4JJ4sjk8",
+            "media_accent_color_hex": "",
+            "media_type": "none",
+            "title": "YouTube",
+            "url": "http://www.youtube.com/@estafavideos",
+            "creation_source": "NONE"
+          }
+        ],
+        "external_url": "http://www.youtube.com/@estafavideos",
+        "is_private": false,
+        "is_verified": false,
+        "is_business_account": false,
+        "is_professional_account": true,
+        "category_name": "Reel creator",
+        "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.2885-19/308233127_650524699778573_8808317061634918411_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GKdDXxIN3qUVpk8CAAsIw-eybT16bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MDYuQzMifQ%3D%3D&_nc_ohc=CyIbBndI8xQQ7kNvwFp0v77&_nc_oc=AdqvyD-cR7kWVEjwTz2eozT3igr9BCx_GCVDzK2hhR6bOruqVJmKCzLZ9EgScp3CL9A&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ss=70389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVBVLVIC-vg3q7a6EuEUey8QCdVYmNOsx_uM9Yc9ekZng&oe=6B20A541",
+        "follower_count": 114851,
+        "following_count": 2261,
+        "media_count": 469,
+        "url": "https://www.instagram.com/estafacomics/",
+        "matched_from": "profile",
+        "google_title": null,
+        "google_description": null
+      },
+      {
+        "id": "40923509676",
+        "username": "el_animation_m",
+        "full_name": "Animation Bitcon la nueva era",
+        "biography": "Cuenta oficial 🐐\nGracias a Dios por todo 🫀\nYoutube: 1.52M de bitcoins\nContactame: \nelanimationm.under@gmail.com animationm012@gmail.com\nI like animar😃",
+        "bio_links": [
+          {
+            "image_url": "",
+            "is_pinned": false,
+            "link_id": "18027356458472715",
+            "link_type": "external",
+            "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Flinktw.in%2FMeVFNy&e=AUDW21TATarZSWxS7cUUeNxDx1fo7Wspq-9WS2P85atN0-aa-OXh_kclkCLjV6vYiN7fRKZQe_1-2VVNRva0KFShCVgwmLDPscuPfR7pne-jXjwaY3-raThikPANqm3k-VSDq8FsLjduzBSLvJ9GkCcqk40",
+            "media_accent_color_hex": "",
+            "media_type": "none",
+            "title": "YT",
+            "url": "https://linktw.in/MeVFNy",
+            "creation_source": "NONE"
+          }
+        ],
+        "external_url": "https://linktw.in/MeVFNy",
+        "is_private": false,
+        "is_verified": false,
+        "is_business_account": false,
+        "is_professional_account": true,
+        "category_name": "Artist",
+        "profile_pic_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.75761-19/501921470_18053126276365677_1077934707643428151_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GL626h1tvckCOSNAADetJsznl-UObvEnAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MjguQzMifQ%3D%3D&_nc_ohc=5qYS0jyFnacQ7kNvwHY1JpS&_nc_oc=AdonKdUvt32SdB_k-rGjiD-Fw-0NrxFX4VRg2LtJJCgTrP3CenHing0YwGj8lCOXf-Q&_nc_zt=24&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=-NVYnJJxrR9bRl0M1Gwr_w&_nc_ss=70389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUon0oy_mGfII5cntLt_4skuNTYvw35wIuRquT6cs9i_A&oe=6B20B917",
+        "follower_count": 41503,
+        "following_count": 557,
+        "media_count": 110,
+        "url": "https://www.instagram.com/el_animation_m/",
+        "matched_from": "profile",
+        "google_title": null,
+        "google_description": null
+      }
+    ],
+    "cursor": null
+  },
+  "providerResponse": {
+    "httpStatus": 200
+  },
+  "price": {
+    "type": "PER_CALL",
+    "amount": {
+      "value": 0.00188,
+      "currency": "USD"
+    },
+    "notes": [
+      "Billed per call. Requests that return an error status are free, and so is a successful response the upstream does not charge for (an empty page, a missing transcript, a cursor past the last page). A cache hit (cache_max_age) is billed like a live call. A failure reported inside a successful response is billed only when the upstream charged for it."
+    ]
+  },
+  "billing": {
+    "reportedCost": {
+      "currency": "USD",
+      "value": 1880,
+      "unit": "MICRO_DOLLAR"
+    }
+  },
+  "resultCount": 1,
+  "billedUnits": 1,
+  "createdAt": "2026-12-10T16:08:38.791Z",
+  "completedAt": "2026-12-10T16:08:50.119Z",
+  "hints": {
+    "retrieve the response later": "monid runs get -r 01M9GBDF5VS996K2JTPJ7K5J8J"
+  }
+}
