@@ -1,0 +1,7 @@
+imgs/
+public/img/
+public/mix.wav
+voz/*.wav
+voz/*.mp3
+voz/out.json
+salida/*.mp4
