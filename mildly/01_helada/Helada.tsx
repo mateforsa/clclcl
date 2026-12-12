@@ -29,8 +29,13 @@ const Plano: React.FC<{ s: Shot; i: number; dur: number }> = ({ s, i, dur }) => 
   const blur = 38 * Math.max(ent, sal);
   return (
     <AbsoluteFill style={{ overflow: 'hidden', backgroundColor: '#000' }}>
-      <Img src={staticFile('img/' + s.img)} style={{ width: W, height: H, objectFit: 'cover',
-        transform: `translate(${x + dx}px, ${y}px) scale(${sc}) rotate(${rot}deg)`, filter: blur > 0.5 ? `blur(${blur}px)` : undefined }} />
+      <div style={{ position: 'absolute', left: -W, top: 0, width: 3 * W, height: H, display: 'flex',
+        transform: `translate(${x + dx}px, ${y}px) scale(${sc}) rotate(${rot}deg)`, filter: blur > 0.5 ? `blur(${blur}px)` : undefined }}>
+        {[-1, 0, 1].map((k) => (   // copias espejadas a los costados: el barrido nunca deja negro
+          <Img key={k} src={staticFile('img/' + s.img)} style={{ width: W, height: H, objectFit: 'cover', flexShrink: 0,
+            transform: k !== 0 ? 'scaleX(-1)' : undefined }} />
+        ))}
+      </div>
     </AbsoluteFill>
   );
 };

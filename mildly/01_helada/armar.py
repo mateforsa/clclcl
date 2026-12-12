@@ -11,26 +11,30 @@ voz_fin = pal[-1]['e']; total = round(voz_fin + COLA, 3)
 planos = json.load(open('planos.json')); eleg = json.load(open('elegidas.json')) if os.path.exists('elegidas.json') else {}
 os.makedirs('public/img', exist_ok=True)
 MOV = ['in', 'izq', 'arriba', 'der', 'out', 'giro']
+cortes = [0] + [pal[idx]['s'] - 0.12 for idx, _ in planos[1:]] + [total]
+for i in range(1, len(cortes) - 1):           # ningún plano dura menos de 1,4 s: se adelanta el corte
+    if cortes[i + 1] - cortes[i] < 1.4: cortes[i] = max(cortes[i - 1] + 1.4, cortes[i + 1] - 1.4)
 shots = []
 for i, (idx, _) in enumerate(planos):
-    a = 0 if i == 0 else pal[idx]['s'] - 0.12
-    b = total if i == len(planos) - 1 else pal[planos[i + 1][0]]['s'] - 0.12
+    a, b = cortes[i], cortes[i + 1]
     img = f"p{i:02d}.png"; shutil.copy(f"imgs/p{i:02d}_s{eleg.get(str(i), 1)}.png", f"public/img/{img}")
     partes = 2 if (b - a) > 3.8 and i != len(planos) - 1 else 1     # plano largo: mismo lugar, otro ángulo
     for k in range(partes):
         shots.append({'img': img, 'a': round(a + (b - a) * k / partes, 3), 'b': round(a + (b - a) * (k + 1) / partes, 3),
                       'mov': MOV[(len(shots)) % len(MOV)], 'zoom': 1.0 + 0.18 * k, 'final': i == len(planos) - 1})
 # subtítulos: bloques de hasta 7 palabras, cortados en fin de frase, en 2 líneas
-bloques, cur = [], []
+frases, cur = [], []
 for j, p in enumerate(pal):
     cur.append(j)
-    fin_frase = re.search(r'[.?!]["”]?$|[.?!],?$', p['w'].replace('",', '"')) is not None
-    if fin_frase or len(cur) >= 7 or (len(cur) >= 4 and p['w'].endswith(',')):
-        bloques.append(cur); cur = []
-if cur: bloques.append(cur)
+    if re.search(r'[.?!]["”]?,?$', p['w']): frases.append(cur); cur = []
+if cur: frases.append(cur)
+bloques = []
+for f in frases:                               # cada frase en bloques parejos de hasta 6 palabras
+    k = -(-len(f) // 6); tam = -(-len(f) // k)
+    bloques += [f[x:x + tam] for x in range(0, len(f), tam)]
 subs = []
 for bi, b in enumerate(bloques):
-    ws = [pal[j]['w'] for j in b]; corte = (len(ws) + 1) // 2 if len(ws) > 3 else len(ws)
+    ws = [pal[j]['w'].replace('",', '"') for j in b]; corte = (len(ws) + 1) // 2 if len(ws) > 3 else len(ws)
     a = pal[b[0]]['s']; fin = pal[bloques[bi + 1][0]]['s'] if bi + 1 < len(bloques) else voz_fin + 0.4
     subs.append({'a': round(a, 3), 'b': round(min(fin, pal[b[-1]]['e'] + 0.9), 3), 'l1': ' '.join(ws[:corte]), 'l2': ' '.join(ws[corte:])})
 json.dump({'duration': total, 'shots': shots, 'subs': subs}, open('public/timing.json', 'w'), ensure_ascii=False, indent=1)

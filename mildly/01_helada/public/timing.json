@@ -1,0 +1,527 @@
+{
+ "duration": 75.1,
+ "shots": [
+  {
+   "img": "p00.png",
+   "a": 0.0,
+   "b": 2.28,
+   "mov": "in",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p01.png",
+   "a": 2.28,
+   "b": 3.68,
+   "mov": "izq",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p02.png",
+   "a": 3.68,
+   "b": 5.96,
+   "mov": "arriba",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p03.png",
+   "a": 5.96,
+   "b": 7.38,
+   "mov": "der",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p04.png",
+   "a": 7.38,
+   "b": 9.08,
+   "mov": "out",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p05.png",
+   "a": 9.08,
+   "b": 12.44,
+   "mov": "giro",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p06.png",
+   "a": 12.44,
+   "b": 14.88,
+   "mov": "in",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p07.png",
+   "a": 14.88,
+   "b": 17.26,
+   "mov": "izq",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p08.png",
+   "a": 17.26,
+   "b": 18.66,
+   "mov": "arriba",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p09.png",
+   "a": 18.66,
+   "b": 21.24,
+   "mov": "der",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p10.png",
+   "a": 21.24,
+   "b": 22.64,
+   "mov": "out",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p11.png",
+   "a": 22.64,
+   "b": 24.86,
+   "mov": "giro",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p12.png",
+   "a": 24.86,
+   "b": 27.76,
+   "mov": "in",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p13.png",
+   "a": 27.76,
+   "b": 30.34,
+   "mov": "izq",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p14.png",
+   "a": 30.34,
+   "b": 31.74,
+   "mov": "arriba",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p15.png",
+   "a": 31.74,
+   "b": 33.24,
+   "mov": "der",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p16.png",
+   "a": 33.24,
+   "b": 35.58,
+   "mov": "out",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p16.png",
+   "a": 35.58,
+   "b": 37.92,
+   "mov": "giro",
+   "zoom": 1.18,
+   "final": false
+  },
+  {
+   "img": "p17.png",
+   "a": 37.92,
+   "b": 39.88,
+   "mov": "in",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p17.png",
+   "a": 39.88,
+   "b": 41.84,
+   "mov": "izq",
+   "zoom": 1.18,
+   "final": false
+  },
+  {
+   "img": "p18.png",
+   "a": 41.84,
+   "b": 43.98,
+   "mov": "arriba",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p18.png",
+   "a": 43.98,
+   "b": 46.12,
+   "mov": "der",
+   "zoom": 1.18,
+   "final": false
+  },
+  {
+   "img": "p19.png",
+   "a": 46.12,
+   "b": 49.78,
+   "mov": "out",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p20.png",
+   "a": 49.78,
+   "b": 51.68,
+   "mov": "giro",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p21.png",
+   "a": 51.68,
+   "b": 54.36,
+   "mov": "in",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p22.png",
+   "a": 54.36,
+   "b": 57.58,
+   "mov": "izq",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p23.png",
+   "a": 57.58,
+   "b": 59.44,
+   "mov": "arriba",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p24.png",
+   "a": 59.44,
+   "b": 63.02,
+   "mov": "der",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p25.png",
+   "a": 63.02,
+   "b": 65.46,
+   "mov": "out",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p26.png",
+   "a": 65.46,
+   "b": 69.1,
+   "mov": "giro",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p27.png",
+   "a": 69.1,
+   "b": 71.68,
+   "mov": "in",
+   "zoom": 1.0,
+   "final": false
+  },
+  {
+   "img": "p28.png",
+   "a": 71.68,
+   "b": 75.1,
+   "mov": "izq",
+   "zoom": 1.0,
+   "final": true
+  }
+ ],
+ "subs": [
+  {
+   "a": 0.3,
+   "b": 1.82,
+   "l1": "Una noche de",
+   "l2": "septiembre, en"
+  },
+  {
+   "a": 1.82,
+   "b": 4.34,
+   "l1": "Mendoza, Ernesto prendió",
+   "l2": "los aspersores"
+  },
+  {
+   "a": 4.34,
+   "b": 6.08,
+   "l1": "sobre sus duraznos.",
+   "l2": ""
+  },
+  {
+   "a": 6.08,
+   "b": 7.5,
+   "l1": "Afuera hacía",
+   "l2": "dos grados"
+  },
+  {
+   "a": 7.5,
+   "b": 9.2,
+   "l1": "y seguía bajando.",
+   "l2": ""
+  },
+  {
+   "a": 9.2,
+   "b": 10.94,
+   "l1": "Su vecino,",
+   "l2": "Ramiro, salió"
+  },
+  {
+   "a": 10.94,
+   "b": 12.56,
+   "l1": "en pantuflas",
+   "l2": "a mirar."
+  },
+  {
+   "a": 12.56,
+   "b": 13.84,
+   "l1": "\"¿Los vas a",
+   "l2": "congelar vos"
+  },
+  {
+   "a": 13.84,
+   "b": 15.0,
+   "l1": "antes que",
+   "l2": "la helada?\""
+  },
+  {
+   "a": 15.0,
+   "b": 17.5,
+   "l1": "le gritó por",
+   "l2": "encima del alambrado."
+  },
+  {
+   "a": 17.5,
+   "b": 18.9,
+   "l1": "A la mañana",
+   "l2": "siguiente, en"
+  },
+  {
+   "a": 18.9,
+   "b": 20.4,
+   "l1": "el pueblo ya",
+   "l2": "le decían"
+  },
+  {
+   "a": 20.4,
+   "b": 22.02,
+   "l1": "\"el que",
+   "l2": "riega hielo\"."
+  },
+  {
+   "a": 22.02,
+   "b": 23.5,
+   "l1": "Esa noche el",
+   "l2": "termómetro llegó"
+  },
+  {
+   "a": 23.5,
+   "b": 24.98,
+   "l1": "a cuatro",
+   "l2": "bajo cero."
+  },
+  {
+   "a": 24.98,
+   "b": 26.6,
+   "l1": "Los árboles de",
+   "l2": "Ernesto quedaron"
+  },
+  {
+   "a": 26.6,
+   "b": 28.66,
+   "l1": "envueltos en hielo,",
+   "l2": "cada rama"
+  },
+  {
+   "a": 28.66,
+   "b": 30.54,
+   "l1": "como si fuera",
+   "l2": "de vidrio."
+  },
+  {
+   "a": 30.54,
+   "b": 31.34,
+   "l1": "Del otro",
+   "l2": "lado del"
+  },
+  {
+   "a": 31.34,
+   "b": 33.36,
+   "l1": "alambrado no",
+   "l2": "brillaba nada."
+  },
+  {
+   "a": 33.36,
+   "b": 35.38,
+   "l1": "Solo había flores",
+   "l2": "rosadas que, de"
+  },
+  {
+   "a": 35.38,
+   "b": 38.04,
+   "l1": "a poco, se",
+   "l2": "iban poniendo marrones."
+  },
+  {
+   "a": 38.04,
+   "b": 39.72,
+   "l1": "Mirá, cuando el",
+   "l2": "agua pasa de"
+  },
+  {
+   "a": 39.72,
+   "b": 41.96,
+   "l1": "líquido a hielo,",
+   "l2": "suelta calor."
+  },
+  {
+   "a": 41.96,
+   "b": 43.18,
+   "l1": "Cada gota que",
+   "l2": "se congela"
+  },
+  {
+   "a": 43.18,
+   "b": 44.18,
+   "l1": "le entrega a",
+   "l2": "la flor"
+  },
+  {
+   "a": 44.18,
+   "b": 46.24,
+   "l1": "un poquito",
+   "l2": "de temperatura."
+  },
+  {
+   "a": 46.24,
+   "b": 48.74,
+   "l1": "Mientras siga cayendo",
+   "l2": "agua y congelándose,"
+  },
+  {
+   "a": 48.74,
+   "b": 50.12,
+   "l1": "la flor que",
+   "l2": "está adentro se"
+  },
+  {
+   "a": 50.12,
+   "b": 51.8,
+   "l1": "queda cerca de",
+   "l2": "cero grados."
+  },
+  {
+   "a": 51.8,
+   "b": 53.26,
+   "l1": "Es como",
+   "l2": "una frazada,"
+  },
+  {
+   "a": 53.26,
+   "b": 54.48,
+   "l1": "pero hecha",
+   "l2": "de hielo."
+  },
+  {
+   "a": 54.48,
+   "b": 56.3,
+   "l1": "Por eso Ernesto",
+   "l2": "no apagó nada"
+  },
+  {
+   "a": 56.3,
+   "b": 57.7,
+   "l1": "hasta que salió",
+   "l2": "el sol y"
+  },
+  {
+   "a": 57.7,
+   "b": 59.56,
+   "l1": "el hielo empezó",
+   "l2": "a gotear."
+  },
+  {
+   "a": 59.56,
+   "b": 61.26,
+   "l1": "Si cortás el",
+   "l2": "agua antes, el"
+  },
+  {
+   "a": 61.26,
+   "b": 62.56,
+   "l1": "hielo le roba",
+   "l2": "ese calor a"
+  },
+  {
+   "a": 62.56,
+   "b": 64.2,
+   "l1": "la planta, y",
+   "l2": "es peor que"
+  },
+  {
+   "a": 64.2,
+   "b": 65.58,
+   "l1": "no haber regado.",
+   "l2": ""
+  },
+  {
+   "a": 65.58,
+   "b": 66.56,
+   "l1": "Esto se hace",
+   "l2": "de verdad"
+  },
+  {
+   "a": 66.56,
+   "b": 67.84,
+   "l1": "en los frutales",
+   "l2": "de Mendoza"
+  },
+  {
+   "a": 67.84,
+   "b": 69.22,
+   "l1": "y del",
+   "l2": "Alto Valle."
+  },
+  {
+   "a": 69.22,
+   "b": 71.8,
+   "l1": "En marzo, Ernesto",
+   "l2": "vendió duraznos."
+  },
+  {
+   "a": 71.8,
+   "b": 73.7,
+   "l1": "Ramiro le compró",
+   "l2": "dos cajones."
+  }
+ ]
+}
