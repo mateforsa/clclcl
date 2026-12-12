@@ -51,6 +51,6 @@
 ## Cómo lo adaptamos a español (SUPOSICIÓN: mi recomendación)
 - **Qué copiamos:** la mecánica y el ritmo. NO traducimos sus historias, sus frases ni sus ejemplos (no usar el sótano inundado, el papel aluminio, el pozo de 60 pies, el gallinero, el dique seco).
 - **Largo:** el castellano dice lo mismo con más sílabas. Apuntar a **190–210 palabras para 65–72 segundos** con la voz a velocidad 1,1.
-- **Formato B con el Consorcio Torre Molla:** el "vecino que se burla" ya existe en tu serie. El protagonista puede ser Paco Gerte o Dolores Delano, y el que se burla Jorge Nitales o Rosa Melpito. Cada historia tiene que tener un dato real verificado con fuente.
+- **Personajes:** propios de este formato, sin relación con el Consorcio Torre Molla (decisión del dueño, 12/12/2026).
 - **Visual:** 3D de dibujo animado, la mayoría en corte, como en la skill explainer3d-reel. Hace falta saldo de imágenes y clips; ver la respuesta anterior.
 - **Control:** pasar cada guion por `investigacion-vecinos/revisar_copia.py` contra estas 212 transcripciones antes de grabar.
