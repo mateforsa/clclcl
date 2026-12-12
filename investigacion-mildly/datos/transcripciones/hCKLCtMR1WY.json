@@ -1,0 +1,207 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "He dragged a giant chain across his\nranch and tore out every tree. Two\nbulldozers pull it between them and the\ntrees go down in a wave. His neighbor,\nin the shade of his trees, goes, \"You're\ntearing out a forest to grow grass,\npal?\" For a year, his hill looks like a\nwar zone. He seeds grass, and the first\nspring, it's mostly weeds. Meanwhile,\nthe neighbor's trees get thicker, and he\nloves the shade. Then the dry years\ncome. The first summer, the creek runs\nlow. By the second, the neighbor's pond\nis mud. And by the third, he's hauling\nwater to his cows in a truck. You see, a\nbig juniper is a water hog. Its scaly\nbranches catch the rain before it hits\nthe ground, and its roots drink most of\nthe rest. Ever stood under a big tree in\nthe rain and stayed dry? That rain never\nreached the ground. Under junipers,\nalmost no grass grows. In Oregon,\nscientists really cut the junipers out\nof one valley, and its spring ran longer\ninto summer. So on his hill, a spring\nthat dried up years ago trickles again,\nand his cows stand in knee-high grass.\nNext door, the neighbor still has all\nthe shade he wants, and his cows stand\nin it on bare dirt, waiting for the\ntruck.",
+    "segments": [
+      {
+        "text": "He dragged a giant chain across his",
+        "startSeconds": 0.2,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "ranch and tore out every tree. Two",
+        "startSeconds": 2.2,
+        "durationSeconds": 4.499
+      },
+      {
+        "text": "bulldozers pull it between them and the",
+        "startSeconds": 4.9,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "trees go down in a wave. His neighbor,",
+        "startSeconds": 6.699,
+        "durationSeconds": 5
+      },
+      {
+        "text": "in the shade of his trees, goes, \"You're",
+        "startSeconds": 9.6,
+        "durationSeconds": 4
+      },
+      {
+        "text": "tearing out a forest to grow grass,",
+        "startSeconds": 11.699,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "pal?\" For a year, his hill looks like a",
+        "startSeconds": 13.6,
+        "durationSeconds": 5.199
+      },
+      {
+        "text": "war zone. He seeds grass, and the first",
+        "startSeconds": 16,
+        "durationSeconds": 5.399
+      },
+      {
+        "text": "spring, it's mostly weeds. Meanwhile,",
+        "startSeconds": 18.799,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "the neighbor's trees get thicker, and he",
+        "startSeconds": 21.399,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "loves the shade. Then the dry years",
+        "startSeconds": 23.2,
+        "durationSeconds": 4.699
+      },
+      {
+        "text": "come. The first summer, the creek runs",
+        "startSeconds": 25.7,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "low. By the second, the neighbor's pond",
+        "startSeconds": 27.899,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "is mud. And by the third, he's hauling",
+        "startSeconds": 30.299,
+        "durationSeconds": 5.201
+      },
+      {
+        "text": "water to his cows in a truck. You see, a",
+        "startSeconds": 32.799,
+        "durationSeconds": 5.5
+      },
+      {
+        "text": "big juniper is a water hog. Its scaly",
+        "startSeconds": 35.5,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "branches catch the rain before it hits",
+        "startSeconds": 38.299,
+        "durationSeconds": 4
+      },
+      {
+        "text": "the ground, and its roots drink most of",
+        "startSeconds": 40.2,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "the rest. Ever stood under a big tree in",
+        "startSeconds": 42.299,
+        "durationSeconds": 5.101
+      },
+      {
+        "text": "the rain and stayed dry? That rain never",
+        "startSeconds": 44.799,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "reached the ground. Under junipers,",
+        "startSeconds": 47.4,
+        "durationSeconds": 4.699
+      },
+      {
+        "text": "almost no grass grows. In Oregon,",
+        "startSeconds": 49.5,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "scientists really cut the junipers out",
+        "startSeconds": 52.099,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "of one valley, and its spring ran longer",
+        "startSeconds": 54,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "into summer. So on his hill, a spring",
+        "startSeconds": 56.4,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "that dried up years ago trickles again,",
+        "startSeconds": 58.9,
+        "durationSeconds": 5
+      },
+      {
+        "text": "and his cows stand in knee-high grass.",
+        "startSeconds": 61.2,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "Next door, the neighbor still has all",
+        "startSeconds": 63.9,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "the shade he wants, and his cows stand",
+        "startSeconds": 66,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "in it on bare dirt, waiting for the",
+        "startSeconds": 68.099,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "truck.",
+        "startSeconds": 70.099,
+        "durationSeconds": 2.5
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

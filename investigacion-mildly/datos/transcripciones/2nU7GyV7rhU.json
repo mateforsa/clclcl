@@ -1,0 +1,212 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole next to the sea, you\ncan park a ship in it.\nYour ship's bottom is crusted with\nbarnacles and you can't scrub it\nunderwater. So, you dig a giant hole by\nthe shore and cut a gate into the sea.\nYou open the gate, the sea pours in, and\nyour ship floats right in.\nThen you shut the gate and pump the\nwater back out. But as the water drops,\nyour ship rolls over onto its side.\nSo, before it comes in, you lay rows of\nblocks on the floor cut to fit its\nbottom. Now it sits down on them and you\njam long props against its sides. These\nare keel blocks and that's why a ship in\ndry dock sits on rows of little blocks.\nBut the sea leaks in around your gate.\nSo, you build a gate that floats. Water\nfills its tanks and it sinks into a slot\nin the wall.\nYou see, with the dock empty, the sea is\nmuch higher than your floor. It shoves\nthe gate into its slot and the harder it\npushes, the tighter it seals.\nThen one day, cracks run across your\nfloor and it starts to bulge up. The\nwater in the ground is pushing up like\nit wants to float the whole dock away.\nSo, you pour a new floor of concrete 17\nft thick. Congratulations, you have\nbuilt a dry dock.",
+    "segments": [
+      {
+        "text": "If you dig a hole next to the sea, you",
+        "startSeconds": 0,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "can park a ship in it.",
+        "startSeconds": 2.1,
+        "durationSeconds": 3.3
+      },
+      {
+        "text": "Your ship's bottom is crusted with",
+        "startSeconds": 3.8,
+        "durationSeconds": 3.3
+      },
+      {
+        "text": "barnacles and you can't scrub it",
+        "startSeconds": 5.4,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "underwater. So, you dig a giant hole by",
+        "startSeconds": 7.1,
+        "durationSeconds": 5.3
+      },
+      {
+        "text": "the shore and cut a gate into the sea.",
+        "startSeconds": 9.9,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "You open the gate, the sea pours in, and",
+        "startSeconds": 12.4,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "your ship floats right in.",
+        "startSeconds": 14.7,
+        "durationSeconds": 3.5
+      },
+      {
+        "text": "Then you shut the gate and pump the",
+        "startSeconds": 16.6,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "water back out. But as the water drops,",
+        "startSeconds": 18.2,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "your ship rolls over onto its side.",
+        "startSeconds": 20.9,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "So, before it comes in, you lay rows of",
+        "startSeconds": 23.4,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "blocks on the floor cut to fit its",
+        "startSeconds": 25.7,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "bottom. Now it sits down on them and you",
+        "startSeconds": 27.6,
+        "durationSeconds": 5.4
+      },
+      {
+        "text": "jam long props against its sides. These",
+        "startSeconds": 30.1,
+        "durationSeconds": 5
+      },
+      {
+        "text": "are keel blocks and that's why a ship in",
+        "startSeconds": 33,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "dry dock sits on rows of little blocks.",
+        "startSeconds": 35.1,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "But the sea leaks in around your gate.",
+        "startSeconds": 37.8,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "So, you build a gate that floats. Water",
+        "startSeconds": 39.9,
+        "durationSeconds": 5
+      },
+      {
+        "text": "fills its tanks and it sinks into a slot",
+        "startSeconds": 42.5,
+        "durationSeconds": 3.5
+      },
+      {
+        "text": "in the wall.",
+        "startSeconds": 44.9,
+        "durationSeconds": 3.2
+      },
+      {
+        "text": "You see, with the dock empty, the sea is",
+        "startSeconds": 46,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "much higher than your floor. It shoves",
+        "startSeconds": 48.1,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "the gate into its slot and the harder it",
+        "startSeconds": 50.4,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "pushes, the tighter it seals.",
+        "startSeconds": 52.4,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "Then one day, cracks run across your",
+        "startSeconds": 54.6,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "floor and it starts to bulge up. The",
+        "startSeconds": 56.7,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "water in the ground is pushing up like",
+        "startSeconds": 58.9,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "it wants to float the whole dock away.",
+        "startSeconds": 60.9,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "So, you pour a new floor of concrete 17",
+        "startSeconds": 63.2,
+        "durationSeconds": 5.6
+      },
+      {
+        "text": "ft thick. Congratulations, you have",
+        "startSeconds": 66.1,
+        "durationSeconds": 5.6
+      },
+      {
+        "text": "built a dry dock.",
+        "startSeconds": 68.8,
+        "durationSeconds": 2.9
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

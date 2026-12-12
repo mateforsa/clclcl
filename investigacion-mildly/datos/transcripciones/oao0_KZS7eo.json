@@ -1,0 +1,157 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "This truck is dry. Its mirror isn't.\nTowels can't reach the water hiding\ninside. A Claust blower can. It pushes\nair at 120 mph and you hold it in one\nhand. Aim it into the gap and the hidden\nwater blasts out the other side. In the\ngarage, every cut buries the miter saw\nin sawdust and a brush just pushes it\naround. One squeeze and it all blasts\noff the bench and out the door. Now the\nhard part, a driveway buried in wet\nleaves. A rake? You can't even grab them\nbecause the rain glues each leaf flat to\nthe concrete. So, crank it to speed six.\nThe air gets under one edge and the\nleaves peel up in a rolling wave. Near\nthe flower bed, drop it to speed two.\nLeaves are light and flat, so they catch\nthe air. The mulch is too heavy, so it\nstays put. Then the wave rolls under the\ntruck and out the other side into one\npile at the curb. That leaves the\ngutters. Stack two long tubes on the\nnozzle and it reaches them from the\nground. The leaves blast out of the\ngutter in one long line. No towel, no\nbrush, no rake, no ladder. Just a Claust\nin one hand.",
+    "segments": [
+      {
+        "text": "This truck is dry. Its mirror isn't.",
+        "startSeconds": 0,
+        "durationSeconds": 4.84
+      },
+      {
+        "text": "Towels can't reach the water hiding",
+        "startSeconds": 3.12,
+        "durationSeconds": 4.84
+      },
+      {
+        "text": "inside. A Claust blower can. It pushes",
+        "startSeconds": 4.84,
+        "durationSeconds": 6.56
+      },
+      {
+        "text": "air at 120 mph and you hold it in one",
+        "startSeconds": 7.96,
+        "durationSeconds": 5.92
+      },
+      {
+        "text": "hand. Aim it into the gap and the hidden",
+        "startSeconds": 11.4,
+        "durationSeconds": 4.84
+      },
+      {
+        "text": "water blasts out the other side. In the",
+        "startSeconds": 13.88,
+        "durationSeconds": 4.84
+      },
+      {
+        "text": "garage, every cut buries the miter saw",
+        "startSeconds": 16.24,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "in sawdust and a brush just pushes it",
+        "startSeconds": 18.72,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "around. One squeeze and it all blasts",
+        "startSeconds": 21.04,
+        "durationSeconds": 5.08
+      },
+      {
+        "text": "off the bench and out the door. Now the",
+        "startSeconds": 23.92,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "hard part, a driveway buried in wet",
+        "startSeconds": 26.12,
+        "durationSeconds": 5.04
+      },
+      {
+        "text": "leaves. A rake? You can't even grab them",
+        "startSeconds": 28.72,
+        "durationSeconds": 4.72
+      },
+      {
+        "text": "because the rain glues each leaf flat to",
+        "startSeconds": 31.16,
+        "durationSeconds": 5.44
+      },
+      {
+        "text": "the concrete. So, crank it to speed six.",
+        "startSeconds": 33.44,
+        "durationSeconds": 4.88
+      },
+      {
+        "text": "The air gets under one edge and the",
+        "startSeconds": 36.6,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "leaves peel up in a rolling wave. Near",
+        "startSeconds": 38.32,
+        "durationSeconds": 5.24
+      },
+      {
+        "text": "the flower bed, drop it to speed two.",
+        "startSeconds": 41,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "Leaves are light and flat, so they catch",
+        "startSeconds": 43.56,
+        "durationSeconds": 4.24
+      },
+      {
+        "text": "the air. The mulch is too heavy, so it",
+        "startSeconds": 45.6,
+        "durationSeconds": 4.76
+      },
+      {
+        "text": "stays put. Then the wave rolls under the",
+        "startSeconds": 47.8,
+        "durationSeconds": 4.76
+      },
+      {
+        "text": "truck and out the other side into one",
+        "startSeconds": 50.36,
+        "durationSeconds": 4.16
+      },
+      {
+        "text": "pile at the curb. That leaves the",
+        "startSeconds": 52.56,
+        "durationSeconds": 4.32
+      },
+      {
+        "text": "gutters. Stack two long tubes on the",
+        "startSeconds": 54.52,
+        "durationSeconds": 3.84
+      },
+      {
+        "text": "nozzle and it reaches them from the",
+        "startSeconds": 56.88,
+        "durationSeconds": 3.6
+      },
+      {
+        "text": "ground. The leaves blast out of the",
+        "startSeconds": 58.36,
+        "durationSeconds": 5.08
+      },
+      {
+        "text": "gutter in one long line. No towel, no",
+        "startSeconds": 60.48,
+        "durationSeconds": 6.08
+      },
+      {
+        "text": "brush, no rake, no ladder. Just a Claust",
+        "startSeconds": 63.44,
+        "durationSeconds": 6
+      },
+      {
+        "text": "in one hand.",
+        "startSeconds": 66.56,
+        "durationSeconds": 2.88
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

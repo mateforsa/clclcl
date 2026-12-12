@@ -1,0 +1,162 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole under your house, you\nhave a basement. But the dirt walls\ncrumble and the whole house starts to\nsink into the hole. So, you pour thick\nconcrete walls around the hole and set\nthe house down on top. Now it stands,\nbut every time it rains, water seeps\nthrough the walls. So, you paint the\noutside with tar and bury a pipe full of\nholes and gravel along the bottom of the\nwall. It catches the water and carries\nit away before it gets in. But in\nspring, the ground under your house\nfills with water and it comes up through\nthe floor instead. So, you cut a pit in\nthe corner of the floor where the water\ncollects and drop in a pump with a\nfloat. When the water lifts the float,\nthe pump kicks on and sends it out to\nthe yard. Then one wet winter, a crack\nruns across the middle of the wall and\nthe wall starts to bend in.\nYou see, soaked dirt is heavy and when\nit freezes, it swells and shoves like a\ngiant hand. So, you bolt steel plates to\nthe wall and run rods out to anchors\nburied 10 ft out in the yard.\nCongratulations, you have built a\nbasement.",
+    "segments": [
+      {
+        "text": "If you dig a hole under your house, you",
+        "startSeconds": 0.2,
+        "durationSeconds": 4
+      },
+      {
+        "text": "have a basement. But the dirt walls",
+        "startSeconds": 2.2,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "crumble and the whole house starts to",
+        "startSeconds": 4.2,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "sink into the hole. So, you pour thick",
+        "startSeconds": 6.3,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "concrete walls around the hole and set",
+        "startSeconds": 9,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "the house down on top. Now it stands,",
+        "startSeconds": 11,
+        "durationSeconds": 5
+      },
+      {
+        "text": "but every time it rains, water seeps",
+        "startSeconds": 13.7,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "through the walls. So, you paint the",
+        "startSeconds": 16,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "outside with tar and bury a pipe full of",
+        "startSeconds": 18.3,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "holes and gravel along the bottom of the",
+        "startSeconds": 20.6,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "wall. It catches the water and carries",
+        "startSeconds": 22.4,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "it away before it gets in. But in",
+        "startSeconds": 24.8,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "spring, the ground under your house",
+        "startSeconds": 26.7,
+        "durationSeconds": 3.7
+      },
+      {
+        "text": "fills with water and it comes up through",
+        "startSeconds": 28.6,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "the floor instead. So, you cut a pit in",
+        "startSeconds": 30.4,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "the corner of the floor where the water",
+        "startSeconds": 33.2,
+        "durationSeconds": 3.4
+      },
+      {
+        "text": "collects and drop in a pump with a",
+        "startSeconds": 34.7,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "float. When the water lifts the float,",
+        "startSeconds": 36.6,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "the pump kicks on and sends it out to",
+        "startSeconds": 38.9,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "the yard. Then one wet winter, a crack",
+        "startSeconds": 40.7,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "runs across the middle of the wall and",
+        "startSeconds": 43.8,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "the wall starts to bend in.",
+        "startSeconds": 45.5,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "You see, soaked dirt is heavy and when",
+        "startSeconds": 47.6,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "it freezes, it swells and shoves like a",
+        "startSeconds": 49.7,
+        "durationSeconds": 5.5
+      },
+      {
+        "text": "giant hand. So, you bolt steel plates to",
+        "startSeconds": 52.1,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "the wall and run rods out to anchors",
+        "startSeconds": 55.2,
+        "durationSeconds": 4
+      },
+      {
+        "text": "buried 10 ft out in the yard.",
+        "startSeconds": 57.3,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "Congratulations, you have built a",
+        "startSeconds": 59.2,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "basement.",
+        "startSeconds": 61.1,
+        "durationSeconds": 2.6
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

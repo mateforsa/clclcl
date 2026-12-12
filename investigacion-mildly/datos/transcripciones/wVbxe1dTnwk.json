@@ -1,0 +1,217 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole in a lake, you have a\nfarm.\nYour town sits in a shallow lake with no\ndry land to grow food. So, you dig mud\noff the lake floor and pile it into a\nlong bed. But by morning, the mud has\nslumped back into the water. So, you\nfence it in with wooden stakes and woven\nreeds and fill it with layers of mud and\nrotting plants. But the water keeps\neating away the edges. So, you make the\nstakes out of willow branches. They\nsprout and their roots tie the bed to\nthe lake floor. And because they grow\ntall and skinny, they barely shade the\ncrops. That's why the canals in\nXochimilco are lined with tall, skinny\ntrees. Now you make the bed wider to\ngrow more food, but the middle dries out\nbecause the water only soaks in from the\nedges. So, you keep every bed narrow and\nthe lake waters it from both sides. But\nmud washes into the canal and the soil\nwears out. So, you scoop mud off the\ncanal floor and spread it on the bed.\nThe canal stays deep enough for a canoe\nand the soil gets fed. You see, people\ncall these floating gardens, but they\nnever floated. They're piles of mud\nstanding on the bottom of a lake. That's\nwhy in Mexico City, some farmers still\ntake a canoe to fields their ancestors\npiled up out of a lake.",
+    "segments": [
+      {
+        "text": "If you dig a hole in a lake, you have a",
+        "startSeconds": 0.2,
+        "durationSeconds": 3.099
+      },
+      {
+        "text": "farm.",
+        "startSeconds": 2.299,
+        "durationSeconds": 3.501
+      },
+      {
+        "text": "Your town sits in a shallow lake with no",
+        "startSeconds": 3.299,
+        "durationSeconds": 5.301
+      },
+      {
+        "text": "dry land to grow food. So, you dig mud",
+        "startSeconds": 5.8,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "off the lake floor and pile it into a",
+        "startSeconds": 8.6,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "long bed. But by morning, the mud has",
+        "startSeconds": 10.6,
+        "durationSeconds": 4.799
+      },
+      {
+        "text": "slumped back into the water. So, you",
+        "startSeconds": 13.1,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "fence it in with wooden stakes and woven",
+        "startSeconds": 15.399,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "reeds and fill it with layers of mud and",
+        "startSeconds": 17.5,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "rotting plants. But the water keeps",
+        "startSeconds": 20,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "eating away the edges. So, you make the",
+        "startSeconds": 22.2,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "stakes out of willow branches. They",
+        "startSeconds": 24.6,
+        "durationSeconds": 4
+      },
+      {
+        "text": "sprout and their roots tie the bed to",
+        "startSeconds": 26.6,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "the lake floor. And because they grow",
+        "startSeconds": 28.6,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "tall and skinny, they barely shade the",
+        "startSeconds": 30.5,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "crops. That's why the canals in",
+        "startSeconds": 32.7,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "Xochimilco are lined with tall, skinny",
+        "startSeconds": 34.599,
+        "durationSeconds": 4.801
+      },
+      {
+        "text": "trees. Now you make the bed wider to",
+        "startSeconds": 36.9,
+        "durationSeconds": 4.899
+      },
+      {
+        "text": "grow more food, but the middle dries out",
+        "startSeconds": 39.4,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "because the water only soaks in from the",
+        "startSeconds": 41.799,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "edges. So, you keep every bed narrow and",
+        "startSeconds": 43.599,
+        "durationSeconds": 5.5
+      },
+      {
+        "text": "the lake waters it from both sides. But",
+        "startSeconds": 46.599,
+        "durationSeconds": 4.801
+      },
+      {
+        "text": "mud washes into the canal and the soil",
+        "startSeconds": 49.099,
+        "durationSeconds": 4.801
+      },
+      {
+        "text": "wears out. So, you scoop mud off the",
+        "startSeconds": 51.4,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "canal floor and spread it on the bed.",
+        "startSeconds": 53.9,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "The canal stays deep enough for a canoe",
+        "startSeconds": 56.2,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "and the soil gets fed. You see, people",
+        "startSeconds": 58.299,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "call these floating gardens, but they",
+        "startSeconds": 60.599,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "never floated. They're piles of mud",
+        "startSeconds": 62.799,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "standing on the bottom of a lake. That's",
+        "startSeconds": 65,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "why in Mexico City, some farmers still",
+        "startSeconds": 67.4,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "take a canoe to fields their ancestors",
+        "startSeconds": 69.599,
+        "durationSeconds": 5.6
+      },
+      {
+        "text": "piled up out of a lake.",
+        "startSeconds": 71.8,
+        "durationSeconds": 3.399
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

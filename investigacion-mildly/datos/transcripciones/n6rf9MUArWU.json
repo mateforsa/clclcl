@@ -1,0 +1,207 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole straight down, you can\ncome out on the other side of the earth.\nA few feet down, you hit solid rock. So,\nyou get a drill, a spinning bit on the\nend of a pipe. But rock chips pile up\naround the bit and the walls start\ncaving in. So, you pump heavy mud down\nthe pipe. It carries the chips up and\nholds the walls. But every 4 hours the\nbit wears out and to change it you pull\nup miles of pipe.\nSo, you build a tower as tall as a 20\nstory building to lift the pipe out in\nlong pieces. That's why drill rigs are\nsuch tall towers. But a steel pipe that\nlong snaps under its own weight. So, you\nswitch to aluminum. Then 7 miles down\nthe pipe breaks and 3 miles of it are\nstuck in the hole. So, you drill a new\npath around it and it takes 6 years. But\nnow the rock is hotter than an oven and\nthe walls keep caving in. So, you stop.\nYou see, your hole went 7 and 1/2 miles.\nTo come out the other side, you'd have\nto go about a thousand times deeper. And\nfrom almost anywhere in America, you'd\ncome out at the bottom of the Indian\nOcean.\nThat's why the deepest hole in the world\nis in Russia, welded shut under a rusty\nmetal cap the size of a dinner plate.",
+    "segments": [
+      {
+        "text": "If you dig a hole straight down, you can",
+        "startSeconds": 0.2,
+        "durationSeconds": 4.499
+      },
+      {
+        "text": "come out on the other side of the earth.",
+        "startSeconds": 2.299,
+        "durationSeconds": 5.4
+      },
+      {
+        "text": "A few feet down, you hit solid rock. So,",
+        "startSeconds": 4.699,
+        "durationSeconds": 5.101
+      },
+      {
+        "text": "you get a drill, a spinning bit on the",
+        "startSeconds": 7.699,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "end of a pipe. But rock chips pile up",
+        "startSeconds": 9.8,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "around the bit and the walls start",
+        "startSeconds": 12.3,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "caving in. So, you pump heavy mud down",
+        "startSeconds": 13.899,
+        "durationSeconds": 5
+      },
+      {
+        "text": "the pipe. It carries the chips up and",
+        "startSeconds": 16.7,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "holds the walls. But every 4 hours the",
+        "startSeconds": 18.899,
+        "durationSeconds": 4.801
+      },
+      {
+        "text": "bit wears out and to change it you pull",
+        "startSeconds": 21.6,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "up miles of pipe.",
+        "startSeconds": 23.7,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "So, you build a tower as tall as a 20",
+        "startSeconds": 25.5,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "story building to lift the pipe out in",
+        "startSeconds": 28,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "long pieces. That's why drill rigs are",
+        "startSeconds": 30.2,
+        "durationSeconds": 5.099
+      },
+      {
+        "text": "such tall towers. But a steel pipe that",
+        "startSeconds": 32.5,
+        "durationSeconds": 5.4
+      },
+      {
+        "text": "long snaps under its own weight. So, you",
+        "startSeconds": 35.299,
+        "durationSeconds": 5.5
+      },
+      {
+        "text": "switch to aluminum. Then 7 miles down",
+        "startSeconds": 37.9,
+        "durationSeconds": 5.199
+      },
+      {
+        "text": "the pipe breaks and 3 miles of it are",
+        "startSeconds": 40.799,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "stuck in the hole. So, you drill a new",
+        "startSeconds": 43.099,
+        "durationSeconds": 5.101
+      },
+      {
+        "text": "path around it and it takes 6 years. But",
+        "startSeconds": 45.4,
+        "durationSeconds": 4.899
+      },
+      {
+        "text": "now the rock is hotter than an oven and",
+        "startSeconds": 48.2,
+        "durationSeconds": 5.3
+      },
+      {
+        "text": "the walls keep caving in. So, you stop.",
+        "startSeconds": 50.299,
+        "durationSeconds": 6.3
+      },
+      {
+        "text": "You see, your hole went 7 and 1/2 miles.",
+        "startSeconds": 53.5,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "To come out the other side, you'd have",
+        "startSeconds": 56.599,
+        "durationSeconds": 3.901
+      },
+      {
+        "text": "to go about a thousand times deeper. And",
+        "startSeconds": 58,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "from almost anywhere in America, you'd",
+        "startSeconds": 60.5,
+        "durationSeconds": 3.698
+      },
+      {
+        "text": "come out at the bottom of the Indian",
+        "startSeconds": 62.5,
+        "durationSeconds": 2.8
+      },
+      {
+        "text": "Ocean.",
+        "startSeconds": 64.198,
+        "durationSeconds": 2.802
+      },
+      {
+        "text": "That's why the deepest hole in the world",
+        "startSeconds": 65.3,
+        "durationSeconds": 4.299
+      },
+      {
+        "text": "is in Russia, welded shut under a rusty",
+        "startSeconds": 67,
+        "durationSeconds": 6.599
+      },
+      {
+        "text": "metal cap the size of a dinner plate.",
+        "startSeconds": 69.599,
+        "durationSeconds": 4
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

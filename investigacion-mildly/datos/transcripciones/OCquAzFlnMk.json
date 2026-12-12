@@ -1,0 +1,207 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "He plugged the drain in his yard. It's\nking tide, the highest tide of the year,\nand seawater is bubbling up out of the\ndrains. His neighbor pumps his flooded\nyard down his own drain. There's a\nflood, and you're plugging the drain?\nBut he shoves a big rubber plug into his\ndrain pipe and locks it tight. By lunch,\nthe whole street is calling him the\nplumber. And at first, the pump works\nbetter. In an hour, the neighbor's lawn\nis dry and he's washing his car.\nHow's the plumbing? he yells. Then the\ntide keeps rising. Every drop he pumped\ndown the drain comes right back up, and\nthe ocean comes with it. His lawn turns\ninto a pond. Crabs crawl into his pool.\nSeawater fills his garage up to the\ndoors of his car. Meanwhile, next door,\nthe plumber's yard stays dry. You see,\nwater always rises to the same level. At\nking tide, the ocean is higher than the\nstreet, so every drain pipe is a straw\ninto the ocean. Ever put a straw in a\ndrink? The drink inside rises to match\nthe glass. Miami Beach really put\none-way valves in its drains so rain can\nrun out and the ocean can't come back\nin. And at the top of the tide, an\noctopus crawls out of the neighbor's\ndrain and into his garage.",
+    "segments": [
+      {
+        "text": "He plugged the drain in his yard. It's",
+        "startSeconds": 0.379,
+        "durationSeconds": 4.32
+      },
+      {
+        "text": "king tide, the highest tide of the year,",
+        "startSeconds": 2.579,
+        "durationSeconds": 4
+      },
+      {
+        "text": "and seawater is bubbling up out of the",
+        "startSeconds": 4.699,
+        "durationSeconds": 4.12
+      },
+      {
+        "text": "drains. His neighbor pumps his flooded",
+        "startSeconds": 6.579,
+        "durationSeconds": 4.24
+      },
+      {
+        "text": "yard down his own drain. There's a",
+        "startSeconds": 8.819,
+        "durationSeconds": 4.241
+      },
+      {
+        "text": "flood, and you're plugging the drain?",
+        "startSeconds": 10.819,
+        "durationSeconds": 4.241
+      },
+      {
+        "text": "But he shoves a big rubber plug into his",
+        "startSeconds": 13.06,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "drain pipe and locks it tight. By lunch,",
+        "startSeconds": 15.06,
+        "durationSeconds": 4.159
+      },
+      {
+        "text": "the whole street is calling him the",
+        "startSeconds": 17.659,
+        "durationSeconds": 3.761
+      },
+      {
+        "text": "plumber. And at first, the pump works",
+        "startSeconds": 19.219,
+        "durationSeconds": 4.281
+      },
+      {
+        "text": "better. In an hour, the neighbor's lawn",
+        "startSeconds": 21.42,
+        "durationSeconds": 4.08
+      },
+      {
+        "text": "is dry and he's washing his car.",
+        "startSeconds": 23.5,
+        "durationSeconds": 4.52
+      },
+      {
+        "text": "How's the plumbing? he yells. Then the",
+        "startSeconds": 25.5,
+        "durationSeconds": 5.12
+      },
+      {
+        "text": "tide keeps rising. Every drop he pumped",
+        "startSeconds": 28.02,
+        "durationSeconds": 4.48
+      },
+      {
+        "text": "down the drain comes right back up, and",
+        "startSeconds": 30.62,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "the ocean comes with it. His lawn turns",
+        "startSeconds": 32.5,
+        "durationSeconds": 5.279
+      },
+      {
+        "text": "into a pond. Crabs crawl into his pool.",
+        "startSeconds": 34.819,
+        "durationSeconds": 5
+      },
+      {
+        "text": "Seawater fills his garage up to the",
+        "startSeconds": 37.779,
+        "durationSeconds": 4.721
+      },
+      {
+        "text": "doors of his car. Meanwhile, next door,",
+        "startSeconds": 39.819,
+        "durationSeconds": 5.16
+      },
+      {
+        "text": "the plumber's yard stays dry. You see,",
+        "startSeconds": 42.5,
+        "durationSeconds": 5.08
+      },
+      {
+        "text": "water always rises to the same level. At",
+        "startSeconds": 44.979,
+        "durationSeconds": 4.361
+      },
+      {
+        "text": "king tide, the ocean is higher than the",
+        "startSeconds": 47.58,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "street, so every drain pipe is a straw",
+        "startSeconds": 49.34,
+        "durationSeconds": 4.479
+      },
+      {
+        "text": "into the ocean. Ever put a straw in a",
+        "startSeconds": 51.779,
+        "durationSeconds": 4.281
+      },
+      {
+        "text": "drink? The drink inside rises to match",
+        "startSeconds": 53.819,
+        "durationSeconds": 4.561
+      },
+      {
+        "text": "the glass. Miami Beach really put",
+        "startSeconds": 56.06,
+        "durationSeconds": 4.44
+      },
+      {
+        "text": "one-way valves in its drains so rain can",
+        "startSeconds": 58.38,
+        "durationSeconds": 3.96
+      },
+      {
+        "text": "run out and the ocean can't come back",
+        "startSeconds": 60.5,
+        "durationSeconds": 3.919
+      },
+      {
+        "text": "in. And at the top of the tide, an",
+        "startSeconds": 62.34,
+        "durationSeconds": 3.759
+      },
+      {
+        "text": "octopus crawls out of the neighbor's",
+        "startSeconds": 64.419,
+        "durationSeconds": 5.161
+      },
+      {
+        "text": "drain and into his garage.",
+        "startSeconds": 66.099,
+        "durationSeconds": 3.481
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

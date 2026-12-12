@@ -1,0 +1,207 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "He drilled a hole in the ice and flooded\nthe top of the frozen lake. It's 20\nbelow and he's spraying lake water all\nover the snow by his fishing shack.\nHis neighbor pulls up in his pickup.\nYou're melting the lake, genius. Ice is\nsupposed to be dry. By morning, the\nwater has frozen. So, that night he\nfloods it again and again, an inch at a\ntime.\nEveryone on the lake calls it his\nskating rink. Next door, the neighbor\nparks his truck on the snow every\nweekend. Feels solid to me. Then, in\nMarch, a warm spell brings a week of sun\nand rain. The snow turns to slush and\nevery night the ice booms as it cracks.\nYou see, snow on a frozen lake is a\nblanket. It keeps the cold off the ice\nthe way an igloo keeps it off you. So,\nthe ice grows slowly. But pump water on\ntop and it soaks the snow and freezes\novernight, adding an inch or two of ice\nevery time.\nIce road crews really flood lakes like\nthis. By then, his ice is 2 feet thick\nand the neighbor's is barely one.\nOn Saturday, his patch is full of parked\ntrucks. Next door, there's a hole by the\nneighbor's shack and all you can see of\nhis truck is the tailgate.",
+    "segments": [
+      {
+        "text": "He drilled a hole in the ice and flooded",
+        "startSeconds": 0.2,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "the top of the frozen lake. It's 20",
+        "startSeconds": 2.2,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "below and he's spraying lake water all",
+        "startSeconds": 4.5,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "over the snow by his fishing shack.",
+        "startSeconds": 6.8,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "His neighbor pulls up in his pickup.",
+        "startSeconds": 9.1,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "You're melting the lake, genius. Ice is",
+        "startSeconds": 11,
+        "durationSeconds": 4.699
+      },
+      {
+        "text": "supposed to be dry. By morning, the",
+        "startSeconds": 13.199,
+        "durationSeconds": 4.801
+      },
+      {
+        "text": "water has frozen. So, that night he",
+        "startSeconds": 15.699,
+        "durationSeconds": 5.301
+      },
+      {
+        "text": "floods it again and again, an inch at a",
+        "startSeconds": 18,
+        "durationSeconds": 4
+      },
+      {
+        "text": "time.",
+        "startSeconds": 21,
+        "durationSeconds": 2.399
+      },
+      {
+        "text": "Everyone on the lake calls it his",
+        "startSeconds": 22,
+        "durationSeconds": 3.799
+      },
+      {
+        "text": "skating rink. Next door, the neighbor",
+        "startSeconds": 23.399,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "parks his truck on the snow every",
+        "startSeconds": 25.799,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "weekend. Feels solid to me. Then, in",
+        "startSeconds": 27.6,
+        "durationSeconds": 5.499
+      },
+      {
+        "text": "March, a warm spell brings a week of sun",
+        "startSeconds": 30.5,
+        "durationSeconds": 5.299
+      },
+      {
+        "text": "and rain. The snow turns to slush and",
+        "startSeconds": 33.099,
+        "durationSeconds": 5.601
+      },
+      {
+        "text": "every night the ice booms as it cracks.",
+        "startSeconds": 35.799,
+        "durationSeconds": 5.201
+      },
+      {
+        "text": "You see, snow on a frozen lake is a",
+        "startSeconds": 38.7,
+        "durationSeconds": 4.899
+      },
+      {
+        "text": "blanket. It keeps the cold off the ice",
+        "startSeconds": 41,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "the way an igloo keeps it off you. So,",
+        "startSeconds": 43.599,
+        "durationSeconds": 4.801
+      },
+      {
+        "text": "the ice grows slowly. But pump water on",
+        "startSeconds": 45.7,
+        "durationSeconds": 4.899
+      },
+      {
+        "text": "top and it soaks the snow and freezes",
+        "startSeconds": 48.4,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "overnight, adding an inch or two of ice",
+        "startSeconds": 50.599,
+        "durationSeconds": 3.5
+      },
+      {
+        "text": "every time.",
+        "startSeconds": 52.799,
+        "durationSeconds": 3
+      },
+      {
+        "text": "Ice road crews really flood lakes like",
+        "startSeconds": 54.099,
+        "durationSeconds": 5.101
+      },
+      {
+        "text": "this. By then, his ice is 2 feet thick",
+        "startSeconds": 55.799,
+        "durationSeconds": 5.5
+      },
+      {
+        "text": "and the neighbor's is barely one.",
+        "startSeconds": 59.2,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "On Saturday, his patch is full of parked",
+        "startSeconds": 61.299,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "trucks. Next door, there's a hole by the",
+        "startSeconds": 63.5,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "neighbor's shack and all you can see of",
+        "startSeconds": 65.9,
+        "durationSeconds": 5.299
+      },
+      {
+        "text": "his truck is the tailgate.",
+        "startSeconds": 67.8,
+        "durationSeconds": 3.399
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

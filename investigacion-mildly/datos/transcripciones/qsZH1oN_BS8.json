@@ -1,0 +1,202 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole on an island, you can\nfind booty, but the sand keeps sliding\nback into your hole like at the beach.\nSo, you line it with wooden walls as you\ngo. 10 ft down, your shovel hits a\ntreasure chest, but when you open it,\nit's full of rocks. Someone beat you to\nit, but under the chest there's a floor\nof logs. So, you pry it up and 10 ft\ndown there's another one and another.\nSomeone built this hole.\n90 ft down you pull up the last floor\nand the sea bursts in from the side. The\npirates dug a tunnel from the beach to\nflood it. So, you dam the tunnel at the\nbeach and pump the hole dry, but the\nbottom is soggy sand and it pours in\nfrom the sides like water. So, you sink\npipes around the hole and pump freezing\nsaltwater through them until the sand\nturns to solid ice. Now you can dig and\nat the bottom there's a chest the size\nof a car. It's too heavy for any rope.\nSo, you bring in a crane and the whole\nchest rises out of the ice. You see that\nchest of rocks was a trick. The pirates\nburied a fake on top, so anyone who\nfound it would think they'd been robbed\nand quit digging. So, you pry open the\nreal one and it's full of gold.",
+    "segments": [
+      {
+        "text": "If you dig a hole on an island, you can",
+        "startSeconds": 0.2,
+        "durationSeconds": 3.899
+      },
+      {
+        "text": "find booty, but the sand keeps sliding",
+        "startSeconds": 1.899,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "back into your hole like at the beach.",
+        "startSeconds": 4.099,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "So, you line it with wooden walls as you",
+        "startSeconds": 6.3,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "go. 10 ft down, your shovel hits a",
+        "startSeconds": 8.199,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "treasure chest, but when you open it,",
+        "startSeconds": 10.5,
+        "durationSeconds": 4
+      },
+      {
+        "text": "it's full of rocks. Someone beat you to",
+        "startSeconds": 12.5,
+        "durationSeconds": 4
+      },
+      {
+        "text": "it, but under the chest there's a floor",
+        "startSeconds": 14.5,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "of logs. So, you pry it up and 10 ft",
+        "startSeconds": 16.5,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "down there's another one and another.",
+        "startSeconds": 19.1,
+        "durationSeconds": 4
+      },
+      {
+        "text": "Someone built this hole.",
+        "startSeconds": 21.2,
+        "durationSeconds": 4
+      },
+      {
+        "text": "90 ft down you pull up the last floor",
+        "startSeconds": 23.1,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "and the sea bursts in from the side. The",
+        "startSeconds": 25.2,
+        "durationSeconds": 4
+      },
+      {
+        "text": "pirates dug a tunnel from the beach to",
+        "startSeconds": 27.6,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "flood it. So, you dam the tunnel at the",
+        "startSeconds": 29.2,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "beach and pump the hole dry, but the",
+        "startSeconds": 31.5,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "bottom is soggy sand and it pours in",
+        "startSeconds": 33.599,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "from the sides like water. So, you sink",
+        "startSeconds": 35.7,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "pipes around the hole and pump freezing",
+        "startSeconds": 38,
+        "durationSeconds": 3.799
+      },
+      {
+        "text": "saltwater through them until the sand",
+        "startSeconds": 40,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "turns to solid ice. Now you can dig and",
+        "startSeconds": 41.799,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "at the bottom there's a chest the size",
+        "startSeconds": 44.599,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "of a car. It's too heavy for any rope.",
+        "startSeconds": 46.2,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "So, you bring in a crane and the whole",
+        "startSeconds": 49,
+        "durationSeconds": 4.299
+      },
+      {
+        "text": "chest rises out of the ice. You see that",
+        "startSeconds": 50.7,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "chest of rocks was a trick. The pirates",
+        "startSeconds": 53.299,
+        "durationSeconds": 4.101
+      },
+      {
+        "text": "buried a fake on top, so anyone who",
+        "startSeconds": 55.5,
+        "durationSeconds": 3.4
+      },
+      {
+        "text": "found it would think they'd been robbed",
+        "startSeconds": 57.4,
+        "durationSeconds": 3.699
+      },
+      {
+        "text": "and quit digging. So, you pry open the",
+        "startSeconds": 58.9,
+        "durationSeconds": 5.899
+      },
+      {
+        "text": "real one and it's full of gold.",
+        "startSeconds": 61.099,
+        "durationSeconds": 3.7
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

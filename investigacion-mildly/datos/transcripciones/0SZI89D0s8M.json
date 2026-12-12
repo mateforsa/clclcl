@@ -1,0 +1,207 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole in your yard, you have\na toilet. Your house has one bathroom\nand 30 relatives are coming for the 4th\nof July. Next door, your neighbor laughs\nfrom his grill. What happens when it's\nfull? So, you build four walls and a\ndoor so he can't watch. But the wind\nturns and the stink rolls right onto his\nburgers. So, after every visit, you toss\nin a scoop of sawdust and the smell is\ngone. Then 30 relatives pull in and line\nup at your door. So, you cut a second\nhole in the seat right next to the\nfirst. That's why old outhouses have two\nholes side by side. That night, his kid\ndrops a lit firecracker down your hole\nand fire shoots up out of both seats.\nYou see, everything in your pit rots and\nrotting makes the same gas your stove\nburns. With the door shut, it pools\nunder the seat. So, you run a pipe from\nthe pit up past the roof and the gas\ndrifts away. By the last firework, your\nhole is full. Told you, says your\nneighbor. So, you dig a new hole next\ndoor and slide your outhouse over it.\nThen you cover the old one with dirt and\nplant an apple tree. Every 4th of July,\nthe outhouse moves one hole over and a\nnew tree goes in. 10 years later, your\nwhole yard is an orchard.",
+    "segments": [
+      {
+        "text": "If you dig a hole in your yard, you have",
+        "startSeconds": 0.2,
+        "durationSeconds": 3.899
+      },
+      {
+        "text": "a toilet. Your house has one bathroom",
+        "startSeconds": 1.899,
+        "durationSeconds": 4.001
+      },
+      {
+        "text": "and 30 relatives are coming for the 4th",
+        "startSeconds": 4.099,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "of July. Next door, your neighbor laughs",
+        "startSeconds": 5.9,
+        "durationSeconds": 4.299
+      },
+      {
+        "text": "from his grill. What happens when it's",
+        "startSeconds": 8.399,
+        "durationSeconds": 4.101
+      },
+      {
+        "text": "full? So, you build four walls and a",
+        "startSeconds": 10.199,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "door so he can't watch. But the wind",
+        "startSeconds": 12.5,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "turns and the stink rolls right onto his",
+        "startSeconds": 14.699,
+        "durationSeconds": 4.501
+      },
+      {
+        "text": "burgers. So, after every visit, you toss",
+        "startSeconds": 16.7,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "in a scoop of sawdust and the smell is",
+        "startSeconds": 19.2,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "gone. Then 30 relatives pull in and line",
+        "startSeconds": 21,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "up at your door. So, you cut a second",
+        "startSeconds": 23.6,
+        "durationSeconds": 3.5
+      },
+      {
+        "text": "hole in the seat right next to the",
+        "startSeconds": 25.7,
+        "durationSeconds": 3.699
+      },
+      {
+        "text": "first. That's why old outhouses have two",
+        "startSeconds": 27.1,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "holes side by side. That night, his kid",
+        "startSeconds": 29.399,
+        "durationSeconds": 4.501
+      },
+      {
+        "text": "drops a lit firecracker down your hole",
+        "startSeconds": 32,
+        "durationSeconds": 4.299
+      },
+      {
+        "text": "and fire shoots up out of both seats.",
+        "startSeconds": 33.9,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "You see, everything in your pit rots and",
+        "startSeconds": 36.299,
+        "durationSeconds": 4
+      },
+      {
+        "text": "rotting makes the same gas your stove",
+        "startSeconds": 38.5,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "burns. With the door shut, it pools",
+        "startSeconds": 40.299,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "under the seat. So, you run a pipe from",
+        "startSeconds": 42.4,
+        "durationSeconds": 4
+      },
+      {
+        "text": "the pit up past the roof and the gas",
+        "startSeconds": 44.5,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "drifts away. By the last firework, your",
+        "startSeconds": 46.4,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "hole is full. Told you, says your",
+        "startSeconds": 48.7,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "neighbor. So, you dig a new hole next",
+        "startSeconds": 50.9,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "door and slide your outhouse over it.",
+        "startSeconds": 53,
+        "durationSeconds": 3.799
+      },
+      {
+        "text": "Then you cover the old one with dirt and",
+        "startSeconds": 55.099,
+        "durationSeconds": 4
+      },
+      {
+        "text": "plant an apple tree. Every 4th of July,",
+        "startSeconds": 56.799,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "the outhouse moves one hole over and a",
+        "startSeconds": 59.099,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "new tree goes in. 10 years later, your",
+        "startSeconds": 61,
+        "durationSeconds": 5.698
+      },
+      {
+        "text": "whole yard is an orchard.",
+        "startSeconds": 63.299,
+        "durationSeconds": 3.399
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

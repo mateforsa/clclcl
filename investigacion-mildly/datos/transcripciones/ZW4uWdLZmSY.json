@@ -1,0 +1,197 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you put rockets on your house, you\nhave a spaceship. But, as it blasts up\nthrough the air, the wind rips the roof\nright off. So, you wrap the whole house\nin a pointed metal shell. And once\nyou're above the air, it splits open and\nfalls away. That's why rockets carry\nsatellites inside a nose cone. Now\nyou're in space, but the air inside is\npushing on every window, and they burst.\nSo, you seal every crack and swap each\nwindow for four thick layers of glass.\nNow the sunny side of the house heats\npast boiling, while the shady side drops\nto 250 below. So, you wrap the whole\nthing in shiny blankets. That's why\nsatellites look like they're wrapped in\ngold foil. But now no heat can get out,\nand your own body heat starts to cook\nyou. So, you pump the heat through pipes\nto big panels outside, which cools it\ndown. Then, you wake up with a pounding\nheadache. You see, with no gravity, warm\nair doesn't rise. So, the air you\nbreathe out just hangs around your face.\nSo, you add fans to stir it, and a\nmachine that soaks up the bad air.\nCongratulations, you have built a space\nstation.",
+    "segments": [
+      {
+        "text": "If you put rockets on your house, you",
+        "startSeconds": 0,
+        "durationSeconds": 4.48
+      },
+      {
+        "text": "have a spaceship. But, as it blasts up",
+        "startSeconds": 2.04,
+        "durationSeconds": 4.44
+      },
+      {
+        "text": "through the air, the wind rips the roof",
+        "startSeconds": 4.48,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "right off. So, you wrap the whole house",
+        "startSeconds": 6.48,
+        "durationSeconds": 4.64
+      },
+      {
+        "text": "in a pointed metal shell. And once",
+        "startSeconds": 9.08,
+        "durationSeconds": 4.04
+      },
+      {
+        "text": "you're above the air, it splits open and",
+        "startSeconds": 11.12,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "falls away. That's why rockets carry",
+        "startSeconds": 13.12,
+        "durationSeconds": 4.64
+      },
+      {
+        "text": "satellites inside a nose cone. Now",
+        "startSeconds": 15.32,
+        "durationSeconds": 4.56
+      },
+      {
+        "text": "you're in space, but the air inside is",
+        "startSeconds": 17.76,
+        "durationSeconds": 4.76
+      },
+      {
+        "text": "pushing on every window, and they burst.",
+        "startSeconds": 19.88,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "So, you seal every crack and swap each",
+        "startSeconds": 22.52,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "window for four thick layers of glass.",
+        "startSeconds": 25.08,
+        "durationSeconds": 4.44
+      },
+      {
+        "text": "Now the sunny side of the house heats",
+        "startSeconds": 27.72,
+        "durationSeconds": 4.08
+      },
+      {
+        "text": "past boiling, while the shady side drops",
+        "startSeconds": 29.52,
+        "durationSeconds": 5.52
+      },
+      {
+        "text": "to 250 below. So, you wrap the whole",
+        "startSeconds": 31.8,
+        "durationSeconds": 5.36
+      },
+      {
+        "text": "thing in shiny blankets. That's why",
+        "startSeconds": 35.04,
+        "durationSeconds": 3.6
+      },
+      {
+        "text": "satellites look like they're wrapped in",
+        "startSeconds": 37.16,
+        "durationSeconds": 4.32
+      },
+      {
+        "text": "gold foil. But now no heat can get out,",
+        "startSeconds": 38.64,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "and your own body heat starts to cook",
+        "startSeconds": 41.48,
+        "durationSeconds": 4.36
+      },
+      {
+        "text": "you. So, you pump the heat through pipes",
+        "startSeconds": 43.44,
+        "durationSeconds": 4.44
+      },
+      {
+        "text": "to big panels outside, which cools it",
+        "startSeconds": 45.84,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "down. Then, you wake up with a pounding",
+        "startSeconds": 47.88,
+        "durationSeconds": 5.32
+      },
+      {
+        "text": "headache. You see, with no gravity, warm",
+        "startSeconds": 50.44,
+        "durationSeconds": 4.64
+      },
+      {
+        "text": "air doesn't rise. So, the air you",
+        "startSeconds": 53.2,
+        "durationSeconds": 4.32
+      },
+      {
+        "text": "breathe out just hangs around your face.",
+        "startSeconds": 55.08,
+        "durationSeconds": 4.48
+      },
+      {
+        "text": "So, you add fans to stir it, and a",
+        "startSeconds": 57.52,
+        "durationSeconds": 4.12
+      },
+      {
+        "text": "machine that soaks up the bad air.",
+        "startSeconds": 59.56,
+        "durationSeconds": 4.44
+      },
+      {
+        "text": "Congratulations, you have built a space",
+        "startSeconds": 61.64,
+        "durationSeconds": 4.919
+      },
+      {
+        "text": "station.",
+        "startSeconds": 64,
+        "durationSeconds": 2.559
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

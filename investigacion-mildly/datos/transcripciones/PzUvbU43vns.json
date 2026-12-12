@@ -1,0 +1,207 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig into a mountain and put a\ndoor on it, you have a nuclear bunker.\nBut one bomb outside sends a wall of air\nrushing down your tunnel, and it smashes\nyour door flat. So you keep digging all\nthe way through the mountain and out the\nother side. You see, a blast is like a\nflood of air. In a dead end, all of it\nslams into the end. With a way out, most\nof it rushes right through. So you move\nyour door into a side tunnel, and the\nblast flies past it. Then you make it\ntwo steel doors, 25 tons each. Inside,\nyou blast out giant caves and build your\noffices on the floor. But a bomb shakes\nthe mountain like an earthquake, and\nyour buildings bounce and crack. So\n[snorts] you set every building on giant\nsteel springs with a gap between the\nbuildings and the rock. Now the mountain\nshakes and your buildings just sway. But\nthe cracked rock overhead starts\ndropping chunks onto your roofs. So you\ndrive more than 100,000 steel bolts up\nto 32 ft long deep into the rock. Then\nyou shut the doors and lose your power\nand water from outside. So you carve\nlakes into the rock and fill them with\nwater and fuel. Now when a bomb hits,\nthe blast roars through. Your buildings\nsway and the lights stay on.",
+    "segments": [
+      {
+        "text": "If you dig into a mountain and put a",
+        "startSeconds": 0,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "door on it, you have a nuclear bunker.",
+        "startSeconds": 1.8,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "But one bomb outside sends a wall of air",
+        "startSeconds": 4.4,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "rushing down your tunnel, and it smashes",
+        "startSeconds": 7,
+        "durationSeconds": 5
+      },
+      {
+        "text": "your door flat. So you keep digging all",
+        "startSeconds": 9,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "the way through the mountain and out the",
+        "startSeconds": 12,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "other side. You see, a blast is like a",
+        "startSeconds": 13.6,
+        "durationSeconds": 5.3
+      },
+      {
+        "text": "flood of air. In a dead end, all of it",
+        "startSeconds": 16.2,
+        "durationSeconds": 5.6
+      },
+      {
+        "text": "slams into the end. With a way out, most",
+        "startSeconds": 18.9,
+        "durationSeconds": 5.4
+      },
+      {
+        "text": "of it rushes right through. So you move",
+        "startSeconds": 21.8,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "your door into a side tunnel, and the",
+        "startSeconds": 24.3,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "blast flies past it. Then you make it",
+        "startSeconds": 26,
+        "durationSeconds": 6.3
+      },
+      {
+        "text": "two steel doors, 25 tons each. Inside,",
+        "startSeconds": 28.5,
+        "durationSeconds": 5.9
+      },
+      {
+        "text": "you blast out giant caves and build your",
+        "startSeconds": 32.3,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "offices on the floor. But a bomb shakes",
+        "startSeconds": 34.4,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "the mountain like an earthquake, and",
+        "startSeconds": 36.9,
+        "durationSeconds": 3.72
+      },
+      {
+        "text": "your buildings bounce and crack. So",
+        "startSeconds": 38.5,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "[snorts] you set every building on giant",
+        "startSeconds": 40.62,
+        "durationSeconds": 4.38
+      },
+      {
+        "text": "steel springs with a gap between the",
+        "startSeconds": 42.9,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "buildings and the rock. Now the mountain",
+        "startSeconds": 45,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "shakes and your buildings just sway. But",
+        "startSeconds": 47.2,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "the cracked rock overhead starts",
+        "startSeconds": 49.7,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "dropping chunks onto your roofs. So you",
+        "startSeconds": 51.4,
+        "durationSeconds": 5.4
+      },
+      {
+        "text": "drive more than 100,000 steel bolts up",
+        "startSeconds": 54,
+        "durationSeconds": 6.1
+      },
+      {
+        "text": "to 32 ft long deep into the rock. Then",
+        "startSeconds": 56.8,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "you shut the doors and lose your power",
+        "startSeconds": 60.1,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "and water from outside. So you carve",
+        "startSeconds": 62,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "lakes into the rock and fill them with",
+        "startSeconds": 64.5,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "water and fuel. Now when a bomb hits,",
+        "startSeconds": 66.3,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "the blast roars through. Your buildings",
+        "startSeconds": 68.8,
+        "durationSeconds": 6
+      },
+      {
+        "text": "sway and the lights stay on.",
+        "startSeconds": 71,
+        "durationSeconds": 3.8
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

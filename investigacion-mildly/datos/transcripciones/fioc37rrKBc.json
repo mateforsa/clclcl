@@ -1,0 +1,207 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole in the street, you\nhave a manhole. The sewer under your\nstreet keeps clogging, and tearing up\nthe road takes days. So, you dig a shaft\ndown to the pipe and leave it open. But\nthe dirt walls cave in. So, you stack\nconcrete rings down the shaft, 4 ft\nwide, so a worker can move at the\nbottom. But a 4-ft hole needs a lid too\nheavy to lift. So, you put a cone on top\nthat narrows it to a 2-ft opening off to\none side, so iron steps run straight\ndown the wall. But cars keep dropping\ninto the hole. So, you cover it with a\nround iron lid that can't fall through.\nBut it clanks every time a car drives\nover. So, you cut the lid and its seat\ndead flat and add a rubber ring. Then a\nworker climbs down and passes out from a\ngas they can't smell. So, before anyone\ngoes in, a meter checks the air, a\nblower pushes fresh air down a hose, and\na tripod with a winch stands ready to\npull them out. That's why there's a\ntripod and a fat tube over every open\nmanhole. You see, the pipe between two\nmanholes has to run perfectly straight,\nso straight that a light in one shows as\na full circle in the next. So, every\ntime the sewer turns, it needs another\nmanhole.",
+    "segments": [
+      {
+        "text": "If you dig a hole in the street, you",
+        "startSeconds": 0.2,
+        "durationSeconds": 3.399
+      },
+      {
+        "text": "have a manhole. The sewer under your",
+        "startSeconds": 1.799,
+        "durationSeconds": 3.601
+      },
+      {
+        "text": "street keeps clogging, and tearing up",
+        "startSeconds": 3.599,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "the road takes days. So, you dig a shaft",
+        "startSeconds": 5.4,
+        "durationSeconds": 4.799
+      },
+      {
+        "text": "down to the pipe and leave it open. But",
+        "startSeconds": 8.199,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "the dirt walls cave in. So, you stack",
+        "startSeconds": 10.199,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "concrete rings down the shaft, 4 ft",
+        "startSeconds": 12.6,
+        "durationSeconds": 3.6
+      },
+      {
+        "text": "wide, so a worker can move at the",
+        "startSeconds": 14.8,
+        "durationSeconds": 3.999
+      },
+      {
+        "text": "bottom. But a 4-ft hole needs a lid too",
+        "startSeconds": 16.2,
+        "durationSeconds": 5.099
+      },
+      {
+        "text": "heavy to lift. So, you put a cone on top",
+        "startSeconds": 18.799,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "that narrows it to a 2-ft opening off to",
+        "startSeconds": 21.299,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "one side, so iron steps run straight",
+        "startSeconds": 23.5,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "down the wall. But cars keep dropping",
+        "startSeconds": 25.7,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "into the hole. So, you cover it with a",
+        "startSeconds": 27.7,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "round iron lid that can't fall through.",
+        "startSeconds": 29.799,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "But it clanks every time a car drives",
+        "startSeconds": 32.099,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "over. So, you cut the lid and its seat",
+        "startSeconds": 34.099,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "dead flat and add a rubber ring. Then a",
+        "startSeconds": 36.599,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "worker climbs down and passes out from a",
+        "startSeconds": 38.799,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "gas they can't smell. So, before anyone",
+        "startSeconds": 40.799,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "goes in, a meter checks the air, a",
+        "startSeconds": 43.2,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "blower pushes fresh air down a hose, and",
+        "startSeconds": 45.099,
+        "durationSeconds": 4.101
+      },
+      {
+        "text": "a tripod with a winch stands ready to",
+        "startSeconds": 47.4,
+        "durationSeconds": 3.399
+      },
+      {
+        "text": "pull them out. That's why there's a",
+        "startSeconds": 49.2,
+        "durationSeconds": 4
+      },
+      {
+        "text": "tripod and a fat tube over every open",
+        "startSeconds": 50.799,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "manhole. You see, the pipe between two",
+        "startSeconds": 53.2,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "manholes has to run perfectly straight,",
+        "startSeconds": 55.5,
+        "durationSeconds": 4.299
+      },
+      {
+        "text": "so straight that a light in one shows as",
+        "startSeconds": 57.799,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "a full circle in the next. So, every",
+        "startSeconds": 59.799,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "time the sewer turns, it needs another",
+        "startSeconds": 62.299,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "manhole.",
+        "startSeconds": 64.099,
+        "durationSeconds": 2.5
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

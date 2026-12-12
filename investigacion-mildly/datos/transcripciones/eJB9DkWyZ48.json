@@ -1,0 +1,217 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "He hacked every leaf off every banana\nplant on his farm the day before the\ncyclone. Row after row, all that's left\nis bare green poles. Next door, his\nneighbor ties every plant to a stake.\nMate, you've turned a banana farm into a\nbroom factory. That night, the cyclone\ncomes ashore with wind as fast as a race\ncar. The neighbor's big leaves catch it\nlike sails. First, they rip into\nribbons. Then, the stakes snap one by\none. And by midnight, whole plants are\nripping out of the ground and rolling\ndown the rows like barrels.\nOne comes through his kitchen window,\nbananas first. Meanwhile, next door, the\nbare poles barely sway. But wait, didn't\nhe just kill his whole farm? You see, a\nbanana plant isn't a tree. That trunk\nisn't wood. It's leaves rolled up tight\nlike a newspaper. So with the tops gone,\nthe wind has nothing to grab. Ever held\nan open umbrella in a storm? It drags\nyou down the street. Close it, and the\nwind slides right past. Banana growers\nin Australia really strip their plants\nwhen a big cyclone is coming. A few\nweeks later, new green leaves are\nunrolling out of the top of every pole.\nMost of the bananas in the country are\nlying in the mud, so bananas now cost\nfive times as much. And the neighbor,\nhe's buying his from next door.",
+    "segments": [
+      {
+        "text": "He hacked every leaf off every banana",
+        "startSeconds": 0.18,
+        "durationSeconds": 4.479
+      },
+      {
+        "text": "plant on his farm the day before the",
+        "startSeconds": 2.46,
+        "durationSeconds": 5.56
+      },
+      {
+        "text": "cyclone. Row after row, all that's left",
+        "startSeconds": 4.659,
+        "durationSeconds": 6.28
+      },
+      {
+        "text": "is bare green poles. Next door, his",
+        "startSeconds": 8.02,
+        "durationSeconds": 5.379
+      },
+      {
+        "text": "neighbor ties every plant to a stake.",
+        "startSeconds": 10.939,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "Mate, you've turned a banana farm into a",
+        "startSeconds": 13.399,
+        "durationSeconds": 5.101
+      },
+      {
+        "text": "broom factory. That night, the cyclone",
+        "startSeconds": 15.739,
+        "durationSeconds": 5.521
+      },
+      {
+        "text": "comes ashore with wind as fast as a race",
+        "startSeconds": 18.5,
+        "durationSeconds": 5.12
+      },
+      {
+        "text": "car. The neighbor's big leaves catch it",
+        "startSeconds": 21.26,
+        "durationSeconds": 4.76
+      },
+      {
+        "text": "like sails. First, they rip into",
+        "startSeconds": 23.62,
+        "durationSeconds": 5.32
+      },
+      {
+        "text": "ribbons. Then, the stakes snap one by",
+        "startSeconds": 26.02,
+        "durationSeconds": 5.639
+      },
+      {
+        "text": "one. And by midnight, whole plants are",
+        "startSeconds": 28.94,
+        "durationSeconds": 4.479
+      },
+      {
+        "text": "ripping out of the ground and rolling",
+        "startSeconds": 31.659,
+        "durationSeconds": 3.841
+      },
+      {
+        "text": "down the rows like barrels.",
+        "startSeconds": 33.419,
+        "durationSeconds": 3.601
+      },
+      {
+        "text": "One comes through his kitchen window,",
+        "startSeconds": 35.5,
+        "durationSeconds": 4.639
+      },
+      {
+        "text": "bananas first. Meanwhile, next door, the",
+        "startSeconds": 37.02,
+        "durationSeconds": 6.399
+      },
+      {
+        "text": "bare poles barely sway. But wait, didn't",
+        "startSeconds": 40.139,
+        "durationSeconds": 6.02
+      },
+      {
+        "text": "he just kill his whole farm? You see, a",
+        "startSeconds": 43.419,
+        "durationSeconds": 5.34
+      },
+      {
+        "text": "banana plant isn't a tree. That trunk",
+        "startSeconds": 46.159,
+        "durationSeconds": 5.361
+      },
+      {
+        "text": "isn't wood. It's leaves rolled up tight",
+        "startSeconds": 48.759,
+        "durationSeconds": 5.16
+      },
+      {
+        "text": "like a newspaper. So with the tops gone,",
+        "startSeconds": 51.52,
+        "durationSeconds": 4.919
+      },
+      {
+        "text": "the wind has nothing to grab. Ever held",
+        "startSeconds": 53.919,
+        "durationSeconds": 4.961
+      },
+      {
+        "text": "an open umbrella in a storm? It drags",
+        "startSeconds": 56.439,
+        "durationSeconds": 4.561
+      },
+      {
+        "text": "you down the street. Close it, and the",
+        "startSeconds": 58.88,
+        "durationSeconds": 4.64
+      },
+      {
+        "text": "wind slides right past. Banana growers",
+        "startSeconds": 61,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "in Australia really strip their plants",
+        "startSeconds": 63.52,
+        "durationSeconds": 4.079
+      },
+      {
+        "text": "when a big cyclone is coming. A few",
+        "startSeconds": 65.599,
+        "durationSeconds": 4
+      },
+      {
+        "text": "weeks later, new green leaves are",
+        "startSeconds": 67.599,
+        "durationSeconds": 4.121
+      },
+      {
+        "text": "unrolling out of the top of every pole.",
+        "startSeconds": 69.599,
+        "durationSeconds": 4.081
+      },
+      {
+        "text": "Most of the bananas in the country are",
+        "startSeconds": 71.72,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "lying in the mud, so bananas now cost",
+        "startSeconds": 73.68,
+        "durationSeconds": 5.159
+      },
+      {
+        "text": "five times as much. And the neighbor,",
+        "startSeconds": 76.319,
+        "durationSeconds": 5.801
+      },
+      {
+        "text": "he's buying his from next door.",
+        "startSeconds": 78.839,
+        "durationSeconds": 3.281
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

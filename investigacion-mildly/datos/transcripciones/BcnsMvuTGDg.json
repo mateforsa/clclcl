@@ -1,0 +1,202 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole in the desert and move\nin, you never need air conditioning. Up\ntop, the summer sun cooks you. So, you\ndig it as wide as a house and two\nstories deep. Then you carve rooms\nsideways into its walls. But your first\nflat ceiling cracks and drops dirt on\nyour bed. So, you carve every ceiling\ninto an arch, and now it holds itself\nup. Now you have rooms, but you climb in\nand out on a ladder, and your goats\ncan't. So, you dig a sloping tunnel out\nto the hillside, and your goats walk\nright in. Then it rains, and water pours\nover the edge and floods your bedroom.\nSo, you pile your old dirt into a low\nwall around the top, and the water runs\naround instead. What still falls in, you\ncatch in a tank under the floor. Now you\nhave water in the desert. You see, on a\n106° day, your bedroom stays at 78. All\nthat dirt over your ceiling works like a\nthick blanket, and in winter it keeps\nthe warmth in. Your kids grow up, so\nthey dig pits next to yours and join\nthem with tunnels. Soon, from above,\nyour village looks like another planet.\nWhen Star Wars needed a home for Luke\nSkywalker, they filmed it in a hole just\nlike yours.",
+    "segments": [
+      {
+        "text": "If you dig a hole in the desert and move",
+        "startSeconds": 0,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "in, you never need air conditioning. Up",
+        "startSeconds": 2,
+        "durationSeconds": 5.7
+      },
+      {
+        "text": "top, the summer sun cooks you. So, you",
+        "startSeconds": 4.6,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "dig it as wide as a house and two",
+        "startSeconds": 7.7,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "stories deep. Then you carve rooms",
+        "startSeconds": 9.5,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "sideways into its walls. But your first",
+        "startSeconds": 11.8,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "flat ceiling cracks and drops dirt on",
+        "startSeconds": 14.4,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "your bed. So, you carve every ceiling",
+        "startSeconds": 16.6,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "into an arch, and now it holds itself",
+        "startSeconds": 19.1,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "up. Now you have rooms, but you climb in",
+        "startSeconds": 21.4,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "and out on a ladder, and your goats",
+        "startSeconds": 24.2,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "can't. So, you dig a sloping tunnel out",
+        "startSeconds": 26,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "to the hillside, and your goats walk",
+        "startSeconds": 28.8,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "right in. Then it rains, and water pours",
+        "startSeconds": 30.6,
+        "durationSeconds": 5
+      },
+      {
+        "text": "over the edge and floods your bedroom.",
+        "startSeconds": 33.4,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "So, you pile your old dirt into a low",
+        "startSeconds": 35.6,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "wall around the top, and the water runs",
+        "startSeconds": 37.9,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "around instead. What still falls in, you",
+        "startSeconds": 40,
+        "durationSeconds": 5.3
+      },
+      {
+        "text": "catch in a tank under the floor. Now you",
+        "startSeconds": 42.7,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "have water in the desert. You see, on a",
+        "startSeconds": 45.3,
+        "durationSeconds": 6.6
+      },
+      {
+        "text": "106° day, your bedroom stays at 78. All",
+        "startSeconds": 47.8,
+        "durationSeconds": 5.9
+      },
+      {
+        "text": "that dirt over your ceiling works like a",
+        "startSeconds": 51.9,
+        "durationSeconds": 4
+      },
+      {
+        "text": "thick blanket, and in winter it keeps",
+        "startSeconds": 53.7,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "the warmth in. Your kids grow up, so",
+        "startSeconds": 55.9,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "they dig pits next to yours and join",
+        "startSeconds": 58.1,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "them with tunnels. Soon, from above,",
+        "startSeconds": 60.1,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "your village looks like another planet.",
+        "startSeconds": 62.6,
+        "durationSeconds": 4
+      },
+      {
+        "text": "When Star Wars needed a home for Luke",
+        "startSeconds": 64.9,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "Skywalker, they filmed it in a hole just",
+        "startSeconds": 66.6,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "like yours.",
+        "startSeconds": 69,
+        "durationSeconds": 2.7
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

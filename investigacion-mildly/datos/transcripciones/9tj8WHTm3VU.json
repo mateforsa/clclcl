@@ -1,0 +1,202 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "He filled his own boat with a garden\nhose the day before the hurricane. The\nwhole street is tarping boats and he's\nrunning a hose into his.\nHis neighbor pulls his plug and yells,\npal, boats are supposed to keep water\nout. But he lets air out of the tires,\nties it to a tree, and stops at a foot\nof water. By dinner, the street calls it\nthe bathtub boat. Then the hurricane\nhits and the wind shoves everything on\nthe street. Next door, the tarp's\nholding and the neighbor yells, how's\nthe bathtub? But by noon, his tarp is\nsnapping like a flag and the boat is\nrocking. By 2:00, his trailer is rolling\na foot at a time toward his pool. You\nsee, an empty boat is big and light, so\nwind grabs it like a sail and a tarp\nmakes it bigger. Ever seen an empty\nkiddie pool blow across a yard? A full\none won't budge. At 8 lb a gallon, the\nbathtub boat's water weighs about a ton.\nHurricane guides really tell owners of\nlight boats on trailers to leave the\nplug in and add water. By morning, the\nbathtub boat is right where he left it,\nhalf full of rain. Next door, the\nneighbor's boat is full of water too,\nupside down in his pool.",
+    "segments": [
+      {
+        "text": "He filled his own boat with a garden",
+        "startSeconds": 0.3,
+        "durationSeconds": 4
+      },
+      {
+        "text": "hose the day before the hurricane. The",
+        "startSeconds": 2,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "whole street is tarping boats and he's",
+        "startSeconds": 4.3,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "running a hose into his.",
+        "startSeconds": 6.5,
+        "durationSeconds": 3.699
+      },
+      {
+        "text": "His neighbor pulls his plug and yells,",
+        "startSeconds": 8.399,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "pal, boats are supposed to keep water",
+        "startSeconds": 10.199,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "out. But he lets air out of the tires,",
+        "startSeconds": 12.199,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "ties it to a tree, and stops at a foot",
+        "startSeconds": 14.699,
+        "durationSeconds": 4.501
+      },
+      {
+        "text": "of water. By dinner, the street calls it",
+        "startSeconds": 16.799,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "the bathtub boat. Then the hurricane",
+        "startSeconds": 19.2,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "hits and the wind shoves everything on",
+        "startSeconds": 21.399,
+        "durationSeconds": 4
+      },
+      {
+        "text": "the street. Next door, the tarp's",
+        "startSeconds": 23.299,
+        "durationSeconds": 3.901
+      },
+      {
+        "text": "holding and the neighbor yells, how's",
+        "startSeconds": 25.399,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "the bathtub? But by noon, his tarp is",
+        "startSeconds": 27.2,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "snapping like a flag and the boat is",
+        "startSeconds": 29.6,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "rocking. By 2:00, his trailer is rolling",
+        "startSeconds": 31.6,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "a foot at a time toward his pool. You",
+        "startSeconds": 34.4,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "see, an empty boat is big and light, so",
+        "startSeconds": 36.7,
+        "durationSeconds": 4.899
+      },
+      {
+        "text": "wind grabs it like a sail and a tarp",
+        "startSeconds": 39.5,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "makes it bigger. Ever seen an empty",
+        "startSeconds": 41.599,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "kiddie pool blow across a yard? A full",
+        "startSeconds": 43.7,
+        "durationSeconds": 5
+      },
+      {
+        "text": "one won't budge. At 8 lb a gallon, the",
+        "startSeconds": 46,
+        "durationSeconds": 5.4
+      },
+      {
+        "text": "bathtub boat's water weighs about a ton.",
+        "startSeconds": 48.7,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "Hurricane guides really tell owners of",
+        "startSeconds": 51.4,
+        "durationSeconds": 3.6
+      },
+      {
+        "text": "light boats on trailers to leave the",
+        "startSeconds": 53.4,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "plug in and add water. By morning, the",
+        "startSeconds": 55,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "bathtub boat is right where he left it,",
+        "startSeconds": 57.599,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "half full of rain. Next door, the",
+        "startSeconds": 59.7,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "neighbor's boat is full of water too,",
+        "startSeconds": 61.9,
+        "durationSeconds": 5.199
+      },
+      {
+        "text": "upside down in his pool.",
+        "startSeconds": 63.799,
+        "durationSeconds": 3.3
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

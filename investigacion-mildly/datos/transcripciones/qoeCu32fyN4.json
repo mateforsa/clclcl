@@ -1,0 +1,207 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you hollow out a mountain, you can\nfit a whole hockey arena inside. You\nwant the arena in the middle of town,\nbut the only space left is a rocky hill\nat the end of Main Street. So, you dig a\ntunnel straight into the hill. Then you\ndrill holes in the rock, fill them with\ndynamite, and blast. By the end, you've\nused 170 tons of it. Trucks haul the\nbroken rock out, and you dump it by the\nlake to make a park. But your rink needs\na roof 200 ft wide with no posts. A roof\nthat wide wants to fall on the ice. You\nsee, deep in a mountain, the rock pushes\nsideways even harder than it pushes\ndown. So, you turn your cave so the\nsqueeze runs across the roof. It locks\nthe stones up there together like an\narch, but loose chunks could still drop.\nSo, you blast it half as wide at first.\nYou drive steel bolts deep into the\nceiling and spray it with concrete. Then\nyou widen it bit by bit to the full 200\nft. When you're done, the roof has\nsagged less than the width of a pencil.\nNow you lay the ice. It's cool inside a\nmountain all year, so the rink is cheap\nto keep frozen, and no snowstorm can\nreach your fans. That's why at the 1994\nWinter Olympics, they played hockey\ninside a mountain.",
+    "segments": [
+      {
+        "text": "If you hollow out a mountain, you can",
+        "startSeconds": 0,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "fit a whole hockey arena inside. You",
+        "startSeconds": 1.8,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "want the arena in the middle of town,",
+        "startSeconds": 4.4,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "but the only space left is a rocky hill",
+        "startSeconds": 6.3,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "at the end of Main Street. So, you dig a",
+        "startSeconds": 8.7,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "tunnel straight into the hill. Then you",
+        "startSeconds": 11.2,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "drill holes in the rock, fill them with",
+        "startSeconds": 13.6,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "dynamite, and blast. By the end, you've",
+        "startSeconds": 15.5,
+        "durationSeconds": 6.4
+      },
+      {
+        "text": "used 170 tons of it. Trucks haul the",
+        "startSeconds": 18.4,
+        "durationSeconds": 5.3
+      },
+      {
+        "text": "broken rock out, and you dump it by the",
+        "startSeconds": 21.9,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "lake to make a park. But your rink needs",
+        "startSeconds": 23.7,
+        "durationSeconds": 5.9
+      },
+      {
+        "text": "a roof 200 ft wide with no posts. A roof",
+        "startSeconds": 26,
+        "durationSeconds": 6.2
+      },
+      {
+        "text": "that wide wants to fall on the ice. You",
+        "startSeconds": 29.6,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "see, deep in a mountain, the rock pushes",
+        "startSeconds": 32.2,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "sideways even harder than it pushes",
+        "startSeconds": 34.5,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "down. So, you turn your cave so the",
+        "startSeconds": 36.5,
+        "durationSeconds": 5
+      },
+      {
+        "text": "squeeze runs across the roof. It locks",
+        "startSeconds": 38.9,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "the stones up there together like an",
+        "startSeconds": 41.5,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "arch, but loose chunks could still drop.",
+        "startSeconds": 43.1,
+        "durationSeconds": 5.7
+      },
+      {
+        "text": "So, you blast it half as wide at first.",
+        "startSeconds": 46,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "You drive steel bolts deep into the",
+        "startSeconds": 48.8,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "ceiling and spray it with concrete. Then",
+        "startSeconds": 50.7,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "you widen it bit by bit to the full 200",
+        "startSeconds": 53.2,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "ft. When you're done, the roof has",
+        "startSeconds": 55.9,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "sagged less than the width of a pencil.",
+        "startSeconds": 58,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "Now you lay the ice. It's cool inside a",
+        "startSeconds": 60.4,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "mountain all year, so the rink is cheap",
+        "startSeconds": 62.8,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "to keep frozen, and no snowstorm can",
+        "startSeconds": 65,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "reach your fans. That's why at the 1994",
+        "startSeconds": 67.3,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "Winter Olympics, they played hockey",
+        "startSeconds": 70.2,
+        "durationSeconds": 5
+      },
+      {
+        "text": "inside a mountain.",
+        "startSeconds": 72.1,
+        "durationSeconds": 3.1
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

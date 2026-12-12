@@ -1,0 +1,217 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole at the bottom of a\nmountain, you can catch a landslide.\nYour town sits under a canyon and a\nwildfire just burn the mountain above it\nbare. The first rain turns it to mud and\nit pours into your street. So you stack\nsandbags across the canyon, but the mud\ncarries boulders the size of cars and\nthey knock them flat. So you dig a giant\nhole where the canyon opens up and the\nboulders drop in. But the rain fills it\ntoo and it spills into your street\nanyway. So you stand a concrete tower in\nthe middle full of thin slots with a\npipe at the bottom. This is a riser. It\nworks like the strainer in your sink.\nThe water drains out and the mud and\nrocks stay. But burned branches wash\ndown and clog the slots. So after every\nstorm a crew rows out in a boat and\npicks them loose by hand. Then one storm\nfills the hole to the brim in 30\nminutes. So a line of dump trucks\nempties it before the next one. But all\nthat mud has to go somewhere. So you\ndump it into another giant hole, an old\ngravel pit. You see a fire leaves the\ndirt as waterproof as a parking lot. So\nthe rain can't soak in. It runs straight\ndown and takes the hill with it. That's\nwhy the streets under the mountains of\nLos Angeles end at almost 200 giant\nempty holes.",
+    "segments": [
+      {
+        "text": "If you dig a hole at the bottom of a",
+        "startSeconds": 0.2,
+        "durationSeconds": 3.7
+      },
+      {
+        "text": "mountain, you can catch a landslide.",
+        "startSeconds": 1.6,
+        "durationSeconds": 3.999
+      },
+      {
+        "text": "Your town sits under a canyon and a",
+        "startSeconds": 3.9,
+        "durationSeconds": 3.6
+      },
+      {
+        "text": "wildfire just burn the mountain above it",
+        "startSeconds": 5.599,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "bare. The first rain turns it to mud and",
+        "startSeconds": 7.5,
+        "durationSeconds": 5
+      },
+      {
+        "text": "it pours into your street. So you stack",
+        "startSeconds": 10,
+        "durationSeconds": 4.899
+      },
+      {
+        "text": "sandbags across the canyon, but the mud",
+        "startSeconds": 12.5,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "carries boulders the size of cars and",
+        "startSeconds": 14.899,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "they knock them flat. So you dig a giant",
+        "startSeconds": 16.899,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "hole where the canyon opens up and the",
+        "startSeconds": 19.5,
+        "durationSeconds": 4
+      },
+      {
+        "text": "boulders drop in. But the rain fills it",
+        "startSeconds": 21.299,
+        "durationSeconds": 3.801
+      },
+      {
+        "text": "too and it spills into your street",
+        "startSeconds": 23.5,
+        "durationSeconds": 4.299
+      },
+      {
+        "text": "anyway. So you stand a concrete tower in",
+        "startSeconds": 25.1,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "the middle full of thin slots with a",
+        "startSeconds": 27.799,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "pipe at the bottom. This is a riser. It",
+        "startSeconds": 29.7,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "works like the strainer in your sink.",
+        "startSeconds": 32.4,
+        "durationSeconds": 3.399
+      },
+      {
+        "text": "The water drains out and the mud and",
+        "startSeconds": 34.2,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "rocks stay. But burned branches wash",
+        "startSeconds": 35.799,
+        "durationSeconds": 5.201
+      },
+      {
+        "text": "down and clog the slots. So after every",
+        "startSeconds": 38.4,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "storm a crew rows out in a boat and",
+        "startSeconds": 41,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "picks them loose by hand. Then one storm",
+        "startSeconds": 42.9,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "fills the hole to the brim in 30",
+        "startSeconds": 45.4,
+        "durationSeconds": 3.899
+      },
+      {
+        "text": "minutes. So a line of dump trucks",
+        "startSeconds": 47.299,
+        "durationSeconds": 4
+      },
+      {
+        "text": "empties it before the next one. But all",
+        "startSeconds": 49.299,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "that mud has to go somewhere. So you",
+        "startSeconds": 51.299,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "dump it into another giant hole, an old",
+        "startSeconds": 53.7,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "gravel pit. You see a fire leaves the",
+        "startSeconds": 55.9,
+        "durationSeconds": 4.699
+      },
+      {
+        "text": "dirt as waterproof as a parking lot. So",
+        "startSeconds": 58.299,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "the rain can't soak in. It runs straight",
+        "startSeconds": 60.599,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "down and takes the hill with it. That's",
+        "startSeconds": 62.799,
+        "durationSeconds": 3.501
+      },
+      {
+        "text": "why the streets under the mountains of",
+        "startSeconds": 64.9,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "Los Angeles end at almost 200 giant",
+        "startSeconds": 66.3,
+        "durationSeconds": 5.899
+      },
+      {
+        "text": "empty holes.",
+        "startSeconds": 69.3,
+        "durationSeconds": 2.899
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

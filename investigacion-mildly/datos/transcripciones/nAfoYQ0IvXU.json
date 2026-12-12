@@ -1,0 +1,192 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "This truck shot hundreds of fish into a\nlake. They're trout from a hatchery.\nMany lakes can't grow enough trout on\ntheir own, so the state raises them and\ntrucks them in. The trout grow for about\na year in long concrete pools until\nthey're 10 in long. Two days before the\ntrip, the hatchery stops feeding them. A\nfish that's eating makes waste, and in a\npacked tank that waste builds up into\npoison. On loading day, a crew pushes a\nscreen down the pool and squeezes the\ntrout into one end. Nobody counts them\none by one. The crew weighs one net of\ntrout and counts it. Then a pump sucks\nthe rest up a fat hose, and the truck\nweighs them as they come in. Salt goes\nin the water too to keep the fish calm.\nBut packed this tight, the fish would\nrun out of oxygen fast. So the truck\nbubbles pure oxygen through every tank,\nthe whole drive. Warm water holds less\noxygen, so the tanks are wrapped in foam\nlike a cooler. At the lake, the driver\nchecks that the lake is about as cold as\nthe tank. Then the driver opens a valve,\nand hundreds of trout shoot out the pipe\nstraight into the lake.",
+    "segments": [
+      {
+        "text": "This truck shot hundreds of fish into a",
+        "startSeconds": 0,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "lake. They're trout from a hatchery.",
+        "startSeconds": 2.4,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "Many lakes can't grow enough trout on",
+        "startSeconds": 5.1,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "their own, so the state raises them and",
+        "startSeconds": 6.8,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "trucks them in. The trout grow for about",
+        "startSeconds": 9,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "a year in long concrete pools until",
+        "startSeconds": 11.2,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "they're 10 in long. Two days before the",
+        "startSeconds": 13.5,
+        "durationSeconds": 5
+      },
+      {
+        "text": "trip, the hatchery stops feeding them. A",
+        "startSeconds": 15.9,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "fish that's eating makes waste, and in a",
+        "startSeconds": 18.5,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "packed tank that waste builds up into",
+        "startSeconds": 20.8,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "poison. On loading day, a crew pushes a",
+        "startSeconds": 23.3,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "screen down the pool and squeezes the",
+        "startSeconds": 26,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "trout into one end. Nobody counts them",
+        "startSeconds": 28.1,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "one by one. The crew weighs one net of",
+        "startSeconds": 30.5,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "trout and counts it. Then a pump sucks",
+        "startSeconds": 32.9,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "the rest up a fat hose, and the truck",
+        "startSeconds": 35.6,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "weighs them as they come in. Salt goes",
+        "startSeconds": 37.8,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "in the water too to keep the fish calm.",
+        "startSeconds": 39.9,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "But packed this tight, the fish would",
+        "startSeconds": 42.2,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "run out of oxygen fast. So the truck",
+        "startSeconds": 44.1,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "bubbles pure oxygen through every tank,",
+        "startSeconds": 46.7,
+        "durationSeconds": 5
+      },
+      {
+        "text": "the whole drive. Warm water holds less",
+        "startSeconds": 49.2,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "oxygen, so the tanks are wrapped in foam",
+        "startSeconds": 51.7,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "like a cooler. At the lake, the driver",
+        "startSeconds": 54,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "checks that the lake is about as cold as",
+        "startSeconds": 56.3,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "the tank. Then the driver opens a valve,",
+        "startSeconds": 58.2,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "and hundreds of trout shoot out the pipe",
+        "startSeconds": 60.8,
+        "durationSeconds": 5.399
+      },
+      {
+        "text": "straight into the lake.",
+        "startSeconds": 63.1,
+        "durationSeconds": 3.099
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

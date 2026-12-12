@@ -1,0 +1,172 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig into a hill and put a door on\nit, you have a house. But, after the\nfirst big rain, the dirt ceiling turns\nto mud and falls on your bed. So, you\npour a curved concrete roof that spreads\nthe weight of the hill out to the walls.\nNow it holds, but water soaks through\nthe concrete and drips on your head. So,\nyou wrap the roof in a rubber sheet\nbefore you pile the dirt back on. Now\nit's dry, but even at noon, it's as dark\nas a cave. So, you open the front of the\nhill to the sunny side and fill it with\nglass. The back rooms stay dark, so you\nrun shiny tubes from the top of the hill\ndown through the roof, and sunlight\nbounces all the way down them. This is a\nlight tube, and that's why some hallways\nhave a glowing circle in the ceiling\nwith no bulb in it. Then summer comes,\nand the walls start to sweat. You see,\nthe hill keeps the walls cool, and warm\nwet air turns to water on them, like on\na cold drink. So, you add a fan that\nswaps the damp air for fresh air all day\nlong. Then winter comes, and your\nneighbors are blasting their heaters,\nbut your house barely gets cold. Deep in\na hill, the ground hardly changes\ntemperature all year. Congratulations,\nyou have built a house in a hill.",
+    "segments": [
+      {
+        "text": "If you dig into a hill and put a door on",
+        "startSeconds": 0,
+        "durationSeconds": 4.48
+      },
+      {
+        "text": "it, you have a house. But, after the",
+        "startSeconds": 2.24,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "first big rain, the dirt ceiling turns",
+        "startSeconds": 4.48,
+        "durationSeconds": 5
+      },
+      {
+        "text": "to mud and falls on your bed. So, you",
+        "startSeconds": 6.84,
+        "durationSeconds": 4.96
+      },
+      {
+        "text": "pour a curved concrete roof that spreads",
+        "startSeconds": 9.48,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "the weight of the hill out to the walls.",
+        "startSeconds": 11.8,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "Now it holds, but water soaks through",
+        "startSeconds": 13.88,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "the concrete and drips on your head. So,",
+        "startSeconds": 16.2,
+        "durationSeconds": 4.24
+      },
+      {
+        "text": "you wrap the roof in a rubber sheet",
+        "startSeconds": 18.68,
+        "durationSeconds": 3.96
+      },
+      {
+        "text": "before you pile the dirt back on. Now",
+        "startSeconds": 20.44,
+        "durationSeconds": 4.84
+      },
+      {
+        "text": "it's dry, but even at noon, it's as dark",
+        "startSeconds": 22.64,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "as a cave. So, you open the front of the",
+        "startSeconds": 25.28,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "hill to the sunny side and fill it with",
+        "startSeconds": 27.84,
+        "durationSeconds": 4.48
+      },
+      {
+        "text": "glass. The back rooms stay dark, so you",
+        "startSeconds": 29.68,
+        "durationSeconds": 4.72
+      },
+      {
+        "text": "run shiny tubes from the top of the hill",
+        "startSeconds": 32.32,
+        "durationSeconds": 3.92
+      },
+      {
+        "text": "down through the roof, and sunlight",
+        "startSeconds": 34.4,
+        "durationSeconds": 4.24
+      },
+      {
+        "text": "bounces all the way down them. This is a",
+        "startSeconds": 36.24,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "light tube, and that's why some hallways",
+        "startSeconds": 38.64,
+        "durationSeconds": 3.76
+      },
+      {
+        "text": "have a glowing circle in the ceiling",
+        "startSeconds": 40.84,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "with no bulb in it. Then summer comes,",
+        "startSeconds": 42.4,
+        "durationSeconds": 4.92
+      },
+      {
+        "text": "and the walls start to sweat. You see,",
+        "startSeconds": 45.04,
+        "durationSeconds": 4.76
+      },
+      {
+        "text": "the hill keeps the walls cool, and warm",
+        "startSeconds": 47.32,
+        "durationSeconds": 4.52
+      },
+      {
+        "text": "wet air turns to water on them, like on",
+        "startSeconds": 49.8,
+        "durationSeconds": 4.44
+      },
+      {
+        "text": "a cold drink. So, you add a fan that",
+        "startSeconds": 51.84,
+        "durationSeconds": 4.84
+      },
+      {
+        "text": "swaps the damp air for fresh air all day",
+        "startSeconds": 54.24,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "long. Then winter comes, and your",
+        "startSeconds": 56.68,
+        "durationSeconds": 4.04
+      },
+      {
+        "text": "neighbors are blasting their heaters,",
+        "startSeconds": 58.84,
+        "durationSeconds": 4.28
+      },
+      {
+        "text": "but your house barely gets cold. Deep in",
+        "startSeconds": 60.72,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "a hill, the ground hardly changes",
+        "startSeconds": 63.12,
+        "durationSeconds": 4.44
+      },
+      {
+        "text": "temperature all year. Congratulations,",
+        "startSeconds": 64.92,
+        "durationSeconds": 6.52
+      },
+      {
+        "text": "you have built a house in a hill.",
+        "startSeconds": 67.56,
+        "durationSeconds": 3.88
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

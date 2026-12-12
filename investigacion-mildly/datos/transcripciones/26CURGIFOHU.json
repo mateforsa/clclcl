@@ -1,0 +1,162 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole in your yard until\nwater seeps in at the bottom, you have a\nwell. But the sandy walls slump in and\nby morning it's a pit full of mud. So,\nyou dig it out again and line it with\nstones ring by ring. Now it holds, but\nevery time it rains dirt from the yard\nwashes right in and your water turns\nbrown. So, you drill a skinny hole\ninstead, slide in a steel pipe and seal\nthe gap around it with cement. This is a\ncasing and that's why a well today is\njust a pipe sticking out of the grass.\nBut a bucket won't fit down a pipe. So,\nyou bolt a hand pump on top and every\npush of the handle pulls the water up.\nThen in a dry summer, the water sinks\nlower and the pump starts spitting air.\nSo, you drill deeper and hit water a\nhundred feet down. Now you pump and pump\nand nothing comes up at all. You see, a\npump can't pull water. It only empties\nthe air from the pipe and the weight of\nthe air outside pushes the water up. And\nair can only push it about 33 feet. So,\nyou drop an electric pump all the way\ndown into the water where it pushes\ninstead of pulls. Congratulations, you\nhave built a well.",
+    "segments": [
+      {
+        "text": "If you dig a hole in your yard until",
+        "startSeconds": 0,
+        "durationSeconds": 3.88
+      },
+      {
+        "text": "water seeps in at the bottom, you have a",
+        "startSeconds": 1.84,
+        "durationSeconds": 4.88
+      },
+      {
+        "text": "well. But the sandy walls slump in and",
+        "startSeconds": 3.88,
+        "durationSeconds": 5.76
+      },
+      {
+        "text": "by morning it's a pit full of mud. So,",
+        "startSeconds": 6.72,
+        "durationSeconds": 4.52
+      },
+      {
+        "text": "you dig it out again and line it with",
+        "startSeconds": 9.64,
+        "durationSeconds": 5
+      },
+      {
+        "text": "stones ring by ring. Now it holds, but",
+        "startSeconds": 11.24,
+        "durationSeconds": 5.48
+      },
+      {
+        "text": "every time it rains dirt from the yard",
+        "startSeconds": 14.64,
+        "durationSeconds": 4.16
+      },
+      {
+        "text": "washes right in and your water turns",
+        "startSeconds": 16.72,
+        "durationSeconds": 4.52
+      },
+      {
+        "text": "brown. So, you drill a skinny hole",
+        "startSeconds": 18.8,
+        "durationSeconds": 5
+      },
+      {
+        "text": "instead, slide in a steel pipe and seal",
+        "startSeconds": 21.24,
+        "durationSeconds": 5.08
+      },
+      {
+        "text": "the gap around it with cement. This is a",
+        "startSeconds": 23.8,
+        "durationSeconds": 4.88
+      },
+      {
+        "text": "casing and that's why a well today is",
+        "startSeconds": 26.32,
+        "durationSeconds": 4.56
+      },
+      {
+        "text": "just a pipe sticking out of the grass.",
+        "startSeconds": 28.68,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "But a bucket won't fit down a pipe. So,",
+        "startSeconds": 30.88,
+        "durationSeconds": 4.96
+      },
+      {
+        "text": "you bolt a hand pump on top and every",
+        "startSeconds": 33.48,
+        "durationSeconds": 4.76
+      },
+      {
+        "text": "push of the handle pulls the water up.",
+        "startSeconds": 35.84,
+        "durationSeconds": 4.56
+      },
+      {
+        "text": "Then in a dry summer, the water sinks",
+        "startSeconds": 38.24,
+        "durationSeconds": 4.56
+      },
+      {
+        "text": "lower and the pump starts spitting air.",
+        "startSeconds": 40.4,
+        "durationSeconds": 4.48
+      },
+      {
+        "text": "So, you drill deeper and hit water a",
+        "startSeconds": 42.8,
+        "durationSeconds": 5.44
+      },
+      {
+        "text": "hundred feet down. Now you pump and pump",
+        "startSeconds": 44.88,
+        "durationSeconds": 5.76
+      },
+      {
+        "text": "and nothing comes up at all. You see, a",
+        "startSeconds": 48.24,
+        "durationSeconds": 5.08
+      },
+      {
+        "text": "pump can't pull water. It only empties",
+        "startSeconds": 50.64,
+        "durationSeconds": 4.56
+      },
+      {
+        "text": "the air from the pipe and the weight of",
+        "startSeconds": 53.32,
+        "durationSeconds": 4.68
+      },
+      {
+        "text": "the air outside pushes the water up. And",
+        "startSeconds": 55.2,
+        "durationSeconds": 5.88
+      },
+      {
+        "text": "air can only push it about 33 feet. So,",
+        "startSeconds": 58,
+        "durationSeconds": 4.92
+      },
+      {
+        "text": "you drop an electric pump all the way",
+        "startSeconds": 61.08,
+        "durationSeconds": 3.84
+      },
+      {
+        "text": "down into the water where it pushes",
+        "startSeconds": 62.92,
+        "durationSeconds": 4.72
+      },
+      {
+        "text": "instead of pulls. Congratulations, you",
+        "startSeconds": 64.92,
+        "durationSeconds": 5.76
+      },
+      {
+        "text": "have built a well.",
+        "startSeconds": 67.64,
+        "durationSeconds": 3.04
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

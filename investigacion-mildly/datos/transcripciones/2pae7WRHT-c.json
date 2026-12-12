@@ -1,0 +1,212 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "As she carried a half-frozen calf into\nher bathtub, a blizzard was burying her\nbarn. She fills the tub with warm water\nand holds its head up like a baby's.\nNext door, her neighbor hangs a heat\nlamp over his calf in the straw. What's\nnext? Bubbles and a rubber duck?\nOutside, the snow is coming sideways, so\nthick she can't see his barn. An hour\nlater, his calf is still shivering, so\nhe hangs a second lamp, lower.\nThen a third. The straw under the lamps\nstarts to smoke. Then a bulb pops and\nthe straw bursts into flame. He drags\nhis calf out into the snow as the fire\nclimbs the barn wall.\nMeanwhile, her calf is standing up in\nthe tub, bawling for milk. Wait, how\ndoes a bath beat a heat lamp? You see,\nwater carries heat about 25 times faster\nthan air, so the bath wraps the whole\ncalf in heat at once and warms it way\nfaster than any lamp.\nEver jumped in a pool on a hot day? 70°\nair feels perfect, but 70° water feels\nfreezing. Ranchers really warm frozen\ncalves in old bathtubs, and heat lamps\nare a leading cause of barn fires.\nBy morning, her calf is asleep by the\nwood stove in a pile of towels. And the\nneighbor? He's in her kitchen with his\ncalf, waiting for the tub.",
+    "segments": [
+      {
+        "text": "As she carried a half-frozen calf into",
+        "startSeconds": 0.14,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "her bathtub, a blizzard was burying her",
+        "startSeconds": 2.18,
+        "durationSeconds": 5.12
+      },
+      {
+        "text": "barn. She fills the tub with warm water",
+        "startSeconds": 4.739,
+        "durationSeconds": 4.681
+      },
+      {
+        "text": "and holds its head up like a baby's.",
+        "startSeconds": 7.3,
+        "durationSeconds": 4.12
+      },
+      {
+        "text": "Next door, her neighbor hangs a heat",
+        "startSeconds": 9.42,
+        "durationSeconds": 4.239
+      },
+      {
+        "text": "lamp over his calf in the straw. What's",
+        "startSeconds": 11.42,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "next? Bubbles and a rubber duck?",
+        "startSeconds": 13.659,
+        "durationSeconds": 5.24
+      },
+      {
+        "text": "Outside, the snow is coming sideways, so",
+        "startSeconds": 16.02,
+        "durationSeconds": 5.48
+      },
+      {
+        "text": "thick she can't see his barn. An hour",
+        "startSeconds": 18.899,
+        "durationSeconds": 4.961
+      },
+      {
+        "text": "later, his calf is still shivering, so",
+        "startSeconds": 21.5,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "he hangs a second lamp, lower.",
+        "startSeconds": 23.86,
+        "durationSeconds": 4.76
+      },
+      {
+        "text": "Then a third. The straw under the lamps",
+        "startSeconds": 26.1,
+        "durationSeconds": 5.039
+      },
+      {
+        "text": "starts to smoke. Then a bulb pops and",
+        "startSeconds": 28.62,
+        "durationSeconds": 5.12
+      },
+      {
+        "text": "the straw bursts into flame. He drags",
+        "startSeconds": 31.139,
+        "durationSeconds": 4.881
+      },
+      {
+        "text": "his calf out into the snow as the fire",
+        "startSeconds": 33.74,
+        "durationSeconds": 4.12
+      },
+      {
+        "text": "climbs the barn wall.",
+        "startSeconds": 36.02,
+        "durationSeconds": 3.68
+      },
+      {
+        "text": "Meanwhile, her calf is standing up in",
+        "startSeconds": 37.86,
+        "durationSeconds": 4.799
+      },
+      {
+        "text": "the tub, bawling for milk. Wait, how",
+        "startSeconds": 39.7,
+        "durationSeconds": 5.68
+      },
+      {
+        "text": "does a bath beat a heat lamp? You see,",
+        "startSeconds": 42.659,
+        "durationSeconds": 5.561
+      },
+      {
+        "text": "water carries heat about 25 times faster",
+        "startSeconds": 45.38,
+        "durationSeconds": 5.079
+      },
+      {
+        "text": "than air, so the bath wraps the whole",
+        "startSeconds": 48.22,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "calf in heat at once and warms it way",
+        "startSeconds": 50.459,
+        "durationSeconds": 4.16
+      },
+      {
+        "text": "faster than any lamp.",
+        "startSeconds": 53.02,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "Ever jumped in a pool on a hot day? 70°",
+        "startSeconds": 54.619,
+        "durationSeconds": 6.2
+      },
+      {
+        "text": "air feels perfect, but 70° water feels",
+        "startSeconds": 57.619,
+        "durationSeconds": 5.68
+      },
+      {
+        "text": "freezing. Ranchers really warm frozen",
+        "startSeconds": 60.819,
+        "durationSeconds": 4.96
+      },
+      {
+        "text": "calves in old bathtubs, and heat lamps",
+        "startSeconds": 63.299,
+        "durationSeconds": 4.72
+      },
+      {
+        "text": "are a leading cause of barn fires.",
+        "startSeconds": 65.779,
+        "durationSeconds": 4.24
+      },
+      {
+        "text": "By morning, her calf is asleep by the",
+        "startSeconds": 68.019,
+        "durationSeconds": 4.32
+      },
+      {
+        "text": "wood stove in a pile of towels. And the",
+        "startSeconds": 70.019,
+        "durationSeconds": 4.08
+      },
+      {
+        "text": "neighbor? He's in her kitchen with his",
+        "startSeconds": 72.339,
+        "durationSeconds": 5.241
+      },
+      {
+        "text": "calf, waiting for the tub.",
+        "startSeconds": 74.099,
+        "durationSeconds": 3.481
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

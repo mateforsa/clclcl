@@ -1,0 +1,217 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "He parked a train full of rocks on a\nbridge in the middle of a flood. The\nriver is brown and roaring and waves\nslap the bottom of the tracks.\nOn the old bridge next door, the road\nboss shouts, worst parking spot in the\nstate, pal. But he doesn't stop at one\ncar. By noon, it's 10 and by dark, the\nbridge is full. Every car heaped with\nrock.\nMeanwhile, the road boss pulls every\ntruck off his bridge and closes it.\nDon't want any extra weight on her, he\nsays. Then, at midnight, the river\nclimbs over the tracks. Logs slam into\nboth bridges and the steel groans. You\nsee, floodwater shoves on a bridge like\na giant hand. And once it climbs over\nthe deck, it pushes up, too, like water\nlifting a float. A bridge mostly just\nsits on its posts, held down by its own\nweight.\nEver tried to hold a beach ball\nunderwater? It shoots right back up\nunless you sit on it.\nThat's why railroads really park cars\nfull of rock on their bridges in a\nflood. By morning, the water drops and\nhis bridge is right where he left it,\nrocks and all.\nNext door, there are four empty posts\nand the old bridge is in the river, half\na mile away.",
+    "segments": [
+      {
+        "text": "He parked a train full of rocks on a",
+        "startSeconds": 0.3,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "bridge in the middle of a flood. The",
+        "startSeconds": 2.2,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "river is brown and roaring and waves",
+        "startSeconds": 4.8,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "slap the bottom of the tracks.",
+        "startSeconds": 7.3,
+        "durationSeconds": 3.899
+      },
+      {
+        "text": "On the old bridge next door, the road",
+        "startSeconds": 9.399,
+        "durationSeconds": 3.901
+      },
+      {
+        "text": "boss shouts, worst parking spot in the",
+        "startSeconds": 11.199,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "state, pal. But he doesn't stop at one",
+        "startSeconds": 13.3,
+        "durationSeconds": 5.8
+      },
+      {
+        "text": "car. By noon, it's 10 and by dark, the",
+        "startSeconds": 15.899,
+        "durationSeconds": 5.9
+      },
+      {
+        "text": "bridge is full. Every car heaped with",
+        "startSeconds": 19.1,
+        "durationSeconds": 3.699
+      },
+      {
+        "text": "rock.",
+        "startSeconds": 21.799,
+        "durationSeconds": 2.901
+      },
+      {
+        "text": "Meanwhile, the road boss pulls every",
+        "startSeconds": 22.799,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "truck off his bridge and closes it.",
+        "startSeconds": 24.7,
+        "durationSeconds": 4
+      },
+      {
+        "text": "Don't want any extra weight on her, he",
+        "startSeconds": 27,
+        "durationSeconds": 4.299
+      },
+      {
+        "text": "says. Then, at midnight, the river",
+        "startSeconds": 28.7,
+        "durationSeconds": 5.7
+      },
+      {
+        "text": "climbs over the tracks. Logs slam into",
+        "startSeconds": 31.299,
+        "durationSeconds": 5.901
+      },
+      {
+        "text": "both bridges and the steel groans. You",
+        "startSeconds": 34.4,
+        "durationSeconds": 5
+      },
+      {
+        "text": "see, floodwater shoves on a bridge like",
+        "startSeconds": 37.2,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "a giant hand. And once it climbs over",
+        "startSeconds": 39.4,
+        "durationSeconds": 5
+      },
+      {
+        "text": "the deck, it pushes up, too, like water",
+        "startSeconds": 41.799,
+        "durationSeconds": 5
+      },
+      {
+        "text": "lifting a float. A bridge mostly just",
+        "startSeconds": 44.4,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "sits on its posts, held down by its own",
+        "startSeconds": 46.799,
+        "durationSeconds": 3.101
+      },
+      {
+        "text": "weight.",
+        "startSeconds": 49,
+        "durationSeconds": 2.2
+      },
+      {
+        "text": "Ever tried to hold a beach ball",
+        "startSeconds": 49.9,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "underwater? It shoots right back up",
+        "startSeconds": 51.2,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "unless you sit on it.",
+        "startSeconds": 53.7,
+        "durationSeconds": 3.599
+      },
+      {
+        "text": "That's why railroads really park cars",
+        "startSeconds": 55.299,
+        "durationSeconds": 3.401
+      },
+      {
+        "text": "full of rock on their bridges in a",
+        "startSeconds": 57.299,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "flood. By morning, the water drops and",
+        "startSeconds": 58.7,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "his bridge is right where he left it,",
+        "startSeconds": 61.599,
+        "durationSeconds": 3.099
+      },
+      {
+        "text": "rocks and all.",
+        "startSeconds": 63.4,
+        "durationSeconds": 3.799
+      },
+      {
+        "text": "Next door, there are four empty posts",
+        "startSeconds": 64.698,
+        "durationSeconds": 4.702
+      },
+      {
+        "text": "and the old bridge is in the river, half",
+        "startSeconds": 67.199,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "a mile away.",
+        "startSeconds": 69.4,
+        "durationSeconds": 2.699
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

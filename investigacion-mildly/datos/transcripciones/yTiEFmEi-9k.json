@@ -1,0 +1,192 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you're a jellyfish, you can't feel\nnothing. A fish bumps your tentacle and\nhundreds of tiny harpoons shoot into it\nall on their own. You don't even know it\nhappened because you have no brain, no\nheart, no blood, and no bones either.\nYou're mostly water. The fish goes stiff\nand your tentacle slowly reels it up to\nyour mouth, which is also your butt.\nIt's the only hole you've got. And every\nwave pushes you a little closer to the\nbeach. But far below, a sea turtle the\nsize of a couch is swimming up at you.\nYou can't see it because you can only\ntell light from dark and you can't swim\naway. You can only drift right toward\nit.\nThe turtle bites down and your harpoons\nfire into its mouth. Nothing. Its throat\nis lined with hard spikes that point in.\nSo once you go in, you don't come back\nout. Then a big wave hits. It rips you\noff the turtle's beak and throws you up\non the sand. By noon, the sun has dried\nyou out and you're dead. And you don't\nfeel that either. You see, your harpoons\ndon't need you. So when a seagull pecks\nat you, they fire one last time.",
+    "segments": [
+      {
+        "text": "If you're a jellyfish, you can't feel",
+        "startSeconds": 0.2,
+        "durationSeconds": 3.999
+      },
+      {
+        "text": "nothing. A fish bumps your tentacle and",
+        "startSeconds": 1.799,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "hundreds of tiny harpoons shoot into it",
+        "startSeconds": 4.199,
+        "durationSeconds": 4.101
+      },
+      {
+        "text": "all on their own. You don't even know it",
+        "startSeconds": 6.599,
+        "durationSeconds": 4.001
+      },
+      {
+        "text": "happened because you have no brain, no",
+        "startSeconds": 8.3,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "heart, no blood, and no bones either.",
+        "startSeconds": 10.6,
+        "durationSeconds": 5.099
+      },
+      {
+        "text": "You're mostly water. The fish goes stiff",
+        "startSeconds": 13.1,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "and your tentacle slowly reels it up to",
+        "startSeconds": 15.699,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "your mouth, which is also your butt.",
+        "startSeconds": 17.5,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "It's the only hole you've got. And every",
+        "startSeconds": 19.799,
+        "durationSeconds": 3.901
+      },
+      {
+        "text": "wave pushes you a little closer to the",
+        "startSeconds": 21.899,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "beach. But far below, a sea turtle the",
+        "startSeconds": 23.7,
+        "durationSeconds": 5.099
+      },
+      {
+        "text": "size of a couch is swimming up at you.",
+        "startSeconds": 26.399,
+        "durationSeconds": 3.801
+      },
+      {
+        "text": "You can't see it because you can only",
+        "startSeconds": 28.799,
+        "durationSeconds": 3.5
+      },
+      {
+        "text": "tell light from dark and you can't swim",
+        "startSeconds": 30.2,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "away. You can only drift right toward",
+        "startSeconds": 32.299,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "it.",
+        "startSeconds": 34.9,
+        "durationSeconds": 3.6
+      },
+      {
+        "text": "The turtle bites down and your harpoons",
+        "startSeconds": 36.599,
+        "durationSeconds": 4.801
+      },
+      {
+        "text": "fire into its mouth. Nothing. Its throat",
+        "startSeconds": 38.5,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "is lined with hard spikes that point in.",
+        "startSeconds": 41.4,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "So once you go in, you don't come back",
+        "startSeconds": 43.7,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "out. Then a big wave hits. It rips you",
+        "startSeconds": 45.599,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "off the turtle's beak and throws you up",
+        "startSeconds": 48.4,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "on the sand. By noon, the sun has dried",
+        "startSeconds": 50.099,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "you out and you're dead. And you don't",
+        "startSeconds": 52.5,
+        "durationSeconds": 4.299
+      },
+      {
+        "text": "feel that either. You see, your harpoons",
+        "startSeconds": 54.4,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "don't need you. So when a seagull pecks",
+        "startSeconds": 56.799,
+        "durationSeconds": 5.901
+      },
+      {
+        "text": "at you, they fire one last time.",
+        "startSeconds": 58.9,
+        "durationSeconds": 3.8
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

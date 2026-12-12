@@ -1,0 +1,192 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole at the pole, you have\na well. There's almost two miles of ice\nunder you, but not one drop of water.\nSo, a bulldozer shovel snow into a giant\nmelter all day, every day. But it burns\nfuel by the ton, and it can never keep\nup. So, you drill a hole 200 ft down\nwith hot water. Then you pour the power\nplant's leftover heat down it and melt a\npool at the bottom. But the water just\nsoaks away into the snow. So, you keep\nmelting until it hits hard ice and\npools. Then the pipes freeze solid on\nthe way up. So, you wrap every pipe in\nheating wire and spray warm water back\nin just under the surface. But as you\ndrink it, the pool melts deeper and\ndeeper. So, you hang the pump on a\nsensor that chases the water down. You\nsee, the deeper you melt, the older the\nsnow you're drinking. This is a rod\nwell, and that's why the people at the\nSouth Pole drink snow that fell before\nColumbus. 15 years later, your pool is a\ncavern 80 ft wide and 300 ft down, too\ndeep to pump. So, you drill a new well\nnext door, and the old one becomes the\nstation's toilet.",
+    "segments": [
+      {
+        "text": "If you dig a hole at the pole, you have",
+        "startSeconds": 0.3,
+        "durationSeconds": 3.899
+      },
+      {
+        "text": "a well. There's almost two miles of ice",
+        "startSeconds": 1.899,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "under you, but not one drop of water.",
+        "startSeconds": 4.199,
+        "durationSeconds": 5
+      },
+      {
+        "text": "So, a bulldozer shovel snow into a giant",
+        "startSeconds": 6.599,
+        "durationSeconds": 5.3
+      },
+      {
+        "text": "melter all day, every day. But it burns",
+        "startSeconds": 9.199,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "fuel by the ton, and it can never keep",
+        "startSeconds": 11.899,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "up. So, you drill a hole 200 ft down",
+        "startSeconds": 13.899,
+        "durationSeconds": 5.101
+      },
+      {
+        "text": "with hot water. Then you pour the power",
+        "startSeconds": 16.799,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "plant's leftover heat down it and melt a",
+        "startSeconds": 19,
+        "durationSeconds": 3.899
+      },
+      {
+        "text": "pool at the bottom. But the water just",
+        "startSeconds": 20.899,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "soaks away into the snow. So, you keep",
+        "startSeconds": 22.899,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "melting until it hits hard ice and",
+        "startSeconds": 25.6,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "pools. Then the pipes freeze solid on",
+        "startSeconds": 27.399,
+        "durationSeconds": 5.101
+      },
+      {
+        "text": "the way up. So, you wrap every pipe in",
+        "startSeconds": 30,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "heating wire and spray warm water back",
+        "startSeconds": 32.5,
+        "durationSeconds": 4.299
+      },
+      {
+        "text": "in just under the surface. But as you",
+        "startSeconds": 34.5,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "drink it, the pool melts deeper and",
+        "startSeconds": 36.799,
+        "durationSeconds": 4
+      },
+      {
+        "text": "deeper. So, you hang the pump on a",
+        "startSeconds": 38.7,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "sensor that chases the water down. You",
+        "startSeconds": 40.799,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "see, the deeper you melt, the older the",
+        "startSeconds": 43.099,
+        "durationSeconds": 3.901
+      },
+      {
+        "text": "snow you're drinking. This is a rod",
+        "startSeconds": 45.099,
+        "durationSeconds": 3.5
+      },
+      {
+        "text": "well, and that's why the people at the",
+        "startSeconds": 47,
+        "durationSeconds": 3.599
+      },
+      {
+        "text": "South Pole drink snow that fell before",
+        "startSeconds": 48.599,
+        "durationSeconds": 4.901
+      },
+      {
+        "text": "Columbus. 15 years later, your pool is a",
+        "startSeconds": 50.599,
+        "durationSeconds": 6.101
+      },
+      {
+        "text": "cavern 80 ft wide and 300 ft down, too",
+        "startSeconds": 53.5,
+        "durationSeconds": 5.599
+      },
+      {
+        "text": "deep to pump. So, you drill a new well",
+        "startSeconds": 56.7,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "next door, and the old one becomes the",
+        "startSeconds": 59.099,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "station's toilet.",
+        "startSeconds": 60.9,
+        "durationSeconds": 2.899
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

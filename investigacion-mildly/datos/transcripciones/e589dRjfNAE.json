@@ -1,0 +1,217 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If your bidet was a fire hose, it would\nlaunch you through your roof. You see, a\njet shoves whatever it hits, like a\ngarden hose pushing your hand away.\nBut riding one jet is like balancing on\na ball, and you flip upside down over\nyour yard.\nSo, you split the jet into two nozzles\nunder your feet, just like a real\nflyboard.\nNow you can stand up and steer over the\nstreet.\nNext door, your neighbor's shower\nsputters out because you're stealing the\nwhole street's water pressure.\nHe marches out and shuts off your water\nat the curb, and you fall straight back\nthrough your roof.\nThen he stretches out in a lounge chair\nbeside his pool and laughs up at the big\nhole in your roof.\nSo, you drop a jet ski into his pool and\nhook your hose to its jet.\nNow you shoot up higher than the\ntreetops right over his head.\nFrom up there, you can fly over the\nwhole neighborhood, but every second you\nstay up, the jet ski drinks a little\nmore of his pool.\nHe runs to shut off the jet ski, but\nyour spray blasts him right into his own\npool,\nand he finally gets his shower.",
+    "segments": [
+      {
+        "text": "If your bidet was a fire hose, it would",
+        "startSeconds": 0.2,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "launch you through your roof. You see, a",
+        "startSeconds": 2.4,
+        "durationSeconds": 4.699
+      },
+      {
+        "text": "jet shoves whatever it hits, like a",
+        "startSeconds": 4.9,
+        "durationSeconds": 4.499
+      },
+      {
+        "text": "garden hose pushing your hand away.",
+        "startSeconds": 7.099,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "But riding one jet is like balancing on",
+        "startSeconds": 9.399,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "a ball, and you flip upside down over",
+        "startSeconds": 11.399,
+        "durationSeconds": 3.401
+      },
+      {
+        "text": "your yard.",
+        "startSeconds": 13.6,
+        "durationSeconds": 3.6
+      },
+      {
+        "text": "So, you split the jet into two nozzles",
+        "startSeconds": 14.8,
+        "durationSeconds": 3.999
+      },
+      {
+        "text": "under your feet, just like a real",
+        "startSeconds": 17.2,
+        "durationSeconds": 2.8
+      },
+      {
+        "text": "flyboard.",
+        "startSeconds": 18.799,
+        "durationSeconds": 3.201
+      },
+      {
+        "text": "Now you can stand up and steer over the",
+        "startSeconds": 20,
+        "durationSeconds": 3.1
+      },
+      {
+        "text": "street.",
+        "startSeconds": 22,
+        "durationSeconds": 2.799
+      },
+      {
+        "text": "Next door, your neighbor's shower",
+        "startSeconds": 23.1,
+        "durationSeconds": 3.5
+      },
+      {
+        "text": "sputters out because you're stealing the",
+        "startSeconds": 24.799,
+        "durationSeconds": 3.901
+      },
+      {
+        "text": "whole street's water pressure.",
+        "startSeconds": 26.6,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "He marches out and shuts off your water",
+        "startSeconds": 28.7,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "at the curb, and you fall straight back",
+        "startSeconds": 30.5,
+        "durationSeconds": 3.299
+      },
+      {
+        "text": "through your roof.",
+        "startSeconds": 32.5,
+        "durationSeconds": 2.9
+      },
+      {
+        "text": "Then he stretches out in a lounge chair",
+        "startSeconds": 33.799,
+        "durationSeconds": 3.701
+      },
+      {
+        "text": "beside his pool and laughs up at the big",
+        "startSeconds": 35.4,
+        "durationSeconds": 3.6
+      },
+      {
+        "text": "hole in your roof.",
+        "startSeconds": 37.5,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "So, you drop a jet ski into his pool and",
+        "startSeconds": 39,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "hook your hose to its jet.",
+        "startSeconds": 41.4,
+        "durationSeconds": 3.3
+      },
+      {
+        "text": "Now you shoot up higher than the",
+        "startSeconds": 43.2,
+        "durationSeconds": 3.899
+      },
+      {
+        "text": "treetops right over his head.",
+        "startSeconds": 44.7,
+        "durationSeconds": 3.899
+      },
+      {
+        "text": "From up there, you can fly over the",
+        "startSeconds": 47.099,
+        "durationSeconds": 3.801
+      },
+      {
+        "text": "whole neighborhood, but every second you",
+        "startSeconds": 48.599,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "stay up, the jet ski drinks a little",
+        "startSeconds": 50.9,
+        "durationSeconds": 3.399
+      },
+      {
+        "text": "more of his pool.",
+        "startSeconds": 52.9,
+        "durationSeconds": 3.1
+      },
+      {
+        "text": "He runs to shut off the jet ski, but",
+        "startSeconds": 54.299,
+        "durationSeconds": 3.901
+      },
+      {
+        "text": "your spray blasts him right into his own",
+        "startSeconds": 56,
+        "durationSeconds": 3.099
+      },
+      {
+        "text": "pool,",
+        "startSeconds": 58.2,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "and he finally gets his shower.",
+        "startSeconds": 59.099,
+        "durationSeconds": 3.7
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

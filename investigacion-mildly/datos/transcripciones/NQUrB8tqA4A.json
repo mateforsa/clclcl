@@ -1,0 +1,207 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "He painted giant eyes on the back end of\nevery cow he owned. Two big white eyes\non each one, staring backwards. His\nneighbor leans on the fence and goes,\nthey're cows, pal, not a circus. But the\npaint wears off. So every four weeks he\npaints the whole herd again. Kids from\nthe village come to watch and somebody\nnames his best cow Big Eyes. Meanwhile,\nthe neighbor builds his fence a foot\nhigher with thorns on top. Then one\nevening, a lioness slips out of the\ngrass behind the herd. At 30 steps,\nshe's crouching. By 10, she's ready to\njump and 40 cow butts are staring right\nat her. She freezes, then slinks back\ninto the grass. You see, a lion hunts by\nambush. It creeps up from behind and\njumps before it's seen. And if a lion\nthinks it's been spotted, it usually\ngives up. Ever tried to sneak up on\nsomeone and they turned and looked right\nat you? The surprise is gone. In\nBotswana, scientists really painted eyes\non cows and in four years, lions and\nleopards didn't kill a single painted\none. That night, his whole herd is home,\nstill staring at the dark. Next door,\nthe neighbor is out with a flashlight\ncounting his cows and he keeps coming up\none short.",
+    "segments": [
+      {
+        "text": "He painted giant eyes on the back end of",
+        "startSeconds": 0.3,
+        "durationSeconds": 5
+      },
+      {
+        "text": "every cow he owned. Two big white eyes",
+        "startSeconds": 2.5,
+        "durationSeconds": 5.6
+      },
+      {
+        "text": "on each one, staring backwards. His",
+        "startSeconds": 5.3,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "neighbor leans on the fence and goes,",
+        "startSeconds": 8.1,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "they're cows, pal, not a circus. But the",
+        "startSeconds": 10,
+        "durationSeconds": 5.3
+      },
+      {
+        "text": "paint wears off. So every four weeks he",
+        "startSeconds": 12.8,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "paints the whole herd again. Kids from",
+        "startSeconds": 15.3,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "the village come to watch and somebody",
+        "startSeconds": 17.6,
+        "durationSeconds": 4.799
+      },
+      {
+        "text": "names his best cow Big Eyes. Meanwhile,",
+        "startSeconds": 19.5,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "the neighbor builds his fence a foot",
+        "startSeconds": 22.399,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "higher with thorns on top. Then one",
+        "startSeconds": 24,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "evening, a lioness slips out of the",
+        "startSeconds": 26.799,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "grass behind the herd. At 30 steps,",
+        "startSeconds": 28.7,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "she's crouching. By 10, she's ready to",
+        "startSeconds": 31.399,
+        "durationSeconds": 5.501
+      },
+      {
+        "text": "jump and 40 cow butts are staring right",
+        "startSeconds": 33.9,
+        "durationSeconds": 5.699
+      },
+      {
+        "text": "at her. She freezes, then slinks back",
+        "startSeconds": 36.9,
+        "durationSeconds": 5.6
+      },
+      {
+        "text": "into the grass. You see, a lion hunts by",
+        "startSeconds": 39.599,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "ambush. It creeps up from behind and",
+        "startSeconds": 42.5,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "jumps before it's seen. And if a lion",
+        "startSeconds": 44.799,
+        "durationSeconds": 3.901
+      },
+      {
+        "text": "thinks it's been spotted, it usually",
+        "startSeconds": 46.9,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "gives up. Ever tried to sneak up on",
+        "startSeconds": 48.7,
+        "durationSeconds": 3.599
+      },
+      {
+        "text": "someone and they turned and looked right",
+        "startSeconds": 50.7,
+        "durationSeconds": 3.899
+      },
+      {
+        "text": "at you? The surprise is gone. In",
+        "startSeconds": 52.299,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "Botswana, scientists really painted eyes",
+        "startSeconds": 54.599,
+        "durationSeconds": 5.101
+      },
+      {
+        "text": "on cows and in four years, lions and",
+        "startSeconds": 57.099,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "leopards didn't kill a single painted",
+        "startSeconds": 59.7,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "one. That night, his whole herd is home,",
+        "startSeconds": 61.599,
+        "durationSeconds": 5.5
+      },
+      {
+        "text": "still staring at the dark. Next door,",
+        "startSeconds": 64.5,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "the neighbor is out with a flashlight",
+        "startSeconds": 67.099,
+        "durationSeconds": 3.901
+      },
+      {
+        "text": "counting his cows and he keeps coming up",
+        "startSeconds": 68.699,
+        "durationSeconds": 5
+      },
+      {
+        "text": "one short.",
+        "startSeconds": 71,
+        "durationSeconds": 2.699
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

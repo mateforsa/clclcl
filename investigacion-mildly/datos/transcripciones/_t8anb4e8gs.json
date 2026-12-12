@@ -1,0 +1,202 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole in your backyard, you\ncan scuba dive. You dig 60 ft straight\ndown and fill it with a hose while your\nneighbor laughs from his floaty. But by\nmorning, the dirt walls have caved in\nand your pool is a pit of mud. So you\nline it with rings of concrete stacked\nlike a giant well. Now it holds water,\nbut halfway down, it's pitch black. So\nyou bolt lights all the way down the\nwalls and the whole pit glows blue. Then\none morning, your water is dropping and\nyour neighbor's lawn is turning into a\nswamp. You see, every 30 ft down, the\nwater pushes as hard as the whole sky\ndoes. At the bottom, that's two whole\nskies and your floor is cracked. So you\npour a new floor packed with steel bars\nas thick as a car is tall. But your\nneighbor leans over the fence and\nlaughs. 60 ft down and all you've got is\na concrete floor. So you lower an old\ncar down to the bottom, then a phone\nbooth, a park bench, and a street light\nuntil there's a whole street down there.\nThat's why the deepest pool in the world\nin Dubai has a sunken city at the\nbottom. And by Saturday, his floaty is\ndrifting all alone because he's 60 ft\ndown in yours.",
+    "segments": [
+      {
+        "text": "If you dig a hole in your backyard, you",
+        "startSeconds": 0.2,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "can scuba dive. You dig 60 ft straight",
+        "startSeconds": 2,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "down and fill it with a hose while your",
+        "startSeconds": 4.599,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "neighbor laughs from his floaty. But by",
+        "startSeconds": 6.3,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "morning, the dirt walls have caved in",
+        "startSeconds": 8.399,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "and your pool is a pit of mud. So you",
+        "startSeconds": 10.5,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "line it with rings of concrete stacked",
+        "startSeconds": 12.899,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "like a giant well. Now it holds water,",
+        "startSeconds": 14.699,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "but halfway down, it's pitch black. So",
+        "startSeconds": 17.1,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "you bolt lights all the way down the",
+        "startSeconds": 19.799,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "walls and the whole pit glows blue. Then",
+        "startSeconds": 21.299,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "one morning, your water is dropping and",
+        "startSeconds": 24,
+        "durationSeconds": 3.399
+      },
+      {
+        "text": "your neighbor's lawn is turning into a",
+        "startSeconds": 25.899,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "swamp. You see, every 30 ft down, the",
+        "startSeconds": 27.399,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "water pushes as hard as the whole sky",
+        "startSeconds": 30.2,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "does. At the bottom, that's two whole",
+        "startSeconds": 32.299,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "skies and your floor is cracked. So you",
+        "startSeconds": 34.5,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "pour a new floor packed with steel bars",
+        "startSeconds": 37,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "as thick as a car is tall. But your",
+        "startSeconds": 39.2,
+        "durationSeconds": 3.3
+      },
+      {
+        "text": "neighbor leans over the fence and",
+        "startSeconds": 41.2,
+        "durationSeconds": 4
+      },
+      {
+        "text": "laughs. 60 ft down and all you've got is",
+        "startSeconds": 42.5,
+        "durationSeconds": 5.5
+      },
+      {
+        "text": "a concrete floor. So you lower an old",
+        "startSeconds": 45.2,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "car down to the bottom, then a phone",
+        "startSeconds": 48,
+        "durationSeconds": 3.599
+      },
+      {
+        "text": "booth, a park bench, and a street light",
+        "startSeconds": 49.7,
+        "durationSeconds": 3.899
+      },
+      {
+        "text": "until there's a whole street down there.",
+        "startSeconds": 51.599,
+        "durationSeconds": 3.7
+      },
+      {
+        "text": "That's why the deepest pool in the world",
+        "startSeconds": 53.599,
+        "durationSeconds": 3.7
+      },
+      {
+        "text": "in Dubai has a sunken city at the",
+        "startSeconds": 55.299,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "bottom. And by Saturday, his floaty is",
+        "startSeconds": 57.299,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "drifting all alone because he's 60 ft",
+        "startSeconds": 59.599,
+        "durationSeconds": 5.301
+      },
+      {
+        "text": "down in yours.",
+        "startSeconds": 62,
+        "durationSeconds": 2.9
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

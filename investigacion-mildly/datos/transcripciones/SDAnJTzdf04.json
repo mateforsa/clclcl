@@ -1,0 +1,197 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole around your castle,\nyou have a moat. Across the field, a\nking's army is camped, and the king\nlaughs at your little ditch. At dawn,\nhis men paddle over on rafts and set\nladders at the foot of your wall where\nyour archers can't see them. So, you\nbuild a stone ledge out over the top of\nyour wall with holes in its floor and\ndrop rocks straight down.\nThat's why so many castle towers have a\nbumpy ledge around the top. Then one\nmorning, the field is quiet. His men are\ntunneling under your moat to bring your\nwall down. But halfway, their tunnel\nfills with water. You see, it's like\ndigging a hole at the beach. Get close\nto the water and the hole fills up.\nThe king shouts across the moat. Fine,\nthen we'll go over it. He builds a tower\ntaller than your wall and his army fills\na road across your moat. By Sunday,\nit'll reach your wall.\nSo, you dam the stream where it runs out\nof your moat. The water rises faster\nthan they can dump dirt.\nIt swallows their road, then the field,\nthen the whole camp until your castle\nsits on an island in a lake.",
+    "segments": [
+      {
+        "text": "If you dig a hole around your castle,",
+        "startSeconds": 0.3,
+        "durationSeconds": 3.799
+      },
+      {
+        "text": "you have a moat. Across the field, a",
+        "startSeconds": 2,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "king's army is camped, and the king",
+        "startSeconds": 4.099,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "laughs at your little ditch. At dawn,",
+        "startSeconds": 6.099,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "his men paddle over on rafts and set",
+        "startSeconds": 8.5,
+        "durationSeconds": 3.5
+      },
+      {
+        "text": "ladders at the foot of your wall where",
+        "startSeconds": 10.5,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "your archers can't see them. So, you",
+        "startSeconds": 12,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "build a stone ledge out over the top of",
+        "startSeconds": 14.3,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "your wall with holes in its floor and",
+        "startSeconds": 16.2,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "drop rocks straight down.",
+        "startSeconds": 18.1,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "That's why so many castle towers have a",
+        "startSeconds": 20.6,
+        "durationSeconds": 3.799
+      },
+      {
+        "text": "bumpy ledge around the top. Then one",
+        "startSeconds": 22.299,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "morning, the field is quiet. His men are",
+        "startSeconds": 24.399,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "tunneling under your moat to bring your",
+        "startSeconds": 26.899,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "wall down. But halfway, their tunnel",
+        "startSeconds": 28.7,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "fills with water. You see, it's like",
+        "startSeconds": 31.1,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "digging a hole at the beach. Get close",
+        "startSeconds": 33.2,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "to the water and the hole fills up.",
+        "startSeconds": 35.299,
+        "durationSeconds": 5
+      },
+      {
+        "text": "The king shouts across the moat. Fine,",
+        "startSeconds": 38,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "then we'll go over it. He builds a tower",
+        "startSeconds": 40.299,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "taller than your wall and his army fills",
+        "startSeconds": 42.5,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "a road across your moat. By Sunday,",
+        "startSeconds": 44.7,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "it'll reach your wall.",
+        "startSeconds": 46.9,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "So, you dam the stream where it runs out",
+        "startSeconds": 48.9,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "of your moat. The water rises faster",
+        "startSeconds": 51,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "than they can dump dirt.",
+        "startSeconds": 53.099,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "It swallows their road, then the field,",
+        "startSeconds": 55.2,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "then the whole camp until your castle",
+        "startSeconds": 57.4,
+        "durationSeconds": 5.699
+      },
+      {
+        "text": "sits on an island in a lake.",
+        "startSeconds": 59.5,
+        "durationSeconds": 3.599
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

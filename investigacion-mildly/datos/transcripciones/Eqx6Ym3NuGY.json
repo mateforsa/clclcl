@@ -1,0 +1,182 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you put an egg in front of a radar\ntube, it blows up in seconds with no\nfire anywhere near it. The tube shoots\nout invisible waves that make the water\ninside the egg boil, and the steam\nbursts the shell. You think it's a shame\nto waste all that heat, so you aim the\ntube at a bag of popcorn instead, and it\npops in seconds. Congratulations, you've\njust invented microwave popcorn. But now\nthere's a problem. The waves fly right\npast your popcorn and cook anything in\ntheir path, including you. So, you seal\nthe tube inside a metal box. Metal\nbounces the waves back, so they stay\ninside. But now you can't see your food.\nSo, you cut a window in the door and\ncover it with a metal screen. It's holes\nare smaller than the waves, so light\ngets out, but the waves don't. That's\nwhy your microwave door has all those\ntiny dots. A new problem appears. The\nwaves bounce around the box and pile up\nin some spots and miss others. One bite\nis burning and the next is cold. So, you\nput the food on a plate that spins, so\nevery bite passes through the hot spots.\nBut if someone opens the door while it's\nrunning, the waves pour right out. So,\nyou add switches in the latch that shut\nthe tube off the instant the door opens.\nCongratulations, you've invented the\nmicrowave oven.",
+    "segments": [
+      {
+        "text": "If you put an egg in front of a radar",
+        "startSeconds": 0,
+        "durationSeconds": 4.56
+      },
+      {
+        "text": "tube, it blows up in seconds with no",
+        "startSeconds": 1.8,
+        "durationSeconds": 5.32
+      },
+      {
+        "text": "fire anywhere near it. The tube shoots",
+        "startSeconds": 4.56,
+        "durationSeconds": 4.52
+      },
+      {
+        "text": "out invisible waves that make the water",
+        "startSeconds": 7.12,
+        "durationSeconds": 4.24
+      },
+      {
+        "text": "inside the egg boil, and the steam",
+        "startSeconds": 9.08,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "bursts the shell. You think it's a shame",
+        "startSeconds": 11.36,
+        "durationSeconds": 4.32
+      },
+      {
+        "text": "to waste all that heat, so you aim the",
+        "startSeconds": 13.68,
+        "durationSeconds": 4.36
+      },
+      {
+        "text": "tube at a bag of popcorn instead, and it",
+        "startSeconds": 15.68,
+        "durationSeconds": 5.36
+      },
+      {
+        "text": "pops in seconds. Congratulations, you've",
+        "startSeconds": 18.04,
+        "durationSeconds": 5.96
+      },
+      {
+        "text": "just invented microwave popcorn. But now",
+        "startSeconds": 21.04,
+        "durationSeconds": 5.32
+      },
+      {
+        "text": "there's a problem. The waves fly right",
+        "startSeconds": 24,
+        "durationSeconds": 4.32
+      },
+      {
+        "text": "past your popcorn and cook anything in",
+        "startSeconds": 26.36,
+        "durationSeconds": 5
+      },
+      {
+        "text": "their path, including you. So, you seal",
+        "startSeconds": 28.32,
+        "durationSeconds": 5.32
+      },
+      {
+        "text": "the tube inside a metal box. Metal",
+        "startSeconds": 31.36,
+        "durationSeconds": 4.04
+      },
+      {
+        "text": "bounces the waves back, so they stay",
+        "startSeconds": 33.64,
+        "durationSeconds": 4.92
+      },
+      {
+        "text": "inside. But now you can't see your food.",
+        "startSeconds": 35.4,
+        "durationSeconds": 4.92
+      },
+      {
+        "text": "So, you cut a window in the door and",
+        "startSeconds": 38.56,
+        "durationSeconds": 4.08
+      },
+      {
+        "text": "cover it with a metal screen. It's holes",
+        "startSeconds": 40.32,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "are smaller than the waves, so light",
+        "startSeconds": 42.64,
+        "durationSeconds": 4.16
+      },
+      {
+        "text": "gets out, but the waves don't. That's",
+        "startSeconds": 44.52,
+        "durationSeconds": 3.96
+      },
+      {
+        "text": "why your microwave door has all those",
+        "startSeconds": 46.8,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "tiny dots. A new problem appears. The",
+        "startSeconds": 48.48,
+        "durationSeconds": 5.28
+      },
+      {
+        "text": "waves bounce around the box and pile up",
+        "startSeconds": 51.6,
+        "durationSeconds": 4.68
+      },
+      {
+        "text": "in some spots and miss others. One bite",
+        "startSeconds": 53.76,
+        "durationSeconds": 5.32
+      },
+      {
+        "text": "is burning and the next is cold. So, you",
+        "startSeconds": 56.28,
+        "durationSeconds": 5.08
+      },
+      {
+        "text": "put the food on a plate that spins, so",
+        "startSeconds": 59.08,
+        "durationSeconds": 4.76
+      },
+      {
+        "text": "every bite passes through the hot spots.",
+        "startSeconds": 61.36,
+        "durationSeconds": 4.28
+      },
+      {
+        "text": "But if someone opens the door while it's",
+        "startSeconds": 63.84,
+        "durationSeconds": 4.44
+      },
+      {
+        "text": "running, the waves pour right out. So,",
+        "startSeconds": 65.64,
+        "durationSeconds": 4.52
+      },
+      {
+        "text": "you add switches in the latch that shut",
+        "startSeconds": 68.28,
+        "durationSeconds": 4.44
+      },
+      {
+        "text": "the tube off the instant the door opens.",
+        "startSeconds": 70.16,
+        "durationSeconds": 4.48
+      },
+      {
+        "text": "Congratulations, you've invented the",
+        "startSeconds": 72.72,
+        "durationSeconds": 4.96
+      },
+      {
+        "text": "microwave oven.",
+        "startSeconds": 74.64,
+        "durationSeconds": 3.04
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

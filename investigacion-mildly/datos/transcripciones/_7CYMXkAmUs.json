@@ -1,0 +1,207 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "In this town, everyone has a Needoh. You\nsee, they never stop growing unless you\nsqueeze them every day. So everybody\nhere squeezes all day long. The mayor\nruns his over with a steam roller. Our\nbus driver parks the school bus on his,\nand kids jump off their roofs onto\ntheirs because it catches them soft and\nslow. Me? I hate squeezing. Last month I\nskipped a week, and now mine sits on our\nroof like a giant hat. Dad says if it\never rolls off, it's coming out of my\nallowance. Until one morning, a cement\ntruck loses its brakes at the top of\nHill Street. At the bottom is the\nschool. Our sheriff blocks the road with\nhis car, and the truck flips it like a\npancake. Three blocks. Two. So I climb\nout my window and give my Needoh one big\npush. It rolls off the roof and plops\ninto the street. The truck hits it and\nsinks in like a spoon in pudding. Slower\nand slower until it stops one foot from\nthe school. You see, a wall stops a\ntruck all at once, and that's what\nsmashes it. My Needoh stops it slowly so\nnothing breaks. The driver climbs out\nwithout a scratch, and my Needoh puffs\nback into a ball. Now every hill in town\nends in a giant Needoh, and dad pays me\nto never squeeze mine.",
+    "segments": [
+      {
+        "text": "In this town, everyone has a Needoh. You",
+        "startSeconds": 0.2,
+        "durationSeconds": 3.999
+      },
+      {
+        "text": "see, they never stop growing unless you",
+        "startSeconds": 2.5,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "squeeze them every day. So everybody",
+        "startSeconds": 4.199,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "here squeezes all day long. The mayor",
+        "startSeconds": 6.4,
+        "durationSeconds": 4.299
+      },
+      {
+        "text": "runs his over with a steam roller. Our",
+        "startSeconds": 8.699,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "bus driver parks the school bus on his,",
+        "startSeconds": 10.699,
+        "durationSeconds": 3.7
+      },
+      {
+        "text": "and kids jump off their roofs onto",
+        "startSeconds": 12.899,
+        "durationSeconds": 3.5
+      },
+      {
+        "text": "theirs because it catches them soft and",
+        "startSeconds": 14.399,
+        "durationSeconds": 5.4
+      },
+      {
+        "text": "slow. Me? I hate squeezing. Last month I",
+        "startSeconds": 16.399,
+        "durationSeconds": 5.201
+      },
+      {
+        "text": "skipped a week, and now mine sits on our",
+        "startSeconds": 19.799,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "roof like a giant hat. Dad says if it",
+        "startSeconds": 21.6,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "ever rolls off, it's coming out of my",
+        "startSeconds": 24.1,
+        "durationSeconds": 4.299
+      },
+      {
+        "text": "allowance. Until one morning, a cement",
+        "startSeconds": 25.799,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "truck loses its brakes at the top of",
+        "startSeconds": 28.399,
+        "durationSeconds": 3.5
+      },
+      {
+        "text": "Hill Street. At the bottom is the",
+        "startSeconds": 30.1,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "school. Our sheriff blocks the road with",
+        "startSeconds": 31.899,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "his car, and the truck flips it like a",
+        "startSeconds": 34,
+        "durationSeconds": 5.4
+      },
+      {
+        "text": "pancake. Three blocks. Two. So I climb",
+        "startSeconds": 35.799,
+        "durationSeconds": 5.8
+      },
+      {
+        "text": "out my window and give my Needoh one big",
+        "startSeconds": 39.4,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "push. It rolls off the roof and plops",
+        "startSeconds": 41.599,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "into the street. The truck hits it and",
+        "startSeconds": 43.9,
+        "durationSeconds": 4.899
+      },
+      {
+        "text": "sinks in like a spoon in pudding. Slower",
+        "startSeconds": 45.9,
+        "durationSeconds": 5.399
+      },
+      {
+        "text": "and slower until it stops one foot from",
+        "startSeconds": 48.799,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "the school. You see, a wall stops a",
+        "startSeconds": 51.299,
+        "durationSeconds": 4.101
+      },
+      {
+        "text": "truck all at once, and that's what",
+        "startSeconds": 53.599,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "smashes it. My Needoh stops it slowly so",
+        "startSeconds": 55.4,
+        "durationSeconds": 5
+      },
+      {
+        "text": "nothing breaks. The driver climbs out",
+        "startSeconds": 58.2,
+        "durationSeconds": 4
+      },
+      {
+        "text": "without a scratch, and my Needoh puffs",
+        "startSeconds": 60.4,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "back into a ball. Now every hill in town",
+        "startSeconds": 62.2,
+        "durationSeconds": 4.999
+      },
+      {
+        "text": "ends in a giant Needoh, and dad pays me",
+        "startSeconds": 64.8,
+        "durationSeconds": 5.6
+      },
+      {
+        "text": "to never squeeze mine.",
+        "startSeconds": 67.199,
+        "durationSeconds": 3.201
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

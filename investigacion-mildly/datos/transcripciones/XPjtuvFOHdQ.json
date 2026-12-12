@@ -1,0 +1,227 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole under Prague, you can\nride a train under the river. You dig a\ntrench down the street and put a roof\nover it. But near the river, your trench\nfills with water from the gravel. So,\nyou go deep into solid rock and bore\nyour tunnel with a giant steel shield.\nThen the Cold War comes and your city\nneeds a place to hide from atomic bombs.\nSo, you dig your stations deeper and\nseal them with steel doors heavier than\na bus. That's why Prague has an\nescalator so long it takes over two\nminutes to ride. Then your next line\nleaves a station right on the riverbank\nwith no room to dive under. So, you cast\na tunnel on the shore, almost two\nfootball fields long, and slide it into\nthe riverbed. That August, the river\nrises higher than Prague has ever\nmeasured. It pours over the flood walls\nand down your stairs. So, you slam your\nbomb doors shut. But station after\nstation fills to the ceiling with two\ntrains still inside. You see, your doors\nheld, but the water squeezed through the\nholes for the cables. Each hole lets in\na bathtub every second. So, you pump it\nall out, seal every hole, and raise your\nflood walls 2 ft. 11 years later, the\nriver rises again and swallows whole\nneighborhoods. A thousand soldiers bolt\nmetal walls along the banks. The water\nclimbs up against them, and underneath,\nyour tunnels stay dry.",
+    "segments": [
+      {
+        "text": "If you dig a hole under Prague, you can",
+        "startSeconds": 0.1,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "ride a train under the river. You dig a",
+        "startSeconds": 1.799,
+        "durationSeconds": 3.601
+      },
+      {
+        "text": "trench down the street and put a roof",
+        "startSeconds": 3.9,
+        "durationSeconds": 3.699
+      },
+      {
+        "text": "over it. But near the river, your trench",
+        "startSeconds": 5.4,
+        "durationSeconds": 4.499
+      },
+      {
+        "text": "fills with water from the gravel. So,",
+        "startSeconds": 7.599,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "you go deep into solid rock and bore",
+        "startSeconds": 9.899,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "your tunnel with a giant steel shield.",
+        "startSeconds": 11.8,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "Then the Cold War comes and your city",
+        "startSeconds": 14.199,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "needs a place to hide from atomic bombs.",
+        "startSeconds": 16.1,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "So, you dig your stations deeper and",
+        "startSeconds": 18.299,
+        "durationSeconds": 3.801
+      },
+      {
+        "text": "seal them with steel doors heavier than",
+        "startSeconds": 20.299,
+        "durationSeconds": 3.701
+      },
+      {
+        "text": "a bus. That's why Prague has an",
+        "startSeconds": 22.1,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "escalator so long it takes over two",
+        "startSeconds": 24,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "minutes to ride. Then your next line",
+        "startSeconds": 26,
+        "durationSeconds": 3.899
+      },
+      {
+        "text": "leaves a station right on the riverbank",
+        "startSeconds": 28.1,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "with no room to dive under. So, you cast",
+        "startSeconds": 29.899,
+        "durationSeconds": 4.101
+      },
+      {
+        "text": "a tunnel on the shore, almost two",
+        "startSeconds": 32.4,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "football fields long, and slide it into",
+        "startSeconds": 34,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "the riverbed. That August, the river",
+        "startSeconds": 36.2,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "rises higher than Prague has ever",
+        "startSeconds": 38.2,
+        "durationSeconds": 4
+      },
+      {
+        "text": "measured. It pours over the flood walls",
+        "startSeconds": 40,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "and down your stairs. So, you slam your",
+        "startSeconds": 42.2,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "bomb doors shut. But station after",
+        "startSeconds": 44.599,
+        "durationSeconds": 4.101
+      },
+      {
+        "text": "station fills to the ceiling with two",
+        "startSeconds": 46.599,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "trains still inside. You see, your doors",
+        "startSeconds": 48.7,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "held, but the water squeezed through the",
+        "startSeconds": 51.099,
+        "durationSeconds": 4
+      },
+      {
+        "text": "holes for the cables. Each hole lets in",
+        "startSeconds": 52.9,
+        "durationSeconds": 5
+      },
+      {
+        "text": "a bathtub every second. So, you pump it",
+        "startSeconds": 55.099,
+        "durationSeconds": 4.901
+      },
+      {
+        "text": "all out, seal every hole, and raise your",
+        "startSeconds": 57.9,
+        "durationSeconds": 4.699
+      },
+      {
+        "text": "flood walls 2 ft. 11 years later, the",
+        "startSeconds": 60,
+        "durationSeconds": 4.698
+      },
+      {
+        "text": "river rises again and swallows whole",
+        "startSeconds": 62.599,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "neighborhoods. A thousand soldiers bolt",
+        "startSeconds": 64.698,
+        "durationSeconds": 4.302
+      },
+      {
+        "text": "metal walls along the banks. The water",
+        "startSeconds": 67.099,
+        "durationSeconds": 3.901
+      },
+      {
+        "text": "climbs up against them, and underneath,",
+        "startSeconds": 69,
+        "durationSeconds": 5.099
+      },
+      {
+        "text": "your tunnels stay dry.",
+        "startSeconds": 71,
+        "durationSeconds": 3.099
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

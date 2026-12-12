@@ -1,0 +1,202 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole in your field, you\nhave a grain silo. You grew more wheat\nthan you can eat, and it has to last\nuntil next year. So, you dig a deep pit\nand dry clay and pour it in. But water\nseeps out of the dirt walls and the\ngrain starts to rot. So, you burn a slow\nfire inside for days until the walls\nbake hard like brick. Then you line them\nwith straw. But mice and bugs crawl in\nfrom the top. So, you seal the opening\nwith straw and a thick plug of clay. But\nrain soaks right through the plug. So,\nyou dig the pit like a bottle with a\nnarrow neck and pile a mound of dirt on\ntop so the rain runs off. But damp still\ncreeps through the walls and the grain\non the outside gets moldy. So, today\nfarmers line the pit with a plastic\nsheet. Months later, you open it and\nclimb in, and the air inside makes you\ndizzy. So, first you wave a sack in the\nopening to stir in fresh air. Then lower\na lit candle. If the flame stays lit,\nit's safe. You see, the grain against\nthe walls sprouts, uses up all the air,\nand dies. That seals the pit and every\nbug inside suffocates, so the rest keeps\nfor years. The word silo first meant a\npit like this.",
+    "segments": [
+      {
+        "text": "If you dig a hole in your field, you",
+        "startSeconds": 0.2,
+        "durationSeconds": 3.899
+      },
+      {
+        "text": "have a grain silo. You grew more wheat",
+        "startSeconds": 2,
+        "durationSeconds": 3.699
+      },
+      {
+        "text": "than you can eat, and it has to last",
+        "startSeconds": 4.099,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "until next year. So, you dig a deep pit",
+        "startSeconds": 5.699,
+        "durationSeconds": 5.101
+      },
+      {
+        "text": "and dry clay and pour it in. But water",
+        "startSeconds": 8.399,
+        "durationSeconds": 4.101
+      },
+      {
+        "text": "seeps out of the dirt walls and the",
+        "startSeconds": 10.8,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "grain starts to rot. So, you burn a slow",
+        "startSeconds": 12.5,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "fire inside for days until the walls",
+        "startSeconds": 15.199,
+        "durationSeconds": 4.801
+      },
+      {
+        "text": "bake hard like brick. Then you line them",
+        "startSeconds": 17.6,
+        "durationSeconds": 4.799
+      },
+      {
+        "text": "with straw. But mice and bugs crawl in",
+        "startSeconds": 20,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "from the top. So, you seal the opening",
+        "startSeconds": 22.399,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "with straw and a thick plug of clay. But",
+        "startSeconds": 24.7,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "rain soaks right through the plug. So,",
+        "startSeconds": 27.299,
+        "durationSeconds": 4
+      },
+      {
+        "text": "you dig the pit like a bottle with a",
+        "startSeconds": 29.6,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "narrow neck and pile a mound of dirt on",
+        "startSeconds": 31.299,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "top so the rain runs off. But damp still",
+        "startSeconds": 33.5,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "creeps through the walls and the grain",
+        "startSeconds": 36,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "on the outside gets moldy. So, today",
+        "startSeconds": 37.7,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "farmers line the pit with a plastic",
+        "startSeconds": 40.5,
+        "durationSeconds": 3.799
+      },
+      {
+        "text": "sheet. Months later, you open it and",
+        "startSeconds": 42.099,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "climb in, and the air inside makes you",
+        "startSeconds": 44.299,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "dizzy. So, first you wave a sack in the",
+        "startSeconds": 46.299,
+        "durationSeconds": 5
+      },
+      {
+        "text": "opening to stir in fresh air. Then lower",
+        "startSeconds": 48.799,
+        "durationSeconds": 5
+      },
+      {
+        "text": "a lit candle. If the flame stays lit,",
+        "startSeconds": 51.299,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "it's safe. You see, the grain against",
+        "startSeconds": 53.799,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "the walls sprouts, uses up all the air,",
+        "startSeconds": 56,
+        "durationSeconds": 5
+      },
+      {
+        "text": "and dies. That seals the pit and every",
+        "startSeconds": 58.4,
+        "durationSeconds": 4.899
+      },
+      {
+        "text": "bug inside suffocates, so the rest keeps",
+        "startSeconds": 61,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "for years. The word silo first meant a",
+        "startSeconds": 63.299,
+        "durationSeconds": 5.4
+      },
+      {
+        "text": "pit like this.",
+        "startSeconds": 65.9,
+        "durationSeconds": 2.799
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

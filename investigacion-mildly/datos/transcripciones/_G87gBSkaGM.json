@@ -1,0 +1,217 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole at the beach, you can\nbuild a sand castle. Dry sand pours like\nsugar and won't hold a shape. So, you\ndig a hole until water seeps in and\nbuild with the wet sand.\nBut pile it up dripping wet and it melts\ninto a puddle. So, you pack it into a\nbottomless bucket, flood it, and let the\nwater drain out.\nNow it stands, but stack it tall and it\nslumps. So, you build a wooden box\naround it and stomp the sand flat, one\nthin layer at a time. But too close to\nthe sea, the tide washes it away. And\ntoo far up, your hole never reaches\nwater. So, you build just above where\nthe tide stops. That's why the best sand\ncastles are built on the dark, damp sand\nthe tide just left. But the sun and wind\ndry the outside and it crumbles. So, you\nspray it with water while you carve and\nwith water and glue when you're done.\nNow you go taller than a house, but one\nthat big once cracked and fell three\ndays before it was finished. So, you\nbuild a wide pyramid of wooden boxes\nfilled by an excavator and pounded flat\nby machines. You see, wet sand isn't\nsticky. Every grain is tied to the next\nby a tiny bridge of water that pulls\nthem together. That's why the tallest\nsand castle ever built in Denmark was\nalmost 70 ft tall.",
+    "segments": [
+      {
+        "text": "If you dig a hole at the beach, you can",
+        "startSeconds": 0.2,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "build a sand castle. Dry sand pours like",
+        "startSeconds": 2.099,
+        "durationSeconds": 5.5
+      },
+      {
+        "text": "sugar and won't hold a shape. So, you",
+        "startSeconds": 4.9,
+        "durationSeconds": 4.799
+      },
+      {
+        "text": "dig a hole until water seeps in and",
+        "startSeconds": 7.599,
+        "durationSeconds": 3.8
+      },
+      {
+        "text": "build with the wet sand.",
+        "startSeconds": 9.699,
+        "durationSeconds": 3.7
+      },
+      {
+        "text": "But pile it up dripping wet and it melts",
+        "startSeconds": 11.399,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "into a puddle. So, you pack it into a",
+        "startSeconds": 13.399,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "bottomless bucket, flood it, and let the",
+        "startSeconds": 15.8,
+        "durationSeconds": 3.599
+      },
+      {
+        "text": "water drain out.",
+        "startSeconds": 18,
+        "durationSeconds": 4
+      },
+      {
+        "text": "Now it stands, but stack it tall and it",
+        "startSeconds": 19.399,
+        "durationSeconds": 5
+      },
+      {
+        "text": "slumps. So, you build a wooden box",
+        "startSeconds": 22,
+        "durationSeconds": 4.799
+      },
+      {
+        "text": "around it and stomp the sand flat, one",
+        "startSeconds": 24.399,
+        "durationSeconds": 4.801
+      },
+      {
+        "text": "thin layer at a time. But too close to",
+        "startSeconds": 26.799,
+        "durationSeconds": 4.901
+      },
+      {
+        "text": "the sea, the tide washes it away. And",
+        "startSeconds": 29.2,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "too far up, your hole never reaches",
+        "startSeconds": 31.7,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "water. So, you build just above where",
+        "startSeconds": 33.7,
+        "durationSeconds": 4.899
+      },
+      {
+        "text": "the tide stops. That's why the best sand",
+        "startSeconds": 36,
+        "durationSeconds": 4.799
+      },
+      {
+        "text": "castles are built on the dark, damp sand",
+        "startSeconds": 38.599,
+        "durationSeconds": 4.801
+      },
+      {
+        "text": "the tide just left. But the sun and wind",
+        "startSeconds": 40.799,
+        "durationSeconds": 5.201
+      },
+      {
+        "text": "dry the outside and it crumbles. So, you",
+        "startSeconds": 43.4,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "spray it with water while you carve and",
+        "startSeconds": 46,
+        "durationSeconds": 4
+      },
+      {
+        "text": "with water and glue when you're done.",
+        "startSeconds": 48,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "Now you go taller than a house, but one",
+        "startSeconds": 50,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "that big once cracked and fell three",
+        "startSeconds": 52.7,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "days before it was finished. So, you",
+        "startSeconds": 54.7,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "build a wide pyramid of wooden boxes",
+        "startSeconds": 56.9,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "filled by an excavator and pounded flat",
+        "startSeconds": 59.2,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "by machines. You see, wet sand isn't",
+        "startSeconds": 61.5,
+        "durationSeconds": 5.099
+      },
+      {
+        "text": "sticky. Every grain is tied to the next",
+        "startSeconds": 64,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "by a tiny bridge of water that pulls",
+        "startSeconds": 66.599,
+        "durationSeconds": 4
+      },
+      {
+        "text": "them together. That's why the tallest",
+        "startSeconds": 68.4,
+        "durationSeconds": 4.699
+      },
+      {
+        "text": "sand castle ever built in Denmark was",
+        "startSeconds": 70.599,
+        "durationSeconds": 6.1
+      },
+      {
+        "text": "almost 70 ft tall.",
+        "startSeconds": 73.099,
+        "durationSeconds": 3.6
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

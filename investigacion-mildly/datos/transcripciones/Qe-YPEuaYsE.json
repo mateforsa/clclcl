@@ -1,0 +1,197 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole in Alaska, you have a\nfreezer. Your whaling crew brought home\nhalf a whale, far more than any freezer\nholds. But a foot or so under the snow,\nthe ground stays frozen all year. So you\ndig down into it. But frozen ground is\nas hard as rock. So you chip it out bit\nby bit down a narrow shaft with a ladder\nto a room off to the side. But every\nsummer, the top few feet thaw and the\nwalls of your shaft sag in. So you line\nthe top with wood down to the ground\nthat never thaws. Then spring snow melt\npours in. So you seal it with a heavy\nwooden hatch under a little shed to keep\nthe snow off. But a freshly dug room\nisn't cold enough. So in the dead of\nwinter, you leave the hatch open to\nfreeze the walls hard, then shut it for\nsummer. But the shed holds in warmth.\nPlows pile snow on top and summers get\nwarmer. So some cellars thaw, flood, and\ncave in. So you sink metal pipes around\nthe cellar that pull the heat out all\nwinter. You see, this freezer holds half\na whale and it's never been plugged in.\nThat's why at the top of Alaska, whaling\ncrews keep the meat for the whole town's\nfeasts in holes in the ground.",
+    "segments": [
+      {
+        "text": "If you dig a hole in Alaska, you have a",
+        "startSeconds": 0.2,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "freezer. Your whaling crew brought home",
+        "startSeconds": 2.5,
+        "durationSeconds": 5
+      },
+      {
+        "text": "half a whale, far more than any freezer",
+        "startSeconds": 4.8,
+        "durationSeconds": 5.399
+      },
+      {
+        "text": "holds. But a foot or so under the snow,",
+        "startSeconds": 7.5,
+        "durationSeconds": 5.5
+      },
+      {
+        "text": "the ground stays frozen all year. So you",
+        "startSeconds": 10.199,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "dig down into it. But frozen ground is",
+        "startSeconds": 13,
+        "durationSeconds": 5.399
+      },
+      {
+        "text": "as hard as rock. So you chip it out bit",
+        "startSeconds": 15.399,
+        "durationSeconds": 5.5
+      },
+      {
+        "text": "by bit down a narrow shaft with a ladder",
+        "startSeconds": 18.399,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "to a room off to the side. But every",
+        "startSeconds": 20.899,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "summer, the top few feet thaw and the",
+        "startSeconds": 23.1,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "walls of your shaft sag in. So you line",
+        "startSeconds": 25.299,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "the top with wood down to the ground",
+        "startSeconds": 28.2,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "that never thaws. Then spring snow melt",
+        "startSeconds": 30,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "pours in. So you seal it with a heavy",
+        "startSeconds": 32.7,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "wooden hatch under a little shed to keep",
+        "startSeconds": 35.2,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "the snow off. But a freshly dug room",
+        "startSeconds": 37.2,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "isn't cold enough. So in the dead of",
+        "startSeconds": 39.599,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "winter, you leave the hatch open to",
+        "startSeconds": 42,
+        "durationSeconds": 4
+      },
+      {
+        "text": "freeze the walls hard, then shut it for",
+        "startSeconds": 43.799,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "summer. But the shed holds in warmth.",
+        "startSeconds": 46,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "Plows pile snow on top and summers get",
+        "startSeconds": 48.5,
+        "durationSeconds": 5
+      },
+      {
+        "text": "warmer. So some cellars thaw, flood, and",
+        "startSeconds": 50.9,
+        "durationSeconds": 5.3
+      },
+      {
+        "text": "cave in. So you sink metal pipes around",
+        "startSeconds": 53.5,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "the cellar that pull the heat out all",
+        "startSeconds": 56.2,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "winter. You see, this freezer holds half",
+        "startSeconds": 58,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "a whale and it's never been plugged in.",
+        "startSeconds": 60.7,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "That's why at the top of Alaska, whaling",
+        "startSeconds": 63.2,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "crews keep the meat for the whole town's",
+        "startSeconds": 65.4,
+        "durationSeconds": 5.699
+      },
+      {
+        "text": "feasts in holes in the ground.",
+        "startSeconds": 67.3,
+        "durationSeconds": 3.799
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

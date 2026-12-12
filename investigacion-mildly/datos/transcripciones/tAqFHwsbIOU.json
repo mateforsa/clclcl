@@ -1,0 +1,182 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole in the desert and\nstand a rocket in it, you have a missile\nsilo. But when it rains, the whole fills\nwith mud around your rocket. So, you\nline it with concrete, 14 stories deep,\nand slide a lid over the top. But your\nrocket has to launch in under a minute,\nand the lid is in the way. So, you put\nthe lid on rails, and it rolls away in\n20 seconds. Then you light the rocket,\nand its fire fills the hole and cooks\nit. So, you pour a concrete wedge under\nit that splits the flames into two\ntunnels up to the sky. But your crew\nworks down in the hole, too, and the\nlaunch would roast them. So, you put\nthem in a room down a long tunnel behind\nthick steel doors. You see, your rocket\nburns two liquids that burst into flames\nthe moment they touch. They can sit in\nits tanks day and night, so it's always\nfueled and ready. But that means one\ncrew member could launch it alone. So,\nyou give it two keys, too far apart for\none person to turn both. But two crew\nmembers could still agree to launch it\ntogether. So, you lock its engine with a\nsecret code that only comes with the\npresident's order. That's why everywhere\nthe president goes, someone follows with\na briefcase called the nuclear football.",
+    "segments": [
+      {
+        "text": "If you dig a hole in the desert and",
+        "startSeconds": 0.1,
+        "durationSeconds": 3.7
+      },
+      {
+        "text": "stand a rocket in it, you have a missile",
+        "startSeconds": 1.8,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "silo. But when it rains, the whole fills",
+        "startSeconds": 3.8,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "with mud around your rocket. So, you",
+        "startSeconds": 6.4,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "line it with concrete, 14 stories deep,",
+        "startSeconds": 8.7,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "and slide a lid over the top. But your",
+        "startSeconds": 11.5,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "rocket has to launch in under a minute,",
+        "startSeconds": 13.8,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "and the lid is in the way. So, you put",
+        "startSeconds": 15.9,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "the lid on rails, and it rolls away in",
+        "startSeconds": 18.3,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "20 seconds. Then you light the rocket,",
+        "startSeconds": 20.4,
+        "durationSeconds": 4.8
+      },
+      {
+        "text": "and its fire fills the hole and cooks",
+        "startSeconds": 23.1,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "it. So, you pour a concrete wedge under",
+        "startSeconds": 25.2,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "it that splits the flames into two",
+        "startSeconds": 27.8,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "tunnels up to the sky. But your crew",
+        "startSeconds": 29.6,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "works down in the hole, too, and the",
+        "startSeconds": 32,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "launch would roast them. So, you put",
+        "startSeconds": 33.7,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "them in a room down a long tunnel behind",
+        "startSeconds": 35.9,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "thick steel doors. You see, your rocket",
+        "startSeconds": 38.1,
+        "durationSeconds": 5
+      },
+      {
+        "text": "burns two liquids that burst into flames",
+        "startSeconds": 40.8,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "the moment they touch. They can sit in",
+        "startSeconds": 43.1,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "its tanks day and night, so it's always",
+        "startSeconds": 45.2,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "fueled and ready. But that means one",
+        "startSeconds": 47.4,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "crew member could launch it alone. So,",
+        "startSeconds": 49.6,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "you give it two keys, too far apart for",
+        "startSeconds": 51.9,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "one person to turn both. But two crew",
+        "startSeconds": 54.3,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "members could still agree to launch it",
+        "startSeconds": 56.8,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "together. So, you lock its engine with a",
+        "startSeconds": 58.4,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "secret code that only comes with the",
+        "startSeconds": 60.9,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "president's order. That's why everywhere",
+        "startSeconds": 62.8,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "the president goes, someone follows with",
+        "startSeconds": 65.1,
+        "durationSeconds": 6.2
+      },
+      {
+        "text": "a briefcase called the nuclear football.",
+        "startSeconds": 67.1,
+        "durationSeconds": 4.2
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

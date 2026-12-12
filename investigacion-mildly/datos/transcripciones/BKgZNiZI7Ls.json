@@ -1,0 +1,217 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "If you dig a hole under your town, you\ncan live through a nuclear war. You dig\ndeep into the hill behind your street\nand fill it with rooms for a thousand\npeople. But a bomb's blast would rip a\nnormal door right off its hinges. So,\nyou roll a steel plug into the hole\nshaped like a giant gear. Your neighbor\nlaughs and digs a swimming pool instead.\nOne sunny morning, the sirens wail. You\nwave your neighbor in and your door\nrolls shut. A flash turns the sky white\nand a blast of wind flattens your\nstreet. It slams into your door and only\njams it in tighter. Then gray dust\nstarts falling like snow and it's full\nof radiation. So, you shut your air\npipes and seal yourself in. But a\nthousand people give off as much heat as\na thousand light bulbs. In a few hours,\nyour vault is like a sauna and people\nstart to faint. So, you pump fresh air\nback in through filters because the dust\nis as big as sand. Your Geiger counter\nclicks like rain on a tin roof. You see\nthe dust fades fast. In two weeks, it's\na thousand times weaker. That's why real\nfallout shelters only stock two weeks of\nfood. So, two weeks later, your gear\ndoor rolls open. A thousand people walk\nout into the sun and on your flattened\nstreet, the only thing left in one piece\nis your neighbor's pool.",
+    "segments": [
+      {
+        "text": "If you dig a hole under your town, you",
+        "startSeconds": 0.4,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "can live through a nuclear war. You dig",
+        "startSeconds": 2.099,
+        "durationSeconds": 3.801
+      },
+      {
+        "text": "deep into the hill behind your street",
+        "startSeconds": 4.3,
+        "durationSeconds": 3.299
+      },
+      {
+        "text": "and fill it with rooms for a thousand",
+        "startSeconds": 5.9,
+        "durationSeconds": 3.9
+      },
+      {
+        "text": "people. But a bomb's blast would rip a",
+        "startSeconds": 7.599,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "normal door right off its hinges. So,",
+        "startSeconds": 9.8,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "you roll a steel plug into the hole",
+        "startSeconds": 12.199,
+        "durationSeconds": 3.901
+      },
+      {
+        "text": "shaped like a giant gear. Your neighbor",
+        "startSeconds": 14,
+        "durationSeconds": 4.7
+      },
+      {
+        "text": "laughs and digs a swimming pool instead.",
+        "startSeconds": 16.1,
+        "durationSeconds": 5.1
+      },
+      {
+        "text": "One sunny morning, the sirens wail. You",
+        "startSeconds": 18.7,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "wave your neighbor in and your door",
+        "startSeconds": 21.2,
+        "durationSeconds": 4.4
+      },
+      {
+        "text": "rolls shut. A flash turns the sky white",
+        "startSeconds": 22.799,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "and a blast of wind flattens your",
+        "startSeconds": 25.6,
+        "durationSeconds": 4.299
+      },
+      {
+        "text": "street. It slams into your door and only",
+        "startSeconds": 27.299,
+        "durationSeconds": 5
+      },
+      {
+        "text": "jams it in tighter. Then gray dust",
+        "startSeconds": 29.899,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "starts falling like snow and it's full",
+        "startSeconds": 32.299,
+        "durationSeconds": 4.101
+      },
+      {
+        "text": "of radiation. So, you shut your air",
+        "startSeconds": 34.2,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "pipes and seal yourself in. But a",
+        "startSeconds": 36.4,
+        "durationSeconds": 4
+      },
+      {
+        "text": "thousand people give off as much heat as",
+        "startSeconds": 38.4,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "a thousand light bulbs. In a few hours,",
+        "startSeconds": 40.4,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "your vault is like a sauna and people",
+        "startSeconds": 42.799,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "start to faint. So, you pump fresh air",
+        "startSeconds": 44.5,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "back in through filters because the dust",
+        "startSeconds": 47,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "is as big as sand. Your Geiger counter",
+        "startSeconds": 49,
+        "durationSeconds": 4.9
+      },
+      {
+        "text": "clicks like rain on a tin roof. You see",
+        "startSeconds": 51.2,
+        "durationSeconds": 5.099
+      },
+      {
+        "text": "the dust fades fast. In two weeks, it's",
+        "startSeconds": 53.9,
+        "durationSeconds": 4.699
+      },
+      {
+        "text": "a thousand times weaker. That's why real",
+        "startSeconds": 56.299,
+        "durationSeconds": 4.3
+      },
+      {
+        "text": "fallout shelters only stock two weeks of",
+        "startSeconds": 58.599,
+        "durationSeconds": 4.401
+      },
+      {
+        "text": "food. So, two weeks later, your gear",
+        "startSeconds": 60.599,
+        "durationSeconds": 5
+      },
+      {
+        "text": "door rolls open. A thousand people walk",
+        "startSeconds": 63,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "out into the sun and on your flattened",
+        "startSeconds": 65.599,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "street, the only thing left in one piece",
+        "startSeconds": 67.5,
+        "durationSeconds": 5.199
+      },
+      {
+        "text": "is your neighbor's pool.",
+        "startSeconds": 69.8,
+        "durationSeconds": 2.899
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}

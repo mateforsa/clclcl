@@ -1,0 +1,207 @@
+{
+  "found": true,
+  "data": {
+    "language": "en",
+    "transcript": "He hung his wife's pantyhose off his\nroof the day before the big thaw. The\nwhole street is knocking down icicles\nand he's stuffing each leg with ice\nmelt. His neighbor swings a hammer and\nyells, pal, your house is wearing\ntights. But he lays each one straight\ndown the roof, across the ice, toe over\nthe gutter. By dinner, the street is\ncalling it the can can house. Then the\nsun comes out and every roof on the\nstreet starts melting. Next door, the\nicicles are gone and the neighbor yells,\nhow's the can can? But by sunset, his\nkitchen light is dripping. By midnight,\nhis ceiling's hanging over the table\nlike a water balloon. You see, the ridge\nof ice those icicles hung from is a dam.\nMelt water pools behind it and creeps\nunder the shingles into the house. Ever\nbuilt a sand dam at the beach? Cut one\nlittle ditch, the whole pond drains.\nEach can can leg melts a ditch through\nthe dam so the water runs out. Insurers\nreally say to fill a stocking with ice\nmelt, not rock salt, and lay it across\nthe ice. By morning, water's pouring out\nunder every leg and his kitchen is dry.\nNext door, the neighbor's ceiling is on\nthe dinner table and he's up a ladder\nwith his wife's pantyhose.",
+    "segments": [
+      {
+        "text": "He hung his wife's pantyhose off his",
+        "startSeconds": 0.2,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "roof the day before the big thaw. The",
+        "startSeconds": 2.099,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "whole street is knocking down icicles",
+        "startSeconds": 4.599,
+        "durationSeconds": 4.201
+      },
+      {
+        "text": "and he's stuffing each leg with ice",
+        "startSeconds": 6.8,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "melt. His neighbor swings a hammer and",
+        "startSeconds": 8.8,
+        "durationSeconds": 4.099
+      },
+      {
+        "text": "yells, pal, your house is wearing",
+        "startSeconds": 10.899,
+        "durationSeconds": 4.701
+      },
+      {
+        "text": "tights. But he lays each one straight",
+        "startSeconds": 12.899,
+        "durationSeconds": 5.101
+      },
+      {
+        "text": "down the roof, across the ice, toe over",
+        "startSeconds": 15.6,
+        "durationSeconds": 4.699
+      },
+      {
+        "text": "the gutter. By dinner, the street is",
+        "startSeconds": 18,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "calling it the can can house. Then the",
+        "startSeconds": 20.299,
+        "durationSeconds": 4.301
+      },
+      {
+        "text": "sun comes out and every roof on the",
+        "startSeconds": 22.6,
+        "durationSeconds": 4.5
+      },
+      {
+        "text": "street starts melting. Next door, the",
+        "startSeconds": 24.6,
+        "durationSeconds": 4.6
+      },
+      {
+        "text": "icicles are gone and the neighbor yells,",
+        "startSeconds": 27.1,
+        "durationSeconds": 4.799
+      },
+      {
+        "text": "how's the can can? But by sunset, his",
+        "startSeconds": 29.2,
+        "durationSeconds": 5.2
+      },
+      {
+        "text": "kitchen light is dripping. By midnight,",
+        "startSeconds": 31.899,
+        "durationSeconds": 4.2
+      },
+      {
+        "text": "his ceiling's hanging over the table",
+        "startSeconds": 34.4,
+        "durationSeconds": 4.1
+      },
+      {
+        "text": "like a water balloon. You see, the ridge",
+        "startSeconds": 36.099,
+        "durationSeconds": 5.301
+      },
+      {
+        "text": "of ice those icicles hung from is a dam.",
+        "startSeconds": 38.5,
+        "durationSeconds": 5.099
+      },
+      {
+        "text": "Melt water pools behind it and creeps",
+        "startSeconds": 41.4,
+        "durationSeconds": 4.399
+      },
+      {
+        "text": "under the shingles into the house. Ever",
+        "startSeconds": 43.599,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "built a sand dam at the beach? Cut one",
+        "startSeconds": 45.799,
+        "durationSeconds": 5
+      },
+      {
+        "text": "little ditch, the whole pond drains.",
+        "startSeconds": 48.2,
+        "durationSeconds": 4.599
+      },
+      {
+        "text": "Each can can leg melts a ditch through",
+        "startSeconds": 50.799,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "the dam so the water runs out. Insurers",
+        "startSeconds": 52.799,
+        "durationSeconds": 4.601
+      },
+      {
+        "text": "really say to fill a stocking with ice",
+        "startSeconds": 55.4,
+        "durationSeconds": 4.199
+      },
+      {
+        "text": "melt, not rock salt, and lay it across",
+        "startSeconds": 57.4,
+        "durationSeconds": 5
+      },
+      {
+        "text": "the ice. By morning, water's pouring out",
+        "startSeconds": 59.599,
+        "durationSeconds": 5.701
+      },
+      {
+        "text": "under every leg and his kitchen is dry.",
+        "startSeconds": 62.4,
+        "durationSeconds": 4.699
+      },
+      {
+        "text": "Next door, the neighbor's ceiling is on",
+        "startSeconds": 65.3,
+        "durationSeconds": 3.7
+      },
+      {
+        "text": "the dinner table and he's up a ladder",
+        "startSeconds": 67.099,
+        "durationSeconds": 5.201
+      },
+      {
+        "text": "with his wife's pantyhose.",
+        "startSeconds": 69,
+        "durationSeconds": 3.3
+      }
+    ],
+    "isAutoGenerated": true,
+    "availableLanguages": [
+      {
+        "language": "en",
+        "name": "English (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "fr",
+        "name": "French (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "de",
+        "name": "German (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "hi",
+        "name": "Hindi (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "id",
+        "name": "Indonesian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "it",
+        "name": "Italian (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "pt",
+        "name": "Portuguese (auto-generated)",
+        "isAutoGenerated": true
+      },
+      {
+        "language": "es",
+        "name": "Spanish (auto-generated)",
+        "isAutoGenerated": true
+      }
+    ]
+  }
+}
