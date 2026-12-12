@@ -54,3 +54,22 @@
 - **Personajes:** propios de este formato, sin relación con el Consorcio Torre Molla (decisión del dueño, 12/12/2026).
 - **Visual:** 3D de dibujo animado, la mayoría en corte, como en la skill explainer3d-reel. Hace falta saldo de imágenes y clips; ver la respuesta anterior.
 - **Control:** pasar cada guion por `investigacion-vecinos/revisar_copia.py` contra estas 212 transcripciones antes de grabar.
+
+## Lo visual (DATO: dos videos que mandó el dueño, vistos cuadro por cuadro, 12/12/2026)
+Los videos son "He Filled a Pool in the Desert for 6,000 Thirsty Camels" (70,6 s) y el del huracán con las vacas pintadas (61,1 s). Las hojas de cuadros están en `capturas/`.
+
+- **Estilo:** 3D semirrealista, con aspecto de videojuego o de render de Unreal: luz de sol cálida, cielos con nubes reales y texturas creíbles (chapa oxidada, arena, madera pintada). Los personajes son simples, chicos en el cuadro, casi siempre de cuerpo entero y con poca cara. **No es dibujo animado.**
+- **Planos:** cambia de plano cada **2 a 3 segundos**. En 70 segundos hay entre 25 y 30 planos. Se repite el mismo lugar desde ángulos distintos: lejos, medio, cerca.
+- **Cámara:** nunca está quieta. Se mueve lento, como un dron (acercamientos, vuelos laterales, vistas desde arriba, cenitales de la manada o del corral).
+- **Transición:** un **barrido rápido con desenfoque de movimiento** de unos 0,3–0,5 segundos entre planos. No hay cortes secos ni fundidos.
+- **Subtítulos:** letra **blanca, simple, sin contorno**, con una sombra suave. Son **2 a 5 palabras, en dos renglones** centrados, más o menos al **65% de la altura** (abajo del centro). Cambian con la voz y no resaltan ninguna palabra.
+- **Marca:** el nombre del canal, chico, gris y transparente, arriba a la derecha y fijo todo el video.
+- **Corte de los planos:** casi no hay escenas en corte en estos dos videos. Usan vistas aéreas y planos adentro de los lugares (adentro del granero mientras entra el agua).
+- **Sonido:** hay un fondo constante (música o ambiente) que nunca baja de unos −38 dB, más la voz de un narrador tranquilo.
+- **Cómo cuenta con imágenes:** cada frase del guion tiene su plano. Lo que dice la voz se ve en ese momento: "padlocks his water tank" muestra al vecino poniendo el candado, y "chest-deep" muestra el agua a la altura del pecho.
+- **Cierre:** el último plano es amplio y tranquilo (la vaca en una isla, la vista aérea del pueblo).
+
+### Qué cambia para producirlos (SUPOSICIÓN)
+- Hacen falta **25–30 planos por video**, no 15–20. Se puede sacar 2 planos de un mismo clip de 5 segundos, usando partes distintas del clip.
+- Las imágenes tienen que ser **3D semirrealistas**, no dibujo animado. El prompt de estilo tiene que pedir eso.
+- Los subtítulos son más simples que los de los videos de humor: blancos, sin contorno y sin palabras en color.
