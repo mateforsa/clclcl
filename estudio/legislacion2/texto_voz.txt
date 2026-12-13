@@ -1,0 +1,93 @@
+Los tres casos de Legislación Aduanera Dos.
+
+Primero, las tres ideas fuerza. Si te quedás en blanco, empezá por acá.
+
+Uno. Caso Chukuúdi. La tentativa de contrabando se pena igual que el contrabando consumado, y la Corte dijo que eso es constitucional. Lo que se protege es el control aduanero, no la plata.
+
+Dos. Caso Iójpe. Declararon chelines austríacos en vez de dólares. Para que haya infracción no hace falta dolo. Alcanza con la culpa.
+
+Tres. Caso Cosena. Una importación temporaria que no se reexportó tardó veinticinco años en resolverse, y estuvo once años quieta en el Tribunal Fiscal. La Cámara anuló la deuda por violar el plazo razonable.
+
+Ahora, caso por caso.
+
+Caso uno. Contrabando. Chukuúdi. Corte Suprema de Justicia de la Nación, once de noviembre de dos mil veintiuno.
+
+Qué se discutía. El artículo ochocientos setenta y dos del Código Aduanero pena la tentativa de contrabando igual que el contrabando consumado. En cambio, el Código Penal, en su artículo cuarenta y cuatro, rebaja la pena de la tentativa entre un tercio y la mitad. La pregunta era si el artículo ochocientos setenta y dos es constitucional.
+
+El recorrido. Primero, la Sala Dos de la Cámara Federal de Casación Penal lo declaró inconstitucional, porque según ella violaba los principios de lesividad, culpabilidad y proporcionalidad. Después, el Fiscal General fue en queja a la Corte. Y la Corte revocó ese fallo. Dijo que el artículo ochocientos setenta y dos es constitucional.
+
+Los argumentos de la Corte. Para recordarlos, el truco es la sigla be, ele, e, cuatro, efe.
+
+Be, de bien jurídico. Lo que se protege es el control aduanero, según el artículo ochocientos sesenta y tres, y no la recaudación. El delito se consuma con solo dificultar el control. Da igual si la aduana retuvo la mercadería o no.
+
+Ele, de línea continua. Empezar a entorpecer el control y llegar a impedirlo no son dos momentos distintos. Es la misma conducta en distinto grado.
+
+E, de escalas amplias. Como las penas tienen un mínimo y un máximo muy separados, el juez puede graduar la pena según si el hecho se consumó o no.
+
+Cuatro, por el artículo cuatro del Código Penal, junto con el artículo ochocientos sesenta y uno del Código Aduanero. Los dos permiten que una ley especial se aparte de las reglas generales, como la del artículo cuarenta y cuatro.
+
+Efe, de Francia. El criterio viene del Código Aduanero francés y está explicado en la Exposición de Motivos de la Ley veintidós mil cuatrocientos quince. En el contrabando no se puede separar bien lo tentado de lo consumado.
+
+La postura contraria. Zaffaroni, en su disidencia en el caso Branchessi, del año dos mil diez, dice que en la tentativa la mercadería queda retenida, y que eso tiene que importar al fijar las penas.
+
+Un dato clave. Los incisos ce, de y e del artículo ochocientos sesenta y cuatro, que son el contrabando documentado, son delitos de peligro. No admiten tentativa, porque empezar a ejecutarlos ya es consumarlos.
+
+Un plus. La nota a este fallo la escribió tu profesora, Claudia Marinelli. Decilo en la exposición.
+
+Opinión para cerrar. La Corte prioriza el control aduanero. Pero no distingue entre lo que efectivamente entró al país, como armas o drogas, y lo que se secuestró a tiempo.
+
+Caso dos. Infracción. Iójpe Maxion contra la Dirección General de Aduanas. Cámara Nacional en lo Contencioso Administrativo Federal, Sala Cuatro.
+
+El hecho. En una importación, la empresa declaró la operación en chelines austríacos, pero la factura decía dólares. Eso cambió la base sobre la que se calculan los tributos.
+
+La infracción. Artículo novecientos cincuenta y cuatro, apartado uno, inciso a. Es declaración inexacta con perjuicio fiscal. La multa va de una a cinco veces el perjuicio. Se sancionó a la importadora y al despachante.
+
+El recorrido. La Aduana de Córdoba puso una multa de dos mil trescientos sesenta y seis pesos, rebajada por atenuantes. La Subdirección la subió a diecinueve mil setecientos veintiún dólares, porque toda atenuación necesita aprobación superior. El Tribunal Fiscal la bajó a quince mil setecientos setenta y siete. Y la Cámara confirmó la multa.
+
+La defensa de la empresa. Admitió el error, pero dijo que fue involuntario y que sin dolo no hay infracción.
+
+La respuesta de la Cámara. No es un error involuntario, es una conducta culposa. En las infracciones alcanza con la culpa o la negligencia. Tampoco había una duda que permitiera aplicar el artículo ochocientos noventa y ocho, que dice que ante la duda se resuelve a favor del imputado. Lo que se protege es la veracidad de la declaración.
+
+Conexiones con la materia. Según los artículos novecientos dos a novecientos nueve, el error o la ignorancia no eximen de la sanción, y el importador responde junto con su despachante.
+
+Cómo se podría haber evitado la multa. Con una autodenuncia antes de que se asignara canal naranja o rojo, que reduce la multa un setenta y cinco por ciento y evita el sumario. O rectificando la declaración, según el artículo trescientos veintidós.
+
+Comparación con el caso Don Gumer. En ese legajo declararon noventa mil kilos y embarcaron ochenta y cuatro mil cuatrocientos sesenta. Lo salvaron con la declaración post embarque.
+
+Caso tres. Procedimientos. Cosena Seguros contra la Dirección General de Aduanas. Cámara Nacional en lo Contencioso Administrativo Federal, Sala Uno, veintitrés de septiembre de dos mil veinticinco.
+
+El hecho. La empresa eme ce Textil hizo una importación temporaria, garantizada con un seguro de caución de Cosena por hasta ciento cincuenta y siete mil dólares. No reexportó la mercadería a tiempo. Eso es la infracción del artículo novecientos setenta.
+
+La línea de tiempo. El truco es: noventa y nueve vence, cero cuatro sumario, cero nueve condena, diez apela, de doce a veinticuatro duerme, veinticinco revoca.
+
+En mil novecientos noventa y nueve vence el plazo de la temporaria.
+En dos mil cuatro se abre el sumario y se da vista.
+En dos mil ocho y dos mil nueve, la importadora es notificada por edictos y declarada rebelde, y la aduana condena.
+En dos mil diez, Cosena apela al Tribunal Fiscal.
+Desde dos mil doce hasta dos mil veinticuatro, el expediente queda once años sin movimiento en el Tribunal Fiscal.
+En dos mil veinticuatro, el Tribunal Fiscal confirma la deuda: ochenta y siete mil quinientos veintinueve pesos, más actualización e intereses.
+Y en dos mil veinticinco, la Cámara revoca.
+
+Qué planteó Cosena y qué respondió la Cámara.
+
+Primero, el sobreseimiento penal. La Cámara lo rechazó. El sobreseimiento sirve solo para el delito. La deuda tributaria existe aunque no haya delito.
+
+Segundo, la prescripción para cobrar los tributos, del artículo ochocientos tres. También la rechazó, porque Cosena no la había planteado ante el Tribunal Fiscal, así que llegaba tarde.
+
+Tercero, la prescripción de la pena. El Tribunal Fiscal ya la había rechazado. El plazo es de cinco años desde el primero de enero de dos mil, y la apertura del sumario lo interrumpió.
+
+Cuarto, el plazo razonable. Esto sí lo gana Cosena. La Cámara aplica la doctrina del caso Losicer, de la Corte Suprema, del año dos mil doce. Esa doctrina mide si un plazo es razonable con cuatro pautas. El truco es la sigla ce, i, a, ge.
+Ce, de complejidad del asunto.
+I, de la actividad del interesado.
+A, de la conducta de las autoridades.
+Ge, de análisis global del procedimiento.
+
+Pasaron veinticinco años, el caso no era complejo y la aseguradora no frenó nada. Por eso la Cámara declaró que la deuda no se puede cobrar.
+
+El voto de la jueza Heiland agrega que la Ley Bases, en su artículo veinticinco, incorporó el derecho a un plazo razonable a la ley de procedimientos administrativos.
+
+Conexiones con la Unidad Seis. El procedimiento por infracciones sigue este orden: denuncia, sumario, vista de diez días, edictos si no se encuentra a la persona, rebeldía si no se presenta, y resolución. Contra esa resolución se puede apelar al Tribunal Fiscal o demandar ante un juez, a elección, dentro de los quince días. Después viene la Cámara Federal. Y el Tribunal Fiscal tiene impulso de oficio, según el artículo once cuarenta y tres. Por eso la demora es culpa del Estado y no del administrado.
+
+Opinión para cerrar. Cosena podría haber presentado un recurso por retardo. Igual, la Cámara pone en el Estado la obligación de ser rápido.
+
+Fin.
