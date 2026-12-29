@@ -1,0 +1,10 @@
+/* EXTRA · ESTILO DE LAS PÁGINAS «Regalos empresariales» y «Grabado y apliques» · se pega debajo del CSS que uses */
+.forsa-pagina { max-width: 640px; margin: 0 auto; padding: 0 18px; text-align: left; }
+.forsa-etiqueta { color: #D9A15B; font-size: 12px; font-weight: 700; letter-spacing: .2em; margin-bottom: 6px; }
+.forsa-titulo { font-size: 30px; line-height: 1.15; margin: 0 0 12px; }
+.forsa-bajada { font-size: 17px; line-height: 1.5; opacity: .9; margin-bottom: 18px; }
+.forsa-subtitulo { font-size: 20px; margin: 34px 0 12px; padding-bottom: 8px; border-bottom: 1px solid rgba(217,161,91,.35); }
+.forsa-boton { display: inline-block; background: #25D366; color: #fff !important; font-weight: 700; padding: 14px 22px; border-radius: 999px; text-decoration: none !important; margin: 6px 0 4px; }
+.forsa-pasos, .forsa-lista { padding-left: 20px; line-height: 1.6; font-size: 15px; }
+.forsa-pasos li, .forsa-lista li { margin-bottom: 8px; }
+.forsa-nota { font-size: 13px; opacity: .75; margin-top: 24px; }
