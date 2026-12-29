@@ -1,5 +1,21 @@
 /* LANDING 3 · 20% POR TRANSFERENCIA (precio protagonista) · Mates Forsa · plantilla Rio */
 :root {
+  --main-foreground-opacity-05: #EDE7E30D;
+  --main-foreground-opacity-08: #EDE7E314;
+  --main-foreground-opacity-10: #EDE7E31A;
+  --main-foreground-opacity-20: #EDE7E333;
+  --main-foreground-opacity-30: #EDE7E34D;
+  --main-foreground-opacity-40: #EDE7E366;
+  --main-foreground-opacity-50: #EDE7E380;
+  --main-foreground-opacity-60: #EDE7E399;
+  --main-foreground-opacity-80: #EDE7E3CC;
+  --main-foreground-opacity-90: #EDE7E3E6;
+  --main-background-opacity-20: #0A080933;
+  --main-background-opacity-30: #0A08094D;
+  --main-background-opacity-50: #0A080980;
+  --main-background-opacity-60: #0A080999;
+  --main-background-opacity-80: #0A0809CC;
+  --main-background-opacity-90: #0A0809E6;
   --main-background: #0A0809;
   --main-foreground: #EDE7E3;
   --accent-color: #3DDC84;
@@ -21,3 +37,5 @@
 .payment-discount-price-product-container { margin-top: 4px; }
 .label-offer-percentage { font-size: 14px; font-weight: 800; border-radius: 6px; }
 .btn-primary { font-weight: 800; text-transform: uppercase; border-radius: 8px; }
+/* el nombre ya está escrito dentro de la foto de cada categoría: se oculta el texto repetido y cortado */
+.home-category-name { display: none; }

@@ -1,6 +1,22 @@
 /* LANDING 1 · CUERO Y FUEGO (premium oscuro) · Mates Forsa · plantilla Rio */
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap');
 :root {
+  --main-foreground-opacity-05: #E8DCCB0D;
+  --main-foreground-opacity-08: #E8DCCB14;
+  --main-foreground-opacity-10: #E8DCCB1A;
+  --main-foreground-opacity-20: #E8DCCB33;
+  --main-foreground-opacity-30: #E8DCCB4D;
+  --main-foreground-opacity-40: #E8DCCB66;
+  --main-foreground-opacity-50: #E8DCCB80;
+  --main-foreground-opacity-60: #E8DCCB99;
+  --main-foreground-opacity-80: #E8DCCBCC;
+  --main-foreground-opacity-90: #E8DCCBE6;
+  --main-background-opacity-20: #0E0A0833;
+  --main-background-opacity-30: #0E0A084D;
+  --main-background-opacity-50: #0E0A0880;
+  --main-background-opacity-60: #0E0A0899;
+  --main-background-opacity-80: #0E0A08CC;
+  --main-background-opacity-90: #0E0A08E6;
   --main-background: #0E0A08;
   --main-foreground: #E8DCCB;
   --accent-color: #D9A15B;
@@ -27,3 +43,5 @@
 .home-category-image { border-radius: 50%; border: 2px solid var(--accent-color); }
 .home-category-name { text-transform: uppercase; letter-spacing: .1em; color: var(--accent-color); }
 .adbar-message { letter-spacing: .12em; font-weight: 700; }
+/* el nombre ya está escrito dentro de la foto de cada categoría: se oculta el texto repetido y cortado */
+.home-category-name { display: none; }

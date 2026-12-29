@@ -1,6 +1,22 @@
 /* LANDING 2 · REGALO (fondo crema, toques rojo) · Mates Forsa · plantilla Rio */
 @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
 :root {
+  --main-foreground-opacity-05: #2B21180D;
+  --main-foreground-opacity-08: #2B211814;
+  --main-foreground-opacity-10: #2B21181A;
+  --main-foreground-opacity-20: #2B211833;
+  --main-foreground-opacity-30: #2B21184D;
+  --main-foreground-opacity-40: #2B211866;
+  --main-foreground-opacity-50: #2B211880;
+  --main-foreground-opacity-60: #2B211899;
+  --main-foreground-opacity-80: #2B2118CC;
+  --main-foreground-opacity-90: #2B2118E6;
+  --main-background-opacity-20: #FBF6EE33;
+  --main-background-opacity-30: #FBF6EE4D;
+  --main-background-opacity-50: #FBF6EE80;
+  --main-background-opacity-60: #FBF6EE99;
+  --main-background-opacity-80: #FBF6EECC;
+  --main-background-opacity-90: #FBF6EEE6;
   --main-background: #FBF6EE;
   --main-foreground: #2B2118;
   --accent-color: #A3261F;
@@ -26,3 +42,7 @@
 .home-category-image { border-radius: 16px; }
 .home-category-name { font-family: "DM Serif Display", serif; font-size: 18px; }
 .newsletter { border-radius: 16px; }
+/* el logo es blanco: sobre fondo claro se pasa a negro */
+.logo-img { filter: brightness(0); }
+/* el nombre ya está escrito dentro de la foto de cada categoría: se oculta el texto repetido y cortado */
+.home-category-name { display: none; }

@@ -12,6 +12,8 @@ Reglas de Tiendanube (fuente: ayuda.tiendanube.com, "Edición avanzada de CSS"):
 - Se pega en Diseño → Editar diseño → Edición avanzada de CSS (máx. 58.000 caracteres).
 - Si cambiás de plantilla se pierde el CSS. Guardá estos archivos.
 - Usá **un solo** CSS por vez (no pegues dos landings juntas).
+- Tu tienda **ya tiene un CSS propio** (el recuadro dorado del precio con transferencia, la barra animada, etc.). Cada landing **reemplaza** ese CSS: borrá el que está y pegá el nuevo. La copia del actual está en `css/0_CSS_ACTUAL_copia_de_seguridad.css` por si querés volver.
+- Capturas de cómo queda cada una (celular, sacadas el 29/12/2026 sobre tu tienda real): carpeta `capturas/`.
 
 Los CSS están en `css/`. **No están probados en la tienda real** (SUPOSICIÓN: los nombres de clases salen del código de tu inicio, pero puede haber detalles que choquen). Probalo primero en un **borrador** del diseño.
 
