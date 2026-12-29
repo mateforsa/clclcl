@@ -30,3 +30,14 @@ Los CSS están en `css/`. **No están probados en la tienda real** (SUPOSICIÓN:
 2. Activá la sección **Testimonios** de Rio con reseñas con nombre (según un estudio citado por Shopify, es lo que más sube la conversión).
 3. Cerca del precio: envío, devolución y el 20% por transferencia.
 4. Arriba de todo, sin bajar: qué vendés y un solo botón.
+
+## Extra: movimiento (`css/extra_movimiento.css`)
+Se pega **debajo** de una landing (probado sobre la 1, Cuero y fuego). Solo CSS. Video de muestra: `capturas/movimiento_cuero_y_fuego.mp4`.
+1. Tarjetas y títulos que aparecen subiendo al bajar (scroll). Funciona en Chrome/Edge desde 2023 y Safari 26 (fuentes: developer.chrome.com, webkit.org). En navegadores viejos simplemente no se mueve.
+2. Foto que se acerca y tarjeta que se levanta al pasar el mouse o tocar.
+3. Brillo que cruza la etiqueta "% OFF".
+4. El precio con transferencia late suave.
+5. Las categorías "respiran" con un aro dorado, una tras otra.
+6. Reflejo en los botones al pasar el mouse.
+7. El botón de WhatsApp late.
+Quien tenga activado "reducir movimiento" en su celular lo ve todo quieto.
