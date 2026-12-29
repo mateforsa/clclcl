@@ -1,0 +1,28 @@
+/* LANDING 2 · REGALO (fondo crema, toques rojo) · Mates Forsa · plantilla Rio */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+:root {
+  --main-background: #FBF6EE;
+  --main-foreground: #2B2118;
+  --accent-color: #A3261F;
+  --button-background: #A3261F;
+  --button-foreground: #FFFFFF;
+  --label-background: #1F5A3A;
+  --label-foreground: #FFFFFF;
+  --adbar-background: #A3261F;
+  --adbar-foreground: #FFFFFF;
+  --header-background: #FBF6EE;
+  --header-foreground: #2B2118;
+  --newsletter-background: #1F5A3A;
+  --newsletter-foreground: #FFFFFF;
+  --footer-background: #2B2118;
+  --footer-foreground: #FBF6EE;
+}
+.section-title, .section-title h2, .section-title h3 { font-family: "DM Serif Display", serif; font-size: 32px; text-align: center; text-transform: none; }
+.item-product { background: #FFFFFF; border-radius: 14px; padding: 10px; box-shadow: 0 6px 18px rgba(43,33,24,.08); }
+.item-price { color: var(--accent-color); font-weight: 700; font-size: 18px; }
+.payment-discount-price-product { color: #1F5A3A; font-weight: 700; }
+.label-offer-percentage { border-radius: 999px; }
+.btn-primary { border-radius: 12px; font-weight: 700; }
+.home-category-image { border-radius: 16px; }
+.home-category-name { font-family: "DM Serif Display", serif; font-size: 18px; }
+.newsletter { border-radius: 16px; }

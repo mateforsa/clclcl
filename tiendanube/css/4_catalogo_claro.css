@@ -1,0 +1,29 @@
+/* LANDING 4 · CATÁLOGO LIMPIO (fondo claro, fotos protagonistas) · Mates Forsa · plantilla Rio */
+:root {
+  --main-background: #FFFFFF;
+  --main-foreground: #1A1A1A;
+  --accent-color: #1A1A1A;
+  --button-background: #1A1A1A;
+  --button-foreground: #FFFFFF;
+  --label-background: #1A1A1A;
+  --label-foreground: #FFFFFF;
+  --adbar-background: #F2EEE9;
+  --adbar-foreground: #1A1A1A;
+  --header-background: #FFFFFF;
+  --header-foreground: #1A1A1A;
+  --newsletter-background: #F2EEE9;
+  --newsletter-foreground: #1A1A1A;
+  --footer-background: #F2EEE9;
+  --footer-foreground: #1A1A1A;
+  --title-font-weight: 400;
+}
+.section-title, .section-title h2, .section-title h3 { font-weight: 400; font-size: 22px; letter-spacing: .25em; text-transform: uppercase; text-align: center; }
+.section-featured-home, .section-categories-home { padding-top: 40px; padding-bottom: 40px; }
+.item-product { padding: 0; border: 0; }
+.product-item-image, .item-image img { border-radius: 0; background: #F7F5F2; }
+.item-price { font-weight: 400; font-size: 15px; }
+.payment-discount-price-product { font-weight: 600; }
+.label-offer-percentage { border-radius: 0; font-weight: 400; letter-spacing: .1em; }
+.btn-primary { border-radius: 0; letter-spacing: .2em; text-transform: uppercase; font-weight: 400; }
+.home-category-image { border-radius: 0; }
+.home-category-name { letter-spacing: .2em; text-transform: uppercase; font-size: 12px; }

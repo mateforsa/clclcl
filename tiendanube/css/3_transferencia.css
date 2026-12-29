@@ -1,0 +1,23 @@
+/* LANDING 3 · 20% POR TRANSFERENCIA (precio protagonista) · Mates Forsa · plantilla Rio */
+:root {
+  --main-background: #0A0809;
+  --main-foreground: #EDE7E3;
+  --accent-color: #3DDC84;
+  --button-background: #3DDC84;
+  --button-foreground: #0A0809;
+  --label-background: #FFD23F;
+  --label-foreground: #0A0809;
+  --adbar-background: #3DDC84;
+  --adbar-foreground: #0A0809;
+}
+.section-adbar, .adbar-message { font-size: 15px; font-weight: 800; letter-spacing: .06em; }
+.section-adbar { padding-top: 6px; padding-bottom: 6px; }
+.section-title, .section-title h2, .section-title h3 { font-size: 28px; font-weight: 800; text-transform: uppercase; text-align: center; }
+.item-product { border: 1px solid #222; border-radius: 10px; padding: 10px; }
+.price-compare { text-decoration: line-through; opacity: .5; }
+.item-price { font-size: 16px; opacity: .85; }
+/* el precio con transferencia, bien grande y verde */
+.payment-discount-price-product { display: inline-block; color: var(--accent-color); font-size: 22px; font-weight: 800; }
+.payment-discount-price-product-container { margin-top: 4px; }
+.label-offer-percentage { font-size: 14px; font-weight: 800; border-radius: 6px; }
+.btn-primary { font-weight: 800; text-transform: uppercase; border-radius: 8px; }

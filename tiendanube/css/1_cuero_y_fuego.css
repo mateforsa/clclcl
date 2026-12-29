@@ -1,0 +1,29 @@
+/* LANDING 1 · CUERO Y FUEGO (premium oscuro) · Mates Forsa · plantilla Rio */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap');
+:root {
+  --main-background: #0E0A08;
+  --main-foreground: #E8DCCB;
+  --accent-color: #D9A15B;
+  --button-background: #B9763A;
+  --button-foreground: #0E0A08;
+  --label-background: #D9A15B;
+  --label-foreground: #0E0A08;
+  --adbar-background: #2A1A10;
+  --adbar-foreground: #E8C99A;
+  --header-background: #0E0A08;
+  --header-foreground: #E8DCCB;
+  --footer-background: #070504;
+  --heading-font: "Playfair Display", serif;
+}
+.section-title, .section-title h2, .section-title h3 { font-family: "Playfair Display", serif; letter-spacing: .04em; text-transform: none; font-size: 30px; text-align: center; }
+.section-title::after { content: ""; display: block; width: 48px; height: 2px; margin: 12px auto 0; background: var(--accent-color); }
+.item-product { background: #17110D; border: 1px solid #2B1F17; border-radius: 10px; padding: 10px; transition: transform .25s, border-color .25s; }
+.item-product:hover { transform: translateY(-4px); border-color: var(--accent-color); }
+.product-item-image, .item-image img { border-radius: 8px; }
+.item-price { color: var(--accent-color); font-weight: 700; font-size: 18px; }
+.price-compare { opacity: .55; }
+.payment-discount-price-product { color: #9FD08A; font-weight: 700; }
+.btn-primary { border-radius: 999px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; }
+.home-category-image { border-radius: 50%; border: 2px solid var(--accent-color); }
+.home-category-name { text-transform: uppercase; letter-spacing: .1em; color: var(--accent-color); }
+.adbar-message { letter-spacing: .12em; font-weight: 700; }
